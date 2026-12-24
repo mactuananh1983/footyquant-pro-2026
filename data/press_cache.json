@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T04:41:46Z",
-  "updated_at_local": "24/12/2026 04:41:46",
+  "updated_at_utc": "2026-12-24T05:40:54Z",
+  "updated_at_local": "24/12/2026 05:40:54",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -11,7 +11,7 @@
     "ESPN FC (Champions League)",
     "VnExpress Thể Thao"
   ],
-  "total_articles": 178,
+  "total_articles": 176,
   "articles": [
     {
       "outlet": "BBC Sport (Premier League)",
@@ -1686,20 +1686,20 @@
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
-      "title": "10 cầu thủ Mexico nhận tổng án cấm thi đấu 100 năm",
-      "summary": "Liên đoàn Bóng đá Mexico (FMF) cấm 10 cầu thủ hoạt động bóng đá chuyên nghiệp tổng cộng 100 năm, do liên quan đến cá cược và dàn xếp tỷ số.",
-      "published": "Thu, 24 Dec 2026 06:35",
-      "url": "https://vnexpress.net/10-cau-thu-mexico-nhan-tong-an-cam-thi-dau-100-nam-5159524.html",
+      "title": "Thủ môn Man Utd: 'Trận tiếp theo phải là trận quan trọng nhất đời'",
+      "summary": "Thủ môn Senne Lammens kêu gọi các đồng đội coi mỗi trận đấu như một trận chung kết, trong bối cảnh Man Utd đứng cuối Ngoại hạng Anh dịp Giáng sinh.",
+      "published": "Thu, 24 Dec 2026 06:26",
+      "url": "https://vnexpress.net/thu-mon-man-utd-tran-tiep-theo-phai-la-tran-quan-trong-nhat-doi-5159522.html",
       "sentiment": 0.0,
       "injury_alert": false
     },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
-      "title": "Thủ môn Man Utd: 'Trận tiếp theo phải là trận quan trọng nhất đời'",
-      "summary": "Thủ môn Senne Lammens kêu gọi các đồng đội coi mỗi trận đấu như một trận chung kết, trong bối cảnh Man Utd đứng cuối Ngoại hạng Anh dịp Giáng sinh.",
-      "published": "Thu, 24 Dec 2026 06:26",
-      "url": "https://vnexpress.net/thu-mon-man-utd-tran-tiep-theo-phai-la-tran-quan-trong-nhat-doi-5159522.html",
+      "title": "10 cầu thủ Mexico nhận tổng án cấm thi đấu 100 năm",
+      "summary": "Liên đoàn Bóng đá Mexico (FMF) cấm 10 cầu thủ hoạt động bóng đá chuyên nghiệp tổng cộng 100 năm, do liên quan đến cá cược và dàn xếp tỷ số.",
+      "published": "Thu, 24 Dec 2026 06:35",
+      "url": "https://vnexpress.net/10-cau-thu-mexico-nhan-tong-an-cam-thi-dau-100-nam-5159524.html",
       "sentiment": 0.0,
       "injury_alert": false
     },
@@ -1771,26 +1771,6 @@
       "published": "Tue, 22 Dec 2026 09:00",
       "url": "https://vnexpress.net/hanh-trinh-can-ke-1-000-ban-thang-cua-ronaldo-5158665.html",
       "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "title": "Man City có thể biết số phận vụ 115 cáo buộc vào ngày 20/1",
-      "summary": "Phiên điều trần kháng cáo của Man City trước phán quyết vi phạm quy định tài chính Ngoại hạng Anh đã kết thúc, với kết quả dự kiến được công bố trong tháng 1/2027.",
-      "published": "Tue, 22 Dec 2026 11:44",
-      "url": "https://vnexpress.net/man-city-co-the-biet-so-phan-vu-115-cao-buoc-vao-ngay-20-1-5158737.html",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "title": "Evra khuyên Man Utd bán Fernandes ngay tháng 1",
-      "summary": "Cựu hậu vệ Patrice Evra cho rằng Man Utd có thể chơi tốt hơn nếu chia tay Bruno Fernandes, dù tiền vệ người Bồ Đào Nha đang là cầu thủ ghi bàn nhiều nhất đội.",
-      "published": "Tue, 22 Dec 2026 11:39",
-      "url": "https://vnexpress.net/evra-khuyen-man-utd-ban-fernandes-ngay-thang-1-5158716.html",
-      "sentiment": 0.0,
       "injury_alert": false
     }
   ]
