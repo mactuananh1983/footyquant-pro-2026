@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T03:40:07Z",
-  "updated_at_local": "24/12/2026 03:40:07",
+  "updated_at_utc": "2026-12-24T04:41:46Z",
+  "updated_at_local": "24/12/2026 04:41:46",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -11,7 +11,7 @@
     "ESPN FC (Champions League)",
     "VnExpress Thể Thao"
   ],
-  "total_articles": 177,
+  "total_articles": 178,
   "articles": [
     {
       "outlet": "BBC Sport (Premier League)",
@@ -1646,6 +1646,26 @@
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
+      "title": "10 chuyện hiếm thấy ở Ngoại hạng Anh trước Giáng sinh",
+      "summary": "Brentford hai lần ghi bàn gỡ hòa chính xác đến từng giây, Haaland chọc thủng lưới mọi đối thủ từng gặp, trong khi Man Utd trải qua Giáng sinh buồn nhất trong 90 năm... là những sự kiện đáng chú ý ở Ngoại hạng Anh dịp cuối năm nay.",
+      "published": "Thu, 24 Dec 2026 11:09",
+      "url": "https://vnexpress.net/10-chuyen-hiem-thay-o-ngoai-hang-anh-truoc-giang-sinh-5159663.html",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Bài học từ lần xuống hạng gần nhất của Man Utd",
+      "summary": "Cựu tiền vệ Sammy McIlroy cảnh báo đội trưởng Bruno Fernandes rằng bi kịch xuống hạng của Man Utd mùa 1973-1974 hoàn toàn có thể tái diễn.",
+      "published": "Thu, 24 Dec 2026 10:41",
+      "url": "https://vnexpress.net/bai-hoc-tu-lan-xuong-hang-gan-nhat-cua-man-utd-5159545.html",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
       "title": "Vì sao biệt danh cầu thủ bóng đá ngày càng thất truyền?",
       "summary": "Bóng đá từng có những \"Đoàn tàu tốc hành\", \"Bức tường\" hay \"Đuôi ngựa Thần thánh\", nhưng nghệ thuật đặt biệt danh đang dần lụi tàn ngay cả ở Brazil, xứ sở của những cái tên đậm chất đường phố, nơi cầu thủ giờ muốn được gọi bằng tên thật.",
       "published": "Thu, 24 Dec 2026 06:47",
@@ -1770,16 +1790,6 @@
       "summary": "Cựu hậu vệ Patrice Evra cho rằng Man Utd có thể chơi tốt hơn nếu chia tay Bruno Fernandes, dù tiền vệ người Bồ Đào Nha đang là cầu thủ ghi bàn nhiều nhất đội.",
       "published": "Tue, 22 Dec 2026 11:39",
       "url": "https://vnexpress.net/evra-khuyen-man-utd-ban-fernandes-ngay-thang-1-5158716.html",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "title": "Man Utd không dư dả cho phiên chợ tháng 1/2027",
-      "summary": "Đứng bét bảng Ngoại hạng Anh dịp Giáng sinh, Man Utd cần tăng cường cả ba tuyến trong tháng 1/2027, nhưng ngân sách lại không dư dả.",
-      "published": "Tue, 22 Dec 2026 05:57",
-      "url": "https://vnexpress.net/man-utd-khong-du-da-cho-phien-cho-thang-1-2027-5158663.html",
       "sentiment": 0.0,
       "injury_alert": false
     }
