@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T00:05:05Z",
-  "updated_at_local": "24/12/2026 00:05:05",
+  "updated_at_utc": "2026-12-24T01:35:29Z",
+  "updated_at_local": "24/12/2026 01:35:29",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -11,7 +11,7 @@
     "ESPN FC (Champions League)",
     "VnExpress Thể Thao"
   ],
-  "total_articles": 175,
+  "total_articles": 177,
   "articles": [
     {
       "outlet": "BBC Sport (Premier League)",
@@ -1646,6 +1646,46 @@
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Vì sao biệt danh cầu thủ bóng đá ngày càng thất truyền?",
+      "summary": "Bóng đá từng có những \"Đoàn tàu tốc hành\", \"Bức tường\" hay \"Đuôi ngựa Thần thánh\", nhưng nghệ thuật đặt biệt danh đang dần lụi tàn ngay cả ở Brazil, xứ sở của những cái tên đậm chất đường phố, nơi cầu thủ giờ muốn được gọi bằng tên thật.",
+      "published": "Thu, 24 Dec 2026 06:47",
+      "url": "https://vnexpress.net/vi-sao-biet-danh-cau-thu-bong-da-ngay-cang-that-truyen-5159512.html",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Rodri và bài giảng chiến thuật ngay giữa trận đấu của Barca",
+      "summary": "Khẩu hình của Rodri trong trận Barca thắng Real Sociedad 3-0 ở vòng 17 La Liga cho thấy tiền vệ này chỉ đạo đồng đội như một HLV trên sân, mải mê đến mức không biết đội nhà sắp mất người.",
+      "published": "Thu, 24 Dec 2026 06:42",
+      "url": "https://vnexpress.net/rodri-va-bai-giang-chien-thuat-ngay-giua-tran-dau-cua-barca-5159508.html",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "title": "10 cầu thủ Mexico nhận tổng án cấm thi đấu 100 năm",
+      "summary": "Liên đoàn Bóng đá Mexico (FMF) cấm 10 cầu thủ hoạt động bóng đá chuyên nghiệp tổng cộng 100 năm, do liên quan đến cá cược và dàn xếp tỷ số.",
+      "published": "Thu, 24 Dec 2026 06:35",
+      "url": "https://vnexpress.net/10-cau-thu-mexico-nhan-tong-an-cam-thi-dau-100-nam-5159524.html",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Thủ môn Man Utd: 'Trận tiếp theo phải là trận quan trọng nhất đời'",
+      "summary": "Thủ môn Senne Lammens kêu gọi các đồng đội coi mỗi trận đấu như một trận chung kết, trong bối cảnh Man Utd đứng cuối Ngoại hạng Anh dịp Giáng sinh.",
+      "published": "Thu, 24 Dec 2026 06:26",
+      "url": "https://vnexpress.net/thu-mon-man-utd-tran-tiep-theo-phai-la-tran-quan-trong-nhat-doi-5159522.html",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
       "title": "Tia hy vọng của Man Utd ở đáy bảng Ngoại hạng Anh",
       "summary": "Dù rơi xuống cuối bảng Ngoại hạng Anh dịp Giáng sinh, Man Utd đã tìm thấy những tín hiệu hồi sinh, từ tinh thần chiến đấu đến cách vận hành chiến thuật trong trận thua Arsenal 2-3.",
       "published": "Wed, 23 Dec 2026 12:32",
@@ -1740,26 +1780,6 @@
       "summary": "Đứng bét bảng Ngoại hạng Anh dịp Giáng sinh, Man Utd cần tăng cường cả ba tuyến trong tháng 1/2027, nhưng ngân sách lại không dư dả.",
       "published": "Tue, 22 Dec 2026 05:57",
       "url": "https://vnexpress.net/man-utd-khong-du-da-cho-phien-cho-thang-1-2027-5158663.html",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "title": "'Man Utd đứng trước hai trận quan trọng nhất trong 20 năm'",
-      "summary": "Cựu danh thủ Paul Merson cảnh báo Man Utd phải giành ít nhất 4 điểm trong hai trận sân nhà cuối năm gặp Nottingham Forest và Sunderland để trụ lại Ngoại hạng Anh.",
-      "published": "Tue, 22 Dec 2026 00:00",
-      "url": "https://vnexpress.net/man-utd-dung-truoc-hai-tran-quan-trong-nhat-trong-20-nam-5158661.html",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "title": "Aston Villa thắng Chelsea trong trận cầu hỗn loạn vì VAR",
-      "summary": "Aston Villa thắng Chelsea 2-0 ở vòng 16 Ngoại hạng Anh, dù chơi thiếu người hơn nửa giờ và trải qua một tình huống thoát thẻ đỏ gây tranh cãi.",
-      "published": "Tue, 22 Dec 2026 06:41",
-      "url": "https://vnexpress.net/aston-villa-thang-chelsea-trong-tran-cau-hon-loan-vi-var-5158672.html",
       "sentiment": 0.0,
       "injury_alert": false
     }
