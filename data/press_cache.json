@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T05:40:54Z",
-  "updated_at_local": "24/12/2026 05:40:54",
+  "updated_at_utc": "2026-12-24T06:43:54Z",
+  "updated_at_local": "24/12/2026 06:43:54",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -216,6 +216,16 @@
     {
       "outlet": "BBC Sport (Premier League)",
       "tier": "Tier 1 • Anh Quốc",
+      "title": "Premier League cult heroes - tell us your stories",
+      "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
+      "published": "Thu, 24 Dec 2026 06:20",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "BBC Sport (Premier League)",
+      "tier": "Tier 1 • Anh Quốc",
       "title": "Arsenal must 'minimise risk' to Saka - Arteta",
       "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
       "published": "Wed, 23 Dec 2026 15:59",
@@ -354,16 +364,6 @@
       "injury_alert": false
     },
     {
-      "outlet": "BBC Sport (Premier League)",
-      "tier": "Tier 1 • Anh Quốc",
-      "title": "Ipswich sack manager O'Neil after just six months",
-      "summary": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
-      "published": "Sun, 20 Dec 2026 22:54",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
       "outlet": "BBC Sport (Champions League)",
       "tier": "Tier 1 • Châu Âu",
       "title": "'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press",
@@ -490,6 +490,16 @@
       "summary": "Liverpool's former director of research Ian Graham reveals how Jurgen Klopp had to be persuaded to sign Egypt forward Mohamed Salah in 2017.",
       "published": "Fri, 04 Apr 2025 05:08",
       "url": "https://www.bbc.co.uk/sport/football/videos/cp3ye1p9kd7o?at_medium=RSS&at_campaign=rss",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "The 2026 Formula 1 awards",
+      "summary": "Formula 1 crowned its 36th different and youngest world champion this year as Kimi Antonelli raced into the record books after a spectacular year for Mercedes.",
+      "published": "Thu, 24 Dec 2026 06:00",
+      "url": "https://www.skysports.com/f1/news/12040/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1",
       "sentiment": 0.0,
       "injury_alert": false
     },
@@ -681,16 +691,6 @@
       "published": "Wed, 23 Dec 2026 18:00",
       "url": "https://www.skysports.com/boxing/news/12040/13627124/richardson-hitchens-to-fight-julian-rodriguez-in-atlantic-city-on-friday-february-5-live-on-sky-sports",
       "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Club legend Kerr to rejoin Chelsea Women",
-      "summary": "Sam Kerr will rejoin Chelsea on a three-and-a-half-year contract from Gotham FC in January.",
-      "published": "Tue, 22 Dec 2026 16:30",
-      "url": "https://www.skysports.com/football/news/12040/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
-      "sentiment": 0.0,
       "injury_alert": false
     },
     {
