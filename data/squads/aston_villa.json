@@ -1,0 +1,165 @@
+{
+  "team": "Aston Villa",
+  "team_info": {
+    "name": "Aston Villa",
+    "code": "AVL",
+    "espn_id": "362",
+    "color": "#670E36",
+    "alt_color": "#95BFE5",
+    "country": "ENG",
+    "default_league": "eng.1",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png"
+  },
+  "formation": "4-2-3-1",
+  "source": "Đội hình xuất phát gần nhất (2026-12-13)",
+  "starters": [
+    {
+      "name": "Zion Suzuki",
+      "short_name": "Suzuki",
+      "jersey": "1",
+      "pos": "G",
+      "place": "1",
+      "tactical_role": "GK",
+      "x": 7,
+      "y": 50
+    },
+    {
+      "name": "Ian Maatsen",
+      "short_name": "Maatsen",
+      "jersey": "22",
+      "pos": "LB",
+      "place": "3",
+      "tactical_role": "LB",
+      "x": 22,
+      "y": 15
+    },
+    {
+      "name": "Tyrone Mings",
+      "short_name": "Mings",
+      "jersey": "5",
+      "pos": "CD-L",
+      "place": "6",
+      "tactical_role": "CB",
+      "x": 20,
+      "y": 38
+    },
+    {
+      "name": "Victor Lindelöf",
+      "short_name": "Lindelöf",
+      "jersey": "3",
+      "pos": "CD-R",
+      "place": "5",
+      "tactical_role": "CB",
+      "x": 20,
+      "y": 62
+    },
+    {
+      "name": "Taylor Harwood-Bellis",
+      "short_name": "Harwood-Bellis",
+      "jersey": "4",
+      "pos": "RB",
+      "place": "2",
+      "tactical_role": "RB",
+      "x": 22,
+      "y": 85
+    },
+    {
+      "name": "Leon Goretzka",
+      "short_name": "Goretzka",
+      "jersey": "27",
+      "pos": "LM",
+      "place": "4",
+      "tactical_role": "CDM",
+      "x": 31,
+      "y": 36
+    },
+    {
+      "name": "Boubacar Kamara",
+      "short_name": "Kamara",
+      "jersey": "8",
+      "pos": "RM",
+      "place": "8",
+      "tactical_role": "CDM",
+      "x": 31,
+      "y": 64
+    },
+    {
+      "name": "Johan Manzambi",
+      "short_name": "Manzambi",
+      "jersey": "44",
+      "pos": "AM-L",
+      "place": "11",
+      "tactical_role": "LW",
+      "x": 40,
+      "y": 16
+    },
+    {
+      "name": "John McGinn",
+      "short_name": "McGinn",
+      "jersey": "7",
+      "pos": "AM",
+      "place": "10",
+      "tactical_role": "CAM",
+      "x": 39,
+      "y": 50
+    },
+    {
+      "name": "Ibrahim Mbaye",
+      "short_name": "Mbaye",
+      "jersey": "19",
+      "pos": "AM-R",
+      "place": "7",
+      "tactical_role": "RW",
+      "x": 40,
+      "y": 84
+    },
+    {
+      "name": "Nicolas Jackson",
+      "short_name": "Jackson",
+      "jersey": "11",
+      "pos": "F",
+      "place": "9",
+      "tactical_role": "ST",
+      "x": 46,
+      "y": 50
+    }
+  ],
+  "bench": [
+    {
+      "name": "Ross Barkley",
+      "jersey": "6",
+      "pos": "SUB"
+    },
+    {
+      "name": "Brian Madjo",
+      "jersey": "39",
+      "pos": "SUB"
+    },
+    {
+      "name": "Pau Torres",
+      "jersey": "14",
+      "pos": "SUB"
+    },
+    {
+      "name": "Alysson",
+      "jersey": "47",
+      "pos": "SUB"
+    },
+    {
+      "name": "Aaron Wan-Bissaka",
+      "jersey": "29",
+      "pos": "SUB"
+    },
+    {
+      "name": "Emiliano Buendía",
+      "jersey": "10",
+      "pos": "SUB"
+    },
+    {
+      "name": "Matty Cash",
+      "jersey": "2",
+      "pos": "SUB"
+    }
+  ],
+  "updated_at": "2026-12-14T00:48:19Z"
+}

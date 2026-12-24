@@ -1,0 +1,165 @@
+{
+  "team": "Hull City",
+  "team_info": {
+    "name": "Hull City",
+    "code": "HUL",
+    "espn_id": "306",
+    "color": "#F5A12D",
+    "alt_color": "#111827",
+    "country": "ENG",
+    "default_league": "eng.1",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png"
+  },
+  "formation": "5-4-1",
+  "source": "Đội hình xuất phát gần nhất (2026-12-05)",
+  "starters": [
+    {
+      "name": "Konstantinos Tzolakis",
+      "short_name": "Tzolakis",
+      "jersey": "19",
+      "pos": "G",
+      "place": "1",
+      "tactical_role": "GK",
+      "x": 7,
+      "y": 50
+    },
+    {
+      "name": "Ryan Giles",
+      "short_name": "Giles",
+      "jersey": "3",
+      "pos": "LB",
+      "place": "3",
+      "tactical_role": "LB",
+      "x": 22,
+      "y": 15
+    },
+    {
+      "name": "Semi Ajayi",
+      "short_name": "Ajayi",
+      "jersey": "6",
+      "pos": "CD-R",
+      "place": "6",
+      "tactical_role": "CB",
+      "x": 20,
+      "y": 38
+    },
+    {
+      "name": "John Egan",
+      "short_name": "Egan",
+      "jersey": "15",
+      "pos": "CD",
+      "place": "5",
+      "tactical_role": "CB",
+      "x": 20,
+      "y": 62
+    },
+    {
+      "name": "Brooke Norton-Cuffy",
+      "short_name": "Norton-Cuffy",
+      "jersey": "18",
+      "pos": "RB",
+      "place": "2",
+      "tactical_role": "RB",
+      "x": 22,
+      "y": 85
+    },
+    {
+      "name": "Nobel Mendy",
+      "short_name": "Mendy",
+      "jersey": "32",
+      "pos": "CD-L",
+      "place": "4",
+      "tactical_role": "CDM",
+      "x": 31,
+      "y": 36
+    },
+    {
+      "name": "Lucas Gourna-Douath",
+      "short_name": "Gourna-Douath",
+      "jersey": "29",
+      "pos": "CM-R",
+      "place": "8",
+      "tactical_role": "CDM",
+      "x": 31,
+      "y": 64
+    },
+    {
+      "name": "Sorba Thomas",
+      "short_name": "Thomas",
+      "jersey": "7",
+      "pos": "LM",
+      "place": "11",
+      "tactical_role": "LW",
+      "x": 40,
+      "y": 16
+    },
+    {
+      "name": "Regan Slater",
+      "short_name": "Slater",
+      "jersey": "27",
+      "pos": "CM-L",
+      "place": "10",
+      "tactical_role": "CAM",
+      "x": 39,
+      "y": 50
+    },
+    {
+      "name": "Matt Crooks",
+      "short_name": "Crooks",
+      "jersey": "25",
+      "pos": "RM",
+      "place": "7",
+      "tactical_role": "RW",
+      "x": 40,
+      "y": 84
+    },
+    {
+      "name": "Mohamed-Ali Cho",
+      "short_name": "Cho",
+      "jersey": "50",
+      "pos": "F",
+      "place": "9",
+      "tactical_role": "ST",
+      "x": 46,
+      "y": 50
+    }
+  ],
+  "bench": [
+    {
+      "name": "Jens Hjerto Dahl",
+      "jersey": "14",
+      "pos": "SUB"
+    },
+    {
+      "name": "Ilyas Ansah",
+      "jersey": "28",
+      "pos": "SUB"
+    },
+    {
+      "name": "Mohamed Belloumi",
+      "jersey": "10",
+      "pos": "SUB"
+    },
+    {
+      "name": "Paddy McNair",
+      "jersey": "17",
+      "pos": "SUB"
+    },
+    {
+      "name": "Lewie Coyle",
+      "jersey": "2",
+      "pos": "SUB"
+    },
+    {
+      "name": "Jack Butland",
+      "jersey": "1",
+      "pos": "SUB"
+    },
+    {
+      "name": "Christos Mouzakitis",
+      "jersey": "36",
+      "pos": "SUB"
+    }
+  ],
+  "updated_at": "2026-12-14T00:48:19Z"
+}

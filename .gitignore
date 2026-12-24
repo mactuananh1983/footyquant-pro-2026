@@ -1,0 +1,19 @@
+# Python & Virtual Env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller Build Outputs
+build/
+dist/
+
+# Node / Capacitor heavy local caches
+node_modules/
+.npm/
+
+# Temporary / OS files
+*.tmp
+.DS_Store
+Thumbs.db

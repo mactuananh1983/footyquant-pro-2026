@@ -1,0 +1,165 @@
+{
+  "team": "Sunderland",
+  "team_info": {
+    "name": "Sunderland",
+    "code": "SUN",
+    "espn_id": "366",
+    "color": "#EB172B",
+    "alt_color": "#FFFFFF",
+    "country": "ENG",
+    "default_league": "eng.1",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png"
+  },
+  "formation": "3-4-2-1",
+  "source": "Đội hình xuất phát gần nhất (2026-12-13)",
+  "starters": [
+    {
+      "name": "Robin Roefs",
+      "short_name": "Roefs",
+      "jersey": "22",
+      "pos": "G",
+      "place": "1",
+      "tactical_role": "GK",
+      "x": 7,
+      "y": 50
+    },
+    {
+      "name": "Reinildo Mandava",
+      "short_name": "Mandava",
+      "jersey": "17",
+      "pos": "LM",
+      "place": "3",
+      "tactical_role": "CB",
+      "x": 19,
+      "y": 25
+    },
+    {
+      "name": "Nordi Mukiele",
+      "short_name": "Mukiele",
+      "jersey": "20",
+      "pos": "CD-R",
+      "place": "6",
+      "tactical_role": "CB",
+      "x": 18,
+      "y": 50
+    },
+    {
+      "name": "Kevin Danso",
+      "short_name": "Danso",
+      "jersey": "4",
+      "pos": "CD",
+      "place": "5",
+      "tactical_role": "CB",
+      "x": 19,
+      "y": 75
+    },
+    {
+      "name": "Trai Hume",
+      "short_name": "Hume",
+      "jersey": "32",
+      "pos": "RM",
+      "place": "2",
+      "tactical_role": "LWB",
+      "x": 31,
+      "y": 13
+    },
+    {
+      "name": "Luke O'Nien",
+      "short_name": "O'Nien",
+      "jersey": "13",
+      "pos": "CD-L",
+      "place": "4",
+      "tactical_role": "CM",
+      "x": 29,
+      "y": 38
+    },
+    {
+      "name": "Chris Rigg",
+      "short_name": "Rigg",
+      "jersey": "11",
+      "pos": "CM-L",
+      "place": "8",
+      "tactical_role": "CM",
+      "x": 29,
+      "y": 62
+    },
+    {
+      "name": "Chemsdine Talbi",
+      "short_name": "Talbi",
+      "jersey": "7",
+      "pos": "CF-L",
+      "place": "11",
+      "tactical_role": "RWB",
+      "x": 31,
+      "y": 87
+    },
+    {
+      "name": "Nilson Angulo",
+      "short_name": "Angulo",
+      "jersey": "10",
+      "pos": "CF-R",
+      "place": "10",
+      "tactical_role": "AM",
+      "x": 40,
+      "y": 34
+    },
+    {
+      "name": "Jules Ahoka",
+      "short_name": "Ahoka",
+      "jersey": "29",
+      "pos": "CM-R",
+      "place": "7",
+      "tactical_role": "AM",
+      "x": 40,
+      "y": 66
+    },
+    {
+      "name": "Wilson Isidor",
+      "short_name": "Isidor",
+      "jersey": "18",
+      "pos": "F",
+      "place": "9",
+      "tactical_role": "ST",
+      "x": 46,
+      "y": 50
+    }
+  ],
+  "bench": [
+    {
+      "name": "Brian Brobbey",
+      "jersey": "9",
+      "pos": "SUB"
+    },
+    {
+      "name": "Tom Proctor",
+      "jersey": "77",
+      "pos": "SUB"
+    },
+    {
+      "name": "Juan Angulo",
+      "jersey": "50",
+      "pos": "SUB"
+    },
+    {
+      "name": "Tymur Tutierov",
+      "jersey": "57",
+      "pos": "SUB"
+    },
+    {
+      "name": "Habib Diarra",
+      "jersey": "19",
+      "pos": "SUB"
+    },
+    {
+      "name": "Jocelin Ta Bi",
+      "jersey": "37",
+      "pos": "SUB"
+    },
+    {
+      "name": "Melker Ellborg",
+      "jersey": "31",
+      "pos": "SUB"
+    }
+  ],
+  "updated_at": "2026-12-14T00:48:19Z"
+}

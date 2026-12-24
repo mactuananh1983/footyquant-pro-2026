@@ -1,0 +1,165 @@
+{
+  "team": "Nott'm Forest",
+  "team_info": {
+    "name": "Nott'm Forest",
+    "code": "NFO",
+    "espn_id": "393",
+    "color": "#DD0000",
+    "alt_color": "#FFFFFF",
+    "country": "ENG",
+    "default_league": "eng.1",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+  },
+  "formation": "3-4-2-1",
+  "source": "Đội hình xuất phát gần nhất (2026-12-13)",
+  "starters": [
+    {
+      "name": "Matz Sels",
+      "short_name": "Sels",
+      "jersey": "26",
+      "pos": "G",
+      "place": "1",
+      "tactical_role": "GK",
+      "x": 7,
+      "y": 50
+    },
+    {
+      "name": "Neco Williams",
+      "short_name": "Williams",
+      "jersey": "3",
+      "pos": "LM",
+      "place": "3",
+      "tactical_role": "CB",
+      "x": 19,
+      "y": 25
+    },
+    {
+      "name": "Jair Cunha",
+      "short_name": "Cunha",
+      "jersey": "23",
+      "pos": "CD-R",
+      "place": "6",
+      "tactical_role": "CB",
+      "x": 18,
+      "y": 50
+    },
+    {
+      "name": "Ousmane Diomande",
+      "short_name": "Diomande",
+      "jersey": "2",
+      "pos": "CD",
+      "place": "5",
+      "tactical_role": "CB",
+      "x": 19,
+      "y": 75
+    },
+    {
+      "name": "Daniel Muñoz",
+      "short_name": "Muñoz",
+      "jersey": "27",
+      "pos": "RM",
+      "place": "2",
+      "tactical_role": "LWB",
+      "x": 31,
+      "y": 13
+    },
+    {
+      "name": "Murillo",
+      "short_name": "Murillo",
+      "jersey": "5",
+      "pos": "CD-L",
+      "place": "4",
+      "tactical_role": "CM",
+      "x": 29,
+      "y": 38
+    },
+    {
+      "name": "Xaver Schlager",
+      "short_name": "Schlager",
+      "jersey": "21",
+      "pos": "CM-L",
+      "place": "8",
+      "tactical_role": "CM",
+      "x": 29,
+      "y": 62
+    },
+    {
+      "name": "Morgan Gibbs-White",
+      "short_name": "Gibbs-White",
+      "jersey": "10",
+      "pos": "CF-L",
+      "place": "11",
+      "tactical_role": "RWB",
+      "x": 31,
+      "y": 87
+    },
+    {
+      "name": "Dan Ndoye",
+      "short_name": "Ndoye",
+      "jersey": "14",
+      "pos": "CF-R",
+      "place": "10",
+      "tactical_role": "AM",
+      "x": 40,
+      "y": 34
+    },
+    {
+      "name": "Ryan Yates",
+      "short_name": "Yates",
+      "jersey": "22",
+      "pos": "CM-R",
+      "place": "7",
+      "tactical_role": "AM",
+      "x": 40,
+      "y": 66
+    },
+    {
+      "name": "Liam Delap",
+      "short_name": "Delap",
+      "jersey": "19",
+      "pos": "F",
+      "place": "9",
+      "tactical_role": "ST",
+      "x": 46,
+      "y": 50
+    }
+  ],
+  "bench": [
+    {
+      "name": "Chris Wood",
+      "jersey": "9",
+      "pos": "SUB"
+    },
+    {
+      "name": "Nikola Milenkovic",
+      "jersey": "31",
+      "pos": "SUB"
+    },
+    {
+      "name": "Arnaud Kalimuendo",
+      "jersey": "15",
+      "pos": "SUB"
+    },
+    {
+      "name": "John Victor",
+      "jersey": "12",
+      "pos": "SUB"
+    },
+    {
+      "name": "Grady Mcdonnell",
+      "jersey": "49",
+      "pos": "SUB"
+    },
+    {
+      "name": "Ibrahim Sangaré",
+      "jersey": "6",
+      "pos": "SUB"
+    },
+    {
+      "name": "Ola Aina",
+      "jersey": "34",
+      "pos": "SUB"
+    }
+  ],
+  "updated_at": "2026-12-14T00:48:20Z"
+}

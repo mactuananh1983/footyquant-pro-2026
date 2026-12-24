@@ -1,0 +1,165 @@
+{
+  "team": "Everton",
+  "team_info": {
+    "name": "Everton",
+    "code": "EVE",
+    "espn_id": "368",
+    "color": "#003399",
+    "alt_color": "#FFFFFF",
+    "country": "ENG",
+    "default_league": "eng.1",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+  },
+  "formation": "4-2-3-1",
+  "source": "Đội hình xuất phát gần nhất (2026-12-13)",
+  "starters": [
+    {
+      "name": "Jordan Pickford",
+      "short_name": "Pickford",
+      "jersey": "1",
+      "pos": "G",
+      "place": "1",
+      "tactical_role": "GK",
+      "x": 7,
+      "y": 50
+    },
+    {
+      "name": "Vitaliy Mykolenko",
+      "short_name": "Mykolenko",
+      "jersey": "16",
+      "pos": "LB",
+      "place": "3",
+      "tactical_role": "LB",
+      "x": 22,
+      "y": 15
+    },
+    {
+      "name": "Jarrad Branthwaite",
+      "short_name": "Branthwaite",
+      "jersey": "4",
+      "pos": "CD-L",
+      "place": "6",
+      "tactical_role": "CB",
+      "x": 20,
+      "y": 38
+    },
+    {
+      "name": "James Tarkowski",
+      "short_name": "Tarkowski",
+      "jersey": "6",
+      "pos": "CD-R",
+      "place": "5",
+      "tactical_role": "CB",
+      "x": 20,
+      "y": 62
+    },
+    {
+      "name": "Merlin Röhl",
+      "short_name": "Röhl",
+      "jersey": "34",
+      "pos": "RB",
+      "place": "2",
+      "tactical_role": "RB",
+      "x": 22,
+      "y": 85
+    },
+    {
+      "name": "James Garner",
+      "short_name": "Garner",
+      "jersey": "37",
+      "pos": "LM",
+      "place": "4",
+      "tactical_role": "CDM",
+      "x": 31,
+      "y": 36
+    },
+    {
+      "name": "Hayden Hackney",
+      "short_name": "Hackney",
+      "jersey": "30",
+      "pos": "RM",
+      "place": "8",
+      "tactical_role": "CDM",
+      "x": 31,
+      "y": 64
+    },
+    {
+      "name": "Jack Grealish",
+      "short_name": "Grealish",
+      "jersey": "10",
+      "pos": "AM-L",
+      "place": "11",
+      "tactical_role": "LW",
+      "x": 40,
+      "y": 16
+    },
+    {
+      "name": "Kiernan Dewsbury-Hall",
+      "short_name": "Dewsbury-Hall",
+      "jersey": "8",
+      "pos": "AM",
+      "place": "10",
+      "tactical_role": "CAM",
+      "x": 39,
+      "y": 50
+    },
+    {
+      "name": "Tyler Dibling",
+      "short_name": "Dibling",
+      "jersey": "20",
+      "pos": "AM-R",
+      "place": "7",
+      "tactical_role": "RW",
+      "x": 40,
+      "y": 84
+    },
+    {
+      "name": "Thierno Barry",
+      "short_name": "Barry",
+      "jersey": "11",
+      "pos": "F",
+      "place": "9",
+      "tactical_role": "ST",
+      "x": 46,
+      "y": 50
+    }
+  ],
+  "bench": [
+    {
+      "name": "Charly Alcaraz",
+      "jersey": "24",
+      "pos": "SUB"
+    },
+    {
+      "name": "Jake O'Brien",
+      "jersey": "15",
+      "pos": "SUB"
+    },
+    {
+      "name": "Brennan Johnson",
+      "jersey": "22",
+      "pos": "SUB"
+    },
+    {
+      "name": "Michael Keane",
+      "jersey": "5",
+      "pos": "SUB"
+    },
+    {
+      "name": "Ainsley Maitland-Niles",
+      "jersey": "2",
+      "pos": "SUB"
+    },
+    {
+      "name": "Mark Travers",
+      "jersey": "12",
+      "pos": "SUB"
+    },
+    {
+      "name": "Tyrique George",
+      "jersey": "19",
+      "pos": "SUB"
+    }
+  ],
+  "updated_at": "2026-12-14T00:48:20Z"
+}

@@ -1,0 +1,165 @@
+{
+  "team": "Coventry",
+  "team_info": {
+    "name": "Coventry",
+    "code": "COV",
+    "espn_id": "388",
+    "color": "#59CBE8",
+    "alt_color": "#1D2939",
+    "country": "ENG",
+    "default_league": "eng.1",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
+  },
+  "formation": "3-4-2-1",
+  "source": "Đội hình xuất phát gần nhất (2026-12-13)",
+  "starters": [
+    {
+      "name": "Carl Rushworth",
+      "short_name": "Rushworth",
+      "jersey": "19",
+      "pos": "G",
+      "place": "1",
+      "tactical_role": "GK",
+      "x": 7,
+      "y": 50
+    },
+    {
+      "name": "Jay Da Silva",
+      "short_name": "Da Silva",
+      "jersey": "3",
+      "pos": "LM",
+      "place": "3",
+      "tactical_role": "CB",
+      "x": 19,
+      "y": 25
+    },
+    {
+      "name": "Bobby Thomas",
+      "short_name": "Thomas",
+      "jersey": "4",
+      "pos": "CD-R",
+      "place": "6",
+      "tactical_role": "CB",
+      "x": 18,
+      "y": 50
+    },
+    {
+      "name": "Ethan Pinnock",
+      "short_name": "Pinnock",
+      "jersey": "2",
+      "pos": "CD",
+      "place": "5",
+      "tactical_role": "CB",
+      "x": 19,
+      "y": 75
+    },
+    {
+      "name": "Milan van Ewijk",
+      "short_name": "van Ewijk",
+      "jersey": "27",
+      "pos": "RM",
+      "place": "2",
+      "tactical_role": "LWB",
+      "x": 31,
+      "y": 13
+    },
+    {
+      "name": "Stephen Mfuni",
+      "short_name": "Mfuni",
+      "jersey": "12",
+      "pos": "CD-L",
+      "place": "4",
+      "tactical_role": "CM",
+      "x": 29,
+      "y": 38
+    },
+    {
+      "name": "Gustavo Hamer",
+      "short_name": "Hamer",
+      "jersey": "38",
+      "pos": "CM-L",
+      "place": "8",
+      "tactical_role": "CM",
+      "x": 29,
+      "y": 62
+    },
+    {
+      "name": "Jack Rudoni",
+      "short_name": "Rudoni",
+      "jersey": "5",
+      "pos": "CF-L",
+      "place": "11",
+      "tactical_role": "RWB",
+      "x": 31,
+      "y": 87
+    },
+    {
+      "name": "Tatsuhiro Sakamoto",
+      "short_name": "Sakamoto",
+      "jersey": "7",
+      "pos": "CF-R",
+      "place": "10",
+      "tactical_role": "AM",
+      "x": 40,
+      "y": 34
+    },
+    {
+      "name": "Victor Torp",
+      "short_name": "Torp",
+      "jersey": "29",
+      "pos": "CM-R",
+      "place": "7",
+      "tactical_role": "AM",
+      "x": 40,
+      "y": 66
+    },
+    {
+      "name": "Brandon Thomas-Asante",
+      "short_name": "Thomas-Asante",
+      "jersey": "23",
+      "pos": "F",
+      "place": "9",
+      "tactical_role": "ST",
+      "x": 46,
+      "y": 50
+    }
+  ],
+  "bench": [
+    {
+      "name": "Yann Gboho",
+      "jersey": "34",
+      "pos": "SUB"
+    },
+    {
+      "name": "Daniel Bentley",
+      "jersey": "25",
+      "pos": "SUB"
+    },
+    {
+      "name": "Caleb Yirenkyi",
+      "jersey": "8",
+      "pos": "SUB"
+    },
+    {
+      "name": "Sidiki Cherif",
+      "jersey": "49",
+      "pos": "SUB"
+    },
+    {
+      "name": "Aurèle Amenda",
+      "jersey": "24",
+      "pos": "SUB"
+    },
+    {
+      "name": "Joel Latibeaudiere",
+      "jersey": "22",
+      "pos": "SUB"
+    },
+    {
+      "name": "Ephron Mason-Clark",
+      "jersey": "10",
+      "pos": "SUB"
+    }
+  ],
+  "updated_at": "2026-12-14T00:48:19Z"
+}

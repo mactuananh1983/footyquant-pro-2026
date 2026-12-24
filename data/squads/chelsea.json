@@ -1,0 +1,165 @@
+{
+  "team": "Chelsea",
+  "team_info": {
+    "name": "Chelsea",
+    "code": "CHE",
+    "espn_id": "363",
+    "color": "#034694",
+    "alt_color": "#FFFFFF",
+    "country": "ENG",
+    "default_league": "eng.1",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+  },
+  "formation": "4-2-3-1",
+  "source": "Đội hình xuất phát gần nhất (2026-12-05)",
+  "starters": [
+    {
+      "name": "Emiliano Martínez",
+      "short_name": "Martínez",
+      "jersey": "1",
+      "pos": "G",
+      "place": "1",
+      "tactical_role": "GK",
+      "x": 7,
+      "y": 50
+    },
+    {
+      "name": "Pep Chavarría",
+      "short_name": "Chavarría",
+      "jersey": "29",
+      "pos": "LB",
+      "place": "3",
+      "tactical_role": "LB",
+      "x": 22,
+      "y": 15
+    },
+    {
+      "name": "Levi Colwill",
+      "short_name": "Colwill",
+      "jersey": "6",
+      "pos": "CD-L",
+      "place": "6",
+      "tactical_role": "CB",
+      "x": 20,
+      "y": 38
+    },
+    {
+      "name": "Josh Acheampong",
+      "short_name": "Acheampong",
+      "jersey": "34",
+      "pos": "CD-R",
+      "place": "5",
+      "tactical_role": "CB",
+      "x": 20,
+      "y": 62
+    },
+    {
+      "name": "Marco Palestra",
+      "short_name": "Palestra",
+      "jersey": "2",
+      "pos": "RB",
+      "place": "2",
+      "tactical_role": "RB",
+      "x": 22,
+      "y": 85
+    },
+    {
+      "name": "Romeo Lavia",
+      "short_name": "Lavia",
+      "jersey": "45",
+      "pos": "LM",
+      "place": "4",
+      "tactical_role": "CDM",
+      "x": 31,
+      "y": 36
+    },
+    {
+      "name": "Moisés Caicedo",
+      "short_name": "Caicedo",
+      "jersey": "25",
+      "pos": "RM",
+      "place": "8",
+      "tactical_role": "CDM",
+      "x": 31,
+      "y": 64
+    },
+    {
+      "name": "Pedro Neto",
+      "short_name": "Neto",
+      "jersey": "7",
+      "pos": "AM-L",
+      "place": "11",
+      "tactical_role": "LW",
+      "x": 40,
+      "y": 16
+    },
+    {
+      "name": "Morgan Rogers",
+      "short_name": "Rogers",
+      "jersey": "17",
+      "pos": "AM",
+      "place": "10",
+      "tactical_role": "CAM",
+      "x": 39,
+      "y": 50
+    },
+    {
+      "name": "Cole Palmer",
+      "short_name": "Palmer",
+      "jersey": "10",
+      "pos": "AM-R",
+      "place": "7",
+      "tactical_role": "RW",
+      "x": 40,
+      "y": 84
+    },
+    {
+      "name": "Danny Welbeck",
+      "short_name": "Welbeck",
+      "jersey": "18",
+      "pos": "F",
+      "place": "9",
+      "tactical_role": "ST",
+      "x": 46,
+      "y": 50
+    }
+  ],
+  "bench": [
+    {
+      "name": "Valentín Barco",
+      "jersey": "4",
+      "pos": "SUB"
+    },
+    {
+      "name": "Mike Penders",
+      "jersey": "39",
+      "pos": "SUB"
+    },
+    {
+      "name": "Jamie Gittens",
+      "jersey": "11",
+      "pos": "SUB"
+    },
+    {
+      "name": "Emmanuel Emegha",
+      "jersey": "22",
+      "pos": "SUB"
+    },
+    {
+      "name": "Estêvão",
+      "jersey": "41",
+      "pos": "SUB"
+    },
+    {
+      "name": "Jordan Henderson",
+      "jersey": "14",
+      "pos": "SUB"
+    },
+    {
+      "name": "Geovany Quenda",
+      "jersey": "23",
+      "pos": "SUB"
+    }
+  ],
+  "updated_at": "2026-12-11T08:56:13Z"
+}

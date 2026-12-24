@@ -1,0 +1,30 @@
+{
+  "name": "FootyQuant Pro 2026 — Dự Báo Xác Suất Bóng Đá EPL & C1",
+  "short_name": "FootyQuant 26",
+  "description": "12 Thuật toán Xác suất Thế giới • 22 Cầu thủ • Phạt góc • Thẻ phạt • Trọng tài • Báo chí Quốc tế",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B1120",
+  "theme_color": "#0B1120",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

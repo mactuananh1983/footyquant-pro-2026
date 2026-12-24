@@ -1,0 +1,165 @@
+{
+  "team": "Bournemouth",
+  "team_info": {
+    "name": "Bournemouth",
+    "code": "BOU",
+    "espn_id": "349",
+    "color": "#DA291C",
+    "alt_color": "#000000",
+    "country": "ENG",
+    "default_league": "eng.1",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
+  },
+  "formation": "4-2-3-1",
+  "source": "Đội hình xuất phát gần nhất (2026-12-13)",
+  "starters": [
+    {
+      "name": "Djordje Petrovic",
+      "short_name": "Petrovic",
+      "jersey": "1",
+      "pos": "G",
+      "place": "1",
+      "tactical_role": "GK",
+      "x": 7,
+      "y": 50
+    },
+    {
+      "name": "Adrien Truffert",
+      "short_name": "Truffert",
+      "jersey": "3",
+      "pos": "LB",
+      "place": "3",
+      "tactical_role": "LB",
+      "x": 22,
+      "y": 15
+    },
+    {
+      "name": "António Silva",
+      "short_name": "Silva",
+      "jersey": "14",
+      "pos": "CD-L",
+      "place": "6",
+      "tactical_role": "CB",
+      "x": 20,
+      "y": 38
+    },
+    {
+      "name": "James Hill",
+      "short_name": "Hill",
+      "jersey": "5",
+      "pos": "CD-R",
+      "place": "5",
+      "tactical_role": "CB",
+      "x": 20,
+      "y": 62
+    },
+    {
+      "name": "Adam Smith",
+      "short_name": "Smith",
+      "jersey": "15",
+      "pos": "RB",
+      "place": "2",
+      "tactical_role": "RB",
+      "x": 22,
+      "y": 85
+    },
+    {
+      "name": "Alex Scott",
+      "short_name": "Scott",
+      "jersey": "8",
+      "pos": "LM",
+      "place": "4",
+      "tactical_role": "CDM",
+      "x": 31,
+      "y": 36
+    },
+    {
+      "name": "Tyler Adams",
+      "short_name": "Adams",
+      "jersey": "12",
+      "pos": "RM",
+      "place": "8",
+      "tactical_role": "CDM",
+      "x": 31,
+      "y": 64
+    },
+    {
+      "name": "Marcus Tavernier",
+      "short_name": "Tavernier",
+      "jersey": "16",
+      "pos": "AM-L",
+      "place": "11",
+      "tactical_role": "LW",
+      "x": 40,
+      "y": 16
+    },
+    {
+      "name": "Justin Kluivert",
+      "short_name": "Kluivert",
+      "jersey": "19",
+      "pos": "AM",
+      "place": "10",
+      "tactical_role": "CAM",
+      "x": 39,
+      "y": 50
+    },
+    {
+      "name": "Rayan",
+      "short_name": "Rayan",
+      "jersey": "37",
+      "pos": "AM-R",
+      "place": "7",
+      "tactical_role": "RW",
+      "x": 40,
+      "y": 84
+    },
+    {
+      "name": "Evanilson",
+      "short_name": "Evanilson",
+      "jersey": "9",
+      "pos": "F",
+      "place": "9",
+      "tactical_role": "ST",
+      "x": 46,
+      "y": 50
+    }
+  ],
+  "bench": [
+    {
+      "name": "Amine Adli",
+      "jersey": "21",
+      "pos": "SUB"
+    },
+    {
+      "name": "Junior Kroupi",
+      "jersey": "22",
+      "pos": "SUB"
+    },
+    {
+      "name": "Ben Gannon-Doak",
+      "jersey": "11",
+      "pos": "SUB"
+    },
+    {
+      "name": "Bafodé Diakité",
+      "jersey": "18",
+      "pos": "SUB"
+    },
+    {
+      "name": "Michele Di Gregorio",
+      "jersey": "20",
+      "pos": "SUB"
+    },
+    {
+      "name": "Julio Soler",
+      "jersey": "6",
+      "pos": "SUB"
+    },
+    {
+      "name": "Lewis Cook",
+      "jersey": "4",
+      "pos": "SUB"
+    }
+  ],
+  "updated_at": "2026-12-14T00:48:19Z"
+}

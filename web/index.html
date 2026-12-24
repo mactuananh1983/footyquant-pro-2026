@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B1120" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="FootyQuant 26" />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <link rel="manifest" href="./manifest.json" />
+  <title>FootyQuant Pro 2026 — Dự Báo Bóng Đá EPL & C1 (iPhone & iPad)</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="ios-app">
+    <!-- TOP SAFE-AREA HEADER -->
+    <header class="app-header">
+      <div class="header-top">
+        <div class="brand-row">
+          <img src="./icon-192.png" alt="xG" class="brand-icon" />
+          <div>
+            <h1 class="app-title">FootyQuant Pro <span class="badge-gold">2026</span></h1>
+            <p class="app-sub" id="hdrSubtitle">Đang nạp 6 tệp JSON • 12 Thuật toán Thế giới...</p>
+          </div>
+        </div>
+        <div class="sync-cluster">
+          <span class="timer-pill" id="autoSyncBadge" title="Tự động cập nhật mỗi 30 phút">⏱️ 30:00</span>
+          <button class="btn-refresh" id="btnRefreshNow" type="button">🔄 Cập nhật</button>
+        </div>
+      </div>
+
+      <!-- iOS ADD-TO-HOME-SCREEN HINT BANNER (Auto-shown on iPhone Safari browser) -->
+      <div class="ios-install-banner hidden" id="iosInstallBanner">
+        <div class="ios-install-text">
+          📲 <strong>Cài App lên màn hình chính iPhone:</strong> Bấm biểu tượng <strong>Chia sẻ (⬆️)</strong> ở thanh dưới Safari → chọn <strong>"Thêm vào MH chính"</strong> để dùng full màn hình như App gốc!
+        </div>
+        <button class="btn-close-hint" id="btnHideIosHint" type="button">✕</button>
+      </div>
+
+      <!-- LEAGUE FILTER PILLS -->
+      <div class="league-bar" id="leagueBar">
+        <button class="lg-pill active" data-lg="ALL" type="button">🌍 Tất cả (EPL + C1)</button>
+        <button class="lg-pill" data-lg="EPL" type="button">🦁 Ngoại Hạng Anh</button>
+        <button class="lg-pill" data-lg="UCL" type="button">⭐ Cúp C1 Châu Âu</button>
+      </div>
+    </header>
+
+    <!-- MAIN SCROLLABLE VIEWS -->
+    <main class="app-main">
+      <!-- ================================================================ -->
+      <!-- VIEW 1: DAILY PREDICTIONS & ONE-STOP QUICK STATS                 -->
+      <!-- ================================================================ -->
+      <section class="view-page active" id="view-daily">
+        <!-- Date Time-Machine Card -->
+        <div class="card date-machine-card">
+          <div class="dm-row">
+            <button class="dm-step-btn" id="btnPrevDay" type="button">◀ Ngày có trận trước</button>
+            <input type="date" id="datePicker" class="dm-date-input" />
+            <button class="dm-step-btn" id="btnNextDay" type="button">Ngày kế ▶</button>
+            <button class="dm-today-btn" id="btnToday" type="button">📍 Hôm nay</button>
+          </div>
+          <div class="dm-row dm-row-2">
+            <select id="historyDateSelect" class="dm-select">
+              <option value="">⏪ Chọn nhanh Ngày đã đá (Xem lại dự đoán cũ)...</option>
+            </select>
+            <select id="queryModeSelect" class="dm-select dm-select-mode">
+              <option value="smart">Thông minh (Hôm nay / Vòng kế)</option>
+              <option value="exact">Đúng ngày đang chọn</option>
+              <option value="upcoming">20 trận sắp diễn ra</option>
+              <option value="recent">20 trận vừa kết thúc (Chấm Đúng/Sai)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- 4 Compact KPI Summary Tiles -->
+        <div class="kpi-strip" id="dailyKpiStrip"></div>
+
+        <!-- Banner -->
+        <div class="section-banner" id="dailyBanner">📋 Chạm vào bất kỳ trận nào để mở Popup Phân Tích Chi Tiết Toàn Diện</div>
+
+        <!-- Match Cards List (Zero truncation, full 6 Quick Stats inline on every match!) -->
+        <div class="match-list" id="matchList"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <!-- VIEW 2: CUSTOM MATCHUP ANALYZER (GHÉP CẶP ĐẤU BẤT KỲ)           -->
+      <!-- ================================================================ -->
+      <section class="view-page" id="view-duel">
+        <div class="card">
+          <h2 class="card-title">⚔️ Ghép Cặp Đấu Bất Kỳ (82 CLB Anh & Châu Âu)</h2>
+          <p class="card-desc">Chọn 2 CLB bất kỳ để chạy Hội đồng 12 Thuật Toán Thế Giới, soi 22 cầu thủ 4 tuyến, Phạt góc, Thẻ phạt và Mô phỏng 90 phút trên sân 2D.</p>
+          <div class="duel-form">
+            <label class="field-lbl">🏠 Đội Chủ Nhà</label>
+            <select id="customHomeSelect" class="dm-select full-w"></select>
+            <label class="field-lbl">✈️ Đội Khách</label>
+            <select id="customAwaySelect" class="dm-select full-w"></select>
+            <label class="field-lbl">🏆 Thể Thức Giải Đấu</label>
+            <select id="customLeagueSelect" class="dm-select full-w">
+              <option value="EPL">🦁 Ngoại Hạng Anh (Premier League)</option>
+              <option value="UCL">⭐ Cúp C1 Châu Âu (Champions League)</option>
+            </select>
+            <button class="btn-primary-big" id="btnAnalyzeCustom" type="button">
+              🔍 Mở Popup Phân Tích Toàn Diện Cặp Đấu Này
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================ -->
+      <!-- VIEW 3: REPUTABLE INTERNATIONAL & VN PRESS INTELLIGENCE          -->
+      <!-- ================================================================ -->
+      <section class="view-page" id="view-press">
+        <div class="card hero-border">
+          <h2 class="card-title">📰 Điểm Tin & Nhận Định Báo Chí Uy Tín</h2>
+          <p class="card-desc" id="pressMetaLine">BBC Sport • Sky Sports • The Guardian • ESPN FC • VnExpress Thể Thao (Tự động cập nhật 30 phút/lần)</p>
+        </div>
+        <div class="press-list" id="globalPressList"></div>
+      </section>
+
+      <!-- ================================================================ -->
+      <!-- VIEW 4: STANDINGS & ELO POWER                                    -->
+      <!-- ================================================================ -->
+      <section class="view-page" id="view-standings">
+        <div class="card">
+          <div class="row-between">
+            <h2 class="card-title">🏆 Bảng Xếp Hạng & Sức Mạnh Elo 2026/27</h2>
+            <div class="seg-group" id="standingsSwitch">
+              <button class="seg-btn active" data-st="EPL" type="button">🦁 EPL (20)</button>
+              <button class="seg-btn" data-st="UCL" type="button">⭐ C1 (36)</button>
+            </div>
+          </div>
+          <p class="card-desc">Vuốt ngang bảng nếu màn hình hẹp — hiển thị đầy đủ 100% chỉ số không cắt chữ.</p>
+          <div class="table-scroll-wrap">
+            <table class="data-table" id="standingsTable">
+              <thead>
+                <tr>
+                  <th>Hạng</th>
+                  <th>Câu Lạc Bộ</th>
+                  <th>Trận</th>
+                  <th>T-H-B</th>
+                  <th>Bàn T/B</th>
+                  <th>HS</th>
+                  <th>Điểm</th>
+                  <th>Elo</th>
+                  <th>Công α</th>
+                  <th>Thủ β</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================ -->
+      <!-- VIEW 5: JSON DB & iPHONE INSTALL GUIDE                           -->
+      <!-- ================================================================ -->
+      <section class="view-page" id="view-info">
+        <div class="card hero-border">
+          <h2 class="card-title">📲 Hướng Dẫn Cài App Lên Màn Hình Chính iPhone / iPad</h2>
+          <ol class="guide-steps">
+            <li>Mở đường dẫn GitHub Pages này bằng trình duyệt <strong>Safari</strong> trên iPhone hoặc iPad.</li>
+            <li>Chạm nút <strong>Chia sẻ (Share ⬆️)</strong> ở thanh công cụ dưới cùng của Safari.</li>
+            <li>Cuộn xuống và chọn <strong>"Thêm vào MH chính" (Add to Home Screen)</strong> → bấm <strong>Thêm (Add)</strong>.</li>
+            <li>Biểu tượng <strong>FootyQuant 26 (xG EPL•C1)</strong> sẽ xuất hiện ngay trên màn hình chính iPhone như ứng dụng gốc, tự động cập nhật kết quả & tin báo chí mỗi khi mở hoặc sau mỗi 30 phút!</li>
+          </ol>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">🗄️ Kho 6 Tệp Cơ Sở Dữ Liệu JSON Đa Mùa Giải</h2>
+          <p class="card-desc" id="dbSummaryText"></p>
+          <div class="table-scroll-wrap">
+            <table class="data-table" id="jsonFilesTable">
+              <thead>
+                <tr>
+                  <th>Tệp JSON</th>
+                  <th>Giải</th>
+                  <th>Mùa Giải</th>
+                  <th>Đã Đá</th>
+                  <th>Sắp Đá</th>
+                  <th>Dung Lượng</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">⚖️ Hội Đồng 12 Thuật Toán Xác Suất Quốc Tế</h2>
+          <p class="card-desc">1. Dixon-Coles Bivariate • 2. Berrar Pi-Rating Dual Home/Away • 3. Dynamic Elo + Davidson • 4. Skellam Bessel I_k • 5. Karlis-Ntzoufras Diagonal-Inflated Poisson • 6. Negative Binomial • 7. Glicko-2 RD • 8. Bayesian EWMA & H2H • 9. Chuỗi Markov 5 Vùng • 10. 45 Trận Song Sinh k-NN • 11. Multinomial Softmax L2 • 12. Monte Carlo 10.000 kịch bản (tổng hợp bằng 50% Linear + 50% Meta-LogOdds Pool).</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================== -->
+    <!-- BOTTOM iOS SAFE-AREA NAVIGATION BAR                                -->
+    <!-- ================================================================== -->
+    <nav class="ios-tabbar" id="bottomTabBar">
+      <button class="tab-btn active" data-view="daily" type="button">
+        <span class="tab-ico">🎯</span>
+        <span class="tab-txt">Dự Báo Ngày</span>
+      </button>
+      <button class="tab-btn" data-view="duel" type="button">
+        <span class="tab-ico">⚔️</span>
+        <span class="tab-txt">Ghép Cặp</span>
+      </button>
+      <button class="tab-btn" data-view="press" type="button">
+        <span class="tab-ico">📰</span>
+        <span class="tab-txt">Báo Chí</span>
+      </button>
+      <button class="tab-btn" data-view="standings" type="button">
+        <span class="tab-ico">🏆</span>
+        <span class="tab-txt">BXH & Elo</span>
+      </button>
+      <button class="tab-btn" data-view="info" type="button">
+        <span class="tab-ico">📲</span>
+        <span class="tab-txt">Cài iPhone</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- ==================================================================== -->
+  <!-- FULL-SCREEN iOS POPUP MODAL: ALL PREDICTIONS & DEEP MATCH ANALYTICS  -->
+  <!-- ==================================================================== -->
+  <div class="popup-backdrop hidden" id="matchPopupModal" role="dialog" aria-modal="true">
+    <div class="popup-sheet">
+      <!-- Sticky Popup Header -->
+      <div class="popup-header">
+        <div class="popup-title-wrap">
+          <div class="popup-match-title" id="popTitle">Man City vs Chelsea</div>
+          <div class="popup-match-sub" id="popSubtitle">Ngoại Hạng Anh • Đồng thuận 12 thuật toán</div>
+        </div>
+        <button class="btn-close-popup" id="btnClosePopup" type="button">✕ Đóng</button>
+      </div>
+
+      <!-- 6 Hero Quick-Stat Pills inside Popup -->
+      <div class="popup-hero-grid" id="popHeroGrid"></div>
+
+      <!-- 5 Deep Analytics Sub-Tabs inside Popup -->
+      <div class="popup-subtabs" id="popSubTabs">
+        <button class="pop-tab active" data-ptab="markets" type="button">🎯 Mọi Kèo & Tỉ Số 6×6</button>
+        <button class="pop-tab" data-ptab="players" type="button">🧤 22 Cầu Thủ • Góc • Thẻ</button>
+        <button class="pop-tab" data-ptab="algos" type="button">⚖️ 12 Thuật Toán & Radar</button>
+        <button class="pop-tab" data-ptab="press" type="button">📰 Báo Chí Uy Tín</button>
+        <button class="pop-tab" data-ptab="pitch" type="button">🏟️ Sân 2D 90'</button>
+      </div>
+
+      <!-- Scrollable Popup Body -->
+      <div class="popup-body">
+        <!-- Sub-tab 1: All 14 Markets + 6x6 Exact Score Heatmap + Reasons -->
+        <div class="pop-pane active" id="ppane-markets">
+          <div class="pop-narrative-box" id="popNarrativeBox"></div>
+          <h3 class="sub-hdr">📊 Bảng Tổng Hợp Đầy Đủ 14 Thị Trường Dự Đoán</h3>
+          <div class="markets-cards-list" id="popMarketsList"></div>
+          <h3 class="sub-hdr">🔥 Ma Trận Xác Suất 36 Tỉ Số Chính Xác (0–5 Bàn)</h3>
+          <div class="heatmap-wrap" id="popHeatmap6x6"></div>
+        </div>
+
+        <!-- Sub-tab 2: 22 Players (4 Lines) + Interactive Referee + Corners & Cards -->
+        <div class="pop-pane" id="ppane-players">
+          <div class="ref-picker-box">
+            <label class="field-lbl" for="popRefereeSelect">⚖️ Đổi Trọng Tài Bắt Chính (Cập nhật Thẻ tức thì):</label>
+            <select id="popRefereeSelect" class="dm-select full-w"></select>
+            <div class="ref-summary-line" id="popRefSummary"></div>
+          </div>
+          <div class="unit-duel-box" id="popUnitDuelBox"></div>
+          <div class="row-between mt-10">
+            <h3 class="sub-hdr no-m">🧤 Phong Độ 22 Cầu Thủ Xuất Phát</h3>
+            <select id="popLineFilter" class="dm-select">
+              <option value="ALL">Tất cả 4 tuyến (22)</option>
+              <option value="GK">🧤 Thủ môn (GK)</option>
+              <option value="DEF">🛡️ Hậu vệ (DEF)</option>
+              <option value="MID">⚙️ Tiền vệ (MID)</option>
+              <option value="FWD">⚡ Tiền đạo (FWD)</option>
+              <option value="CARD">🟨 Nguy cơ thẻ cao nhất</option>
+            </select>
+          </div>
+          <div class="players-cards-list" id="popPlayersList"></div>
+        </div>
+
+        <!-- Sub-tab 3: 12 World-Class Algorithms + 5-Axis Tactical Radar -->
+        <div class="pop-pane" id="ppane-algos">
+          <div class="radar-box" id="popRadarSvgWrap"></div>
+          <h3 class="sub-hdr">⚖️ Chi Tiết Hội Đồng 12 Thuật Toán Xác Suất Thế Giới</h3>
+          <div class="algos-list" id="popAlgosList"></div>
+        </div>
+
+        <!-- Sub-tab 4: Reputable Press Articles -->
+        <div class="pop-pane" id="ppane-press">
+          <div class="pop-narrative-box" id="popPressSummary"></div>
+          <div class="press-list" id="popPressArticles"></div>
+        </div>
+
+        <!-- Sub-tab 5: 2D Tactical Pitch & Live 90-Minute Simulator -->
+        <div class="pop-pane" id="ppane-pitch">
+          <div class="sim-toolbar">
+            <div class="sim-score-pill" id="popSimClock">⏱️ 00' • 0 - 0</div>
+            <button class="btn-sim-play" id="btnPopRunSim" type="button">▶ Mô Phỏng 90 Phút</button>
+          </div>
+          <div class="pitch-canvas-wrap">
+            <canvas id="popPitchCanvas" width="760" height="470"></canvas>
+          </div>
+          <div class="sim-feed" id="popSimFeed">Bấm "▶ Mô Phỏng 90 Phút" để xem trực quan 22 cầu thủ di chuyển, chuyền bóng, dứt điểm và ghi bàn...</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

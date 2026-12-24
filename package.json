@@ -1,0 +1,36 @@
+{
+  "name": "footyquant-pro",
+  "version": "2.4.0",
+  "description": "FootyQuant Pro — Cross-Platform Football Probabilistic Prediction & 2D Tactical Simulator (Desktop, Android, iOS)",
+  "main": "electron/main.js",
+  "scripts": {
+    "backend": "py -m backend.server",
+    "sync-data": "py -c \"from backend.collector import sync_all_season_files; sync_all_season_files(force=True)\"",
+    "desktop": "electron .",
+    "mobile:init": "npx cap sync",
+    "mobile:android": "npx cap open android",
+    "mobile:ios": "npx cap open ios"
+  },
+  "keywords": [
+    "football",
+    "premier-league",
+    "champions-league",
+    "dixon-coles",
+    "monte-carlo",
+    "electron",
+    "capacitor",
+    "android",
+    "ios"
+  ],
+  "author": "FootyQuant Team",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/cli": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/ios": "^6.2.0"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0"
+  }
+}

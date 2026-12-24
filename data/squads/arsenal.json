@@ -1,0 +1,165 @@
+{
+  "team": "Arsenal",
+  "team_info": {
+    "name": "Arsenal",
+    "code": "ARS",
+    "espn_id": "359",
+    "color": "#EF0107",
+    "alt_color": "#FFFFFF",
+    "country": "ENG",
+    "default_league": "eng.1",
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+  },
+  "formation": "4-2-3-1",
+  "source": "Đội hình xuất phát gần nhất (2026-12-13)",
+  "starters": [
+    {
+      "name": "David Raya",
+      "short_name": "Raya",
+      "jersey": "1",
+      "pos": "G",
+      "place": "1",
+      "tactical_role": "GK",
+      "x": 7,
+      "y": 50
+    },
+    {
+      "name": "Riccardo Calafiori",
+      "short_name": "Calafiori",
+      "jersey": "33",
+      "pos": "LB",
+      "place": "3",
+      "tactical_role": "LB",
+      "x": 22,
+      "y": 15
+    },
+    {
+      "name": "Gabriel Magalhães",
+      "short_name": "Magalhães",
+      "jersey": "6",
+      "pos": "CD-L",
+      "place": "6",
+      "tactical_role": "CB",
+      "x": 20,
+      "y": 38
+    },
+    {
+      "name": "William Saliba",
+      "short_name": "Saliba",
+      "jersey": "2",
+      "pos": "CD-R",
+      "place": "5",
+      "tactical_role": "CB",
+      "x": 20,
+      "y": 62
+    },
+    {
+      "name": "Ben White",
+      "short_name": "White",
+      "jersey": "4",
+      "pos": "RB",
+      "place": "2",
+      "tactical_role": "RB",
+      "x": 22,
+      "y": 85
+    },
+    {
+      "name": "Bruno Guimarães",
+      "short_name": "Guimarães",
+      "jersey": "39",
+      "pos": "LM",
+      "place": "4",
+      "tactical_role": "CDM",
+      "x": 31,
+      "y": 36
+    },
+    {
+      "name": "Declan Rice",
+      "short_name": "Rice",
+      "jersey": "41",
+      "pos": "RM",
+      "place": "8",
+      "tactical_role": "CDM",
+      "x": 31,
+      "y": 64
+    },
+    {
+      "name": "Christos Tzolis",
+      "short_name": "Tzolis",
+      "jersey": "17",
+      "pos": "AM-L",
+      "place": "11",
+      "tactical_role": "LW",
+      "x": 40,
+      "y": 16
+    },
+    {
+      "name": "Martin Ødegaard",
+      "short_name": "Ødegaard",
+      "jersey": "8",
+      "pos": "AM",
+      "place": "10",
+      "tactical_role": "CAM",
+      "x": 39,
+      "y": 50
+    },
+    {
+      "name": "Noni Madueke",
+      "short_name": "Madueke",
+      "jersey": "20",
+      "pos": "AM-R",
+      "place": "7",
+      "tactical_role": "RW",
+      "x": 40,
+      "y": 84
+    },
+    {
+      "name": "Kai Havertz",
+      "short_name": "Havertz",
+      "jersey": "29",
+      "pos": "F",
+      "place": "9",
+      "tactical_role": "ST",
+      "x": 46,
+      "y": 50
+    }
+  ],
+  "bench": [
+    {
+      "name": "Mikel Merino",
+      "jersey": "23",
+      "pos": "SUB"
+    },
+    {
+      "name": "Myles Lewis-Skelly",
+      "jersey": "49",
+      "pos": "SUB"
+    },
+    {
+      "name": "Viktor Gyökeres",
+      "jersey": "14",
+      "pos": "SUB"
+    },
+    {
+      "name": "Kepa Arrizabalaga",
+      "jersey": "13",
+      "pos": "SUB"
+    },
+    {
+      "name": "Eberechi Eze",
+      "jersey": "10",
+      "pos": "SUB"
+    },
+    {
+      "name": "Piero Hincapié",
+      "jersey": "5",
+      "pos": "SUB"
+    },
+    {
+      "name": "Max Dowman",
+      "jersey": "56",
+      "pos": "SUB"
+    }
+  ],
+  "updated_at": "2026-12-14T00:48:19Z"
+}
