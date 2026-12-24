@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T08:46:44Z",
-  "updated_at_local": "24/12/2026 08:46:44",
+  "updated_at_utc": "2026-12-24T09:40:21Z",
+  "updated_at_local": "24/12/2026 09:40:21",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -496,6 +496,36 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Do Arsenal have a midfield dilemma?",
+      "summary": "Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
+      "published": "Thu, 24 Dec 2026 09:00",
+      "url": "https://www.skysports.com/football/news/12040/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
+      "sentiment": 1.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
+      "summary": "Gianluigi Donnarumma is under pressure as Manchester City's goalkeeper. The mistakes just keep on coming.",
+      "published": "Thu, 24 Dec 2026 09:00",
+      "url": "https://www.skysports.com/football/news/12040/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
+      "sentiment": -0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "EFL latest: Dahl Tomasson to take charge at Norwich",
+      "summary": "",
+      "published": "Thu, 24 Dec 2026 09:17",
+      "url": "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "Can 49ers take down Super Bowl nemesis? - NFL Gameday Guide",
       "summary": "Jet Chip Wasp. Words that might still haunt the San Francisco 49ers. But the stage it set for Kyle Shanahan's team to bury their Super Bowl demons of the past this season.",
       "published": "Thu, 24 Dec 2026 07:00",
@@ -660,36 +690,6 @@
       "summary": "Jake Paul and Cedric Doumbe had to be separated in a physical altercation at the ceremonial weigh-ins ahead of their Christmas Eve clash.",
       "published": "Wed, 23 Dec 2026 15:16",
       "url": "https://www.skysports.com/boxing/news/12040/13627104/jake-paul-shoves-cedric-doumbe-as-security-separate-them-in-weigh-in-scuffle-dont-be-scared-kid",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Another upset! Crabtree pins bullseye to stun Searle!",
-      "summary": "Cam Crabtree takes out 81 on the bullseye to stun Ryan Searle and move into the third round of the World Darts Championship.",
-      "published": "Wed, 23 Dec 2026 20:53",
-      "url": "https://www.skysports.com/watch/video/13627150/world-darts-championship-cam-crabtree-pins-81-on-the-bullseye-to-knockout-ryan-searle",
-      "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Who are these Premier League stars backing to win Worlds?",
-      "summary": "Mason Mount, Phil Foden and more give their predictions for who they think will win the 2027 World Darts Championship.",
-      "published": "Wed, 23 Dec 2026 18:53",
-      "url": "https://www.skysports.com/watch/video/13627136/world-darts-championship-who-are-these-premier-league-stars-backing-to-win-sid-waddell-trophy",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "O'Reilly agrees contract extension as Man City appeal verdict looms",
-      "summary": "Nico O'Reilly has become the first Manchester City player to agree a new contract extension since the club were found guilty of breaching more than 100 of the Premier League's financial rules.",
-      "published": "Wed, 23 Dec 2026 10:44",
-      "url": "https://www.skysports.com/football/news/12040/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
       "sentiment": 0.0,
       "injury_alert": false
     },
@@ -1046,6 +1046,56 @@
     {
       "outlet": "ESPN FC (Premier League)",
       "tier": "Tier 1 • Quốc tế",
+      "title": "Senne Lammens: Man United must view Forest game as 'most important of our lives'",
+      "summary": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
+      "published": "2026-12-24 09:12",
+      "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
+      "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
+      "published": "2026-12-24 08:57",
+      "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Transfer rumors, news: Pochettino wants Man United to sign Darwin Núñez",
+      "summary": "Former Liverpool forward Darwin Núñez is an option for Manchester United in the January transfer window. Transfer Talk has the latest.",
+      "published": "2026-12-24 08:59",
+      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank",
+      "summary": "Crystal Palace manager Thomas Frank confirmed that Jean-Philippe Mateta will be sidelined for \"some weeks\" with a hamstring injury he picked up in the draw against Sunderland.",
+      "published": "2026-12-24 08:47",
+      "url": "https://www.espn.com/soccer/story/_/id/50871890/crystal-palace-jean-philippe-mateta-thomas-frank",
+      "sentiment": -1.0,
+      "injury_alert": true
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Roberto De Zerbi explains Luca Williams-Barnett role as Tottenham prepare to rotate",
+      "summary": "Tottenham boss Roberto De Zerbi will rotate during a busy festive period, but will not use highly-rated attacker Luca Williams-Barnett as an alternative to James Maddison.",
+      "published": "2026-12-24 08:28",
+      "url": "https://www.espn.com/soccer/story/_/id/50871830/roberto-de-zerbi-tottenham-luca-williams-barnett",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
       "title": "Morgan Rogers follows Jude Bellingham by receiving Freedom of Dudley",
       "summary": "Morgan Rogers will follow in the footsteps of England teammate Jude Bellingham by receiving the freedom of his home borough.",
       "published": "2026-12-24 07:56",
@@ -1290,56 +1340,6 @@
       "summary": "Manchester City's appeal against a ruling finding them guilty of serious financial misconduct has ended.",
       "published": "2026-12-22 12:22",
       "url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Are Premier League referees biased against certain teams? Data explains",
-      "summary": "The referees in the Premier League are clearly biased against certain teams and try to help other teams. Uh, right?",
-      "published": "2026-12-23 02:52",
-      "url": "https://www.espn.com/soccer/story/_/id/50851703/premier-league-refs-var-biased-win-arsenal-man-city",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "January transfer needs for all 20 Premier League teams",
-      "summary": "The Premier League season is nearing its midway point, but what should your team be focusing on ahead of the January transfer window?",
-      "published": "2026-12-22 08:04",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Can Manchester United's African stars save the club from relegation?",
-      "summary": "Four of Africa's leading players are currently ensconced in the wretched situation at Old Trafford, and the considerable optimism with which their respective United careers began has long since dissipated.",
-      "published": "2026-12-22 07:48",
-      "url": "https://www.espn.com/espn/story/_/id/50855812/manchester-united-mbeumo-diallo-premier-league-relegation",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "VAR review: Why João Gomes shouldn't have been sent off vs. Chelsea",
-      "summary": "Aston Villa walked away with a 2-0 win at Chelsea, but it was a difficult night for referee John Brooks and VAR Paul Howard.",
-      "published": "2026-12-22 08:43",
-      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Will Man United comfortably avoid relegation?",
-      "summary": "Nedum Onuoha believes Manchester United will comfortably avoid relegation despite sitting bottom of the table at Christmas.",
-      "published": "2026-12-22 00:19",
-      "url": "https://www.espn.com/video/clip/_/id/50852699/will-man-united-comfortably-avoid-relegation",
       "sentiment": 0.0,
       "injury_alert": false
     },
