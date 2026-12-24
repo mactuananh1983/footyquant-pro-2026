@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T13:48:45Z",
-  "updated_at_local": "24/12/2026 13:48:45",
+  "updated_at_utc": "2026-12-24T14:39:14Z",
+  "updated_at_local": "24/12/2026 14:39:14",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -216,6 +216,16 @@
     {
       "outlet": "BBC Sport (Premier League)",
       "tier": "Tier 1 • Anh Quốc",
+      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+      "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+      "published": "Thu, 24 Dec 2026 13:56",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "BBC Sport (Premier League)",
+      "tier": "Tier 1 • Anh Quốc",
       "title": "Barry to remain with England as Ipswich move off",
       "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
       "published": "Thu, 24 Dec 2026 12:59",
@@ -351,16 +361,6 @@
       "published": "Mon, 21 Dec 2026 14:14",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
       "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "BBC Sport (Premier League)",
-      "tier": "Tier 1 • Anh Quốc",
-      "title": "I block critics on social media - Kerkez",
-      "summary": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
-      "published": "Mon, 21 Dec 2026 12:01",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
-      "sentiment": 0.0,
       "injury_alert": false
     },
     {
@@ -516,7 +516,7 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Ipswich fail to reach agreement with England assistant Barry",
+      "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
       "summary": "Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.",
       "published": "Thu, 24 Dec 2026 11:55",
       "url": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
@@ -697,8 +697,8 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "The 100 best footballers of 2026: our football team are answering your questions – live",
-      "summary": "The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack are answering your questions on the men’s and women’s lists. Ask a question: log in or sign up here The top 100 male players for 2026 The top 100 female players for 2026 Lo",
-      "published": "Thu, 24 Dec 2026 13:39",
+      "summary": "The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack are answering your questions on the men’s and women’s lists. Ask a question: log in or sign up here The top 100 male players for 2026 The top 100 female players for 2026 An",
+      "published": "Thu, 24 Dec 2026 14:24",
       "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
       "sentiment": 0.0,
       "injury_alert": false
@@ -746,7 +746,7 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Brazil dream turns to nightmare for crisis-hit Indian football – but hope remains",
+      "title": "Brazil dream turns to nightmare for crisis-hit Indian football",
       "summary": "Indian federation owes a hefty sum to friendly opponents at a time when domestic and national setup are in turmoil There was some excitement when India announced that they were going to host Brazil in October. What was the worst that could happen in Kolkata? A",
       "published": "Thu, 24 Dec 2026 12:00",
       "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
@@ -1046,56 +1046,6 @@
     {
       "outlet": "ESPN FC (Premier League)",
       "tier": "Tier 1 • Quốc tế",
-      "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
-      "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
-      "published": "2026-12-24 13:24",
-      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Chelsea goalkeeper Mike Penders re-signs until 2033",
-      "summary": "Chelsea goalkeeper Mike Penders has extended his contract until 2033.",
-      "published": "2026-12-24 12:05",
-      "url": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
-      "summary": "Richarlison has completed his transfer to Trabzonspor from Tottenham, the Premier League club have announced.",
-      "published": "2026-12-24 12:25",
-      "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Transfer rumors, news: Pochettino wants Man United to sign Darwin Núñez",
-      "summary": "Former Liverpool forward Darwin Núñez is an option for Manchester United in the January transfer window. Transfer Talk has the latest.",
-      "published": "2026-12-24 12:34",
-      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Ogden: No credible player will join Man City",
-      "summary": "Mark Ogden believes Manchester City will struggle to attract top players in January with the Premier League charges hanging over the club.",
-      "published": "2026-12-24 11:52",
-      "url": "https://www.espn.com/video/clip/_/id/50872472/no-credible-player-join-man-city",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
       "title": "Senne Lammens: Man United must view Forest game as 'most important of our lives'",
       "summary": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
       "published": "2026-12-24 09:12",
@@ -1121,6 +1071,16 @@
       "published": "2026-12-24 08:57",
       "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
       "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Transfer rumors, news: Pochettino wants Man United to sign Darwin Núñez",
+      "summary": "Former Liverpool forward Darwin Núñez is an option for Manchester United in the January transfer window. Transfer Talk has the latest.",
+      "published": "2026-12-24 08:59",
+      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
+      "sentiment": 0.5,
       "injury_alert": false
     },
     {
@@ -1341,6 +1301,46 @@
       "published": "2026-12-23 08:32",
       "url": "https://www.espn.com/video/clip/_/id/50862277/leboeuf-believes-palmer-needs-wake-chelsea-defeat-vs-aston-villa",
       "sentiment": -1.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Walcott: Arsenal are worse off this season",
+      "summary": "Theo Walcott speaks about why Arsenal have been struggling for form this season.",
+      "published": "2026-12-23 09:49",
+      "url": "https://www.espn.com/video/clip/_/id/50862271/arsenal-worse-season",
+      "sentiment": -0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
+      "summary": "Manchester United are interested in reuniting Antonee Robinson with Mauricio Pochettino. Transfer Talk has the latest.",
+      "published": "2026-12-22 21:21",
+      "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Alonso: Chelsea are conceding too many goals from small chances",
+      "summary": "Xabi Alonso insists Chelsea are committed to defending after their 2-0 loss to Aston Villa.",
+      "published": "2026-12-22 10:29",
+      "url": "https://www.espn.com/video/clip/_/id/50856436/chelsea-conceding-too-many-goals-small-chances",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "The world's smallest soccer league: Isles of Scilly's two teams play every week",
+      "summary": "The Isles of Scilly, 30 miles off England's southwest coast, is proudly home to a league comprising two teams that play each other 24 times a season.",
+      "published": "2026-12-22 10:41",
+      "url": "https://www.espn.com/soccer/story/_/id/50368109/the-worlds-smallest-soccer-league-isles-scilly-two-teams-garrison-gunners-woolpack-wanderers",
+      "sentiment": -0.5,
       "injury_alert": false
     },
     {
