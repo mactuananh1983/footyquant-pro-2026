@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T15:36:48Z",
-  "updated_at_local": "24/12/2026 15:36:48",
+  "updated_at_utc": "2026-12-24T16:35:34Z",
+  "updated_at_local": "24/12/2026 16:35:34",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -246,9 +246,9 @@
     {
       "outlet": "BBC Sport (Premier League)",
       "tier": "Tier 1 • Anh Quốc",
-      "title": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
+      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
       "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
-      "published": "Thu, 24 Dec 2026 13:10",
+      "published": "Thu, 24 Dec 2026 16:25",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
       "sentiment": 0.0,
       "injury_alert": false
@@ -706,11 +706,11 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
-      "summary": "Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the c",
-      "published": "Thu, 24 Dec 2026 12:17",
-      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
-      "sentiment": -0.5,
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended pe",
+      "published": "Thu, 24 Dec 2026 12:05",
+      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+      "sentiment": 1.0,
       "injury_alert": false
     },
     {
@@ -726,11 +726,21 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
-      "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended pe",
-      "published": "Thu, 24 Dec 2026 12:05",
-      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
-      "sentiment": 1.0,
+      "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+      "summary": "Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the ho",
+      "published": "Thu, 24 Dec 2026 16:00",
+      "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+      "sentiment": -0.33,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+      "summary": "Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the c",
+      "published": "Thu, 24 Dec 2026 12:17",
+      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+      "sentiment": -0.5,
       "injury_alert": false
     },
     {
@@ -771,16 +781,6 @@
       "published": "Wed, 23 Dec 2026 23:26",
       "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
       "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "What’s Barry’s final mince pie count? It’s the Christmas mailbag – Football Weekly",
-      "summary": "Max Rushden is joined by Barry Glendenning , John Brewin and Jonathan Wilson for an episode of readers’ questions. Rate, review, share on Apple Podcasts and join the conversation on email . On the podcast today: What’s the best five-a-side team the panel could",
-      "published": "Thu, 24 Dec 2026 05:00",
-      "url": "https://www.theguardian.com/football/audio/2026/dec/24/whats-barrys-final-mince-pie-count-its-the-christmas-mailbag-football-weekly",
-      "sentiment": 0.0,
       "injury_alert": false
     },
     {
@@ -1041,6 +1041,26 @@
       "published": "Mon, 21 Dec 2026 12:46",
       "url": "https://www.theguardian.com/football/2026/dec/21/patrik-schick-bayer-leverkusen-eintracht-frankfurt-top-of-bundesliga",
       "sentiment": 1.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+      "published": "2026-12-24 16:02",
+      "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
+      "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
+      "published": "2026-12-24 13:24",
+      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+      "sentiment": 0.5,
       "injury_alert": false
     },
     {
@@ -1321,26 +1341,6 @@
       "published": "2026-12-23 08:38",
       "url": "https://www.espn.com/soccer/story/_/id/50865476/roberto-de-zerbi-tottenham-penalties",
       "sentiment": -0.33,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Leboeuf believes Palmer needs to 'wake up' after Chelsea's defeat vs. Aston Villa",
-      "summary": "Steve Nicol, Frank Leboeuf and Theo Walcott discuss Cole Palmer's poor season under Xabi Alonso at Chelsea.",
-      "published": "2026-12-23 08:32",
-      "url": "https://www.espn.com/video/clip/_/id/50862277/leboeuf-believes-palmer-needs-wake-chelsea-defeat-vs-aston-villa",
-      "sentiment": -1.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Walcott: Arsenal are worse off this season",
-      "summary": "Theo Walcott speaks about why Arsenal have been struggling for form this season.",
-      "published": "2026-12-23 09:49",
-      "url": "https://www.espn.com/video/clip/_/id/50862271/arsenal-worse-season",
-      "sentiment": -0.5,
       "injury_alert": false
     },
     {
@@ -1686,6 +1686,16 @@
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Thủ môn Man Utd: 'Trận tiếp theo phải là trận quan trọng nhất đời'",
+      "summary": "Thủ môn Senne Lammens kêu gọi các đồng đội coi mỗi trận đấu như một trận chung kết, trong bối cảnh Man Utd đứng cuối Ngoại hạng Anh dịp Giáng sinh.",
+      "published": "Thu, 24 Dec 2026 06:26",
+      "url": "https://vnexpress.net/thu-mon-man-utd-tran-tiep-theo-phai-la-tran-quan-trong-nhat-doi-5159522.html",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
       "title": "Vì sao biệt danh cầu thủ bóng đá ngày càng thất truyền?",
       "summary": "Bóng đá từng có những \"Đoàn tàu tốc hành\", \"Bức tường\" hay \"Đuôi ngựa Thần thánh\", nhưng nghệ thuật đặt biệt danh đang dần lụi tàn ngay cả ở Brazil, xứ sở của những cái tên đậm chất đường phố, nơi cầu thủ giờ muốn được gọi bằng tên thật.",
       "published": "Thu, 24 Dec 2026 06:47",
@@ -1701,16 +1711,6 @@
       "published": "Thu, 24 Dec 2026 06:42",
       "url": "https://vnexpress.net/rodri-va-bai-giang-chien-thuat-ngay-giua-tran-dau-cua-barca-5159508.html",
       "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "title": "Thủ môn Man Utd: 'Trận tiếp theo phải là trận quan trọng nhất đời'",
-      "summary": "Thủ môn Senne Lammens kêu gọi các đồng đội coi mỗi trận đấu như một trận chung kết, trong bối cảnh Man Utd đứng cuối Ngoại hạng Anh dịp Giáng sinh.",
-      "published": "Thu, 24 Dec 2026 06:26",
-      "url": "https://vnexpress.net/thu-mon-man-utd-tran-tiep-theo-phai-la-tran-quan-trong-nhat-doi-5159522.html",
-      "sentiment": 0.0,
       "injury_alert": false
     },
     {
