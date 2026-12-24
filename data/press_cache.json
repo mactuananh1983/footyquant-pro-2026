@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-23T00:30:32Z",
-  "updated_at_local": "23/12/2026 07:30:32",
+  "updated_at_utc": "2026-12-24T00:05:05Z",
+  "updated_at_local": "24/12/2026 00:05:05",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -216,6 +216,46 @@
     {
       "outlet": "BBC Sport (Premier League)",
       "tier": "Tier 1 • Anh Quốc",
+      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
+      "published": "Wed, 23 Dec 2026 15:59",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "BBC Sport (Premier League)",
+      "tier": "Tier 1 • Anh Quốc",
+      "title": "Maresca happy with Donnarumma despite mistakes",
+      "summary": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
+      "published": "Wed, 23 Dec 2026 13:06",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "BBC Sport (Premier League)",
+      "tier": "Tier 1 • Anh Quốc",
+      "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+      "summary": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action.",
+      "published": "Wed, 23 Dec 2026 15:53",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
+      "sentiment": 0.0,
+      "injury_alert": true
+    },
+    {
+      "outlet": "BBC Sport (Premier League)",
+      "tier": "Tier 1 • Anh Quốc",
+      "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+      "summary": "Andoni Iraola confirms Giovanni Leoni is set to return for Liverpool but both Conor Bradley and Hugo Ekitike have suffered minor setbacks.",
+      "published": "Wed, 23 Dec 2026 15:34",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "BBC Sport (Premier League)",
+      "tier": "Tier 1 • Anh Quốc",
       "title": "Man Utd consider move for England striker Toney",
       "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
       "published": "Tue, 22 Dec 2026 19:46",
@@ -296,30 +336,10 @@
     {
       "outlet": "BBC Sport (Premier League)",
       "tier": "Tier 1 • Anh Quốc",
-      "title": "Man City appeal hearing concludes with outcome expected in January",
-      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-      "published": "Mon, 21 Dec 2026 21:09",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-      "sentiment": -1.0,
-      "injury_alert": true
-    },
-    {
-      "outlet": "BBC Sport (Premier League)",
-      "tier": "Tier 1 • Anh Quốc",
       "title": "I block critics on social media - Kerkez",
       "summary": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
       "published": "Mon, 21 Dec 2026 12:01",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "BBC Sport (Premier League)",
-      "tier": "Tier 1 • Anh Quốc",
-      "title": "Ipswich sack manager O'Neil after just six months",
-      "summary": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
-      "published": "Sun, 20 Dec 2026 22:54",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
       "sentiment": 0.0,
       "injury_alert": false
     },
@@ -336,31 +356,11 @@
     {
       "outlet": "BBC Sport (Premier League)",
       "tier": "Tier 1 • Anh Quốc",
-      "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
-      "summary": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
-      "published": "Sun, 20 Dec 2026 18:53",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
-      "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "BBC Sport (Premier League)",
-      "tier": "Tier 1 • Anh Quốc",
-      "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
-      "summary": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
-      "published": "Sun, 20 Dec 2026 19:13",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
-      "sentiment": -1.0,
-      "injury_alert": true
-    },
-    {
-      "outlet": "BBC Sport (Premier League)",
-      "tier": "Tier 1 • Anh Quốc",
-      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
-      "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
-      "published": "Sat, 19 Dec 2026 21:58",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
-      "sentiment": 0.5,
+      "title": "Ipswich sack manager O'Neil after just six months",
+      "summary": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+      "published": "Sun, 20 Dec 2026 22:54",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
+      "sentiment": 0.0,
       "injury_alert": false
     },
     {
@@ -496,6 +496,136 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Barkley's season over after being placed on injured reserve by Eagles",
+      "summary": "",
+      "published": "Wed, 23 Dec 2026 23:00",
+      "url": "https://www.skysports.com/nfl/live-blog/12040/13572639/nfl-news-trades-injuries-and-rumours-latest-updates-and-highlights-from-2026-pre-season-regular-season-playoffs-and-super-bowl",
+      "sentiment": -0.5,
+      "injury_alert": true
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "World Darts Championship: Latest results and confirmed third-round schedule",
+      "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace on Sky Sports Darts .",
+      "published": "Wed, 23 Dec 2026 22:50",
+      "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Van Gerwen battles past Barry as FOUR seeds make shock Ally Pally exits",
+      "summary": "Michael van Gerwen claimed a battling 3-1 victory over Keane Barry to reach the third round of the World Darts Championship, as more seeds suffered shock early exits.",
+      "published": "Wed, 23 Dec 2026 22:04",
+      "url": "https://www.skysports.com/darts/news/12040/13627120/world-darts-championship-michael-van-gerwen-battles-past-keane-barry-as-more-seeds-make-shock-exits-at-alexandra-palace",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Woods could play extended PGA Tour schedule after taking up exemption",
+      "summary": "Tiger Woods is to use his top-25 career money exemption to play on the PGA Tour next year as he considers an extended schedule following a long break from the game.",
+      "published": "Wed, 23 Dec 2026 21:50",
+      "url": "https://www.skysports.com/golf/news/12040/13627158/tiger-woods-could-play-extended-pga-tour-schedule-in-2027-after-taking-up-career-money-exemption",
+      "sentiment": 1.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Audition time - can 'matured' Richardson revive NFL career?",
+      "summary": "Anthony Richardson wants to be the future of the Indianapolis Colts. For the purposes of time, money and clarity, the Indianapolis Colts, in an ideal world, would like him to be too.",
+      "published": "Wed, 23 Dec 2026 19:00",
+      "url": "https://www.skysports.com/nfl/news/12040/13627095/the-indianapolis-colts-need-anthony-richardson-to-be-success-as-they-seek-quarterback-solution-says-neil-reynolds",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Crabtree celebrates Ally Pally upset | 'I want to be like Wade!'",
+      "summary": "",
+      "published": "Wed, 23 Dec 2026 21:08",
+      "url": "https://www.skysports.com/darts/live-blog/12040/13626458/world-darts-championship-nitin-kumar-ryan-searle-michael-van-gerwen-and-damon-heta-all-in-second-round-action-at-alexandra-palace",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "VOTE: Best Premier League goal of 2026",
+      "summary": "",
+      "published": "Wed, 23 Dec 2026 16:00",
+      "url": "https://www.skysports.com/football/live-blog/12040/13197324/premier-league-team-news-injury-latest-suspensions-previews-and-fantasy-football-live-updates",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Liverpool latest: Iraola says Ngumoha not unsettled by Bayern interest",
+      "summary": "",
+      "published": "Wed, 23 Dec 2026 14:55",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Paul shoves Doumbe as security separate them in weigh-in scuffle",
+      "summary": "Jake Paul and Cedric Doumbe had to be separated in a physical altercation at the ceremonial weigh-ins ahead of their Christmas Eve clash.",
+      "published": "Wed, 23 Dec 2026 15:16",
+      "url": "https://www.skysports.com/boxing/news/12040/13627104/jake-paul-shoves-cedric-doumbe-as-security-separate-them-in-weigh-in-scuffle-dont-be-scared-kid",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Another upset! Crabtree pins bullseye to stun Searle!",
+      "summary": "Cam Crabtree takes out 81 on the bullseye to stun Ryan Searle and move into the third round of the World Darts Championship.",
+      "published": "Wed, 23 Dec 2026 20:53",
+      "url": "https://www.skysports.com/watch/video/13627150/world-darts-championship-cam-crabtree-pins-81-on-the-bullseye-to-knockout-ryan-searle",
+      "sentiment": -0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Who are these Premier League stars backing to win Worlds?",
+      "summary": "Mason Mount, Phil Foden and more give their predictions for who they think will win the 2027 World Darts Championship.",
+      "published": "Wed, 23 Dec 2026 18:53",
+      "url": "https://www.skysports.com/watch/video/13627136/world-darts-championship-who-are-these-premier-league-stars-backing-to-win-sid-waddell-trophy",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "O'Reilly agrees contract extension as Man City appeal verdict looms",
+      "summary": "Nico O'Reilly has become the first Manchester City player to agree a new contract extension since the club were found guilty of breaching more than 100 of the Premier League's financial rules.",
+      "published": "Wed, 23 Dec 2026 10:44",
+      "url": "https://www.skysports.com/football/news/12040/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "'That's magic!' - Barry takes out four ton-plus finishes against MvG!",
+      "summary": "Keane Barry pinned four ton-plus finishes in his second-round match against Michael van Gerwen.",
+      "published": "Wed, 23 Dec 2026 21:37",
+      "url": "https://www.skysports.com/watch/video/13627157/world-darts-championship-keane-barry-takes-out-four-ton-plus-finishes-against-mvg",
+      "sentiment": -0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "Sky secures 2027 British & Irish Lions Women's, 2029 Men's tours of NZ",
       "summary": "Sky Sports has secured the rights to the historic first Howden British & Irish Lions Women's tour of New Zealand in 2027, as well as the Men's tour to New Zealand in 2029.",
       "published": "Wed, 23 Dec 2026 00:01",
@@ -516,6 +646,46 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Papers: Man Utd linked with 'Mick Jagger lookalike'",
+      "summary": "The top stories and transfer rumours from Thursday's newspapers...",
+      "published": "Wed, 23 Dec 2026 22:15",
+      "url": "https://www.skysports.com/football/news/12040/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Cameron: I've earned my spot as one of the pound-for-pound best",
+      "summary": "Chantelle Cameron believes she has cemented her place as one the best fighters pound-for-pound in women's boxing.",
+      "published": "Wed, 23 Dec 2026 06:00",
+      "url": "https://www.skysports.com/boxing/news/12040/13626891/chantelle-cameron-ive-earned-my-spot-as-one-of-the-pound-for-pound-best-now-whatever-mayer-does-i-can-do-better",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Robinson: I nearly quit cricket but topping ICC rankings is surreal",
+      "summary": "Ollie Robinson says it is \"surreal\" to have risen to the top of the Test bowling rankings but admits his ascendancy hasn't come without some 'dark days' where he contemplated giving up cricket.",
+      "published": "Wed, 23 Dec 2026 12:54",
+      "url": "https://www.skysports.com/cricket/news/12040/13627075/ollie-robinson-nearly-quit-cricket-after-being-frozen-out-from-england-but-admits-becoming-top-ranked-bowler-is-surreal",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Hitchens to fight Rodriguez on February 5 live on Sky Sports",
+      "summary": "Undefeated former world champion Richardson Hitchins will take on Julian Rodriguez in a 10-round welterweight contest on Friday February 5, live on Sky Sports .",
+      "published": "Wed, 23 Dec 2026 18:00",
+      "url": "https://www.skysports.com/boxing/news/12040/13627124/richardson-hitchens-to-fight-julian-rodriguez-in-atlantic-city-on-friday-february-5-live-on-sky-sports",
+      "sentiment": -0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "Club legend Kerr to rejoin Chelsea Women",
       "summary": "Sam Kerr will rejoin Chelsea on a three-and-a-half-year contract from Gotham FC in January.",
       "published": "Tue, 22 Dec 2026 16:30",
@@ -524,283 +694,113 @@
       "injury_alert": false
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
-      "summary": "Arsenal's heavyweight matches against Liverpool and Manchester United are among the Premier League games to be shown live on Sky Sports in February.",
-      "published": "Tue, 22 Dec 2026 16:15",
-      "url": "https://www.skysports.com/football/news/12040/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Doumbe vows to end Jake Paul's boxing career",
-      "summary": "Cedric Doumbe has welcomed Jake Paul’s pledge to retire from the sport if the YouTuber turned prizefighter loses their Christmas Eve bout.",
-      "published": "Tue, 22 Dec 2026 16:54",
-      "url": "https://www.skysports.com/boxing/news/12040/13626873/jake-paul-vs-cedric-doumbe-kickboxing-star-vows-to-end-pauls-boxing-career-ill-ko-him-in-the-third-or-fourth-round",
-      "sentiment": -1.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Man Utd consider Toney move as January striker search intensifies",
-      "summary": "Manchester United are considering a January move for England striker Ivan Toney as they look to strengthen their attacking options.",
-      "published": "Tue, 22 Dec 2026 16:00",
-      "url": "https://www.skysports.com/football/news/12040/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
-      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
-      "published": "Tue, 22 Dec 2026 22:51",
-      "url": "https://www.skysports.com/football/news/12040/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Anderson vows to 'give it everything' after statement Ally Pally victory",
-      "summary": "",
-      "published": "Tue, 22 Dec 2026 23:15",
-      "url": "https://www.skysports.com/darts/live-blog/12040/13626451/world-darts-championship-live-updates-stephen-bunting-michael-smith-gian-van-veen-and-ross-smith-all-in-second-round-action-at-alexandra-palace",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "'Unbelievable...an honour' - Athers reveals unexpected meeting with Mandela",
-      "summary": "Speaking on the Sky Sports Cricket Podcast, Michael Atherton opens up on his unexpected meeting with Nelson Mandela, during a previous trip to South Africa.",
-      "published": "Tue, 22 Dec 2026 18:40",
-      "url": "https://www.skysports.com/watch/video/13626897/sky-sports-cricket-podcast-michael-atherton-reveals-his-unexpected-meeting-with-nelson-mandela",
-      "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Howard to start as Steelers make latest quarterback change",
-      "summary": "",
-      "published": "Tue, 22 Dec 2026 15:40",
-      "url": "https://www.skysports.com/nfl/live-blog/12040/13572639/nfl-news-trades-injuries-and-rumours-latest-updates-and-highlights-from-2026-pre-season-regular-season-playoffs-and-super-bowl",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Las Vegas awarded NBA franchise",
-      "summary": "Las Vegas has been awarded an NBA franchise with the team set to join from the 2029-30 season.",
-      "published": "Tue, 22 Dec 2026 23:39",
-      "url": "https://www.skysports.com/nba/news/12040/13626934/nba-las-vegas-awarded-an-nba-franchise-with-new-team-joining-from-2029-30-season",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "PL Predictions: How will your team fare on Boxing Day?",
-      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
-      "published": "Tue, 22 Dec 2026 19:00",
-      "url": "https://www.skysports.com/football/news/12040/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Forest latest: Norwich loan offer for goalkeeper turned down",
-      "summary": "",
-      "published": "Tue, 22 Dec 2026 14:45",
-      "url": "https://www.skysports.com/football/live-blog/12040/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Van Veen breezes through after Anderson, Van Barneveld roll back the years",
-      "summary": "Gian van Veen raced into the third round of the World Darts Championship, as Gary Anderson and Raymond van Barneveld rolled back the years at the Alexandra Palace.",
-      "published": "Tue, 22 Dec 2026 22:00",
-      "url": "https://www.skysports.com/darts/news/12040/13626876/world-darts-championship-gian-van-veen-breezes-into-third-round-as-gary-anderson-raymond-van-barneveld-impress",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Brook comes out of retirement to fight Eubank Jr at super-middleweight",
-      "summary": "Kell Brook will come out of retirement to fight Chris Eubank Jr in a super-middleweight contest on March 6 at the AO Arena in Manchester.",
-      "published": "Tue, 22 Dec 2026 16:21",
-      "url": "https://www.skysports.com/boxing/news/12040/13626868/kell-brook-comes-out-of-retirement-to-fight-chris-eubank-jr-in-super-middleweight-bout-on-march-6-in-manchester",
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+      "summary": "The Liverpool head coach has said Rio Ngumoha is in ‘a really good place’ at Anfield and he is not concerned about links with Bayern Munich Continue reading...",
+      "published": "Wed, 23 Dec 2026 22:58",
+      "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
       "sentiment": -1.0,
       "injury_alert": true
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Transfer Centre LIVE! Your January transfer window questions answered",
-      "summary": "",
-      "published": "Tue, 22 Dec 2026 11:30",
-      "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+      "summary": "Hoult had been diagnosed with stage four cancer Baggies, Derby and Leicester pay tribute to star Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54. Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver ",
+      "published": "Wed, 23 Dec 2026 23:26",
+      "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
       "sentiment": 0.5,
       "injury_alert": false
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Getting out and about on tour - and should England bring Smith back in?",
-      "summary": "",
-      "published": "Sun, 20 Sep 2026 08:00",
-      "url": "https://www.skysports.com/podcasts/36578/11933948/sky-sports-cricket-podcast-with-nasser-hussain-and-michael-atherton",
-      "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Meet Stephanie Han – Dubois’ rival champion",
-      "summary": "Stephanie Han’s path to a world championship unification with Caroline Dubois has been remarkable.",
-      "published": "Tue, 22 Dec 2026 12:57",
-      "url": "https://www.skysports.com/boxing/news/12040/13626801/stephanie-han-meet-the-police-officer-mother-and-world-champion-who-fights-unified-titlist-caroline-dubois-next",
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
+      "summary": "England keeper has excelled at Leeds after £45m move Manchester City coach has ‘no doubt’ Italian will improve Enzo Maresca has insisted he has no regrets over selling James Trafford to Leeds in the summer despite Gianluigi Donnarumma’s poor form, with Manches",
+      "published": "Wed, 23 Dec 2026 13:10",
+      "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
       "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Lyon snubbed again despite Australia injury crisis deepening",
-      "summary": "Australia have bolstered their injury-hit squad ahead of the third Test against New Zealand in Melbourne, although Nathan Lyon has once again been overlooked for a recall.",
-      "published": "Tue, 22 Dec 2026 10:02",
-      "url": "https://www.skysports.com/cricket/news/12040/13626721/australia-vs-new-zealand-nathan-lyon-overlooked-again-despite-hosts-injury-crisis-deepening-ahead-of-third-test",
-      "sentiment": -1.0,
       "injury_alert": true
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Van Gerwen: Winning fourth world title is 'my destiny'",
-      "summary": "Michael van Gerwen says it is \"my destiny\" to win a fourth World Darts Championship but is taking \"nothing for granted\" ahead of his second-round match with Keane Barry.",
-      "published": "Fri, 18 Dec 2026 23:40",
-      "url": "https://www.skysports.com/darts/news/12040/13625415/michael-van-gerwen-says-winning-fourth-world-darts-championship-is-my-destiny-after-reaching-second-round",
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+      "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That in",
+      "published": "Wed, 23 Dec 2026 19:00",
+      "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
       "sentiment": 1.0,
       "injury_alert": false
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
-      "summary": "Italian feels side deserved spot-kick against Liverpool Tottenham without a penalty in league for 19 months Roberto De Zerbi says he would rather lose matches than tell his Tottenham players to go down in exaggerated style to win penalties. The Spurs head coac",
-      "published": "Tue, 22 Dec 2026 22:30",
-      "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
-      "sentiment": -0.33,
-      "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "England assistant Anthony Barry in talks to become Ipswich manager",
-      "summary": "Barry closes in on first senior managerial role Gary O’Neil was sacked after 4-0 loss by Brighton Ipswich are close to appointing Anthony Barry, who is currently Thomas Tuchel’s assistant with the England men’s team, as their new manager in a bid to salvage th",
-      "published": "Tue, 22 Dec 2026 20:58",
-      "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
-      "sentiment": -0.43,
-      "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Sam Kerr rejoins Chelsea from Gotham FC in shock transfer deal",
-      "summary": "‘I made the best memories of my career here,’ striker says Australia forward signs three-and-a-half-year contract Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half-year contract after completing a shock transfer deal with the NWSL side. It w",
-      "published": "Tue, 22 Dec 2026 16:32",
-      "url": "https://www.theguardian.com/football/2026/dec/22/sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Miles better? The running data that could help Premier League teams go the distance",
-      "summary": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guard",
-      "published": "Tue, 22 Dec 2026 19:00",
-      "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+      "title": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+      "summary": "United bottom of the Premier League at Christmas Pochettino’s side have two home games coming up Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most important game of our lives”. Mauricio Pochettin",
+      "published": "Wed, 23 Dec 2026 12:13",
+      "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
       "sentiment": 0.5,
       "injury_alert": false
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-      "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to t",
-      "published": "Tue, 22 Dec 2026 15:57",
-      "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-      "sentiment": 0.0,
+      "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
+      "summary": "Win against Inter shows how far the Serie A leaders have come since a humiliating start to head coach’s reign in August Four months have passed since Lazio were knocked out of the Coppa Italia by Mantova. It was the first official game of Gennaro Gattuso’s ten",
+      "published": "Wed, 23 Dec 2026 13:00",
+      "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
+      "sentiment": -0.33,
       "injury_alert": true
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following",
-      "published": "Tue, 22 Dec 2026 15:47",
-      "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
-      "sentiment": -0.5,
+      "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
+      "summary": "34-year-old former winger attacked cousin in argument Helped to smuggle 1,363kg of cocaine from Brazil The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and st",
+      "published": "Wed, 23 Dec 2026 13:05",
+      "url": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+      "summary": "After missing out on Khadija Shaw Chelsea go back to their Australia forward six months after she left for Gotham FC Sam Kerr has spent her career bamboozling defenders so they never knew where she would end up next. Now we all know how they feel. The Chelsea ",
+      "published": "Wed, 23 Dec 2026 10:00",
+      "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+      "sentiment": -1.0,
       "injury_alert": true
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
-      "summary": "Bellingham given award at Black Country Living Museum England star is joined by his family and former teachers The England footballer Jude Bellingham was left “humbled” after being granted the freedom of the borough of Dudley in an emotional ceremony on Tuesda",
-      "published": "Tue, 22 Dec 2026 15:49",
-      "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Gustav Isaksen double fires Lazio to Supercoppa glory against Inter",
-      "summary": "Inter 1-2 Lazio (Spence 76; Isaksen 29, 56) Djed Spence scores late on to set up tense finish The Serie A leaders, Lazio, survived a late Inter onslaught to clinch a ⁠thrilling victory in the Italian Supercoppa thanks to Gustav Isaksen’s double and Christos Ma",
-      "published": "Tue, 22 Dec 2026 22:27",
-      "url": "https://www.theguardian.com/football/2026/dec/22/inter-lazio-supercoppa-italiana-final-gustav-isaksen",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "The 100 best male footballers in the world 2026 – Nos 100-41",
-      "summary": "Ayyoub Bouaddi, Yan Diomande and Donyell Malen are among positions 70-41 as we continue our countdown to the planet’s best players this year 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges",
+      "title": "The 100 best male footballers in the world 2026 – Nos 100-11",
+      "summary": "Arsenal’s title-winning defender Gabriel makes our list together with Raphinha and João Neves as we reveal places 40-11 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female",
       "published": "Tue, 22 Dec 2026 08:00",
       "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-      "sentiment": 0.5,
+      "sentiment": 1.0,
       "injury_alert": false
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "David Squires on … Santa Haaland bringing joy to the football world",
-      "summary": "Our cartoonist on some strange requests from visitors to the undercover Manchester City striker’s grotto Buy a copy of this cartoon in our Print Shop David’s book, Chaos in the Box: buy it now Continue reading...",
-      "published": "Tue, 22 Dec 2026 11:38",
-      "url": "https://www.theguardian.com/football/picture/2026/dec/22/david-squires-on-santa-haaland-bringing-joy-to-the-football-world",
-      "sentiment": 0.0,
+      "title": "The 100 best footballers of 2026: put your questions to our football team",
+      "summary": "The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack will answer your questions on the men’s and women’s lists at noon on Thursday 24 December. Ask a question: log in or sign up here The top 100 male players for 2026 The top ",
+      "published": "Wed, 23 Dec 2026 12:00",
+      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
+      "sentiment": 1.0,
       "injury_alert": false
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
-      "summary": "The top flight is the promised land for fans, but it can be the end of the road for young players trying to break through By Playing in the Shadows Ipswich knew what to expect when they were promoted to the Premier League this season, but it was a shock when t",
-      "published": "Tue, 22 Dec 2026 14:00",
-      "url": "https://www.theguardian.com/sport/2026/dec/22/club-academy-unexpected-promotion-premier-league-ipswich-luton",
-      "sentiment": 0.5,
+      "title": "After review: a clear and obvious history of football’s first decade with VAR",
+      "summary": "From Dutch pre-season trials and ‘good process’ to Gyökeres’s arms, we assess video assistant refereeing’s first 10 years Ten years of VAR: which decisions angered or delighted you? In 2016, a new era emerged cautiously into life. In March, the International F",
+      "published": "Wed, 23 Dec 2026 06:00",
+      "url": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
+      "sentiment": -0.5,
       "injury_alert": false
     },
     {
@@ -846,51 +846,51 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Southampton fined £80,000 over provocative ‘spygate’ celebrations",
-      "summary": "Middlesbrough fined £5,000 after mass confrontation Goal celebration risked ‘provoking crowd violence’ Southampton have been hit with an £80,000 fine by the Football Association after Finn Azaz’s provocative celebration in front of Middlesbrough’s fans sparked",
-      "published": "Tue, 22 Dec 2026 15:14",
-      "url": "https://www.theguardian.com/football/2026/dec/22/southampton-fined-80000-over-provocative-spygate-celebrations-middlesbrough",
+      "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
+      "summary": "Club was latest successor to Pelé’s NASL home Seven clubs in USL have ceased operations this offseason For the third time in a half-century, a club carrying the name of the New York Cosmos is dead – for now, at least. This incarnation, led by owner and former ",
+      "published": "Wed, 23 Dec 2026 15:51",
+      "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
       "sentiment": 0.0,
       "injury_alert": false
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "‘A soft situation’: Alonso unhappy with Chelsea defending after loss to 10-man Aston Villa",
-      "summary": "Chelsea pay for errors from Acheampong and Estêvão Emery feels festive cheer: ‘This is my Christmas today’ Xabi Alonso admitted that Chelsea were guilty of soft defending as they fell to a 2-0 defeat at home to Aston Villa . A ruthless double from Alysson lift",
-      "published": "Mon, 21 Dec 2026 23:43",
-      "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-xabi-alonso-unai-emery-reaction",
-      "sentiment": -0.33,
+      "title": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
+      "summary": "Surrey police say jewellery and a watch were reported stolen in break-in at property in Cobham on Monday evening The Surrey home of England footballer Cole Palmer was broken into during a Chelsea match, with jewellery and a watch reported stolen. Surrey police",
+      "published": "Wed, 23 Dec 2026 13:45",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa",
+      "sentiment": -1.0,
       "injury_alert": false
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
-      "summary": "Premier League due to publish decision within 30 days Date for verdict may be affected by Christmas period Manchester City’s appeal against a ruling finding them guilty of serious financial misconduct has ended, according to the Times, with a verdict expected ",
-      "published": "Mon, 21 Dec 2026 22:40",
-      "url": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league",
+      "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
+      "summary": "Bellingham given award at Black Country Living Museum England star is joined by his family and former teachers The England footballer Jude Bellingham was left “humbled” after being granted the freedom of the borough of Dudley in an emotional ceremony on Tuesda",
+      "published": "Tue, 22 Dec 2026 15:49",
+      "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
       "sentiment": 0.0,
       "injury_alert": false
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
-      "summary": "United saw striker as an option to ease relegation fears Watkins: ‘I made this step for a reason. I am very happy’ Ollie Watkins has ruled out a ­January move to Manchester United, stating he is happy at the Saudi Pro League side Al-Hilal, in a blow to ­Mauric",
-      "published": "Mon, 21 Dec 2026 19:10",
-      "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
-      "sentiment": 0.0,
+      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
+      "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following",
+      "published": "Tue, 22 Dec 2026 15:47",
+      "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+      "sentiment": -0.5,
       "injury_alert": true
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
-      "summary": "Fifa’s chief financial officer among those not informed Project intended to start in Gaza still not off the ground Gianni Infantino sidelined the Fifa council and other key ­committees when pledging that the world ­governing body would spearhead a $75m investm",
-      "published": "Mon, 21 Dec 2026 17:30",
-      "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace",
-      "sentiment": 0.0,
+      "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
+      "summary": "Italian feels side deserved spot-kick against Liverpool Tottenham without a penalty in league for 19 months Roberto De Zerbi says he would rather lose matches than tell his Tottenham players to go down in exaggerated style to win penalties. The Spurs head coac",
+      "published": "Tue, 22 Dec 2026 22:30",
+      "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
+      "sentiment": -0.33,
       "injury_alert": false
     },
     {
@@ -936,6 +936,16 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Miles better? The running data that could help Premier League teams go the distance",
+      "summary": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guard",
+      "published": "Tue, 22 Dec 2026 19:00",
+      "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
       "summary": "The Canadian Premier League commissioner and former Football Australia CEO sees the success of the 2026 World Cup as proof the sport has a new epicenter North America is now the epicenter of global soccer and the era of the co-hosted mega World Cup is here to ",
       "published": "Tue, 22 Dec 2026 10:00",
@@ -946,40 +956,10 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
-      "summary": "As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, othe",
-      "published": "Tue, 22 Dec 2026 08:00",
-      "url": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league",
-      "sentiment": 0.5,
-      "injury_alert": true
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Manchester United and the reality of being bottom at Christmas",
-      "summary": "History tells us United’s position isn’t a guarantee of doom, but their final Premier League matches before the new year now feel even more important Sign up for our free newsletter here There are times when statistics in sport take on a weird superstitious el",
-      "published": "Mon, 21 Dec 2026 16:15",
-      "url": "https://www.theguardian.com/sport/2026/dec/21/manchester-united-bottom-premier-league-christmas",
-      "sentiment": 0.2,
-      "injury_alert": true
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
-      "summary": "England forward scored her first WSL goal for Manchester City while London City goalkeeper was decisive again “Mentality monsters” was the nickname given to Emma Hayes’s all-conquering Chelsea team over the many years she was in the Women’s Super League. Some ",
-      "published": "Mon, 21 Dec 2026 11:23",
-      "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps",
-      "sentiment": -0.33,
-      "injury_alert": true
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
-      "summary": "Champions have developed a habit of doing things the hard way – they must now rediscover their suffocating control When Kai Havertz flashed an instinctive volley high into Manchester United’s net on Sunday, it was the prompt for the Arsenal support to exhale. ",
-      "published": "Mon, 21 Dec 2026 15:43",
-      "url": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league",
+      "title": "What happens to a club’s academy after an unexpected promotion to the Premier League?",
+      "summary": "The top flight is the promised land for fans, but it can be the end of the road for young players trying to break through By Playing in the Shadows Ipswich knew what to expect when they were promoted to the Premier League this season, but it was a shock when t",
+      "published": "Tue, 22 Dec 2026 14:00",
+      "url": "https://www.theguardian.com/sport/2026/dec/22/club-academy-unexpected-promotion-premier-league-ipswich-luton",
       "sentiment": 0.5,
       "injury_alert": false
     },
@@ -996,12 +976,52 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
+      "summary": "Champions have developed a habit of doing things the hard way – they must now rediscover their suffocating control When Kai Havertz flashed an instinctive volley high into Manchester United’s net on Sunday, it was the prompt for the Arsenal support to exhale. ",
+      "published": "Mon, 21 Dec 2026 15:43",
+      "url": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+      "summary": "As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, othe",
+      "published": "Tue, 22 Dec 2026 08:00",
+      "url": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league",
+      "sentiment": 0.5,
+      "injury_alert": true
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "Merry Christos! Arsenal top of the tree, Manchester United hit bottom | Football Weekly – video",
       "summary": "Max Rushden is joined by John Brewin , Barney Ronay and Jordan Jarrett-Bryan to discuss the latest Premier League action Continue reading...",
       "published": "Mon, 21 Dec 2026 14:33",
       "url": "https://www.theguardian.com/football/video/2026/dec/21/merry-christos-arsenal-top-of-the-tree-manchester-united-hit-bottom-football-weekly-video",
       "sentiment": 1.0,
       "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Málaga forget their tortoise teachings to be left Europe’s slowest starters",
+      "summary": "The only team in top five leagues yet to win have their faces rubbed in it as the scoreboard shows otherwise at Vallecas Málaga abandoned the learnings of a thousand-year-old cartoon tortoise and turned to a new teacher but nothing changed, not yet. They tried",
+      "published": "Mon, 21 Dec 2026 16:08",
+      "url": "https://www.theguardian.com/football/2026/dec/21/malaga-forget-their-tortoise-teachings-to-be-left-europes-slowest-starters",
+      "sentiment": 0.0,
+      "injury_alert": true
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
+      "summary": "Club’s film-producer owner lets rip on social media and in a TV phone-in after another disappointing Serie A result Twas the last round before Christmas, but Serie A showed no signs of calming down. Lazio, whose year began with fans accusing their owner of den",
+      "published": "Mon, 21 Dec 2026 13:43",
+      "url": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a",
+      "sentiment": -0.5,
+      "injury_alert": true
     },
     {
       "outlet": "The Guardian Football",
@@ -1016,39 +1036,189 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
-      "summary": "To win a league built around the star power, Vancouver’s key moment came from two unexpected substitutes Throughout the week of MLS Cup, the rain in Vancouver has refused to relent. It hasn’t been notable for any ferocity – locals would rightly bristle at accu",
-      "published": "Sat, 19 Dec 2026 15:32",
-      "url": "https://www.theguardian.com/football/2026/dec/19/vancouver-whitecaps-mls-cup-new-england-revolution-mathias-laborda",
+      "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
+      "summary": "The Spaniard’s task in the US differs from those of his previous jobs with Belgium and Portugal. That brings expectations and opportunity for both sides Before wading through the hand-wringing about the ambition of US Soccer’s appointment of Roberto Martínez, ",
+      "published": "Mon, 21 Dec 2026 17:20",
+      "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
       "sentiment": 0.0,
       "injury_alert": false
     },
     {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Ange Postecoglou locked in media battle but rediscovering his touch at Al-Nassr",
-      "summary": "Australian’s press conferences remain entertaining as he targets trophies with Cristiano Ronaldo and João Félix Ange Postecoglou’s press conferences with Al-Nassr have been entertaining as the Australian grapples with the intricacies of Saudi Arabian football.",
-      "published": "Tue, 15 Dec 2026 07:01",
-      "url": "https://www.theguardian.com/football/2026/dec/15/ange-postecoglou-al-nassr-saudi-pro-league",
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
+      "summary": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
+      "published": "2026-12-23 22:21",
+      "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd",
+      "sentiment": -0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
+      "summary": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
+      "published": "2026-12-23 21:46",
+      "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
+      "sentiment": -0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
+      "summary": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
+      "published": "2026-12-23 16:59",
+      "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line",
+      "sentiment": -1.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Arteta won't rush Bukayo Saka back into Arsenal action",
+      "summary": "Mikel Arteta gives an injury update on Bukayo Saka as the England winger nears a return to action.",
+      "published": "2026-12-23 16:36",
+      "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action",
+      "sentiment": 0.33,
+      "injury_alert": true
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Iraola wary of Hull's unbeaten home record",
+      "summary": "Andoni Iraola talks up Hull City's flying start as Liverpool look to become the first away team to win at the MKM Stadium this season.",
+      "published": "2026-12-23 16:33",
+      "url": "https://www.espn.com/video/clip/_/id/50867295/iraola-wary-hull-unbeaten-home-record",
+      "sentiment": 1.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Xabi Alonso channels Mick McCarthy as he warns Chelsea position could get worse",
+      "summary": "Xabi Alonso channelled Mick McCarthy in his assessment that Chelsea's league position of 10th could yet get worse in the second half of the Premier League season.",
+      "published": "2026-12-23 16:59",
+      "url": "https://www.espn.com/soccer/story/_/id/50867198/xabi-alsono-mick-mccarthy-meme-chelsea-can",
       "sentiment": 0.0,
       "injury_alert": false
     },
     {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Lazio survive Rome derby of rage to suggest they can do a Leicester",
-      "summary": "There was beauty, ugliness and a ‘criminal act against football’ but victory went to the last undefeated side in Europe’s top five leagues A decade has passed since Leicester City’s run to a Premier League title, and still the memory refuses to fade . Any time",
-      "published": "Mon, 14 Dec 2026 12:31",
-      "url": "https://www.theguardian.com/football/2026/dec/14/gattuso-lazio-rome-derby-rage-leicester-serie-a",
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Liverpool's Iraola hails Ngumoha impact, sidesteps questions over future",
+      "summary": "Liverpool boss Andoni Iraola believes forward Rio Ngumoha is already adding \"a lot of value\" to his side but says he won't be drawn into conversations over the teenager's future.",
+      "published": "2026-12-23 16:35",
+      "url": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
       "sentiment": 0.5,
       "injury_alert": false
     },
     {
       "outlet": "ESPN FC (Premier League)",
       "tier": "Tier 1 • Quốc tế",
+      "title": "Maresca admits Man City need to rest Haaland",
+      "summary": "Enzo Maresca says it's \"impossible\" for Erling Haaland to play every game for Man City over the festive period.",
+      "published": "2026-12-23 12:10",
+      "url": "https://www.espn.com/video/clip/_/id/50866163/maresca-admits-man-city-need-rest-haaland",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Piero Hincapié signs new long-term Arsenal contract",
+      "summary": "Piero Hincapié has signed a new long-term contract with Arsenal, the club confirmed on Wednesday.",
+      "published": "2026-12-23 15:42",
+      "url": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Nico O'Reilly deal proves Man City attractive despite charges - Enzo Maresca",
+      "summary": "Enzo Maresca has said Nico O'Reilly's decision to sign a new contract at Manchester City is proof that the club remains an attractive proposition.",
+      "published": "2026-12-23 11:43",
+      "url": "https://www.espn.com/soccer/story/_/id/50865809/nico-oreilly-enzo-maresca-man-city",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Man United's Bryan Mbeumo, Leny Yoro fail to beat YouTuber in free-kick challenge",
+      "summary": "Manchester United duo Bryan Mbuemo and Leny Yoto failed to beat YouTuber Chris MD in a freekick challenge.",
+      "published": "2026-12-23 11:31",
+      "url": "https://www.espn.com/soccer/story/_/id/50865936/man-united-bryan-mbeumo-leny-yoro",
+      "sentiment": -0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Man United should have had penalty in Crystal Palace defeat - KMI panel",
+      "summary": "Manchester United should have been awarded a second-half penalty in their 2-1 defeat at Crystal Palace earlier this month, an expert panel has ruled.",
+      "published": "2026-12-23 11:22",
+      "url": "https://www.espn.com/soccer/story/_/id/50865886/manchester-united-crystal-palace-penalty-premier-league",
+      "sentiment": -0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Arsenal are 'worse off than last year' - Theo Walcott",
+      "summary": "Former Arsenal winger Theo Walcott believes the Gunners are \"worse off than last year\" despite sitting top of the Premier League at Christmas.",
+      "published": "2026-12-23 10:04",
+      "url": "https://www.espn.com/soccer/story/_/id/50865730/arsenal-theo-walcott-premier-league",
+      "sentiment": 1.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Is the English Premier League still the best league in the world?",
+      "summary": "On paper, the Premier League is healthier and more competitive than ever, with an unmatched depth up and down the table. Yet is it fun to watch? And are we enjoying it? Gab Marcotti and Mark Ogden debate.",
+      "published": "2026-12-23 09:04",
+      "url": "https://www.espn.com/soccer/story/_/id/50800399/premier-league-quality-arsenal-man-city-liverpool",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Man United should sign Robert Lewandowski to avoid relegation - Paul Scholes",
+      "summary": "Former Manchester United midfielder Paul Scholes has suggested that the club should attempt to sign Robert Lewandowski in the January transfer window.",
+      "published": "2026-12-23 09:17",
+      "url": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Roberto De Zerbi would rather lose than see Tottenham dive to win a penalty",
+      "summary": "Roberto De Zerbi is frustrated by Tottenham's lengthy run without a penalty, but will not instruct his players to dive and would rather lose than watch his team be dishonest.",
+      "published": "2026-12-23 08:38",
+      "url": "https://www.espn.com/soccer/story/_/id/50865476/roberto-de-zerbi-tottenham-penalties",
+      "sentiment": -0.33,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Which Premier League players are banned for Boxing Day?",
+      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+      "published": "2026-12-23 07:46",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "sentiment": -0.5,
+      "injury_alert": true
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
       "title": "Leboeuf believes Palmer needs to 'wake up' after Chelsea's defeat vs. Aston Villa",
-      "summary": "ESPN's Steve Nicol, Frank Leboeuf and Theo Walcott Dan Thomas discuss Cole Palmer's poor season under Xabi Alonso at Chelsea.",
-      "published": "2026-12-22 22:56",
+      "summary": "Steve Nicol, Frank Leboeuf and Theo Walcott discuss Cole Palmer's poor season under Xabi Alonso at Chelsea.",
+      "published": "2026-12-23 08:32",
       "url": "https://www.espn.com/video/clip/_/id/50862277/leboeuf-believes-palmer-needs-wake-chelsea-defeat-vs-aston-villa",
       "sentiment": -1.0,
       "injury_alert": false
@@ -1056,11 +1226,11 @@
     {
       "outlet": "ESPN FC (Premier League)",
       "tier": "Tier 1 • Quốc tế",
-      "title": "Are Arsenal's attacking options worst than last season?",
-      "summary": "ESPN's Steve Nicol, Frank Leboeuf and Theo Walcott Dan Thomas debate Arsenal's attacking options under Mikel Arteta.",
-      "published": "2026-12-22 22:54",
-      "url": "https://www.espn.com/video/clip/_/id/50862271/are-arsenal-attacking-options-worst-last-season",
-      "sentiment": 0.0,
+      "title": "Walcott: Arsenal are worse off this season",
+      "summary": "Theo Walcott speaks about why Arsenal have been struggling for form this season.",
+      "published": "2026-12-23 09:49",
+      "url": "https://www.espn.com/video/clip/_/id/50862271/arsenal-worse-season",
+      "sentiment": -0.5,
       "injury_alert": false
     },
     {
@@ -1108,7 +1278,7 @@
       "tier": "Tier 1 • Quốc tế",
       "title": "Are Premier League referees biased against certain teams? Data explains",
       "summary": "The referees in the Premier League are clearly biased against certain teams and try to help other teams. Uh, right?",
-      "published": "2026-12-22 08:07",
+      "published": "2026-12-23 02:52",
       "url": "https://www.espn.com/soccer/story/_/id/50851703/premier-league-refs-var-biased-win-arsenal-man-city",
       "sentiment": 0.0,
       "injury_alert": false
@@ -1132,16 +1302,6 @@
       "url": "https://www.espn.com/espn/story/_/id/50855812/manchester-united-mbeumo-diallo-premier-league-relegation",
       "sentiment": 0.0,
       "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Which Premier League players are banned for Boxing Day?",
-      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
-      "published": "2026-12-22 07:26",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "sentiment": -0.5,
-      "injury_alert": true
     },
     {
       "outlet": "ESPN FC (Premier League)",
@@ -1184,163 +1344,13 @@
       "injury_alert": false
     },
     {
-      "outlet": "ESPN FC (Premier League)",
+      "outlet": "ESPN FC (Champions League)",
       "tier": "Tier 1 • Quốc tế",
-      "title": "Chelsea's failing transfer strategy on full display in Aston Villa loss",
-      "summary": "If Chelsea are going to transform into Premier League contenders in the transfer window, they should copy Aston Villa.",
-      "published": "2026-12-22 00:38",
-      "url": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Ten-man Aston Villa survive VAR drama to beat Chelsea at Stamford Bridge",
-      "summary": "Aston Villa hung on with 10 men to beat Chelsea 2-0 in a pulsating game at Stamford Bridge to extend their unbeaten Premier League run to 12 games.",
-      "published": "2026-12-21 22:18",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879202",
-      "sentiment": 1.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Ollie Watkins has 'no interest in going back to Premier League' in January",
-      "summary": "Ollie Watkins says he has \"no interest in going back to the Premier League\" after being linked with a possible January move to Manchester United or Tottenham",
-      "published": "2026-12-21 20:29",
-      "url": "https://www.espn.com/soccer/story/_/id/50850799/ollie-watkins-premier-league-saudi-pro-league-january-transfer-window",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Transfer rumors, news: Arsenal prepared to sign Antonio Nusa in club-record deal",
-      "summary": "Arsenal could need to spend €100m in transfer fees to get Antonio Nusa from RB Leipzig, a figure they're prepared to pay. Transfer Talk has the latest.",
-      "published": "2026-12-21 20:21",
-      "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Man City's Jérémy Doku fined over Mercedes speeding incident",
-      "summary": "Manchester City winger Jérémy Doku has been ordered by a court to pay more than £1,000 in penalties after his car was caught speeding.",
-      "published": "2026-12-21 16:36",
-      "url": "https://www.espn.com/soccer/story/_/id/50849053/man-city-jeremy-doku",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Man United's Arsenal loss leaves them bottom, but they can get out of this mess",
-      "summary": "Being bottom at Christmas doesn't mean Man United are finished; they can take more positives from the Arsenal defeat than the Gunners can. Plus: Juventus dent Roma's top-four hopes in Italy as Gab Marcotti recaps the weekend.",
-      "published": "2026-12-21 15:28",
-      "url": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
-      "sentiment": -0.33,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Enzo Maresca insists Rayan Cherki and Enzo Fernández can play in same team",
-      "summary": "Enzo Maresca felt Manchester City's weekend victory over Hull demonstrated how Rayan Cherki and Enzo Fernández can operate in the same team.",
-      "published": "2026-12-21 14:42",
-      "url": "https://www.espn.com/soccer/story/_/id/50848455/man-city-rayan-cherki-enzo-fernandez-premier-league",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Liverpool's Milos Kerkez hits back at social media critics: 'I don't need that stuff'",
-      "summary": "Liverpool defender Milos Kerkez has hit back at criticism of his performances this season but admitted he is working to improve the offensive side of his game.",
-      "published": "2026-12-21 12:00",
-      "url": "https://www.espn.com/soccer/story/_/id/50847466/liverpool-milos-kerkez",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Man United will struggle to attract new players in January - Wayne Rooney",
-      "summary": "Wayne Rooney and Alan Shearer said that Manchester United will struggle to attract players who can help them stave off relegation in the January transfer window",
-      "published": "2026-12-21 15:15",
-      "url": "https://www.espn.com/soccer/story/_/id/50847429/manchester-united-transfers-wayne-rooney-alan-shearer",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Recap Carlos Tevez's farewell as Lionel Messi leads star-studded tribute at La Bombonera",
-      "summary": "Carlos Tevez brought the curtain down on his long and incredibly successful professional career with a star-studded farewell game staged in Buenos Aires on Sunday evening.",
-      "published": "2026-12-21 10:42",
-      "url": "https://www.espn.com/soccer/story/_/id/50847186/carlos-tevez-farewell-leo-messi-boca-juniors-bombonera",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Sir Jim Ratcliffe's Man United dream has become a nightmare, and it could get worse",
-      "summary": "For all Sir Jim Ratcliffe's big talk and early ambition, he has only three years of decline, misery and acrimony to show for his time at Old Trafford. And it could get worse.",
-      "published": "2026-12-21 15:17",
-      "url": "https://www.espn.com/soccer/story/_/id/50847012/manchester-united-ratcliffe-relegation-premier-league",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Arsenal keep Man United bottom of the table at Christmas",
-      "summary": "Manchester United fall short in a 3-2 loss at Arsenal to leave Mauricio Pochettino's side rooted to the bottom of the Premier League table.",
-      "published": "2026-12-20 22:08",
-      "url": "https://www.espn.com/video/clip/_/id/50841428/arsenal-keep-man-united-bottom-table-christmas",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Pochettino: Bottom at Christmas a 'disaster' for Man United",
-      "summary": "Mauricio Pochettino insists Manchester United will escape the relegation zone after defeat to Arsenal confirmed his side will be bottom of the Premier League table at Christmas.",
-      "published": "2026-12-20 21:22",
-      "url": "https://www.espn.com/video/clip/_/id/50840730/bottom-christmas-disaster-man-united",
+      "title": "How Real Madrid look six months into José Mourinho's new reign at LaLiga giants",
+      "summary": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
+      "published": "2026-12-23 11:30",
+      "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
       "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Ipswich sack Gary O'Neil as Premier League relegation fears increase",
-      "summary": "Gary O'Neil has been sacked by Ipswich Town after a 4-0 defeat to Brighton & Hove Albion.",
-      "published": "2026-12-20 20:16",
-      "url": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
-      "sentiment": -1.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Mauricio Pochettino: Bottom three a 'disaster' but Man United will survive",
-      "summary": "Mauricio Pochettino said it is a \"disaster\" for Manchester United to be in the Premier League relegation zone.",
-      "published": "2026-12-20 22:02",
-      "url": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?",
-      "summary": "Man United will spend Christmas bottom of the table for the first time since 1936, but Sunday's loss at Arsenal suggests relegation is no certainty.",
-      "published": "2026-12-20 20:01",
-      "url": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
-      "sentiment": 0.0,
       "injury_alert": false
     },
     {
@@ -1634,12 +1644,52 @@
       "injury_alert": false
     },
     {
-      "outlet": "ESPN FC (Champions League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Mourinho addresses Man City title controversy with playful comment",
-      "summary": "Jose Mourinho joked that Bernardo Silva could hand him his Premier League medal if Manchester United were awarded the title due to Manchester City's charges.",
-      "published": "2026-12-09 09:30",
-      "url": "https://www.espn.com/video/clip/_/id/50730224/mourinho-addresses-man-city-title-controversy-playful-comment",
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Tia hy vọng của Man Utd ở đáy bảng Ngoại hạng Anh",
+      "summary": "Dù rơi xuống cuối bảng Ngoại hạng Anh dịp Giáng sinh, Man Utd đã tìm thấy những tín hiệu hồi sinh, từ tinh thần chiến đấu đến cách vận hành chiến thuật trong trận thua Arsenal 2-3.",
+      "published": "Wed, 23 Dec 2026 12:32",
+      "url": "https://vnexpress.net/tia-hy-vong-cua-man-utd-o-day-bang-ngoai-hang-anh-5158462.html",
+      "sentiment": -0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Cựu tuyển thủ Arab Saudi: 'Không đến Al Nassr, Ronaldo khó đạt mốc 1.000 bàn'",
+      "summary": "Cựu danh thủ Fahad Al Harifi cho rằng Cristiano Ronaldo cần Al Nassr để tiếp tục theo đuổi mốc 1.000 bàn thắng, đồng thời đặt câu hỏi CLB nào còn muốn chiêu mộ một cầu thủ ở tuổi 42.",
+      "published": "Wed, 23 Dec 2026 12:11",
+      "url": "https://vnexpress.net/cuu-tuyen-thu-arab-saudi-khong-den-al-nassr-ronaldo-kho-dat-moc-1-000-ban-5159188.html",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Ngoại hạng Anh đang đảo lộn trật tự 'Big Six' thế nào?",
+      "summary": "Trong khi Man Utd đón Giáng sinh ở đáy bảng, Chelsea, Tottenham xếp sau cả tân binh Hull City, ba vị trí trong top 6 Ngoại hạng Anh thuộc về Brighton, Leeds và Brentford.",
+      "published": "Wed, 23 Dec 2026 09:54",
+      "url": "https://vnexpress.net/ngoai-hang-anh-dang-dao-lon-trat-tu-big-six-the-nao-5159186.html",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Paredes vượt Messi giành giải VĐV hay nhất Argentina 2026",
+      "summary": "Leandro Paredes cùng nhận giải Cầu thủ bóng đá hay nhất với Lionel Messi, nhưng độc chiếm Olimpia Vàng – giải thưởng dành cho VĐV Argentina xuất sắc của năm, sau mùa giải bội thu cùng Boca Juniors và á quân World Cup 2026.",
+      "published": "Wed, 23 Dec 2026 10:59",
+      "url": "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Man Utd cân nhắc chiêu mộ Ivan Toney",
+      "summary": "Man Utd đưa Ivan Toney, tiền đạo đang dẫn đầu danh sách ghi bàn tại giải VĐQG Arab Saudi, vào danh sách mục tiêu chuyển nhượng tháng 1/2027.",
+      "published": "Wed, 23 Dec 2026 06:42",
+      "url": "https://vnexpress.net/man-utd-can-nhac-chieu-mo-ivan-toney-5159087.html",
       "sentiment": 0.0,
       "injury_alert": false
     },
@@ -1711,56 +1761,6 @@
       "published": "Tue, 22 Dec 2026 06:41",
       "url": "https://vnexpress.net/aston-villa-thang-chelsea-trong-tran-cau-hon-loan-vi-var-5158672.html",
       "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "title": "Mourinho lại công kích trọng tài trong cuộc họp báo khép lại năm 2026",
-      "summary": "HLV Jose Mourinho cho rằng Real Madrid đánh rơi điểm số ở La Liga vì những sai lầm trọng tài mà ông gọi là \"bàn tay mờ ám\", sau khi đội nhà khép lại năm 2026 bằng chiến thắng 3-0 trên sân Deportivo.",
-      "published": "Mon, 21 Dec 2026 20:25",
-      "url": "https://vnexpress.net/mourinho-lai-cong-kich-trong-tai-trong-cuoc-hop-bao-khep-lai-nam-2026-5158610.html",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "title": "Simon Pearce – Nhân vật bí ẩn trong bê bối tài chính của Man City",
-      "summary": "Gần như vô danh ngay cả với những CĐV trung thành nhất của Man City, Simon Pearce lại bị gọi tên tới 860 lần trong bản phán quyết dài 958 trang của Ủy ban độc lập, được nhận diện là \"kiến trúc sư\" của vụ bê bối tài chính lớn nhất lịch sử Ngoại hạng Anh.",
-      "published": "Mon, 21 Dec 2026 14:06",
-      "url": "https://vnexpress.net/simon-pearce-nhan-vat-bi-an-trong-be-boi-tai-chinh-cua-man-city-5157978.html",
-      "sentiment": -0.5,
-      "injury_alert": true
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "title": "Dớp xuống hạng của những đội chót bảng dịp Giáng sinh",
-      "summary": "Hai lần gần nhất đứng cuối giải VĐQG vào dịp Giáng sinh, Man Utd đều xuống hạng, và lịch sử Ngoại hạng Anh cũng không ủng hộ thầy trò Mauricio Pochettino mùa này.",
-      "published": "Mon, 21 Dec 2026 14:10",
-      "url": "https://vnexpress.net/dop-xuong-hang-cua-nhung-doi-chot-bang-dip-giang-sinh-5158307.html",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "title": "Vì sao cả Ngoại hạng Anh phải lo nếu Man Utd xuống hạng?",
-      "summary": "Sự sa sút của Man Utd có thể mang lại niềm vui cho hàng triệu CĐV đối thủ, nhưng lại đe dọa nguồn thu hàng tỷ USD của Ngoại hạng Anh.",
-      "published": "Mon, 21 Dec 2026 10:23",
-      "url": "https://vnexpress.net/vi-sao-ca-ngoai-hang-anh-phai-lo-neu-man-utd-xuong-hang-5158362.html",
-      "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "title": "Haaland bất bình với quả phạt đền của Man Utd",
-      "summary": "Dù đang cùng Man City đua vô địch Ngoại hạng Anh với Arsenal, tiền đạo Erling Haaland bất bình khi đối thủ chịu quả phạt đền gây tranh cãi trong trận thắng Man Utd 3-2.",
-      "published": "Mon, 21 Dec 2026 09:19",
-      "url": "https://vnexpress.net/haaland-bat-binh-voi-qua-phat-den-cua-man-utd-5158283.html",
-      "sentiment": 0.5,
       "injury_alert": false
     }
   ]
