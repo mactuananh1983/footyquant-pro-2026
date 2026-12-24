@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T22:00:27Z",
-  "updated_at_local": "24/12/2026 22:00:27",
+  "updated_at_utc": "2026-12-24T22:35:55Z",
+  "updated_at_local": "24/12/2026 22:35:55",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -1046,6 +1046,26 @@
     {
       "outlet": "ESPN FC (Premier League)",
       "tier": "Tier 1 • Quốc tế",
+      "title": "Enzo Maresca: Man City need to recover early-season form to challenge for trophies",
+      "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
+      "published": "2026-12-24 21:30",
+      "url": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Transfer rumors, news: Arsenal eye move for Brentford's Kevin Schade",
+      "summary": "Arsenal are among the clubs reportedly looking to sign Brentford winger Kevin Schade. Transfer Talk has the latest.",
+      "published": "2026-12-24 21:25",
+      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
       "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
       "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
       "published": "2026-12-24 18:06",
@@ -1081,16 +1101,6 @@
       "published": "2026-12-24 16:24",
       "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
       "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Transfer rumors, news: Pochettino wants Man United to sign Darwin Núñez",
-      "summary": "Former Liverpool forward Darwin Núñez is an option for Manchester United in the January transfer window. Transfer Talk has the latest.",
-      "published": "2026-12-24 12:34",
-      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
-      "sentiment": 0.5,
       "injury_alert": false
     },
     {
@@ -1331,16 +1341,6 @@
       "published": "2026-12-23 09:17",
       "url": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes",
       "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Roberto De Zerbi would rather lose than see Tottenham dive to win a penalty",
-      "summary": "Roberto De Zerbi is frustrated by Tottenham's lengthy run without a penalty, but will not instruct his players to dive and would rather lose than watch his team be dishonest.",
-      "published": "2026-12-23 08:38",
-      "url": "https://www.espn.com/soccer/story/_/id/50865476/roberto-de-zerbi-tottenham-penalties",
-      "sentiment": -0.33,
       "injury_alert": false
     },
     {
