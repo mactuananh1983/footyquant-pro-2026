@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T12:38:55Z",
-  "updated_at_local": "24/12/2026 12:38:55",
+  "updated_at_utc": "2026-12-24T13:48:45Z",
+  "updated_at_local": "24/12/2026 13:48:45",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -216,11 +216,31 @@
     {
       "outlet": "BBC Sport (Premier League)",
       "tier": "Tier 1 • Anh Quốc",
+      "title": "Barry to remain with England as Ipswich move off",
+      "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+      "published": "Thu, 24 Dec 2026 12:59",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "BBC Sport (Premier League)",
+      "tier": "Tier 1 • Anh Quốc",
       "title": "Liverpool favour Fajardo as new technical director",
       "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
       "published": "Thu, 24 Dec 2026 12:01",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
       "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "BBC Sport (Premier League)",
+      "tier": "Tier 1 • Anh Quốc",
+      "title": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
+      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+      "published": "Thu, 24 Dec 2026 13:10",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+      "sentiment": 0.0,
       "injury_alert": false
     },
     {
@@ -286,16 +306,6 @@
     {
       "outlet": "BBC Sport (Premier League)",
       "tier": "Tier 1 • Anh Quốc",
-      "title": "Ipswich close to appointing England assistant Barry",
-      "summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
-      "published": "Tue, 22 Dec 2026 20:19",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
-      "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "BBC Sport (Premier League)",
-      "tier": "Tier 1 • Anh Quốc",
       "title": "One rushed and one overturned - Aston Villa's red-card chaos",
       "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
       "published": "Tue, 22 Dec 2026 00:06",
@@ -351,16 +361,6 @@
       "published": "Mon, 21 Dec 2026 12:01",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
       "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "BBC Sport (Premier League)",
-      "tier": "Tier 1 • Anh Quốc",
-      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
-      "summary": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
-      "published": "Sun, 20 Dec 2026 21:30",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
-      "sentiment": 1.0,
       "injury_alert": false
     },
     {
@@ -496,6 +496,26 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Tribe a doubt for England's Boxing Day Test against South Africa",
+      "summary": "Asa Tribe is a doubt for England's second Test against South Africa from Boxing Day - a situation that could ease a selection dilemma for the tourists.",
+      "published": "Thu, 24 Dec 2026 13:15",
+      "url": "https://www.skysports.com/cricket/news/12040/13627272/south-africa-vs-england-cricket-asa-tribe-a-doubt-for-second-test-at-centurion-from-boxing-day-due-to-illness",
+      "sentiment": -1.0,
+      "injury_alert": true
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Price, Clayton, Aspinall? Why the mass exodus of star names at the Worlds?",
+      "summary": "'The seeds have not played well enough' - Sky Sports' pundit Mark Webster explains why there have been so many upsets at this year's World Darts Championship.",
+      "published": "Thu, 24 Dec 2026 13:00",
+      "url": "https://www.skysports.com/darts/news/12040/13627180/world-darts-championship-sky-sports-pundit-mark-webster-on-luke-littler-and-luke-humphries-and-he-explains-the-mass-exodus-of-star-names",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "Ipswich fail to reach agreement with England assistant Barry",
       "summary": "Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.",
       "published": "Thu, 24 Dec 2026 11:55",
@@ -506,7 +526,7 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Littler, McIlroy, Putellas, Kane? Who was 2026's biggest sporting superstar?",
+      "title": "Who was 2026's biggest sporting superstar?",
       "summary": "From Luke Littler to Alexia Putellas, we take a look at the biggest sporting superstars of 2026.",
       "published": "Thu, 24 Dec 2026 12:00",
       "url": "https://www.skysports.com/football/story-telling/12040/13625408/luke-littler-rory-mcilroy-alexia-putellas-harry-kane-the-sporting-superstars-of-2026",
@@ -566,6 +586,16 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
+      "summary": "Rock bottom. It has been said so often. New low. Old cliché. But now it is literally true. Fifty-two years since relegation. Ninety since being bottom at Christmas. Pound for pound, has there ever been a worse football team? This is Manchester United.",
+      "published": "Thu, 24 Dec 2026 13:30",
+      "url": "https://www.skysports.com/football/news/12040/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "Do Arsenal have a midfield dilemma?",
       "summary": "Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
       "published": "Thu, 24 Dec 2026 09:00",
@@ -586,12 +616,12 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "EFL latest: Fleetwood hit with transfer ban over 'late payment for pre-match meal'",
+      "title": "EFL latest: Tomasson appointed Norwich City boss until end of season",
       "summary": "",
-      "published": "Thu, 24 Dec 2026 12:15",
+      "published": "Thu, 24 Dec 2026 12:38",
       "url": "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-      "sentiment": -0.5,
-      "injury_alert": true
+      "sentiment": 0.0,
+      "injury_alert": false
     },
     {
       "outlet": "Sky Sports Football",
@@ -664,50 +694,30 @@
       "injury_alert": false
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Take the Sky Sports football Christmas quiz!",
-      "summary": "The festive season is upon us - but how much can you remember from football over the last 12 months?",
-      "published": "Thu, 24 Dec 2026 07:00",
-      "url": "https://www.skysports.com/football/news/12040/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "TGL is back this weekend! Line-ups, schedule and all you need to know",
-      "summary": "A look at the full schedule for the 2027 TGL season, as Tiger Woods and Rory McIlroy return for the tech-infused golf league, with every match live on Sky Sports.",
-      "published": "Thu, 24 Dec 2026 10:00",
-      "url": "https://www.skysports.com/golf/news/12040/13624889/tgl-golf-2027-schedule-fixtures-results-and-how-to-watch-as-tiger-woods-rory-mcilroy-and-pga-tour-stars-feature",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Arsenal may reignite Vinicius Jr interest in January",
-      "summary": "Arsenal could revive their interest in Real Madrid forward Vinicius Jr in January, Sky Sports News understands.",
-      "published": "Thu, 24 Dec 2026 09:31",
-      "url": "https://www.skysports.com/football/news/12040/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january",
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "The 100 best footballers of 2026: our football team are answering your questions – live",
+      "summary": "The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack are answering your questions on the men’s and women’s lists. Ask a question: log in or sign up here The top 100 male players for 2026 The top 100 female players for 2026 Lo",
+      "published": "Thu, 24 Dec 2026 13:39",
+      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
       "sentiment": 0.0,
       "injury_alert": false
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "The 100 best footballers of 2026: put your questions to our football team",
-      "summary": "The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack will answer your questions on the men’s and women’s lists at noon on Thursday 24 December. Ask a question: log in or sign up here The top 100 male players for 2026 The top ",
-      "published": "Thu, 24 Dec 2026 10:37",
-      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
-      "sentiment": 1.0,
+      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+      "summary": "Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the c",
+      "published": "Thu, 24 Dec 2026 12:17",
+      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+      "sentiment": -0.5,
       "injury_alert": false
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
-      "summary": "Club were not convinced Tuchel’s No 2 wanted the job Ipswich sacked Gary O’Neil on Sunday with team 19th Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the England men’s team, after talks stalled. The 40-year-old was ",
+      "summary": "Club were not convinced Tuchel’s No 2 wanted the job Vítor Pereira and Carlos Corberán back in the running Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the England men’s team, after talks stalled. The 40-year-old wa",
       "published": "Thu, 24 Dec 2026 11:51",
       "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
       "sentiment": -1.0,
@@ -741,16 +751,6 @@
       "published": "Thu, 24 Dec 2026 12:00",
       "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
       "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
-      "summary": "Forward leaves as club’s second-highest goalscorer Olympic champion won league title and MVP in 2022 San Diego, Angel City, Denver among possible moves United States international forward Sophia Wilson will not return to the Portland Thorns for the 2027 Nation",
-      "published": "Thu, 24 Dec 2026 03:18",
-      "url": "https://www.theguardian.com/football/2026/dec/23/sophia-wilson-portland-thorns-departure-nwsl-uswnt",
-      "sentiment": 0.5,
       "injury_alert": false
     },
     {
@@ -796,11 +796,11 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
-      "summary": "Win against Inter shows how far the Serie A leaders have come since a humiliating start to head coach’s reign in August Four months have passed since Lazio were knocked out of the Coppa Italia by Mantova. It was the first official game of Gennaro Gattuso’s ten",
-      "published": "Wed, 23 Dec 2026 13:00",
-      "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
-      "sentiment": -0.33,
+      "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+      "summary": "After missing out on Khadija Shaw Chelsea go back to their Australia forward six months after she left for Gotham FC Sam Kerr has spent her career bamboozling defenders so they never knew where she would end up next. Now we all know how they feel. The Chelsea ",
+      "published": "Wed, 23 Dec 2026 10:00",
+      "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+      "sentiment": -1.0,
       "injury_alert": true
     },
     {
@@ -1006,6 +1006,16 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
+      "summary": "Win against Inter shows how far the Serie A leaders have come since a humiliating start to head coach’s reign in August Four months have passed since Lazio were knocked out of the Coppa Italia by Mantova. It was the first official game of Gennaro Gattuso’s ten",
+      "published": "Wed, 23 Dec 2026 13:00",
+      "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
+      "sentiment": -0.33,
+      "injury_alert": true
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "Málaga forget their tortoise teachings to be left Europe’s slowest starters",
       "summary": "The only team in top five leagues yet to win have their faces rubbed in it as the scoreboard shows otherwise at Vallecas Málaga abandoned the learnings of a thousand-year-old cartoon tortoise and turned to a new teacher but nothing changed, not yet. They tried",
       "published": "Mon, 21 Dec 2026 16:08",
@@ -1034,12 +1044,52 @@
       "injury_alert": false
     },
     {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
-      "summary": "The Spaniard’s task in the US differs from those of his previous jobs with Belgium and Portugal. That brings expectations and opportunity for both sides Before wading through the hand-wringing about the ambition of US Soccer’s appointment of Roberto Martínez, ",
-      "published": "Mon, 21 Dec 2026 17:20",
-      "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
+      "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
+      "published": "2026-12-24 13:24",
+      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Chelsea goalkeeper Mike Penders re-signs until 2033",
+      "summary": "Chelsea goalkeeper Mike Penders has extended his contract until 2033.",
+      "published": "2026-12-24 12:05",
+      "url": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
+      "summary": "Richarlison has completed his transfer to Trabzonspor from Tottenham, the Premier League club have announced.",
+      "published": "2026-12-24 12:25",
+      "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Transfer rumors, news: Pochettino wants Man United to sign Darwin Núñez",
+      "summary": "Former Liverpool forward Darwin Núñez is an option for Manchester United in the January transfer window. Transfer Talk has the latest.",
+      "published": "2026-12-24 12:34",
+      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Ogden: No credible player will join Man City",
+      "summary": "Mark Ogden believes Manchester City will struggle to attract top players in January with the Premier League charges hanging over the club.",
+      "published": "2026-12-24 11:52",
+      "url": "https://www.espn.com/video/clip/_/id/50872472/no-credible-player-join-man-city",
       "sentiment": 0.0,
       "injury_alert": false
     },
@@ -1071,16 +1121,6 @@
       "published": "2026-12-24 08:57",
       "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
       "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Transfer rumors, news: Pochettino wants Man United to sign Darwin Núñez",
-      "summary": "Former Liverpool forward Darwin Núñez is an option for Manchester United in the January transfer window. Transfer Talk has the latest.",
-      "published": "2026-12-24 08:59",
-      "url": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
-      "sentiment": 0.5,
       "injury_alert": false
     },
     {
@@ -1301,46 +1341,6 @@
       "published": "2026-12-23 08:32",
       "url": "https://www.espn.com/video/clip/_/id/50862277/leboeuf-believes-palmer-needs-wake-chelsea-defeat-vs-aston-villa",
       "sentiment": -1.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Walcott: Arsenal are worse off this season",
-      "summary": "Theo Walcott speaks about why Arsenal have been struggling for form this season.",
-      "published": "2026-12-23 09:49",
-      "url": "https://www.espn.com/video/clip/_/id/50862271/arsenal-worse-season",
-      "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
-      "summary": "Manchester United are interested in reuniting Antonee Robinson with Mauricio Pochettino. Transfer Talk has the latest.",
-      "published": "2026-12-22 21:21",
-      "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Alonso: Chelsea are conceding too many goals from small chances",
-      "summary": "Xabi Alonso insists Chelsea are committed to defending after their 2-0 loss to Aston Villa.",
-      "published": "2026-12-22 10:29",
-      "url": "https://www.espn.com/video/clip/_/id/50856436/chelsea-conceding-too-many-goals-small-chances",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "The world's smallest soccer league: Isles of Scilly's two teams play every week",
-      "summary": "The Isles of Scilly, 30 miles off England's southwest coast, is proudly home to a league comprising two teams that play each other 24 times a season.",
-      "published": "2026-12-22 10:41",
-      "url": "https://www.espn.com/soccer/story/_/id/50368109/the-worlds-smallest-soccer-league-isles-scilly-two-teams-garrison-gunners-woolpack-wanderers",
-      "sentiment": -0.5,
       "injury_alert": false
     },
     {
