@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T07:55:57Z",
-  "updated_at_local": "24/12/2026 07:55:57",
+  "updated_at_utc": "2026-12-24T08:46:44Z",
+  "updated_at_local": "24/12/2026 08:46:44",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -496,6 +496,16 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Can 49ers take down Super Bowl nemesis? - NFL Gameday Guide",
+      "summary": "Jet Chip Wasp. Words that might still haunt the San Francisco 49ers. But the stage it set for Kyle Shanahan's team to bury their Super Bowl demons of the past this season.",
+      "published": "Thu, 24 Dec 2026 07:00",
+      "url": "https://www.skysports.com/nfl/news/12040/13626730/the-san-francisco-49ers-are-ready-to-fulfil-george-kittles-promise-against-super-bowl-nemesis-nfl-gameday-guide",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "Wilson clutch again to lead New York to first WTGL title over Motor City",
       "summary": "Yana Wilson delivered another clutch putt as New York won the inaugural WTGL title with a 7-3 victory over Motor City on Wednesday night.",
       "published": "Thu, 24 Dec 2026 07:30",
@@ -684,13 +694,13 @@
       "injury_alert": false
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "'That's magic!' - Barry takes out four ton-plus finishes against MVG!",
-      "summary": "Keane Barry pinned four ton-plus finishes in his second-round match against Michael van Gerwen.",
-      "published": "Wed, 23 Dec 2026 21:37",
-      "url": "https://www.skysports.com/watch/video/13627157/world-darts-championship-keane-barry-takes-out-four-ton-plus-finishes-against-mvg",
-      "sentiment": -0.5,
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "The 100 best male footballers in the world 2026",
+      "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female play",
+      "published": "Thu, 24 Dec 2026 08:00",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+      "sentiment": 1.0,
       "injury_alert": false
     },
     {
@@ -716,6 +726,16 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
+      "summary": "Forward leaves as club’s second-highest goalscorer Olympic champion won league title and MVP in 2022 San Diego, Angel City, Denver among possible moves United States international forward Sophia Wilson will not return to the Portland Thorns for the 2027 Nation",
+      "published": "Thu, 24 Dec 2026 03:18",
+      "url": "https://www.theguardian.com/football/2026/dec/23/sophia-wilson-portland-thorns-departure-nwsl-uswnt",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
       "summary": "Hoult had been diagnosed with stage four cancer Baggies, Derby and Leicester pay tribute to star Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54. Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver ",
       "published": "Wed, 23 Dec 2026 23:26",
@@ -736,7 +756,7 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+      "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
       "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That in",
       "published": "Wed, 23 Dec 2026 19:00",
       "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
@@ -746,31 +766,11 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
-      "summary": "United bottom of the Premier League at Christmas Pochettino’s side have two home games coming up Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most important game of our lives”. Mauricio Pochettin",
-      "published": "Wed, 23 Dec 2026 12:13",
-      "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
-      "summary": "Win against Inter shows how far the Serie A leaders have come since a humiliating start to head coach’s reign in August Four months have passed since Lazio were knocked out of the Coppa Italia by Mantova. It was the first official game of Gennaro Gattuso’s ten",
-      "published": "Wed, 23 Dec 2026 13:00",
-      "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
-      "sentiment": -0.33,
-      "injury_alert": true
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
-      "summary": "34-year-old former winger attacked cousin in argument Helped to smuggle 1,363kg of cocaine from Brazil The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and st",
-      "published": "Wed, 23 Dec 2026 13:05",
-      "url": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing",
-      "sentiment": 0.5,
+      "title": "What’s Barry’s final mince pie count? It’s the Christmas mailbag – Football Weekly",
+      "summary": "Max Rushden is joined by Barry Glendenning , John Brewin and Jonathan Wilson for an episode of readers’ questions. Rate, review, share on Apple Podcasts and join the conversation on email . On the podcast today: What’s the best five-a-side team the panel could",
+      "published": "Thu, 24 Dec 2026 05:00",
+      "url": "https://www.theguardian.com/football/audio/2026/dec/24/whats-barrys-final-mince-pie-count-its-the-christmas-mailbag-football-weekly",
+      "sentiment": 0.0,
       "injury_alert": false
     },
     {
@@ -796,12 +796,12 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "After review: a clear and obvious history of football’s first decade with VAR",
-      "summary": "From Dutch pre-season trials and ‘good process’ to Gyökeres’s arms, we assess video assistant refereeing’s first 10 years Ten years of VAR: which decisions angered or delighted you? In 2016, a new era emerged cautiously into life. In March, the International F",
-      "published": "Wed, 23 Dec 2026 06:00",
-      "url": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
-      "sentiment": -0.5,
-      "injury_alert": false
+      "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
+      "summary": "Win against Inter shows how far the Serie A leaders have come since a humiliating start to head coach’s reign in August Four months have passed since Lazio were knocked out of the Coppa Italia by Mantova. It was the first official game of Gennaro Gattuso’s ten",
+      "published": "Wed, 23 Dec 2026 13:00",
+      "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter",
+      "sentiment": -0.33,
+      "injury_alert": true
     },
     {
       "outlet": "The Guardian Football",
@@ -846,6 +846,26 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
+      "summary": "34-year-old former winger attacked cousin in argument Helped to smuggle 1,363kg of cocaine from Brazil The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and st",
+      "published": "Wed, 23 Dec 2026 13:05",
+      "url": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
+      "summary": "United bottom of the Premier League at Christmas Pochettino’s side have two home games coming up Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most important game of our lives”. Mauricio Pochettin",
+      "published": "Wed, 23 Dec 2026 12:13",
+      "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
       "summary": "Club was latest successor to Pelé’s NASL home Seven clubs in USL have ceased operations this offseason For the third time in a half-century, a club carrying the name of the New York Cosmos is dead – for now, at least. This incarnation, led by owner and former ",
       "published": "Wed, 23 Dec 2026 15:51",
@@ -871,26 +891,6 @@
       "published": "Tue, 22 Dec 2026 15:49",
       "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
       "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Luis Rubiales loses appeal against sexual assault conviction for kissing Jennifer Hermoso",
-      "summary": "Spanish supreme court upholds February 2025 ruling ‘Her freedom to decide on contact was compromised’ Spain’s supreme court has upheld Luis Rubiales’s conviction for sexual assault for kissing the Spain forward Jennifer Hermoso without her permission following",
-      "published": "Tue, 22 Dec 2026 15:47",
-      "url": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
-      "sentiment": -0.5,
-      "injury_alert": true
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
-      "summary": "Italian feels side deserved spot-kick against Liverpool Tottenham without a penalty in league for 19 months Roberto De Zerbi says he would rather lose matches than tell his Tottenham players to go down in exaggerated style to win penalties. The Spurs head coac",
-      "published": "Tue, 22 Dec 2026 22:30",
-      "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
-      "sentiment": -0.33,
       "injury_alert": false
     },
     {
@@ -946,6 +946,16 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "After review: a clear and obvious history of football’s first decade with VAR",
+      "summary": "From Dutch pre-season trials and ‘good process’ to Gyökeres’s arms, we assess video assistant refereeing’s first 10 years Ten years of VAR: which decisions angered or delighted you? In 2016, a new era emerged cautiously into life. In March, the International F",
+      "published": "Wed, 23 Dec 2026 06:00",
+      "url": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
+      "sentiment": -0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
       "summary": "The Canadian Premier League commissioner and former Football Australia CEO sees the success of the 2026 World Cup as proof the sport has a new epicenter North America is now the epicenter of global soccer and the era of the co-hosted mega World Cup is here to ",
       "published": "Tue, 22 Dec 2026 10:00",
@@ -982,16 +992,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league",
       "sentiment": 0.5,
       "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "The intense FA camps turning young ‘hobby referees’ into future professionals",
-      "summary": "As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience for elite game After an agonising 60-second maximum-effort run to finish, the group attempts to catch its collective breath. Some fall to the grass, othe",
-      "published": "Tue, 22 Dec 2026 08:00",
-      "url": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league",
-      "sentiment": 0.5,
-      "injury_alert": true
     },
     {
       "outlet": "The Guardian Football",
@@ -1040,6 +1040,16 @@
       "summary": "The Spaniard’s task in the US differs from those of his previous jobs with Belgium and Portugal. That brings expectations and opportunity for both sides Before wading through the hand-wringing about the ambition of US Soccer’s appointment of Roberto Martínez, ",
       "published": "Mon, 21 Dec 2026 17:20",
       "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Morgan Rogers follows Jude Bellingham by receiving Freedom of Dudley",
+      "summary": "Morgan Rogers will follow in the footsteps of England teammate Jude Bellingham by receiving the freedom of his home borough.",
+      "published": "2026-12-24 07:56",
+      "url": "https://www.espn.com/soccer/story/_/id/50871748/morgan-rogers-jude-bellingham-chelsea",
       "sentiment": 0.0,
       "injury_alert": false
     },
@@ -1331,16 +1341,6 @@
       "published": "2026-12-22 00:19",
       "url": "https://www.espn.com/video/clip/_/id/50852699/will-man-united-comfortably-avoid-relegation",
       "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Robson: Chelsea still lack a clear identity under Alonso",
-      "summary": "Stewart Robson questions Chelsea's identity under Xabi Alonso after their 2-0 defeat to Aston Villa, arguing that the team's direction remains unclear.",
-      "published": "2026-12-22 00:15",
-      "url": "https://www.espn.com/video/clip/_/id/50852659/chelsea-lack-clear-identity-alonso",
-      "sentiment": -0.5,
       "injury_alert": false
     },
     {
