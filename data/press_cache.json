@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T09:40:21Z",
-  "updated_at_local": "24/12/2026 09:40:21",
+  "updated_at_utc": "2026-12-24T10:42:30Z",
+  "updated_at_local": "24/12/2026 10:42:30",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -496,6 +496,26 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "How will promotion race unfold over Christmas? - Championship Catch-up",
+      "summary": "",
+      "published": "Thu, 24 Dec 2026 10:00",
+      "url": "https://www.skysports.com/football/news/12040/13627031/how-will-promotion-race-unfold-over-christmas-championship-catch-up",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "South Africa seamer Ngidi ruled out of Test series against England",
+      "summary": "South Africa will be without ‌seamer Lungi Ngidi for the remainder of the ‌test series against England after he ​was declared not match-ready, Cricket South Africa confirmed on ​Thursday.",
+      "published": "Thu, 24 Dec 2026 09:28",
+      "url": "https://www.skysports.com/cricket/news/12040/13627207/south-africa-will-be-without-8204seamer-lungi-ngidi-for-the-remainder-of-the-8204test-series-against-england",
+      "sentiment": 0.0,
+      "injury_alert": true
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "Do Arsenal have a midfield dilemma?",
       "summary": "Arsenal are back to winning ways but a dilemma still remains. Who is the best player to sit next to Declan Rice and Martin Odegaard in midfield?",
       "published": "Thu, 24 Dec 2026 09:00",
@@ -576,10 +596,40 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Scot Prem latest: Gassama signs new long-term Rangers deal",
+      "summary": "",
+      "published": "Thu, 24 Dec 2026 10:00",
+      "url": "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "Take the Sky Sports football Christmas quiz!",
       "summary": "The festive season is upon us - but how much can you remember from football over the last 12 months?",
       "published": "Thu, 24 Dec 2026 07:00",
       "url": "https://www.skysports.com/football/news/12040/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "TGL is back this weekend! Line-ups, schedule and all you need to know",
+      "summary": "A look at the full schedule for the 2027 TGL season, as Tiger Woods and Rory McIlroy return for the tech-infused golf league, with every match live on Sky Sports.",
+      "published": "Thu, 24 Dec 2026 10:00",
+      "url": "https://www.skysports.com/golf/news/12040/13624889/tgl-golf-2027-schedule-fixtures-results-and-how-to-watch-as-tiger-woods-rory-mcilroy-and-pga-tour-stars-feature",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Arsenal may reignite Vinicius Jr interest in January",
+      "summary": "Arsenal could revive their interest in Real Madrid forward Vinicius Jr in January, Sky Sports News understands.",
+      "published": "Thu, 24 Dec 2026 09:31",
+      "url": "https://www.skysports.com/football/news/12040/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january",
       "sentiment": 0.0,
       "injury_alert": false
     },
@@ -644,56 +694,6 @@
       "injury_alert": false
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Audition time - can 'matured' Richardson revive NFL career?",
-      "summary": "Anthony Richardson wants to be the future of the Indianapolis Colts. For the purposes of time, money and clarity, the Indianapolis Colts, in an ideal world, would like him to be too.",
-      "published": "Wed, 23 Dec 2026 19:00",
-      "url": "https://www.skysports.com/nfl/news/12040/13627095/the-indianapolis-colts-need-anthony-richardson-to-be-success-as-they-seek-quarterback-solution-says-neil-reynolds",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Crabtree celebrates Ally Pally upset | 'I want to be like Wade!'",
-      "summary": "",
-      "published": "Wed, 23 Dec 2026 21:08",
-      "url": "https://www.skysports.com/darts/live-blog/12040/13626458/world-darts-championship-nitin-kumar-ryan-searle-michael-van-gerwen-and-damon-heta-all-in-second-round-action-at-alexandra-palace",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "VOTE: Best Premier League goal of 2026",
-      "summary": "",
-      "published": "Wed, 23 Dec 2026 16:00",
-      "url": "https://www.skysports.com/football/live-blog/12040/13197324/premier-league-team-news-injury-latest-suspensions-previews-and-fantasy-football-live-updates",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Liverpool latest: Iraola says Ngumoha not unsettled by Bayern interest",
-      "summary": "",
-      "published": "Wed, 23 Dec 2026 14:55",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Paul shoves Doumbe as security separate them in weigh-in scuffle",
-      "summary": "Jake Paul and Cedric Doumbe had to be separated in a physical altercation at the ceremonial weigh-ins ahead of their Christmas Eve clash.",
-      "published": "Wed, 23 Dec 2026 15:16",
-      "url": "https://www.skysports.com/boxing/news/12040/13627104/jake-paul-shoves-cedric-doumbe-as-security-separate-them-in-weigh-in-scuffle-dont-be-scared-kid",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "The 100 best male footballers in the world 2026",
@@ -706,12 +706,12 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
-      "summary": "The Liverpool head coach has said Rio Ngumoha is in ‘a really good place’ at Anfield and he is not concerned about links with Bayern Munich Continue reading...",
-      "published": "Wed, 23 Dec 2026 22:58",
-      "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-      "sentiment": -1.0,
-      "injury_alert": true
+      "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
+      "summary": "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual awards are handed out. But not everyone can be Alexia Putellas or Harry Kane and top the Gua",
+      "published": "Thu, 24 Dec 2026 10:00",
+      "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
+      "sentiment": 0.0,
+      "injury_alert": false
     },
     {
       "outlet": "The Guardian Football",
@@ -736,6 +736,16 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+      "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them t",
+      "published": "Thu, 24 Dec 2026 10:00",
+      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+      "sentiment": 0.2,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
       "summary": "Hoult had been diagnosed with stage four cancer Baggies, Derby and Leicester pay tribute to star Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54. Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver ",
       "published": "Wed, 23 Dec 2026 23:26",
@@ -752,16 +762,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
       "sentiment": 0.0,
       "injury_alert": true
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
-      "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That in",
-      "published": "Wed, 23 Dec 2026 19:00",
-      "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
-      "sentiment": 1.0,
-      "injury_alert": false
     },
     {
       "outlet": "The Guardian Football",
@@ -788,7 +788,7 @@
       "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "The 100 best footballers of 2026: put your questions to our football team",
       "summary": "The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack will answer your questions on the men’s and women’s lists at noon on Thursday 24 December. Ask a question: log in or sign up here The top 100 male players for 2026 The top ",
-      "published": "Wed, 23 Dec 2026 12:00",
+      "published": "Thu, 24 Dec 2026 10:37",
       "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
       "sentiment": 1.0,
       "injury_alert": false
@@ -936,6 +936,16 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
+      "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That in",
+      "published": "Wed, 23 Dec 2026 19:00",
+      "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
+      "sentiment": 1.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "Miles better? The running data that could help Premier League teams go the distance",
       "summary": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guard",
       "published": "Tue, 22 Dec 2026 19:00",
@@ -981,16 +991,6 @@
       "published": "Mon, 21 Dec 2026 19:15",
       "url": "https://www.theguardian.com/football/2026/dec/21/manchester-united-christmas-day-bottom-relegation-west-brom-sunderland-leicester-wolves-premier-league",
       "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
-      "summary": "Champions have developed a habit of doing things the hard way – they must now rediscover their suffocating control When Kai Havertz flashed an instinctive volley high into Manchester United’s net on Sunday, it was the prompt for the Arsenal support to exhale. ",
-      "published": "Mon, 21 Dec 2026 15:43",
-      "url": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league",
-      "sentiment": 0.5,
       "injury_alert": false
     },
     {
@@ -1050,6 +1050,16 @@
       "summary": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
       "published": "2026-12-24 09:12",
       "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "The Premier League's transfer bubble is about to pop, and the fallout could be ugly",
+      "summary": "Soccer's transfer window has been fueled by player trading and fee inflation for years as teams use it to offset their spending. But now that bubble looks set to pop, and it won't be pretty when it does.",
+      "published": "2026-12-24 10:05",
+      "url": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window",
       "sentiment": 0.0,
       "injury_alert": false
     },
@@ -1331,16 +1341,6 @@
       "published": "2026-12-22 10:41",
       "url": "https://www.espn.com/soccer/story/_/id/50368109/the-worlds-smallest-soccer-league-isles-scilly-two-teams-garrison-gunners-woolpack-wanderers",
       "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Man City charges: Appeal hearing ends, club awaits verdict",
-      "summary": "Manchester City's appeal against a ruling finding them guilty of serious financial misconduct has ended.",
-      "published": "2026-12-22 12:22",
-      "url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
-      "sentiment": 0.0,
       "injury_alert": false
     },
     {
