@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T10:42:30Z",
-  "updated_at_local": "24/12/2026 10:42:30",
+  "updated_at_utc": "2026-12-24T11:35:29Z",
+  "updated_at_local": "24/12/2026 11:35:29",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -496,22 +496,42 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "How will promotion race unfold over Christmas? - Championship Catch-up",
+      "title": "Transfer Centre LIVE! Liverpool lead Chelsea in race to sign Camara",
       "summary": "",
-      "published": "Thu, 24 Dec 2026 10:00",
-      "url": "https://www.skysports.com/football/news/12040/13627031/how-will-promotion-race-unfold-over-christmas-championship-catch-up",
+      "published": "Thu, 24 Dec 2026 10:30",
+      "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
       "sentiment": 0.0,
       "injury_alert": false
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "South Africa seamer Ngidi ruled out of Test series against England",
-      "summary": "South Africa will be without ‌seamer Lungi Ngidi for the remainder of the ‌test series against England after he ​was declared not match-ready, Cricket South Africa confirmed on ​Thursday.",
-      "published": "Thu, 24 Dec 2026 09:28",
-      "url": "https://www.skysports.com/cricket/news/12040/13627207/south-africa-will-be-without-8204seamer-lungi-ngidi-for-the-remainder-of-the-8204test-series-against-england",
+      "title": "Boxing Day talking points: Gakpo key for Liverpool, is this Solanke's moment?",
+      "summary": "",
+      "published": "Thu, 24 Dec 2026 10:30",
+      "url": "https://www.skysports.com/football/news/12040/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
       "sentiment": 0.0,
-      "injury_alert": true
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "'A green mamba' - South Africa expect snake of a pitch for second England Test",
+      "summary": "South Africa captain Temba Bavuma is braced for another Centurion \"green mamba\" as the world's top-ranked Test side attempt to level the series against England from Boxing Day.",
+      "published": "Thu, 24 Dec 2026 09:28",
+      "url": "https://www.skysports.com/cricket/news/12040/13627207/south-africa-warn-of-green-mamba-pitch-for-second-england-test-as-home-side-suffer-lungi-ngidi-injury-blow",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "How will promotion race unfold over Christmas? - Championship Catch-up",
+      "summary": "",
+      "published": "Thu, 24 Dec 2026 10:00",
+      "url": "https://www.skysports.com/football/news/12040/13627031/how-will-promotion-race-unfold-over-christmas-championship-catch-up",
+      "sentiment": 0.0,
+      "injury_alert": false
     },
     {
       "outlet": "Sky Sports Football",
@@ -674,32 +694,22 @@
       "injury_alert": false
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Van Gerwen battles past Barry as FOUR seeds make shock Ally Pally exits",
-      "summary": "Michael van Gerwen claimed a battling 3-1 victory over Keane Barry to reach the third round of the World Darts Championship, as more seeds suffered shock early exits.",
-      "published": "Wed, 23 Dec 2026 22:04",
-      "url": "https://www.skysports.com/darts/news/12040/13627120/world-darts-championship-michael-van-gerwen-battles-past-keane-barry-as-more-seeds-make-shock-exits-at-alexandra-palace",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Woods could play extended PGA Tour schedule after taking up exemption",
-      "summary": "Tiger Woods is to use his top-25 career money exemption to play on the PGA Tour next year as he considers an extended schedule following a long break from the game.",
-      "published": "Wed, 23 Dec 2026 21:50",
-      "url": "https://www.skysports.com/golf/news/12040/13627158/tiger-woods-could-play-extended-pga-tour-schedule-in-2027-after-taking-up-career-money-exemption",
-      "sentiment": 1.0,
-      "injury_alert": false
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "The 100 best male footballers in the world 2026",
       "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female play",
       "published": "Thu, 24 Dec 2026 08:00",
       "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+      "sentiment": 1.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Norwich to appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich are poised to appoint Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an exte",
+      "published": "Thu, 24 Dec 2026 11:03",
+      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
       "sentiment": 1.0,
       "injury_alert": false
     },
@@ -726,21 +736,21 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
-      "summary": "Forward leaves as club’s second-highest goalscorer Olympic champion won league title and MVP in 2022 San Diego, Angel City, Denver among possible moves United States international forward Sophia Wilson will not return to the Portland Thorns for the 2027 Nation",
-      "published": "Thu, 24 Dec 2026 03:18",
-      "url": "https://www.theguardian.com/football/2026/dec/23/sophia-wilson-portland-thorns-departure-nwsl-uswnt",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
       "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them t",
       "published": "Thu, 24 Dec 2026 10:00",
       "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
       "sentiment": 0.2,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "USWNT star Sophia Wilson to leave Portland Thorns after seven NWSL seasons",
+      "summary": "Forward leaves as club’s second-highest goalscorer Olympic champion won league title and MVP in 2022 San Diego, Angel City, Denver among possible moves United States international forward Sophia Wilson will not return to the Portland Thorns for the 2027 Nation",
+      "published": "Thu, 24 Dec 2026 03:18",
+      "url": "https://www.theguardian.com/football/2026/dec/23/sophia-wilson-portland-thorns-departure-nwsl-uswnt",
+      "sentiment": 0.5,
       "injury_alert": false
     },
     {
@@ -752,16 +762,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
       "sentiment": 0.5,
       "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
-      "summary": "England keeper has excelled at Leeds after £45m move Manchester City coach has ‘no doubt’ Italian will improve Enzo Maresca has insisted he has no regrets over selling James Trafford to Leeds in the summer despite Gianluigi Donnarumma’s poor form, with Manches",
-      "published": "Wed, 23 Dec 2026 13:10",
-      "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
-      "sentiment": 0.0,
-      "injury_alert": true
     },
     {
       "outlet": "The Guardian Football",
