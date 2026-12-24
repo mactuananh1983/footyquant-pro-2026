@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T18:08:39Z",
-  "updated_at_local": "24/12/2026 18:08:39",
+  "updated_at_utc": "2026-12-24T19:16:36Z",
+  "updated_at_local": "24/12/2026 19:16:36",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -496,6 +496,16 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Draper to skip Australian Open as comeback delayed",
+      "summary": "Jack Draper has decided to skip the Australian Open in January as he continues his recovery from a left arm injury that forced him to miss all four Grand Slams in 2026.",
+      "published": "Thu, 24 Dec 2026 18:38",
+      "url": "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed",
+      "sentiment": -1.0,
+      "injury_alert": true
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
       "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027/28 season.",
       "published": "Thu, 24 Dec 2026 17:25",
@@ -684,16 +694,6 @@
       "injury_alert": false
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Premier League stars name their team-mates 'firsts'!",
-      "summary": "Who is first on their phone after a game? Who is first to complain about the weather? Who would be first to argue with a ref? Premier League stars name their team-mates 'firsts'!",
-      "published": "Thu, 24 Dec 2026 10:46",
-      "url": "https://www.skysports.com/watch/video/13627230/premier-league-firsts-on-their-phone-arguing-with-the-ref-in-the-gym",
-      "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "The 100 best male footballers 2026: what we learned from the data",
@@ -701,16 +701,6 @@
       "published": "Thu, 24 Dec 2026 08:05",
       "url": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
       "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
-      "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended pe",
-      "published": "Thu, 24 Dec 2026 12:05",
-      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
-      "sentiment": 1.0,
       "injury_alert": false
     },
     {
@@ -726,11 +716,41 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended pe",
+      "published": "Thu, 24 Dec 2026 12:05",
+      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+      "sentiment": 1.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
       "summary": "Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the ho",
       "published": "Thu, 24 Dec 2026 16:00",
       "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
       "sentiment": -0.33,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+      "summary": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham Forest saw their opportunity and took it.",
+      "published": "Thu, 24 Dec 2026 18:00",
+      "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+      "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them t",
+      "published": "Thu, 24 Dec 2026 10:00",
+      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+      "sentiment": 0.2,
       "injury_alert": false
     },
     {
@@ -761,26 +781,6 @@
       "published": "Thu, 24 Dec 2026 12:00",
       "url": "https://www.theguardian.com/football/2026/dec/24/india-national-team-brazil-friendly-finances-crisis",
       "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-      "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them t",
-      "published": "Thu, 24 Dec 2026 10:00",
-      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
-      "sentiment": 0.2,
-      "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
-      "summary": "Hoult had been diagnosed with stage four cancer Baggies, Derby and Leicester pay tribute to star Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54. Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver ",
-      "published": "Wed, 23 Dec 2026 23:26",
-      "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
-      "sentiment": 0.5,
       "injury_alert": false
     },
     {
@@ -846,6 +846,16 @@
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
+      "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+      "summary": "Hoult had been diagnosed with stage four cancer Baggies, Derby and Leicester pay tribute to star Russell Hoult, the former West Brom and Derby goalkeeper, has died at the age of 54. Hoult was diagnosed with primary sclerosing cholangitis, a rare chronic liver ",
+      "published": "Wed, 23 Dec 2026 23:26",
+      "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
       "summary": "34-year-old former winger attacked cousin in argument Helped to smuggle 1,363kg of cocaine from Brazil The former Netherlands and Ajax player Quincy Promes was sentenced to eight years in prison by a Dutch appeals court on Wednesday for drug trafficking and st",
       "published": "Wed, 23 Dec 2026 13:05",
@@ -881,16 +891,6 @@
       "published": "Wed, 23 Dec 2026 13:45",
       "url": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa",
       "sentiment": -1.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "title": "Jude Bellingham ‘humbled’ to receive freedom of Dudley at emotional ceremony",
-      "summary": "Bellingham given award at Black Country Living Museum England star is joined by his family and former teachers The England footballer Jude Bellingham was left “humbled” after being granted the freedom of the borough of Dudley in an emotional ceremony on Tuesda",
-      "published": "Tue, 22 Dec 2026 15:49",
-      "url": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
-      "sentiment": 0.0,
       "injury_alert": false
     },
     {
@@ -1048,7 +1048,7 @@
       "tier": "Tier 1 • Quốc tế",
       "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
       "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
-      "published": "2026-12-24 17:36",
+      "published": "2026-12-24 18:06",
       "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
       "sentiment": 0.5,
       "injury_alert": false
