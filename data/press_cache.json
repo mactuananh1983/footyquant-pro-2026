@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T16:35:34Z",
-  "updated_at_local": "24/12/2026 16:35:34",
+  "updated_at_utc": "2026-12-24T17:29:57Z",
+  "updated_at_local": "24/12/2026 17:29:57",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -496,6 +496,16 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Disciplined England target statement series win to end year of chaos",
+      "summary": "What a difference a year makes, eh?",
+      "published": "Thu, 24 Dec 2026 17:00",
+      "url": "https://www.skysports.com/cricket/news/12040/13626927/england-enter-boxing-day-test-match-against-south-africa-eyeing-series-victory-after-year-of-complete-convulsion",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "Tribe a doubt for England's Boxing Day Test against South Africa",
       "summary": "Asa Tribe is a doubt for England's second Test against South Africa from Boxing Day - a situation that could ease a selection dilemma for the tourists.",
       "published": "Thu, 24 Dec 2026 13:15",
@@ -681,16 +691,6 @@
       "published": "Thu, 24 Dec 2026 07:00",
       "url": "https://www.skysports.com/darts/news/12040/13627122/michael-van-gerwen-impresses-in-weirdest-world-championship-ever-to-continue-title-challenge-at-alexandra-palace",
       "sentiment": 1.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "NBA Christmas Day: Why to watch five blockbuster match-ups on Sky Sports",
-      "summary": "Christmas Day has long been one of the biggest occasions in the NBA calendar.",
-      "published": "Thu, 24 Dec 2026 07:00",
-      "url": "https://www.skysports.com/nba/news/12040/13627154/nba-christmas-day-blockbuster-five-game-schedule-live-on-sky-sports-previewed-by-nicolas-batum",
-      "sentiment": 0.0,
       "injury_alert": false
     },
     {
@@ -1046,16 +1046,6 @@
     {
       "outlet": "ESPN FC (Premier League)",
       "tier": "Tier 1 • Quốc tế",
-      "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
-      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
-      "published": "2026-12-24 16:02",
-      "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
       "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
       "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
       "published": "2026-12-24 13:24",
@@ -1341,6 +1331,16 @@
       "published": "2026-12-23 08:38",
       "url": "https://www.espn.com/soccer/story/_/id/50865476/roberto-de-zerbi-tottenham-penalties",
       "sentiment": -0.33,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Leboeuf believes Palmer needs to 'wake up' after Chelsea's defeat vs. Aston Villa",
+      "summary": "Steve Nicol, Frank Leboeuf and Theo Walcott discuss Cole Palmer's poor season under Xabi Alonso at Chelsea.",
+      "published": "2026-12-23 08:32",
+      "url": "https://www.espn.com/video/clip/_/id/50862277/leboeuf-believes-palmer-needs-wake-chelsea-defeat-vs-aston-villa",
+      "sentiment": -1.0,
       "injury_alert": false
     },
     {
