@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T06:43:54Z",
-  "updated_at_local": "24/12/2026 06:43:54",
+  "updated_at_utc": "2026-12-24T07:55:57Z",
+  "updated_at_local": "24/12/2026 07:55:57",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -11,7 +11,7 @@
     "ESPN FC (Champions League)",
     "VnExpress Thể Thao"
   ],
-  "total_articles": 176,
+  "total_articles": 177,
   "articles": [
     {
       "outlet": "BBC Sport (Premier League)",
@@ -496,6 +496,56 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Wilson clutch again to lead New York to first WTGL title over Motor City",
+      "summary": "Yana Wilson delivered another clutch putt as New York won the inaugural WTGL title with a 7-3 victory over Motor City on Wednesday night.",
+      "published": "Thu, 24 Dec 2026 07:30",
+      "url": "https://www.skysports.com/golf/news/12040/13627176/wtgl-yana-wilson-delivers-another-clutch-putt-as-new-york-win-the-inaugural-title-with-victory-over-motor-city",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Van Gerwen keeps pushing forward in 'weirdest World Championship ever'",
+      "summary": "Michael van Gerwen says winning matches is \"the best medicine\" after overcoming an eye issue to reach the third round in what he called the \"weirdest World Championship ever\".",
+      "published": "Thu, 24 Dec 2026 07:00",
+      "url": "https://www.skysports.com/darts/news/12040/13627122/michael-van-gerwen-impresses-in-weirdest-world-championship-ever-to-continue-title-challenge-at-alexandra-palace",
+      "sentiment": 1.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "NBA Christmas Day: Why to watch five blockbuster match-ups on Sky Sports",
+      "summary": "Christmas Day has long been one of the biggest occasions in the NBA calendar.",
+      "published": "Thu, 24 Dec 2026 07:00",
+      "url": "https://www.skysports.com/nba/news/12040/13627154/nba-christmas-day-blockbuster-five-game-schedule-live-on-sky-sports-previewed-by-nicolas-batum",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Sky Sports' big quiz of the year: How much can you remember from 2026?",
+      "summary": "The sporting calendar is nearly done for another year so it's time to see how much you can remember from 2026 in Sky Sports’ big quiz of the year!",
+      "published": "Thu, 24 Dec 2026 07:00",
+      "url": "https://www.skysports.com/football/news/12040/13626883/sky-sports-big-quiz-of-the-year-test-your-2026-knowledge-and-see-how-much-you-can-remember",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Take the Sky Sports football Christmas quiz!",
+      "summary": "The festive season is upon us - but how much can you remember from football over the last 12 months?",
+      "published": "Thu, 24 Dec 2026 07:00",
+      "url": "https://www.skysports.com/football/news/12040/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "The 2026 Formula 1 awards",
       "summary": "Formula 1 crowned its 36th different and youngest world champion this year as Kimi Antonelli raced into the record books after a spectacular year for Mercedes.",
       "published": "Thu, 24 Dec 2026 06:00",
@@ -520,6 +570,16 @@
       "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace on Sky Sports Darts .",
       "published": "Wed, 23 Dec 2026 22:50",
       "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Orie was meant to be the next AJ - then he walked away",
+      "summary": "Getting punched can make you think. Delicious Orie was training, sparring and being caught. It made him wonder why.",
+      "published": "Thu, 24 Dec 2026 07:00",
+      "url": "https://www.skysports.com/boxing/news/12040/13627112/delicious-orie-was-meant-to-be-the-next-anthony-joshua-then-he-walked-away-it-was-gradual-then-sudden-the-fire-went-out",
       "sentiment": 0.0,
       "injury_alert": false
     },
@@ -626,70 +686,10 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "'That's magic!' - Barry takes out four ton-plus finishes against MvG!",
+      "title": "'That's magic!' - Barry takes out four ton-plus finishes against MVG!",
       "summary": "Keane Barry pinned four ton-plus finishes in his second-round match against Michael van Gerwen.",
       "published": "Wed, 23 Dec 2026 21:37",
       "url": "https://www.skysports.com/watch/video/13627157/world-darts-championship-keane-barry-takes-out-four-ton-plus-finishes-against-mvg",
-      "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Sky secures 2027 British & Irish Lions Women's, 2029 Men's tours of NZ",
-      "summary": "Sky Sports has secured the rights to the historic first Howden British & Irish Lions Women's tour of New Zealand in 2027, as well as the Men's tour to New Zealand in 2029.",
-      "published": "Wed, 23 Dec 2026 00:01",
-      "url": "https://www.skysports.com/rugby-union/news/12040/13622278/british-and-irish-lions-sky-sports-secures-rights-to-2027-howden-womens-and-2029-mens-tours-of-new-zealand",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Hussain: Why I'd keep Tribe in England side for second Test",
-      "summary": "Nasser Hussain says Asa Tribe's Michael Vaughan-esque \"calmness and composure\" is why he would keep the batter in the England XI for the second Test against South Africa.",
-      "published": "Tue, 22 Dec 2026 18:30",
-      "url": "https://www.skysports.com/cricket/news/12040/13626890/nasser-hussain-would-keep-asa-tribe-in-england-side-for-second-south-africa-test-after-debut-reminiscent-of-michael-vaughans",
-      "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Papers: Man Utd linked with 'Mick Jagger lookalike'",
-      "summary": "The top stories and transfer rumours from Thursday's newspapers...",
-      "published": "Wed, 23 Dec 2026 22:15",
-      "url": "https://www.skysports.com/football/news/12040/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
-      "sentiment": 0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Cameron: I've earned my spot as one of the pound-for-pound best",
-      "summary": "Chantelle Cameron believes she has cemented her place as one the best fighters pound-for-pound in women's boxing.",
-      "published": "Wed, 23 Dec 2026 06:00",
-      "url": "https://www.skysports.com/boxing/news/12040/13626891/chantelle-cameron-ive-earned-my-spot-as-one-of-the-pound-for-pound-best-now-whatever-mayer-does-i-can-do-better",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Robinson: I nearly quit cricket but topping ICC rankings is surreal",
-      "summary": "Ollie Robinson says it is \"surreal\" to have risen to the top of the Test bowling rankings but admits his ascendancy hasn't come without some 'dark days' where he contemplated giving up cricket.",
-      "published": "Wed, 23 Dec 2026 12:54",
-      "url": "https://www.skysports.com/cricket/news/12040/13627075/ollie-robinson-nearly-quit-cricket-after-being-frozen-out-from-england-but-admits-becoming-top-ranked-bowler-is-surreal",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Hitchens to fight Rodriguez on February 5 live on Sky Sports",
-      "summary": "Undefeated former world champion Richardson Hitchins will take on Julian Rodriguez in a 10-round welterweight contest on Friday February 5, live on Sky Sports .",
-      "published": "Wed, 23 Dec 2026 18:00",
-      "url": "https://www.skysports.com/boxing/news/12040/13627124/richardson-hitchens-to-fight-julian-rodriguez-in-atlantic-city-on-friday-february-5-live-on-sky-sports",
       "sentiment": -0.5,
       "injury_alert": false
     },
@@ -1046,6 +1046,26 @@
     {
       "outlet": "ESPN FC (Premier League)",
       "tier": "Tier 1 • Quốc tế",
+      "title": "Sam Allardyce hits back at Jamie Carragher: 'I would keep Man United up'",
+      "summary": "Sam Allardyce has responded to Jamie Carragher's claim that Manchester United would never hire him.",
+      "published": "2026-12-24 07:36",
+      "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Which Premier League players are banned for Boxing Day?",
+      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+      "published": "2026-12-24 07:33",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "sentiment": -0.5,
+      "injury_alert": true
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
       "title": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
       "summary": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
       "published": "2026-12-23 22:21",
@@ -1206,16 +1226,6 @@
     {
       "outlet": "ESPN FC (Premier League)",
       "tier": "Tier 1 • Quốc tế",
-      "title": "Which Premier League players are banned for Boxing Day?",
-      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
-      "published": "2026-12-23 07:46",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "sentiment": -0.5,
-      "injury_alert": true
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
       "title": "Leboeuf believes Palmer needs to 'wake up' after Chelsea's defeat vs. Aston Villa",
       "summary": "Steve Nicol, Frank Leboeuf and Theo Walcott discuss Cole Palmer's poor season under Xabi Alonso at Chelsea.",
       "published": "2026-12-23 08:32",
@@ -1331,16 +1341,6 @@
       "published": "2026-12-22 00:15",
       "url": "https://www.espn.com/video/clip/_/id/50852659/chelsea-lack-clear-identity-alonso",
       "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Unai Emery: Aston Villa's win at Chelsea 'is my Christmas'",
-      "summary": "Unai Emery has said Aston Villa's 2-0 win at Chelsea on Monday night is his \"Christmas\" ahead of a busy festive schedule.",
-      "published": "2026-12-21 23:57",
-      "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
-      "sentiment": 0.5,
       "injury_alert": false
     },
     {
@@ -1641,6 +1641,16 @@
       "published": "2026-12-09 12:24",
       "url": "https://www.espn.com/video/clip/_/id/50731019/every-game-step-closer-pochettino-manchester-united",
       "sentiment": -0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Vinicius: 'Tôi ở trên sân và ngoài đời rất khác nhau'",
+      "summary": "Trên kênh ABtalks, Vinicius Junior nói về hành trình đến Real Madrid, cách đối diện với danh tiếng từ tuổi 16 và những thời điểm tưởng như bị sức ép hay phân biệt chủng tộc kéo xuống.",
+      "published": "Thu, 24 Dec 2026 14:09",
+      "url": "https://vnexpress.net/vinicius-toi-o-tren-san-va-ngoai-doi-rat-khac-nhau-5159480.html",
+      "sentiment": 0.0,
       "injury_alert": false
     },
     {
