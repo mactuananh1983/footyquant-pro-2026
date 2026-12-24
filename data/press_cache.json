@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T17:29:57Z",
-  "updated_at_local": "24/12/2026 17:29:57",
+  "updated_at_utc": "2026-12-24T18:08:39Z",
+  "updated_at_local": "24/12/2026 18:08:39",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -496,6 +496,16 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
+      "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027/28 season.",
+      "published": "Thu, 24 Dec 2026 17:25",
+      "url": "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "Disciplined England target statement series win to end year of chaos",
       "summary": "What a difference a year makes, eh?",
       "published": "Thu, 24 Dec 2026 17:00",
@@ -681,16 +691,6 @@
       "published": "Thu, 24 Dec 2026 10:46",
       "url": "https://www.skysports.com/watch/video/13627230/premier-league-firsts-on-their-phone-arguing-with-the-ref-in-the-gym",
       "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Van Gerwen keeps pushing forward in 'weirdest World Championship ever'",
-      "summary": "Michael van Gerwen says winning matches is \"the best medicine\" after overcoming an eye issue to reach the third round in what he called the \"weirdest World Championship ever\".",
-      "published": "Thu, 24 Dec 2026 07:00",
-      "url": "https://www.skysports.com/darts/news/12040/13627122/michael-van-gerwen-impresses-in-weirdest-world-championship-ever-to-continue-title-challenge-at-alexandra-palace",
-      "sentiment": 1.0,
       "injury_alert": false
     },
     {
@@ -1046,6 +1046,16 @@
     {
       "outlet": "ESPN FC (Premier League)",
       "tier": "Tier 1 • Quốc tế",
+      "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+      "summary": "Is there any team hotter in world soccer right now than Real Madrid? Bill Connelly crunches the numbers to tell us the most in-form European teams over Christmas.",
+      "published": "2026-12-24 17:36",
+      "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+      "sentiment": 0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
       "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
       "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around.",
       "published": "2026-12-24 13:24",
@@ -1068,7 +1078,7 @@
       "tier": "Tier 1 • Quốc tế",
       "title": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
       "summary": "Richarlison has completed his transfer to Trabzonspor from Tottenham, the Premier League club have announced.",
-      "published": "2026-12-24 12:25",
+      "published": "2026-12-24 16:24",
       "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
       "sentiment": 0.0,
       "injury_alert": false
@@ -1331,16 +1341,6 @@
       "published": "2026-12-23 08:38",
       "url": "https://www.espn.com/soccer/story/_/id/50865476/roberto-de-zerbi-tottenham-penalties",
       "sentiment": -0.33,
-      "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Leboeuf believes Palmer needs to 'wake up' after Chelsea's defeat vs. Aston Villa",
-      "summary": "Steve Nicol, Frank Leboeuf and Theo Walcott discuss Cole Palmer's poor season under Xabi Alonso at Chelsea.",
-      "published": "2026-12-23 08:32",
-      "url": "https://www.espn.com/video/clip/_/id/50862277/leboeuf-believes-palmer-needs-wake-chelsea-defeat-vs-aston-villa",
-      "sentiment": -1.0,
       "injury_alert": false
     },
     {
