@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-25T12:06:45Z",
-  "updated_at_local": "25/12/2026 12:06:45",
+  "updated_at_utc": "2026-12-25T13:23:30Z",
+  "updated_at_local": "25/12/2026 13:23:30",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -943,6 +943,26 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+      "summary": "Hungary captain filled in at right-back against Spurs Head coach ‘loves’ 26-year-old for his versatility Andoni Iraola has said Dominik Szoboszlai’s return to right-back is no reflection on his performances in Liverpool’s midfield this season and that he “loves” the vice-captain’s selfless versatility. Szoboszlai was d",
+      "published": "Fri, 25 Dec 2026 12:00",
+      "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Fdominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+      "sentiment": 0.0,
+      "injury_alert": true,
+      "teams": [
+        "Bournemouth",
+        "Hull City",
+        "Liverpool",
+        "Tottenham"
+      ],
+      "title_vi": "'Không còn nghi ngờ gì nữa': Iraola khẳng định Szoboszlai vẫn có chỗ ở hàng tiền vệ Liverpool",
+      "summary_vi": "Đội trưởng Hungary đá hậu vệ phải trong trận gặp Spurs Huấn luyện viên trưởng 'yêu' cầu thủ 26 tuổi này vì tính linh hoạt của anh ấy Andoni Iraola đã nói rằng việc Dominik Szoboszlai trở lại đá hậu vệ phải không phản ánh màn trình diễn của anh ấy ở hàng tiền vệ Liverpool mùa này và rằng anh ấy \"yêu\" sự linh hoạt quên mình của đội phó. Szoboszlai là d"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
       "summary": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, perhaps”. ",
       "published": "Fri, 25 Dec 2026 11:00",
@@ -955,23 +975,6 @@
       ],
       "title_vi": "Sam Bartram đã lạc lối trong sương mù ngày Giáng sinh ở Stamford Bridge như thế nào",
       "summary_vi": "Trận đấu của Charlton với Chelsea năm 1937 sẽ được nhớ đến với việc thủ môn này bị bỏ lại trên sân trong sương mù cho đến rất lâu sau khi trận đấu bị hoãn. Vào đêm Giáng sinh năm 1937, tờ Guardian trấn an những độc giả đang lo ngại về thời tiết của kỳ nghỉ lễ, dự đoán rằng trời sẽ “êm dịu và bất ổn” với “có lẽ có một chút sương mù”."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
-      "summary": "Ramsey has led Oxford to second in League One Ashley Williams among others to have held talks Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the former Wales captain is the leading candidate to succeed Michael Skubala at the struggling Championship club. Ramsey has led Oxford United t",
-      "published": "Fri, 25 Dec 2026 08:00",
-      "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Faaron-ramsey-bristol-city-top-target-manager-oxford",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Aaron Ramsey là mục tiêu hàng đầu của Bristol City sau khởi đầu ấn tượng trong sự nghiệp huấn luyện",
-      "summary_vi": "Ramsey đã dẫn dắt Oxford lên vị trí thứ hai tại League One Ashley Williams trong số những người khác đã tổ chức các cuộc đàm phán. Bristol City đã có cuộc đàm phán với Aaron Ramsey về vị trí HLV trưởng của họ và cựu đội trưởng đội tuyển xứ Wales là ứng cử viên hàng đầu để kế nhiệm Michael Skubala tại câu lạc bộ Championship đang gặp khó khăn. Ramsey đã dẫn dắt Oxford United"
     },
     {
       "outlet": "The Guardian Football",
@@ -1015,6 +1018,23 @@
       ],
       "title_vi": "100 cầu thủ nam xuất sắc nhất thế giới 2026",
       "summary_vi": "Harry Kane trở thành cầu thủ người Anh đầu tiên giành được giải thưởng của chúng tôi, đánh bại Lamine Yamal và Kylian Mbappé để về đích ở giải đấu cao nhất năm 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Gặp gỡ ban giám khảo | Top 100 tuyển thủ nữ năm 2026 Tiếp tục đọc..."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+      "summary": "Ramsey has led Oxford to second in League One Ashley Williams among others to have held talks Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the former Wales captain is the leading candidate to succeed Michael Skubala at the struggling Championship club. Ramsey has led Oxford United t",
+      "published": "Fri, 25 Dec 2026 08:00",
+      "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Faaron-ramsey-bristol-city-top-target-manager-oxford",
+      "sentiment": 0.33,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "Aaron Ramsey là mục tiêu hàng đầu của Bristol City sau khởi đầu ấn tượng trong sự nghiệp huấn luyện",
+      "summary_vi": "Ramsey đã dẫn dắt Oxford lên vị trí thứ hai tại League One Ashley Williams trong số những người khác đã tổ chức các cuộc đàm phán. Bristol City đã có cuộc đàm phán với Aaron Ramsey về vị trí HLV trưởng của họ và cựu đội trưởng đội tuyển xứ Wales là ứng cử viên hàng đầu để kế nhiệm Michael Skubala tại câu lạc bộ Championship đang gặp khó khăn. Ramsey đã dẫn dắt Oxford United"
     },
     {
       "outlet": "The Guardian Football",
@@ -1079,24 +1099,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
-      "summary": "Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were forced out of their former home",
-      "published": "Thu, 24 Dec 2026 12:17",
-      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fbrighton-womens-stadium-moving-the-goalposts-newsletter",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Brighton",
-        "Napoli"
-      ],
-      "title_vi": "Di chuyển các cột khung thành | Brighton xây dựng sân vận động nữ mang tính bước ngoặt với hy vọng 'những người khác làm theo'",
-      "summary_vi": "Di sản của trận chiến giành lấy sân Amex đã mở đường cho dự án lịch sử mà Seagulls sẽ sử dụng 'như một điểm bán hàng' Đường cong của mái Sân vận động Amex của Brighton chảy với South Downs lăn phía sau nó. Đó là một sân vận động có ý nghĩa rất lớn đối với người hâm mộ và thành phố, sau khi đội Seagulls bị buộc phải rời khỏi ngôi nhà cũ của họ"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "Harry Kane and the gamble that paid off to make him the best in the world",
       "summary": "Bayern Munich forward tops the Guardian’s list of the best male footballers in the world 2026 after another year of astonishing numbers and classy link-up play Kane beats Lamine and Mbappé to first place It might be an exaggeration to say that reaching the summit of the Guardian’s top 100 male footballers has been an i",
       "published": "Thu, 24 Dec 2026 08:05",
@@ -1115,19 +1117,19 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-      "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest challenger, ",
-      "published": "Thu, 24 Dec 2026 10:00",
-      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Farsenal-premier-league-underwhelming-mikel-arteta",
-      "sentiment": 0.2,
+      "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+      "summary": "Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were forced out of their former home",
+      "published": "Thu, 24 Dec 2026 12:17",
+      "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fbrighton-womens-stadium-moving-the-goalposts-newsletter",
+      "sentiment": -0.5,
       "injury_alert": false,
       "teams": [
-        "Arsenal",
-        "Man City"
+        "Brighton",
+        "Napoli"
       ],
-      "title_vi": "Arsenal có chơi kém cỏi không? Ba câu hỏi lớn dành cho các nhà lãnh đạo Premier League",
-      "summary_vi": "Pháo thủ một lần nữa đứng đầu bảng vào dịp Giáng sinh. Tuy nhiên, phong độ gần đây của họ - hai chiến thắng sau sáu trận ra quân - vẫn còn nhiều điều đáng mong đợi. Lần thứ tư sau năm năm, Arsenal đứng đầu Premier League vào dịp Giáng sinh. Hầu hết mong đợi họ ở lại đó. Cách đối thủ gần nhất của họ sáu điểm,"
+      "title_vi": "Di chuyển các cột khung thành | Brighton xây dựng sân vận động nữ mang tính bước ngoặt với hy vọng 'những người khác làm theo'",
+      "summary_vi": "Di sản của trận chiến giành lấy sân Amex đã mở đường cho dự án lịch sử mà Seagulls sẽ sử dụng 'như một điểm bán hàng' Đường cong của mái Sân vận động Amex của Brighton chảy với South Downs lăn phía sau nó. Đó là một sân vận động có ý nghĩa rất lớn đối với người hâm mộ và thành phố, sau khi đội Seagulls bị buộc phải rời khỏi ngôi nhà cũ của họ"
     },
     {
       "outlet": "The Guardian Football",
@@ -1240,20 +1242,19 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
-      "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in their hard-fought win over Tottenham at",
-      "published": "Wed, 23 Dec 2026 19:00",
-      "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F23%2Fcody-gakpo-liverpool-spurs-forward-player",
-      "sentiment": 1.0,
+      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+      "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest challenger, ",
+      "published": "Thu, 24 Dec 2026 10:00",
+      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Farsenal-premier-league-underwhelming-mikel-arteta",
+      "sentiment": 0.2,
       "injury_alert": false,
       "teams": [
-        "Bournemouth",
-        "Liverpool",
-        "Tottenham"
+        "Arsenal",
+        "Man City"
       ],
-      "title_vi": "Cody Gakpo chia rẽ quan điểm nhưng anh là cầu thủ hiệu quả cho Liverpool",
-      "summary_vi": "Tiền đạo này chưa bao giờ cảm thấy mình là nhân vật chính nhưng màn trình diễn của anh ấy trước Spurs là một lời nhắc nhở về những gì anh ấy có thể làm. Theo Opta Analyst Tốt như thế nào là đủ? Cody Gakpo đã ghi 55 bàn sau 196 trận cho Liverpool kể từ khi anh gia nhập từ PSV vào tháng 1 năm 2023. Con số đó bao gồm cả hai bàn thắng trong chiến thắng nhọc nhằn của họ trước Tottenham tại"
+      "title_vi": "Arsenal có chơi kém cỏi không? Ba câu hỏi lớn dành cho các nhà lãnh đạo Premier League",
+      "summary_vi": "Pháo thủ một lần nữa đứng đầu bảng vào dịp Giáng sinh. Tuy nhiên, phong độ gần đây của họ - hai chiến thắng sau sáu trận ra quân - vẫn còn nhiều điều đáng mong đợi. Lần thứ tư sau năm năm, Arsenal đứng đầu Premier League vào dịp Giáng sinh. Hầu hết mong đợi họ ở lại đó. Cách đối thủ gần nhất của họ sáu điểm,"
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
