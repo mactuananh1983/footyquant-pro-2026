@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-25T04:43:43Z",
-  "updated_at_local": "25/12/2026 04:43:43",
+  "updated_at_utc": "2026-12-25T05:42:17Z",
+  "updated_at_local": "25/12/2026 05:42:17",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -11,7 +11,7 @@
     "ESPN FC (Champions League)",
     "VnExpress Thể Thao"
   ],
-  "total_articles": 183,
+  "total_articles": 182,
   "articles": [
     {
       "outlet": "BBC Sport (Premier League)",
@@ -1832,16 +1832,6 @@
       "url": "https://vnexpress.net/man-utd-can-nhac-chieu-mo-ivan-toney-5159087.html",
       "sentiment": 0.0,
       "injury_alert": false
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "title": "Giới trọng tài Tây Ban Nha nổi giận với Mourinho",
-      "summary": "Công đoàn trọng tài (AESAF) muốn LĐBĐ Tây Ban Nha và Ủy ban Kỹ thuật Trọng tài can thiệp, sau những phát biểu liên tiếp của HLV Jose Mourinho về một \"bàn tay đen\" chống Real Madrid.",
-      "published": "Wed, 23 Dec 2026 05:45",
-      "url": "https://vnexpress.net/gioi-trong-tai-tay-ban-nha-noi-gian-voi-mourinho-5159046.html",
-      "sentiment": -0.5,
-      "injury_alert": true
     }
   ]
 }
