@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-25T22:33:44Z",
-  "updated_at_local": "25/12/2026 22:33:44",
+  "updated_at_utc": "2026-12-25T23:24:46Z",
+  "updated_at_local": "25/12/2026 23:24:46",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -835,8 +835,8 @@
         "Crystal Palace",
         "Man Utd"
       ],
-      "title_vi": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
-      "summary_vi": "The top stories and transfer rumours from Saturday's newspapers..."
+      "title_vi": "Giấy tờ: Man Utd để mắt tới Balogun thỏa thuận với Mateta của Palace 'rất cởi mở' để gia nhập",
+      "summary_vi": "Những câu chuyện đỉnh cao và tin đồn chuyển nhượng từ các báo ngày thứ Bảy..."
     },
     {
       "outlet": "Sky Sports Football",
@@ -890,38 +890,40 @@
       "summary_vi": ""
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Chelsea latest: Penders signs contract extension",
-      "summary": "",
-      "published": "Thu, 24 Dec 2026 11:38",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13025497%2Fchelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis",
+      "published": "Fri, 25 Dec 2026 22:30",
+      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Funited-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Chelsea"
+        "Man Utd"
       ],
-      "title_vi": "Chelsea mới nhất: Pender ký gia hạn hợp đồng",
-      "summary_vi": ""
+      "title_vi": "United đang gặp khó khăn: làm thế nào Lausanne, một câu lạc bộ Ineos khác, cũng ngồi dưới đáy",
+      "summary_vi": "Manchester United không phải là đội duy nhất hướng tới phần còn lại của giải đấu – và người hâm mộ câu lạc bộ Thụy Sĩ không hài lòng. Có một bài hát thường được các cổ động viên đội khách hát tại Stade de la Tuilière, sân nhà của Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça down, c’est Lausanne, c’est Lausanne.” người Thụy Sĩ"
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-      "summary": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. Yet not even every side in 20th went down , which is good news for one of the biggest f",
-      "published": "Fri, 25 Dec 2026 17:00",
-      "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Fmanchester-united-bottom-at-christmas-relegation-data-statistics",
-      "sentiment": 0.5,
+      "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+      "summary": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the squad after the brush with relegation and",
+      "published": "Fri, 25 Dec 2026 22:30",
+      "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Fde-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Man Utd"
+        "Arsenal",
+        "Liverpool",
+        "Tottenham"
       ],
-      "title_vi": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-      "summary_vi": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. Yet not even every side in 20th went down , which is good news for one of the biggest f"
+      "title_vi": "De Zerbi nói Tottenham phải chi tiêu vào tháng 1 để theo kịp sự cạnh tranh",
+      "summary_vi": "'Arsenal, Liverpool thắng và họ chi tiền' Ủng hộ Dominic Solanke để tìm lại phong độ ghi bàn Roberto De Zerbi nói rằng Tottenham phải tìm cách chi tiêu trong thị trường chuyển nhượng tháng Giêng để giữ cho dự án của họ đi đúng hướng. HLV đã giám sát khoản chi ròng 156 triệu bảng vào mùa hè để đại tu đội hình sau trận xuống hạng và"
     },
     {
       "outlet": "The Guardian Football",
@@ -940,8 +942,8 @@
         "Liverpool",
         "Tottenham"
       ],
-      "title_vi": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
-      "summary_vi": "Hungary captain filled in at right-back against Spurs Head coach ‘loves’ 26-year-old for his versatility Andoni Iraola has said Dominik Szoboszlai’s return to right-back is no reflection on his performances in Liverpool’s midfield this season and that he “loves” the vice-captain’s selfless versatility. Szoboszlai was d"
+      "title_vi": "'Không còn nghi ngờ gì nữa': Iraola khẳng định Szoboszlai vẫn có một suất ở hàng tiền vệ Liverpool",
+      "summary_vi": "Đội trưởng Hungary được tung vào vị trí hậu vệ phải trong trận gặp Spurs Huấn luyện viên trưởng 'yêu' cầu thủ 26 tuổi này vì tính linh hoạt của anh ấy Andoni Iraola đã nói rằng việc Dominik Szoboszlai trở lại đá hậu vệ phải không phản ánh màn trình diễn của anh ấy ở hàng tiền vệ Liverpool mùa này và rằng anh ấy \"yêu\" sự linh hoạt quên mình của đội phó. Szoboszlai là d"
     },
     {
       "outlet": "The Guardian Football",
@@ -957,8 +959,8 @@
       "teams": [
         "Chelsea"
       ],
-      "title_vi": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
-      "summary_vi": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, perhaps”."
+      "title_vi": "Sam Bartram đã lạc lối trong sương mù ngày Giáng sinh ở Stamford Bridge như thế nào",
+      "summary_vi": "Trận đấu của Charlton với Chelsea năm 1937 sẽ được nhớ đến với việc thủ môn này bị bỏ lại trên sân trong sương mù cho đến rất lâu sau khi trận đấu bị hoãn. Vào đêm Giáng sinh năm 1937, tờ Guardian trấn an những độc giả đang lo ngại về thời tiết của kỳ nghỉ lễ, dự đoán rằng trời sẽ “êm dịu và bất ổn” với “có lẽ có một chút sương mù”."
     },
     {
       "outlet": "The Guardian Football",
@@ -1006,24 +1008,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "The 100 best male footballers in the world 2026",
-      "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
-      "published": "Thu, 24 Dec 2026 08:00",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Fng-interactive%2F2026%2Fdec%2F21%2F100-best-male-footballers-in-the-world-2026",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Barcelona",
-        "Bayern Munich"
-      ],
-      "title_vi": "100 cầu thủ nam xuất sắc nhất thế giới 2026",
-      "summary_vi": "Harry Kane trở thành cầu thủ người Anh đầu tiên giành được giải thưởng của chúng tôi, đánh bại Lamine Yamal và Kylian Mbappé để về đích ở giải đấu cao nhất năm 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Gặp gỡ ban giám khảo | Top 100 tuyển thủ nữ năm 2026 Tiếp tục đọc..."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
       "summary": "Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed Everton’s failure to beat Fulham . Whe",
       "published": "Thu, 24 Dec 2026 16:00",
@@ -1045,19 +1029,19 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
-      "summary": "Club were not convinced Tuchel’s No 2 wanted the job Vítor Pereira and Carlos Corberán back in the running Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the England men’s team, after talks stalled. The 40-year-old was expected to be named as the replacement for Gary O’Neil, w",
-      "published": "Thu, 24 Dec 2026 11:51",
-      "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fipswich-anthony-barry-end-interest-resume-search-new-manager",
-      "sentiment": -1.0,
+      "title": "The 100 best male footballers in the world 2026",
+      "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
+      "published": "Thu, 24 Dec 2026 08:00",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Fng-interactive%2F2026%2Fdec%2F21%2F100-best-male-footballers-in-the-world-2026",
+      "sentiment": 1.0,
       "injury_alert": false,
       "teams": [
-        "Brighton",
-        "Ipswich Town"
+        "Barcelona",
+        "Bayern Munich"
       ],
-      "title_vi": "Ipswich kéo Anthony Barry di chuyển và tiếp tục tìm kiếm HLV mới",
-      "summary_vi": "Câu lạc bộ không tin rằng số 2 của Tuchel muốn có công việc Vítor Pereira và Carlos Corberán trở lại Ipswich đang điều hành đã chấm dứt sự quan tâm của họ đối với Anthony Barry, trợ lý của Thomas Tuchel ở đội tuyển nam Anh, sau khi các cuộc đàm phán bị đình trệ. Người đàn ông 40 tuổi này được cho là sẽ được chọn thay thế cho Gary O'Neil."
+      "title_vi": "100 cầu thủ nam xuất sắc nhất thế giới 2026",
+      "summary_vi": "Harry Kane trở thành cầu thủ người Anh đầu tiên giành được giải thưởng của chúng tôi, đánh bại Lamine Yamal và Kylian Mbappé để về đích ở giải đấu cao nhất năm 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Gặp gỡ ban giám khảo | Top 100 tuyển thủ nữ năm 2026 Tiếp tục đọc..."
     },
     {
       "outlet": "The Guardian Football",
@@ -1153,6 +1137,24 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
+      "summary": "Club were not convinced Tuchel’s No 2 wanted the job Vítor Pereira and Carlos Corberán back in the running Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the England men’s team, after talks stalled. The 40-year-old was expected to be named as the replacement for Gary O’Neil, w",
+      "published": "Thu, 24 Dec 2026 11:51",
+      "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fipswich-anthony-barry-end-interest-resume-search-new-manager",
+      "sentiment": -1.0,
+      "injury_alert": false,
+      "teams": [
+        "Brighton",
+        "Ipswich Town"
+      ],
+      "title_vi": "Ipswich kéo Anthony Barry di chuyển và tiếp tục tìm kiếm HLV mới",
+      "summary_vi": "Câu lạc bộ không tin rằng số 2 của Tuchel muốn có công việc Vítor Pereira và Carlos Corberán trở lại Ipswich đang điều hành đã chấm dứt sự quan tâm của họ đối với Anthony Barry, trợ lý của Thomas Tuchel ở đội tuyển nam Anh, sau khi các cuộc đàm phán bị đình trệ. Người đàn ông 40 tuổi này được cho là sẽ được chọn thay thế cho Gary O'Neil."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
       "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leave as he undergoes chemotherapy treatment",
       "published": "Thu, 24 Dec 2026 12:05",
@@ -1165,25 +1167,6 @@
       ],
       "title_vi": "Norwich bổ nhiệm Tomasson đến cuối mùa giải sau khi Clement bị chẩn đoán ung thư",
       "summary_vi": "Tomasson đã không làm việc kể từ khi bị Thụy Điển sa thải. Ông từng huấn luyện ở Championship với Blackburn. Norwich đã bổ nhiệm Jon Dahl Tomasson làm HLV trưởng của họ trong phần còn lại của mùa giải sau khi Philippe Clement được chẩn đoán mắc bệnh ung thư. Clement, 52 tuổi, đang trong thời gian nghỉ phép kéo dài để điều trị bằng hóa trị"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Manchester United’s Senne Lammens says Forest game is ‘most important of our lives’",
-      "summary": "United bottom of the Premier League at Christmas Pochettino’s side have two home games coming up Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest game on Sunday as the “most important game of our lives”. Mauricio Pochettino’s side will spend Christmas at the foot of the Premier Lea",
-      "published": "Wed, 23 Dec 2026 12:13",
-      "url": "https://www.theguardian.com/football/2026/dec/23/manchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F23%2Fmanchester-united-nottingham-forest-game-most-important-of-our-lives-senne-lammens-pochettino",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Man Utd",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Senne Lammens của Manchester United nói rằng trận đấu trong Rừng là 'quan trọng nhất trong cuộc sống của chúng tôi'",
-      "summary_vi": "United xếp cuối bảng Premier League vào dịp Giáng sinh Đội bóng của Pochettino có hai trận sân nhà sắp diễn ra. Senne Lammens nói rằng đội xếp cuối bảng Manchester United phải tiếp cận trận đấu với Nottingham Forest vào Chủ nhật như “trận đấu quan trọng nhất trong cuộc đời chúng ta”. Đoàn quân của Mauricio Pochettino sẽ đón Giáng sinh dưới chân Premier Lea"
     },
     {
       "outlet": "The Guardian Football",
@@ -1219,6 +1202,23 @@
       ],
       "title_vi": "Arsenal có chơi kém cỏi không? Ba câu hỏi lớn dành cho các nhà lãnh đạo Premier League",
       "summary_vi": "Pháo thủ một lần nữa đứng đầu bảng vào dịp Giáng sinh. Tuy nhiên, phong độ gần đây của họ - hai chiến thắng sau sáu trận ra quân - vẫn còn nhiều điều đáng mong đợi. Lần thứ tư sau năm năm, Arsenal đứng đầu Premier League vào dịp Giáng sinh. Hầu hết mong đợi họ ở lại đó. Cách đối thủ gần nhất của họ sáu điểm,"
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
+      "summary": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
+      "published": "2026-12-25 22:44",
+      "url": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50880233%2Ftottenham-roberto-de-zerbi-dominic-solanke",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Tottenham"
+      ],
+      "title_vi": "HLV Tottenham De Zerbi nói về Solanke đang gặp khó khăn: 'Tôi đã ôm anh ấy nhiều lần'",
+      "summary_vi": "Roberto De Zerbi thừa nhận tiền đạo Dominic Solanke của Tottenham đang gặp khó khăn trong việc lấy lại sự tự tin sau khi ghi 1 bàn trong 9 trận."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1517,8 +1517,8 @@
         "Chelsea",
         "Bayer Leverkusen"
       ],
-      "title_vi": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
-      "summary_vi": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023."
+      "title_vi": "Các phóng viên dạy Alonso về câu nói 'nó có thể' mang tính biểu tượng của Mick McCarthy",
+      "summary_vi": "Các nhà báo tại cuộc họp báo của Xabi Alonso dạy cho huấn luyện viên Chelsea về câu trả lời mang tính biểu tượng 'nó có thể' của Mick McCarthy trước những khó khăn của Blackpool vào năm 2023."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1534,8 +1534,8 @@
       "teams": [
         "Arsenal"
       ],
-      "title_vi": "Arteta won't rush Bukayo Saka back into Arsenal action",
-      "summary_vi": "Mikel Arteta gives an injury update on Bukayo Saka as the England winger nears a return to action."
+      "title_vi": "Arteta sẽ không hối thúc Bukayo Saka trở lại thi đấu cho Arsenal",
+      "summary_vi": "Mikel Arteta cập nhật chấn thương của Bukayo Saka khi cầu thủ chạy cánh người Anh sắp trở lại thi đấu."
     }
   ]
 }
