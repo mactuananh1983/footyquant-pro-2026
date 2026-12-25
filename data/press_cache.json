@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-25T06:47:22Z",
-  "updated_at_local": "25/12/2026 06:47:22",
+  "updated_at_utc": "2026-12-25T07:56:48Z",
+  "updated_at_local": "25/12/2026 07:56:48",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -506,6 +506,16 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Steyn backs South Africa to beat England 2-1 despite Johannesburg thrashing",
+      "summary": "South Africa fast-bowling great Dale Steyn has backed his country to come from behind and beat England 2-1 in the three-Test series.",
+      "published": "Fri, 25 Dec 2026 07:00",
+      "url": "https://www.skysports.com/cricket/news/12040/13627211/south-africa-vs-england-cricket-dale-steyn-backs-proteas-to-win-test-series-2-1-as-he-praises-joe-root-and-sonny-baker",
+      "sentiment": -0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
       "summary": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing for Saracens for the 2027/28 season.",
       "published": "Thu, 24 Dec 2026 17:25",
@@ -582,6 +592,16 @@
       "url": "https://www.skysports.com/watch/video/13607926/super-league-top-tries-from-the-2026-season",
       "sentiment": 0.0,
       "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "'Very dangerous' Van Veen 'confident' of denying Littler three-peat",
+      "summary": "Gian van Veen insists he is more confident than ever of challenging for a maiden World Darts Championship title and believes he can use the experience of missing out to Luke Littler last year to his advantage.",
+      "published": "Fri, 25 Dec 2026 07:00",
+      "url": "https://www.skysports.com/darts/news/12040/13626875/world-darts-championship-gian-van-veen-confident-of-title-run-and-takes-lessons-from-past-near-miss-to-luke-littler",
+      "sentiment": -0.33,
+      "injury_alert": true
     },
     {
       "outlet": "Sky Sports Football",
@@ -671,26 +691,6 @@
       "published": "Thu, 24 Dec 2026 09:00",
       "url": "https://www.skysports.com/football/news/12040/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
       "sentiment": -0.5,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "EFL latest: Tomasson appointed Norwich City boss until end of season",
-      "summary": "",
-      "published": "Thu, 24 Dec 2026 12:38",
-      "url": "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Can 49ers take down Super Bowl nemesis? - NFL Gameday Guide",
-      "summary": "Jet Chip Wasp. Words that might still haunt the San Francisco 49ers. But the stage it set for Kyle Shanahan's team to bury their Super Bowl demons of the past this season.",
-      "published": "Thu, 24 Dec 2026 07:00",
-      "url": "https://www.skysports.com/nfl/news/12040/13626730/the-san-francisco-49ers-are-ready-to-fulfil-george-kittles-promise-against-super-bowl-nemesis-nfl-gameday-guide",
-      "sentiment": 0.0,
       "injury_alert": false
     },
     {
@@ -1646,6 +1646,16 @@
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
+      "title": "FIFA gỡ án phạt cho Công an Hà Nội",
+      "summary": "Công an Hà Nội đã thanh toán hết nợ ngoại binh Andrey Ramos nên được FIFA gỡ án phạt cấm đăng ký cầu thủ mới.",
+      "published": "Fri, 25 Dec 2026 13:28",
+      "url": "https://vnexpress.net/fifa-go-an-phat-cho-cong-an-ha-noi-5160155.html",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
       "title": "Carlos Queiroz và chuyện chưa kể về Ronaldo, Man Utd",
       "summary": "Hơn hai thập kỷ sau thương vụ Cristiano Ronaldo sang Man Utd, cựu trợ lý HLV Carlos Queiroz kể rằng Sir Alex Ferguson muốn đưa tài năng người Bồ Đào Nha thời đó sang Old Trafford ngay lập tức, vì lo chính ông sẽ kéo tài năng trẻ này về Real Madrid.",
       "published": "Fri, 25 Dec 2026 06:21",
@@ -1820,16 +1830,6 @@
       "summary": "Leandro Paredes cùng nhận giải Cầu thủ bóng đá hay nhất với Lionel Messi, nhưng độc chiếm Olimpia Vàng – giải thưởng dành cho VĐV Argentina xuất sắc của năm, sau mùa giải bội thu cùng Boca Juniors và á quân World Cup 2026.",
       "published": "Wed, 23 Dec 2026 10:59",
       "url": "https://vnexpress.net/paredes-vuot-messi-gianh-giai-vdv-hay-nhat-argentina-2026-5159216.html",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "title": "Man Utd cân nhắc chiêu mộ Ivan Toney",
-      "summary": "Man Utd đưa Ivan Toney, tiền đạo đang dẫn đầu danh sách ghi bàn tại giải VĐQG Arab Saudi, vào danh sách mục tiêu chuyển nhượng tháng 1/2027.",
-      "published": "Wed, 23 Dec 2026 06:42",
-      "url": "https://vnexpress.net/man-utd-can-nhac-chieu-mo-ivan-toney-5159087.html",
       "sentiment": 0.0,
       "injury_alert": false
     }
