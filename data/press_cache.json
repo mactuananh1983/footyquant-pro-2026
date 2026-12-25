@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-25T08:44:44Z",
-  "updated_at_local": "25/12/2026 08:44:44",
+  "updated_at_utc": "2026-12-25T09:37:53Z",
+  "updated_at_local": "25/12/2026 09:37:53",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -496,6 +496,16 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "England's Archer 'up for the challenge' of new bowling role",
+      "summary": "Fast bowler Jofra Archer says he is \"open for the challenge\" of his altered role in the England attack after losing new-ball responsibilities to Gus Atkinson.",
+      "published": "Fri, 25 Dec 2026 09:00",
+      "url": "https://www.skysports.com/cricket/news/12040/13627307/south-africa-vs-england-cricket-jofra-archer-talks-new-bowling-role-as-joe-roots-side-target-test-series-win-at-centurion-from-boxing-day",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "'Very dangerous' Van Veen 'confident' of denying Littler three-peat",
       "summary": "Gian van Veen insists he is more confident than ever of challenging for a maiden World Darts Championship title and believes he can use the experience of missing out to Luke Littler last year to his advantage.",
       "published": "Fri, 25 Dec 2026 07:00",
@@ -572,16 +582,6 @@
       "url": "https://www.skysports.com/cricket/news/12040/13626927/england-enter-boxing-day-test-match-against-south-africa-eyeing-series-victory-after-year-of-complete-convulsion",
       "sentiment": 0.5,
       "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Tribe a doubt for England's Boxing Day Test against South Africa",
-      "summary": "Asa Tribe is a doubt for England's second Test against South Africa from Boxing Day - a situation that could ease a selection dilemma for the tourists.",
-      "published": "Thu, 24 Dec 2026 13:15",
-      "url": "https://www.skysports.com/cricket/news/12040/13627272/south-africa-vs-england-cricket-asa-tribe-a-doubt-for-second-test-at-centurion-from-boxing-day-due-to-illness",
-      "sentiment": -1.0,
-      "injury_alert": true
     },
     {
       "outlet": "Sky Sports Football",
@@ -1046,16 +1046,6 @@
     {
       "outlet": "ESPN FC (Premier League)",
       "tier": "Tier 1 • Quốc tế",
-      "title": "Which Premier League players are banned for Boxing Day?",
-      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
-      "published": "2026-12-25 07:51",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "sentiment": -0.5,
-      "injury_alert": true
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
       "title": "Enzo Maresca: Man City need to recover early-season form to challenge for trophies",
       "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
       "published": "2026-12-24 21:30",
@@ -1192,6 +1182,16 @@
       "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united",
       "sentiment": 0.0,
       "injury_alert": false
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
+      "title": "Which Premier League players are banned for Boxing Day?",
+      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+      "published": "2026-12-24 07:33",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "sentiment": -0.5,
+      "injury_alert": true
     },
     {
       "outlet": "ESPN FC (Premier League)",
