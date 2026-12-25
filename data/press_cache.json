@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-25T11:03:30Z",
-  "updated_at_local": "25/12/2026 18:03:30",
+  "updated_at_utc": "2026-12-25T11:29:47Z",
+  "updated_at_local": "25/12/2026 11:29:47",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -943,6 +943,40 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+      "summary": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, perhaps”. ",
+      "published": "Fri, 25 Dec 2026 11:00",
+      "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Fsam-bartram-christmas-day-football-fog-charlton-chelsea",
+      "sentiment": -1.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea"
+      ],
+      "title_vi": "Sam Bartram đã lạc lối trong sương mù ngày Giáng sinh ở Stamford Bridge như thế nào",
+      "summary_vi": "Trận đấu của Charlton với Chelsea năm 1937 sẽ được nhớ đến với việc thủ môn này bị bỏ lại trên sân trong sương mù cho đến rất lâu sau khi trận đấu bị hoãn. Vào đêm Giáng sinh năm 1937, tờ Guardian trấn an những độc giả đang lo ngại về thời tiết của kỳ nghỉ lễ, dự đoán rằng trời sẽ “êm dịu và bất ổn” với “có lẽ có một chút sương mù”."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+      "summary": "Ramsey has led Oxford to second in League One Ashley Williams among others to have held talks Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the former Wales captain is the leading candidate to succeed Michael Skubala at the struggling Championship club. Ramsey has led Oxford United t",
+      "published": "Fri, 25 Dec 2026 08:00",
+      "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Faaron-ramsey-bristol-city-top-target-manager-oxford",
+      "sentiment": 0.33,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "Aaron Ramsey là mục tiêu hàng đầu của Bristol City sau khởi đầu ấn tượng trong sự nghiệp huấn luyện",
+      "summary_vi": "Ramsey đã dẫn dắt Oxford lên vị trí thứ hai tại League One Ashley Williams trong số những người khác đã tổ chức các cuộc đàm phán. Bristol City đã có cuộc đàm phán với Aaron Ramsey về vị trí HLV trưởng của họ và cựu đội trưởng đội tuyển xứ Wales là ứng cử viên hàng đầu để kế nhiệm Michael Skubala tại câu lạc bộ Championship đang gặp khó khăn. Ramsey đã dẫn dắt Oxford United"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Premier League: 10 things to look out for this weekend",
       "summary": "History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but fifth v seventh is al",
       "published": "Thu, 24 Dec 2026 20:00",
@@ -981,23 +1015,6 @@
       ],
       "title_vi": "100 cầu thủ nam xuất sắc nhất thế giới 2026",
       "summary_vi": "Harry Kane trở thành cầu thủ người Anh đầu tiên giành được giải thưởng của chúng tôi, đánh bại Lamine Yamal và Kylian Mbappé để về đích ở giải đấu cao nhất năm 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Gặp gỡ ban giám khảo | Top 100 tuyển thủ nữ năm 2026 Tiếp tục đọc..."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
-      "summary": "Ramsey has led Oxford to second in League One Ashley Williams among others to have held talks Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the former Wales captain is the leading candidate to succeed Michael Skubala at the struggling Championship club. Ramsey has led Oxford United t",
-      "published": "Fri, 25 Dec 2026 08:00",
-      "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Faaron-ramsey-bristol-city-top-target-manager-oxford",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Aaron Ramsey là mục tiêu hàng đầu của Bristol City sau khởi đầu ấn tượng trong sự nghiệp huấn luyện",
-      "summary_vi": "Ramsey đã dẫn dắt Oxford lên vị trí thứ hai tại League One Ashley Williams trong số những người khác đã tổ chức các cuộc đàm phán. Bristol City đã có cuộc đàm phán với Aaron Ramsey về vị trí HLV trưởng của họ và cựu đội trưởng đội tuyển xứ Wales là ứng cử viên hàng đầu để kế nhiệm Michael Skubala tại câu lạc bộ Championship đang gặp khó khăn. Ramsey đã dẫn dắt Oxford United"
     },
     {
       "outlet": "The Guardian Football",
@@ -1075,23 +1092,6 @@
       ],
       "title_vi": "Di chuyển các cột khung thành | Brighton xây dựng sân vận động nữ mang tính bước ngoặt với hy vọng 'những người khác làm theo'",
       "summary_vi": "Di sản của trận chiến giành lấy sân Amex đã mở đường cho dự án lịch sử mà Seagulls sẽ sử dụng 'như một điểm bán hàng' Đường cong của mái Sân vận động Amex của Brighton chảy với South Downs lăn phía sau nó. Đó là một sân vận động có ý nghĩa rất lớn đối với người hâm mộ và thành phố, sau khi đội Seagulls bị buộc phải rời khỏi ngôi nhà cũ của họ"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
-      "summary": "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual awards are handed out. But not everyone can be Alexia Putellas or Harry Kane and top the Guardian’s polls of the 100 best footballers in the world. Some",
-      "published": "Thu, 24 Dec 2026 10:00",
-      "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Falternative-premier-league-awards-2026-statistics",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Bayern Munich"
-      ],
-      "title_vi": "Sút sai, phạm lỗi nhiều nhất và siêu dự bị: giải thưởng thay thế của Premier League cho năm 2026",
-      "summary_vi": "Không phải ai cũng có thể là Alexia Putellas hay Harry Kane: sau đây là cái nhìn tổng quan về một số xu hướng thống kê kỳ quặc ở các giải đấu hàng đầu Chúng ta đã đến thời điểm trong năm khi các giải thưởng cá nhân được trao. Nhưng không phải ai cũng có thể là Alexia Putellas hay Harry Kane và đứng đầu cuộc bình chọn 100 cầu thủ xuất sắc nhất thế giới của Guardian. Một số"
     },
     {
       "outlet": "The Guardian Football",
@@ -1223,6 +1223,23 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
+      "summary": "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual awards are handed out. But not everyone can be Alexia Putellas or Harry Kane and top the Guardian’s polls of the 100 best footballers in the world. Some",
+      "published": "Thu, 24 Dec 2026 10:00",
+      "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Falternative-premier-league-awards-2026-statistics",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Bayern Munich"
+      ],
+      "title_vi": "Sút sai, phạm lỗi nhiều nhất và siêu dự bị: giải thưởng thay thế của Premier League cho năm 2026",
+      "summary_vi": "Không phải ai cũng có thể là Alexia Putellas hay Harry Kane: sau đây là cái nhìn tổng quan về một số xu hướng thống kê kỳ quặc ở các giải đấu hàng đầu Chúng ta đã đến thời điểm trong năm khi các giải thưởng cá nhân được trao. Nhưng không phải ai cũng có thể là Alexia Putellas hay Harry Kane và đứng đầu cuộc bình chọn 100 cầu thủ xuất sắc nhất thế giới của Guardian. Một số"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Cody Gakpo divides opinion but he is an effective player for Liverpool",
       "summary": "The forward has never felt like a main character but his display against Spurs was a reminder of what he can do By Opta Analyst How good is good enough? Cody Gakpo has scored 55 goals in 196 games for Liverpool since he joined from PSV in January 2023. That includes both goals in their hard-fought win over Tottenham at",
       "published": "Wed, 23 Dec 2026 19:00",
@@ -1239,32 +1256,12 @@
       "summary_vi": "Tiền đạo này chưa bao giờ cảm thấy mình là nhân vật chính nhưng màn trình diễn của anh ấy trước Spurs là một lời nhắc nhở về những gì anh ấy có thể làm. Theo Opta Analyst Tốt như thế nào là đủ? Cody Gakpo đã ghi 55 bàn sau 196 trận cho Liverpool kể từ khi anh gia nhập từ PSV vào tháng 1 năm 2023. Con số đó bao gồm cả hai bàn thắng trong chiến thắng nhọc nhằn của họ trước Tottenham tại"
     },
     {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Miles better? The running data that could help Premier League teams go the distance",
-      "summary": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between physical",
-      "published": "Tue, 22 Dec 2026 19:00",
-      "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F22%2Fmiles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Leeds United",
-        "Liverpool",
-        "Newcastle"
-      ],
-      "title_vi": "Dặm tốt hơn? Dữ liệu chạy bộ có thể giúp các đội Premier League tiến xa",
-      "summary_vi": "19 trong số 20 đội ở Premier League có điểm trung bình mỗi trận tốt hơn trong những trận đấu mà họ chạy nhiều hơn đối thủ. Từ lâu, người ta cho rằng có rất ít mối quan hệ giữa việc một đội chạy được bao xa và mức độ thành công của họ, nhưng phân tích của Guardian đã phát hiện ra mối liên hệ tiềm ẩn giữa thể chất và thể lực."
-    },
-    {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
       "title": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
       "summary": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again. Transfer Talk has the latest.",
-      "published": "2026-12-25 08:23",
+      "published": "2026-12-25 11:27",
       "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50877559%2Ftransfer-rumors-news-arsenal-eye-vinicius-real-madrid",
       "sentiment": 0.5,
