@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-25T15:07:34Z",
-  "updated_at_local": "25/12/2026 15:07:34",
+  "updated_at_utc": "2026-12-25T16:03:29Z",
+  "updated_at_local": "25/12/2026 16:03:29",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -205,23 +205,6 @@
       ],
       "title_vi": "Thủ môn Man Utd: 'Trận tiếp theo phải là trận quan trọng nhất đời'",
       "summary_vi": "Thủ môn Senne Lammens kêu gọi các đồng đội coi mỗi trận đấu như một trận chung kết, trong bối cảnh Man Utd đứng cuối Ngoại hạng Anh dịp Giáng sinh."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Rodri và bài giảng chiến thuật ngay giữa trận đấu của Barca",
-      "summary": "Khẩu hình của Rodri trong trận Barca thắng Real Sociedad 3-0 ở vòng 17 La Liga cho thấy tiền vệ này chỉ đạo đồng đội như một HLV trên sân, mải mê đến mức không biết đội nhà sắp mất người.",
-      "published": "Thu, 24 Dec 2026 06:42",
-      "url": "https://vnexpress.net/rodri-va-bai-giang-chien-thuat-ngay-giua-tran-dau-cua-barca-5159508.html",
-      "translate_url": "https://vnexpress.net/rodri-va-bai-giang-chien-thuat-ngay-giua-tran-dau-cua-barca-5159508.html",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Barcelona"
-      ],
-      "title_vi": "Rodri và bài giảng chiến thuật ngay giữa trận đấu của Barca",
-      "summary_vi": "Khẩu hình của Rodri trong trận Barca thắng Real Sociedad 3-0 ở vòng 17 La Liga cho thấy tiền vệ này chỉ đạo đồng đội như một HLV trên sân, mải mê đến mức không biết đội nhà sắp mất người."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -956,8 +939,8 @@
         "Liverpool",
         "Tottenham"
       ],
-      "title_vi": "'Không còn nghi ngờ gì nữa': Iraola khẳng định Szoboszlai vẫn có một suất ở hàng tiền vệ Liverpool",
-      "summary_vi": "Đội trưởng Hungary được tung vào vị trí hậu vệ phải trong trận gặp Spurs Huấn luyện viên trưởng 'yêu' cầu thủ 26 tuổi này vì tính linh hoạt của anh ấy Andoni Iraola đã nói rằng việc Dominik Szoboszlai trở lại đá hậu vệ phải không phản ánh màn trình diễn của anh ấy ở hàng tiền vệ Liverpool mùa này và rằng anh ấy \"yêu\" sự linh hoạt quên mình của đội phó. Szoboszlai là d"
+      "title_vi": "'Không còn nghi ngờ gì nữa': Iraola khẳng định Szoboszlai vẫn có chỗ ở hàng tiền vệ Liverpool",
+      "summary_vi": "Đội trưởng Hungary đá hậu vệ phải trong trận gặp Spurs Huấn luyện viên trưởng 'yêu' cầu thủ 26 tuổi này vì tính linh hoạt của anh ấy Andoni Iraola đã nói rằng việc Dominik Szoboszlai trở lại đá hậu vệ phải không phản ánh màn trình diễn của anh ấy ở hàng tiền vệ Liverpool mùa này và rằng anh ấy \"yêu\" sự linh hoạt quên mình của đội phó. Szoboszlai là d"
     },
     {
       "outlet": "The Guardian Football",
@@ -1537,6 +1520,24 @@
       ],
       "title_vi": "Tin đồn chuyển nhượng, tin tức: Liverpool để mắt tới Camara vào tháng 1 để củng cố hàng tiền vệ",
       "summary_vi": "Liverpool đang theo dõi chặt chẽ Lamine Camara. Transfer Talk có bản mới nhất."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
+      "summary": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
+      "published": "2026-12-23 16:59",
+      "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50867384%2Freporters-teach-alonso-mick-mccarthy-iconic-line",
+      "sentiment": -1.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Bayer Leverkusen"
+      ],
+      "title_vi": "Các phóng viên dạy Alonso về câu nói 'nó có thể' mang tính biểu tượng của Mick McCarthy",
+      "summary_vi": "Các nhà báo tại cuộc họp báo của Xabi Alonso dạy cho huấn luyện viên Chelsea về câu trả lời mang tính biểu tượng 'nó có thể' của Mick McCarthy trước những khó khăn của Blackpool vào năm 2023."
     }
   ]
 }
