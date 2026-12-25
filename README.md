@@ -30,18 +30,20 @@
   - Hiển thị đầy đủ 100% thông tin trên mọi bảng (tự động xuống dòng & căn chỉnh độ rộng cột thông minh, **không bị cắt chữ `...`**).
   - Chọn 1 trận xem ngay **6 ô Thống Kê Nhanh** (Kết quả 1X2 & Kèo kép, Bàn thắng & xG, BTTS & Tỉ số, **Phạt góc**, **Thẻ phạt & Trọng tài**, **Phong độ 4 tuyến cầu thủ & Báo chí**).
   - Click / Nháy đúp mở **Popup Phân Tích Chi Tiết** gồm 14 thị trường kèo, ma trận `6×6` (36 tỉ số), bảng 22 cầu thủ 4 tuyến + đổi Trọng tài trực tiếp, hội đồng 12 thuật toán, tin bài báo chí gốc và mô phỏng sân 2D 90 phút.
-- **⚖️ Hội Đồng 12 Thuật Toán Xác Suất & Học Máy Quốc Tế (`50% Linear + 50% Meta-LogOdds Pool`):**
-  1. Dixon-Coles Bivariate Time-Decay
-  2. Berrar Pi-Rating Dual Home/Away
-  3. Dynamic Elo + Davidson Draw
+- **⚖️ Hội Đồng 14 Thuật Toán Xác Suất, Dòng Tiền Thị Trường & Tự Học Sửa Sai (`v4.0`):**
+  1. Dixon-Coles xG-Regressed Poisson (Hồi quy bàn thắng may mắn về chất lượng cơ hội xG/SOT & tính ngày nghỉ thể lực)
+  2. Berrar Pi-Rating Dual Home/Away (Vô địch Soccer Prediction Challenge Thế giới)
+  3. UEFA-Tiered Dynamic Elo + Davidson Draw (Phân tầng chuẩn hệ số UEFA chống đội mới lên hạng/vòng loại nhảy vọt ảo)
   4. Skellam Goal-Difference Bessel $I_{|k|}$
   5. Karlis-Ntzoufras Diagonal-Inflated Bivariate Poisson
   6. Negative Binomial Overdispersion
   7. Glicko-2 Rating Volatility (`RD`)
-  8. Bayesian EWMA Form & Head-to-Head
+  8. Schedule-Adjusted Bayesian EWMA Form & Head-to-Head (Chuẩn hóa phong độ theo sức mạnh đối thủ)
   9. 5-Zone Tactical Pitch Markov Chain
   10. 45-Nearest Historical Match Twins (`k-NN`)
   11. Multinomial Logistic Softmax ML (`L2`)
   12. Monte Carlo `10,000x` Match Engine
-- **📰 Nhận Định Báo Chí Thể Thao Uy Tín Quốc Tế & Việt Nam:**
-  - Tổng hợp tự động từ **BBC Sport**, **Sky Sports**, **The Guardian**, **ESPN FC** và **VnExpress Thể Thao**.
+  13. **Shin (1993) De-Vigged Market & Smart-Money Consensus** (Khử biên lợi nhuận nhà cái từ Odds trực tiếp & bắt dòng tiền biến động từ mở kèo đến sát giờ đấu)
+  14. **Walk-Forward Brier Self-Calibrating Meta-Stacker** (Tự chấm điểm sai số Brier trên 220 trận gần nhất để tăng trọng số mô hình đang chuẩn nhất & phát hiện **Vùng Nhạy Cảm Dễ Hòa / Draw-Zone**)
+- **📰 Báo Chí Quốc Tế Tự Động Dịch Tiếng Việt & Đọc Toàn Bài Ngay Trong App:**
+  - Tự động thu thập và **dịch sang Tiếng Việt** toàn bộ tiêu đề, tóm tắt và nội dung chi tiết từ **BBC Sport**, **Sky Sports**, **The Guardian**, **ESPN FC** cùng **VnExpress Thể Thao**, hỗ trợ chế độ đọc toàn văn Tiếng Việt / Song ngữ Việt–Anh ngay trong ứng dụng Desktop & iPhone.

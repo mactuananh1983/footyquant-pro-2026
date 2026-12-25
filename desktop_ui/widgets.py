@@ -547,14 +547,14 @@ class TacticalRadar5Widget(QWidget):
 
 
 # ==============================================================================
-# 4. 12-ALGORITHM STACKED 1X2 PROBABILITY BARS WIDGET
+# 4. 14-ALGORITHM STACKED 1X2 PROBABILITY BARS WIDGET
 # ==============================================================================
 class AlgorithmCouncilChartWidget(QWidget):
-    """Visual horizontal 1X2 stacked comparison across all 12 World-Class Probabilistic & ML Algorithms."""
+    """Visual horizontal 1X2 stacked comparison across all 14 Self-Calibrating Probabilistic & Market Algorithms."""
 
     def __init__(self, parent: QWidget | None = None) -> None:
         super().__init__(parent)
-        self.setMinimumSize(420, 372)
+        self.setMinimumSize(420, 412)
         self.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Expanding)
         self._algos: List[dict] = []
         self._home_code = "CHỦ"

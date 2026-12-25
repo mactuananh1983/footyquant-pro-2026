@@ -25,7 +25,7 @@ from backend.collector import (
     sync_all_season_files,
 )
 from backend.engine import FootballProbabilityEngine
-from backend.press_intel import load_cached_press, sync_press_intelligence
+from backend.press_intel import fetch_and_translate_full_article, load_cached_press, sync_press_intelligence
 from backend.teams import get_team_info
 
 
@@ -222,6 +222,28 @@ def export_iphone_bundle(sync_online: bool = False) -> Path:
     backtest = engine.backtest_summary(sample_size=260)
     press_db = load_cached_press()
 
+    # Pre-translate full article paragraphs for top 18 club-matched articles so iPhone opens full VI articles in 0ms!
+    top_press_arts = press_db.get("articles", [])[:45]
+
+    def _enrich_full_vi(idx_art: tuple[int, dict]) -> dict:
+        idx, a = idx_art
+        if idx < 18 and a.get("url"):
+            try:
+                full_doc = fetch_and_translate_full_article(a)
+                return {
+                    **a,
+                    "paragraphs_vi": full_doc.get("paragraphs_vi", [])[:16],
+                    "paragraphs_orig": full_doc.get("paragraphs_orig", [])[:16],
+                    "takeaways_vi": full_doc.get("takeaways_vi", []),
+                }
+            except Exception:
+                return a
+        return a
+
+    with ThreadPoolExecutor(max_workers=6) as p_exec:
+        top_press_arts = list(p_exec.map(_enrich_full_vi, enumerate(top_press_arts)))
+    full_by_url = {a.get("url"): a for a in top_press_arts if a.get("url")}
+
     WEB_DATA_DIR.mkdir(parents=True, exist_ok=True)
     seasons_out = WEB_DATA_DIR / "seasons"
     seasons_out.mkdir(parents=True, exist_ok=True)
@@ -273,6 +295,12 @@ def export_iphone_bundle(sync_online: bool = False) -> Path:
             away_lineup=a_lu,
             referee_name=m.get("referee") or None,
         )
+        # Attach pre-translated full paragraphs to match press digest articles when available
+        pd_arts = (pred.get("press_digest") or {}).get("articles") or []
+        for idx_pa, pa in enumerate(pd_arts):
+            rich = full_by_url.get(pa.get("url"))
+            if rich and rich.get("paragraphs_vi"):
+                pd_arts[idx_pa] = {**pa, "paragraphs_vi": rich["paragraphs_vi"], "takeaways_vi": rich.get("takeaways_vi", [])}
         precomputed_preds[key] = pred
 
     clubs_export: Dict[str, dict] = {}
@@ -309,6 +337,7 @@ def export_iphone_bundle(sync_online: bool = False) -> Path:
             date_counts[vd]["total"] += 1
             if m.get("status") == "FINISHED":
                 date_counts[vd]["finished"] += 1
+        mo_m = m.get("market_odds") or {}
         matches_export.append({
             "id": m.get("match_id", ""),
             "lg": m["league_id"],
@@ -321,10 +350,7 @@ def export_iphone_bundle(sync_online: bool = False) -> Path:
             "hg": m.get("home_goals"),
             "ag": m.get("away_goals"),
             "ref": m.get("referee") or "",
-            "hc": m.get("home_corners"),
-            "ac": m.get("away_corners"),
-            "hy": m.get("home_yellow"),
-            "ay": m.get("away_yellow"),
+            "mo": {"h": mo_m.get("home"), "d": mo_m.get("draw"), "a": mo_m.get("away")} if mo_m.get("home") else None,
         })
 
     bundle: Dict[str, Any] = {
@@ -348,7 +374,7 @@ def export_iphone_bundle(sync_online: bool = False) -> Path:
         "press": {
             "updated_at_local": press_db.get("updated_at_local", now_vn.strftime("%d/%m/%Y %H:%M")),
             "sources_succeeded": press_db.get("sources_succeeded", []),
-            "articles": press_db.get("articles", [])[:45],
+            "articles": top_press_arts,
         },
         "clubs": clubs_export,
         "dates": dict(sorted(date_counts.items())),

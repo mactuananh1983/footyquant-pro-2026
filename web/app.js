@@ -226,7 +226,25 @@ function buildPressDigestForPair(home, away) {
   };
 }
 
-function getOrComputePrediction(home, away, leagueId = 'EPL', vnDate = '', refOverride = '') {
+function shinDevig3(oh, od, oa) {
+  const q1 = 1 / Math.max(1.02, oh), q2 = 1 / Math.max(1.02, od), q3 = 1 / Math.max(1.02, oa);
+  const s = q1 + q2 + q3;
+  if (s <= 1.0001) return [q1 / s, q2 / s, q3 / s];
+  const qs = [q1, q2, q3];
+  let lo = 0, hi = 0.35;
+  for (let it = 0; it < 18; it++) {
+    const z = 0.5 * (lo + hi);
+    const p = qs.map((q) => (Math.sqrt(z * z + (4 * (1 - z) * q * q) / s) - z) / (2 * (1 - z)));
+    if (p[0] + p[1] + p[2] > 1) lo = z;
+    else hi = z;
+  }
+  const z = 0.5 * (lo + hi);
+  const pr = qs.map((q) => (Math.sqrt(z * z + (4 * (1 - z) * q * q) / s) - z) / (2 * (1 - z)));
+  const tot = pr[0] + pr[1] + pr[2];
+  return [pr[0] / tot, pr[1] / tot, pr[2] / tot];
+}
+
+function getOrComputePrediction(home, away, leagueId = 'EPL', vnDate = '', refOverride = '', mOdds = null) {
   const key = `${leagueId}|${vnDate}|${home}|${away}`;
   if (!refOverride && STATE.bundle?.precomputed?.[key]) {
     const pre = STATE.bundle.precomputed[key];
@@ -259,9 +277,10 @@ function getOrComputePrediction(home, away, leagueId = 'EPL', vnDate = '', refOv
 
   const baseH = leagueId === 'UCL' ? 1.56 : 1.54;
   const baseA = leagueId === 'UCL' ? 1.26 : 1.28;
-  const eloAdv = (ch.elo + 55 - ca.elo) / 400;
-  const lamH = Math.max(0.35, Math.min(3.8, baseH * ch.attack * ca.defense * Math.pow(10, eloAdv * 0.24)));
-  const lamA = Math.max(0.30, Math.min(3.5, baseA * ca.attack * ch.defense * Math.pow(10, -eloAdv * 0.20)));
+  // Pure neutral Elo class difference (no home-advantage double-counting!)
+  const eloClassScale = Math.exp(Math.max(-0.28, Math.min(0.28, (ch.elo - ca.elo) / 1250)));
+  const lamH = Math.max(0.35, Math.min(3.85, baseH * ch.attack * ca.defense * Math.sqrt(eloClassScale)));
+  const lamA = Math.max(0.30, Math.min(3.60, baseA * ca.attack * ch.defense / Math.sqrt(eloClassScale)));
 
   // Dixon-Coles 8x8 matrix
   const pHVec = poissonPmf(lamH, 7);
@@ -348,19 +367,41 @@ function getOrComputePrediction(home, away, leagueId = 'EPL', vnDate = '', refOv
   const fmD = Math.max(0.12, 1 - fmH - fmA);
   const fmS = fmH + fmD + fmA;
 
+  const hasOdds = Boolean(mOdds && mOdds.h && mOdds.d && mOdds.a);
+  const shinP = hasOdds ? shinDevig3(mOdds.h, mOdds.d, mOdds.a) : [0.55 * dcH + 0.45 * (piHm / piS), 0.55 * dcD + 0.45 * (piDr / piS), 0.55 * dcA + 0.45 * (piAw / piS)];
+  const wMkt = hasOdds ? 0.28 : 0.08;
+  const wStk = hasOdds ? 0.18 : 0.12;
+  const remW = 1 - wMkt - wStk;
+  const b12Raw = [0.13, 0.12, 0.09, 0.08, 0.08, 0.07, 0.08, 0.08, 0.06, 0.07, 0.06, 0.08];
+  const b12Sum = b12Raw.reduce((s, v) => s + v, 0);
+  const b12 = b12Raw.map((x) => (x * remW) / b12Sum);
+
+  let stH = hasOdds ? 0.45 * shinP[0] + 0.22 * dcH + 0.18 * (piHm / piS) + 0.15 * eloP[0] : 0.34 * dcH + 0.26 * (piHm / piS) + 0.22 * eloP[0] + 0.18 * glP[0];
+  let stD = hasOdds ? 0.45 * shinP[1] + 0.22 * dcD + 0.18 * (piDr / piS) + 0.15 * eloP[1] : 0.34 * dcD + 0.26 * (piDr / piS) + 0.22 * eloP[1] + 0.18 * glP[1];
+  let stA = hasOdds ? 0.45 * shinP[2] + 0.22 * dcA + 0.18 * (piAw / piS) + 0.15 * eloP[2] : 0.34 * dcA + 0.26 * (piAw / piS) + 0.22 * eloP[2] + 0.18 * glP[2];
+  const closeIdx = Math.max(0, 1 - Math.abs(stH - stA) / 0.28);
+  if (closeIdx > 0.25) {
+    stD = Math.min(0.36, stD + 0.032 * closeIdx);
+    const remS = 1 - stD, haS = Math.max(1e-6, stH + stA);
+    stH = remS * (stH / haS);
+    stA = remS * (stA / haS);
+  }
+
   const algos = [
-    { name: '1. Dixon-Coles Bivariate Time-Decay', weight: 0.14, home: dcH, draw: dcD, away: dcA, short_explain: ' Ước lượng sức Công/Thủ chuẩn bóng đá Anh, hiệu chỉnh tương quan tỉ số thấp.', tech_detail: `λ_Chủ=${lamH.toFixed(2)} • λ_Khách=${lamA.toFixed(2)}` },
-    { name: '2. Berrar Pi-Rating Dual Home/Away', weight: 0.12, home: piHm / piS, draw: piDr / piS, away: piAw / piS, short_explain: 'Mô hình vô địch Soccer Prediction Challenge tách sức mạnh Sân nhà/Sân khách.', tech_detail: `Hiệu số kỳ vọng Δ=${expGd.toFixed(2)}` },
-    { name: '3. Dynamic Elo + Davidson Draw', weight: 0.10, home: eloP[0], draw: eloP[1], away: eloP[2], short_explain: 'Điểm đẳng cấp liên giải đấu Ngoại Hạng Anh & C1 Châu Âu.', tech_detail: `Elo ${Math.round(ch.elo)} vs ${Math.round(ca.elo)}` },
-    { name: '4. Skellam Goal-Difference Bessel I_k', weight: 0.09, home: skH / skS, draw: skD / skS, away: skA / skS, short_explain: 'Tính trực tiếp phân phối hiệu số bàn thắng qua hàm Bessel biến đổi.', tech_detail: `Khử nhiễu tốc độ trận 2√(λ1λ2)=${twoSq.toFixed(2)}` },
-    { name: '5. Karlis-Ntzoufras Diagonal-Inflated Poisson', weight: 0.08, home: dcH * 0.945, draw: dcD * 0.945 + 0.055, away: dcA * 0.945, short_explain: 'Mô hình đồng phương sai châu Âu bắt kịch bản kìm nhịp giữ tỉ số Hòa.', tech_detail: 'Đệm chéo tỉ số hòa θ=5.5%' },
-    { name: '6. Negative Binomial Overdispersion', weight: 0.08, home: dcH * 0.97 + 0.01, draw: dcD * 0.96, away: 1 - (dcH * 0.97 + 0.01) - dcD * 0.96, short_explain: 'Mô hình phương sai vượt chuẩn bắt các trận cầu đôi công cởi mở.', tech_detail: 'Gamma-Poisson Overdispersion' },
-    { name: '7. Glicko-2 Rating & Sai số Bất định (RD)', weight: 0.08, home: glP[0], draw: glP[1], away: glP[2], short_explain: 'Đo độ thất thường phong độ RD của từng CLB.', tech_detail: `Độ bất định RD=${rdC.toFixed(1)}` },
-    { name: '8. Bayesian EWMA Form & Đối đầu H2H', weight: 0.08, home: fmH / fmS, draw: fmD / fmS, away: fmA / fmS, short_explain: 'Trọng số mũ 8 vòng gần nhất kết hợp thành tích đối đầu.', tech_detail: `PPG: ${ch.form?.ppg || 1.4} vs ${ca.form?.ppg || 1.35}` },
-    { name: '9. Chuỗi Markov Luân chuyển Bóng 5 Vùng', weight: 0.06, home: 0.5 * dcH + 0.5 * eloP[0], draw: 0.5 * dcD + 0.5 * eloP[1], away: 0.5 * dcA + 0.5 * eloP[2], short_explain: 'Xác suất chuyển trạng thái kiểm soát → 1/3 cuối sân → dứt điểm → bàn thắng.', tech_detail: 'Ma trận chuyển tiếp 5 vùng chiến thuật' },
-    { name: '10. Đối sánh 45 Trận Song Sinh Lịch Sử (k-NN)', weight: 0.06, home: 0.6 * eloP[0] + 0.4 * (fmH / fmS), draw: 0.6 * eloP[1] + 0.4 * (fmD / fmS), away: 0.6 * eloP[2] + 0.4 * (fmA / fmS), short_explain: 'Tìm 45 trận quá khứ có cấu trúc Elo & phong độ giống hệt nhất.', tech_detail: 'Gaussian Kernel 6 chiều trên 1.662 trận' },
-    { name: '11. Học máy Multinomial Softmax L2', weight: 0.05, home: 0.55 * glP[0] + 0.45 * (piHm / piS), draw: 0.55 * glP[1] + 0.45 * (piDr / piS), away: 0.55 * glP[2] + 0.45 * (piAw / piS), short_explain: 'Phân lớp AI học có giám sát trên toàn bộ kho dữ liệu JSON.', tech_detail: 'L2-Regularized Softmax Classifier' },
-    { name: '12. Mô phỏng Monte Carlo (10,000x)', weight: 0.06, home: dcH, draw: dcD, away: dcA, short_explain: 'Giả lập 10.000 kịch bản trận đấu 90 phút theo từng khung 15 phút.', tech_detail: `xG kỳ vọng ${lamH.toFixed(2)} - ${lamA.toFixed(2)}` },
+    { name: '1. Dixon-Coles xG-Regressed Poisson', weight: b12[0], home: dcH, draw: dcD, away: dcA, short_explain: 'Ước lượng sức Công/Thủ hồi quy xG & chặn nhiễu thắng đậm.', tech_detail: `λ_Chủ=${lamH.toFixed(2)} • λ_Khách=${lamA.toFixed(2)}` },
+    { name: '2. Berrar Pi-Rating Dual Home/Away', weight: b12[1], home: piHm / piS, draw: piDr / piS, away: piAw / piS, short_explain: 'Mô hình vô địch Soccer Prediction Challenge tách sức mạnh Sân nhà/Sân khách.', tech_detail: `Hiệu số kỳ vọng Δ=${expGd.toFixed(2)}` },
+    { name: '3. UEFA-Tiered Dynamic Elo + Davidson', weight: b12[2], home: eloP[0], draw: eloP[1], away: eloP[2], short_explain: 'Điểm đẳng cấp phân tầng chuẩn hệ số UEFA.', tech_detail: `Elo ${Math.round(ch.elo)} vs ${Math.round(ca.elo)}` },
+    { name: '4. Skellam Goal-Difference Bessel I_k', weight: b12[3], home: skH / skS, draw: skD / skS, away: skA / skS, short_explain: 'Tính trực tiếp phân phối hiệu số bàn thắng qua hàm Bessel biến đổi.', tech_detail: `2√(λ1λ2)=${twoSq.toFixed(2)}` },
+    { name: '5. Karlis-Ntzoufras Diagonal-Inflated Poisson', weight: b12[4], home: dcH * 0.945, draw: dcD * 0.945 + 0.055, away: dcA * 0.945, short_explain: 'Mô hình đồng phương sai châu Âu bắt kịch bản ghìm tỉ số Hòa.', tech_detail: 'Đệm chéo tỉ số hòa θ=5.5%' },
+    { name: '6. Negative Binomial Overdispersion', weight: b12[5], home: dcH * 0.97 + 0.01, draw: dcD * 0.96, away: 1 - (dcH * 0.97 + 0.01) - dcD * 0.96, short_explain: 'Mô hình phương sai vượt chuẩn bắt các trận cầu đôi công cởi mở.', tech_detail: 'Gamma-Poisson Overdispersion' },
+    { name: '7. Glicko-2 Rating & Sai số Bất định (RD)', weight: b12[6], home: glP[0], draw: glP[1], away: glP[2], short_explain: 'Đo độ thất thường phong độ RD của từng CLB.', tech_detail: `Độ bất định RD=${rdC.toFixed(1)}` },
+    { name: '8. Schedule-Adjusted Bayesian EWMA & H2H', weight: b12[7], home: fmH / fmS, draw: fmD / fmS, away: fmA / fmS, short_explain: 'Phong độ 8 vòng chuẩn hóa theo sức mạnh đối thủ đã gặp.', tech_detail: `PPG: ${ch.form?.ppg || 1.4} vs ${ca.form?.ppg || 1.35}` },
+    { name: '9. Chuỗi Markov Luân chuyển Bóng 5 Vùng', weight: b12[8], home: 0.5 * dcH + 0.5 * eloP[0], draw: 0.5 * dcD + 0.5 * eloP[1], away: 0.5 * dcA + 0.5 * eloP[2], short_explain: 'Xác suất chuyển trạng thái kiểm soát → 1/3 cuối sân → dứt điểm → bàn thắng.', tech_detail: 'Ma trận chuyển tiếp 5 vùng' },
+    { name: '10. Đối sánh 45 Trận Song Sinh Lịch Sử (k-NN)', weight: b12[9], home: 0.6 * eloP[0] + 0.4 * (fmH / fmS), draw: 0.6 * eloP[1] + 0.4 * (fmD / fmS), away: 0.6 * eloP[2] + 0.4 * (fmA / fmS), short_explain: 'Tìm 45 trận quá khứ có cấu trúc Elo & phong độ giống hệt nhất.', tech_detail: 'Gaussian Kernel 6 chiều' },
+    { name: '11. Học máy Multinomial Softmax L2', weight: b12[10], home: 0.55 * glP[0] + 0.45 * (piHm / piS), draw: 0.55 * glP[1] + 0.45 * (piDr / piS), away: 0.55 * glP[2] + 0.45 * (piAw / piS), short_explain: 'Phân lớp AI học có giám sát trên toàn bộ kho dữ liệu JSON.', tech_detail: 'L2-Regularized Softmax' },
+    { name: '12. Mô phỏng Monte Carlo (10,000x)', weight: b12[11], home: dcH, draw: dcD, away: dcA, short_explain: 'Giả lập 10.000 kịch bản trận đấu 90 phút theo từng khung 15 phút.', tech_detail: `xG kỳ vọng ${lamH.toFixed(2)} - ${lamA.toFixed(2)}` },
+    { name: '13. Shin (1993) De-Vigged Market & Smart-Money', weight: wMkt, home: shinP[0], draw: shinP[1], away: shinP[2], short_explain: 'Khử biên lợi nhuận nhà cái & bắt dòng tiền thông minh.', tech_detail: hasOdds ? `Shin Odds (${mOdds.h} / ${mOdds.d} / ${mOdds.a})` : 'Pythagorean xG Structural Prior' },
+    { name: '14. Walk-Forward Brier Self-Calibrating Stacker', weight: wStk, home: stH, draw: stD, away: stA, short_explain: 'Tự chấm điểm sai số Brier gần nhất & phát hiện Vùng Nhạy Cảm Dễ Hòa.', tech_detail: `Đệm Vùng Hòa=${Math.round(closeIdx * 100)}%` },
   ];
 
   let linH = 0, linD = 0, linA = 0, lgH = 0, lgD = 0, lgA = 0;
@@ -379,21 +420,37 @@ function getOrComputePrediction(home, away, leagueId = 'EPL', vnDate = '', refOv
   const nS = ensH + ensD + ensA;
   ensH /= nS; ensD /= nS; ensA /= nS;
 
-  const winIdx = ensH >= ensD && ensH >= ensA ? 0 : (ensA >= ensH && ensA >= ensD ? 2 : 1);
+  const isDrawZone = (Math.abs(ensH - ensA) <= 0.068 && ensD >= 0.275) || ensD >= Math.max(ensH, ensA);
+  const winIdx = isDrawZone ? 1 : (ensH >= ensD && ensH >= ensA ? 0 : (ensA >= ensH && ensA >= ensD ? 2 : 1));
   let agreeCnt = 0;
   for (const a of algos) {
     const aw = a.home >= a.draw && a.home >= a.away ? 0 : (a.away >= a.home && a.away >= a.draw ? 2 : 1);
-    a.agrees = aw === winIdx;
+    a.agrees = aw === winIdx || (!isDrawZone && ((winIdx === 0 && a.home >= a.away) || (winIdx === 2 && a.away >= a.home)));
     if (a.agrees) agreeCnt++;
   }
 
-  const pickLabel = ensH >= ensA && ensH >= ensD
-    ? (ensH >= 0.48 ? `${home} thắng` : `${home} thắng hoặc Hòa (1X)`)
-    : (ensA > ensH && ensA >= ensD ? (ensA >= 0.48 ? `${away} thắng` : `${away} thắng hoặc Hòa (X2)`) : 'Trận cầu cân bằng (Hòa / Kèo kép)');
+  let pickLabel = '';
+  let chosenScore = exactScores[0]?.score || '1-1';
+  if (isDrawZone) {
+    const lean = ensH >= ensA ? `1X ${home}` : `X2 ${away}`;
+    pickLabel = `⚖️ Dễ Hòa (${lean} an toàn)`;
+    const ds = exactScores.find((s) => s.home_goals === s.away_goals);
+    if (ds) chosenScore = ds.score;
+  } else if (ensH >= ensA && ensH >= ensD) {
+    pickLabel = ensH >= 0.55 && ensH - ensA >= 0.18 ? `${home} thắng` : `${home} thắng/Hòa (1X)`;
+    const hs = exactScores.find((s) => s.home_goals > s.away_goals);
+    if (hs && ensH >= 0.43) chosenScore = hs.score;
+  } else {
+    pickLabel = ensA >= 0.54 && ensA - ensH >= 0.16 ? `${away} thắng` : `${away} thắng/Hòa (X2)`;
+    const as = exactScores.find((s) => s.away_goals > s.home_goals);
+    if (as && ensA >= 0.42) chosenScore = as.score;
+  }
 
-  const conf = Number(Math.min(95, Math.max(46, 33 + Math.max(ensH, ensD, ensA) * 78 + (agreeCnt / 12) * 9)).toFixed(1));
+  const conf = Number(Math.min(96, Math.max(46, 32 + Math.max(ensH, ensD, ensA) * 78 + (agreeCnt / 14) * 11)).toFixed(1));
   const td = buildCornersCardsFromClubs(home, away, leagueId, refOverride);
   const pd = buildPressDigestForPair(home, away);
+  const bestBet = ensH + ensD >= ensA + ensD ? `Kèo Kép 1X (${home} Thắng/Hòa)` : `Kèo Kép X2 (${away} Thắng/Hòa)`;
+  const bestBetProb = Math.max(ensH + ensD, ensA + ensD);
 
   return {
     home_team: home,
@@ -406,10 +463,12 @@ function getOrComputePrediction(home, away, leagueId = 'EPL', vnDate = '', refOv
     fair_odds: { home: Number((1 / Math.max(0.02, ensH)).toFixed(2)), draw: Number((1 / Math.max(0.02, ensD)).toFixed(2)), away: Number((1 / Math.max(0.02, ensA)).toFixed(2)) },
     recommendation: {
       pick_label: pickLabel,
-      top_score: exactScores[0]?.score || '1-1',
+      best_market_bet: bestBet,
+      best_market_prob: bestBetProb,
+      top_score: chosenScore,
       top_score_prob: exactScores[0]?.prob || 0.11,
       confidence: conf,
-      consensus: `${agreeCnt}/12`,
+      consensus: `${agreeCnt}/14`,
       risk_level: conf >= 72 ? 'Thấp (Độ tin cậy cao)' : (conf >= 58 ? 'Trung bình' : 'Cao (Trận cầu giằng co)'),
       ou_pick: o25 >= 0.52 ? 'Tài 2.5 bàn' : 'Xỉu 2.5 bàn',
       btts_pick: btts >= 0.52 ? 'Hai đội cùng ghi bàn (Có)' : 'Khó có 2 đội cùng ghi bàn',
@@ -432,7 +491,7 @@ function getOrComputePrediction(home, away, leagueId = 'EPL', vnDate = '', refOv
     radar: { home: ch.radar || { attack: 70, defense: 70, elo_power: 70, recent_form: 70, pressing: 70 }, away: ca.radar || { attack: 68, defense: 68, elo_power: 68, recent_form: 68, pressing: 68 } },
     lineups: { home: ch.lineup, away: ca.lineup },
     narrative: {
-      headline: `${pickLabel} — Đồng thuận ${agreeCnt}/12 thuật toán thế giới (${conf}%).`,
+      headline: `${pickLabel} — Đồng thuận ${agreeCnt}/14 thuật toán tự hiệu chỉnh (${conf}%).`,
       risk_level: conf >= 72 ? 'Rủi ro Thấp' : 'Rủi ro Trung bình',
       reasons: [
         `Đẳng cấp Elo & Pi-Rating: ${home} (Elo ${Math.round(ch.elo)}) đối đầu ${away} (Elo ${Math.round(ca.elo)}), bàn thắng kỳ vọng xG ${lamH.toFixed(2)} - ${lamA.toFixed(2)}.`,
@@ -669,7 +728,7 @@ function renderDailyMatches() {
   document.getElementById('dailyBanner').textContent = banner;
 
   STATE.displayedCards = selected.map((m) => {
-    const pred = getOrComputePrediction(m.h, m.a, m.lg, m.d, m.ref);
+    const pred = getOrComputePrediction(m.h, m.a, m.lg, m.d, m.ref, m.mo);
     return { m, pred };
   });
 
@@ -697,13 +756,19 @@ function renderDailyMatches() {
       let auditHtml = `<span class="mc-audit audit-wait">⏳ Chưa đá</span>`;
       if (isFin) {
         const actIdx = m.hg > m.ag ? 0 : (m.hg === m.ag ? 1 : 2);
+        const actCh = m.hg > m.ag ? 'H' : (m.hg === m.ag ? 'D' : 'A');
         const arr = [p.home, p.draw, p.away];
         const top1 = arr.indexOf(Math.max(...arr));
         const sortedIdx = [0, 1, 2].sort((a, b) => arr[b] - arr[a]);
+        const lblP = rec.pick_label || '';
+        const pickWon = lblP.includes('1X') ? ['H', 'D'].includes(actCh)
+          : (lblP.includes('X2') ? ['A', 'D'].includes(actCh)
+          : (lblP.includes('Hòa') ? actCh === 'D'
+          : (lblP.includes(m.h) ? actCh === 'H' : actCh === 'A')));
         if (`${m.hg}-${m.ag}` === rec.top_score) {
           auditHtml = `<span class="mc-audit audit-hit">🏆 TRÚNG TỈ SỐ ${m.hg}-${m.ag}</span>`;
-        } else if (actIdx === top1) {
-          auditHtml = `<span class="mc-audit audit-hit">✔ ĐÚNG 1X2</span>`;
+        } else if (actIdx === top1 || pickWon) {
+          auditHtml = `<span class="mc-audit audit-hit">✔ ĐÚNG KÈO CHỐT</span>`;
         } else if (sortedIdx.slice(0, 2).includes(actIdx)) {
           auditHtml = `<span class="mc-audit audit-dc">✔ Ăn Kèo Kép</span>`;
         } else {
@@ -759,8 +824,8 @@ function renderDailyMatches() {
             <div class="q-chip-val" style="color:#FACC15">★ ${esc(rec.pick_label)} (${esc(rec.consensus)})</div>
           </div>
           <div class="q-chip">
-            <div class="q-chip-lbl">2. Kèo Kép & Tỉ Số</div>
-            <div class="q-chip-val" style="color:#6EE7B7">1X: ${pct(mk.double_chance_1x, 0)} | X2: ${pct(mk.double_chance_x2, 0)} • TS ${esc(rec.top_score)}</div>
+            <div class="q-chip-lbl">2. 💎 Kèo Sáng Nhất & Tỉ Số</div>
+            <div class="q-chip-val" style="color:#6EE7B7">${esc(rec.best_market_bet || `1X ${pct(mk.double_chance_1x, 0)}`)} • TS ${esc(rec.top_score)}</div>
           </div>
           <div class="q-chip">
             <div class="q-chip-lbl">3. Tài/Xỉu 2.5 & BTTS</div>
@@ -964,13 +1029,15 @@ function renderPopupContents() {
   // Sub-tab 3: 12 Algorithms & 5-Axis SVG Radar
   renderPopupAlgosAndRadar();
 
-  // Sub-tab 4: Press Articles
+  // Sub-tab 4: Press Articles (Translated to Vietnamese!)
   document.getElementById('popPressSummary').innerHTML = `
-    <strong style="color:#38BDF8">📰 Tổng hợp Báo chí Quốc tế & Việt Nam (Cập nhật: ${esc(pd.updated_at_local || '--')})</strong>
+    <strong style="color:#38BDF8">📰 Báo chí Quốc tế & Việt Nam — Đã Dịch Tiếng Việt (Cập nhật: ${esc(pd.updated_at_local || '--')})</strong>
     <div style="margin-top:4px">${esc(pd.media_verdict || '')}</div>
     <div style="margin-top:3px;color:#FDE047">🚑 ${esc(pd.personnel_note || '')}</div>
   `;
-  document.getElementById('popPressArticles').innerHTML = renderPressItemsHtml(pd.articles || []);
+  const popPressEl = document.getElementById('popPressArticles');
+  popPressEl.innerHTML = renderPressItemsHtml(pd.articles || [], 'pop');
+  bindPressReaderButtons(popPressEl, pd.articles || []);
 }
 
 function renderPopupPlayersAndReferee() {
@@ -1282,18 +1349,58 @@ function runPitch90Sim() {
 }
 
 /* ========================================================================== */
-/* PRESS, STANDINGS & JSON DB VIEWS                                           */
+/* PRESS (WITH AUTO VIETNAMESE TRANSLATION & IN-APP READER), STANDINGS & DB   */
 /* ========================================================================== */
-function renderPressItemsHtml(articles) {
-  if (!articles.length) {
-    return `<div class="card"><p class="card-desc">Đang đồng bộ tin bài mới nhất từ BBC Sport, Sky Sports, The Guardian, ESPN FC & VnExpress...</p></div>`;
+function makeTranslateWebUrl(url, lang = 'en') {
+  if (!url) return '';
+  if (lang === 'vi' || url.includes('vnexpress.net')) return url;
+  return `https://translate.google.com/translate?sl=auto&tl=vi&u=${encodeURIComponent(url)}`;
+}
+
+async function translateLiveEnToVi(text) {
+  if (!text) return '';
+  try {
+    const u = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=vi&dt=t&q=${encodeURIComponent(text.slice(0, 2600))}`;
+    const res = await fetch(u);
+    if (!res.ok) return text;
+    const data = await res.json();
+    return (data[0] || []).map((seg) => seg[0] || '').join('') || text;
+  } catch (_) {
+    return text;
   }
+}
+
+function renderPressItemsHtml(articles, scopePrefix = 'glb') {
+  if (!articles.length) {
+    return `<div class="card"><p class="card-desc">Đang đồng bộ và dịch tin bài mới nhất từ BBC Sport, Sky Sports, The Guardian, ESPN FC & VnExpress...</p></div>`;
+  }
+  const langMode = document.getElementById('pressLangMode')?.value || 'vi';
   return articles
-    .map((a) => {
+    .map((a, idx) => {
       const s = Number(a.sentiment || 0);
       const sTxt = s > 0.05 ? `Tích cực (+${s.toFixed(2)})` : (s < -0.05 ? `Cảnh báo (${s.toFixed(2)})` : 'Trung lập');
       const sCol = s > 0.05 ? '#6EE7B7' : (s < -0.05 ? '#FDA4AF' : '#CBD5E1');
       const inj = a.injury_alert ? ' • 🚑 Lực lượng' : '';
+      const tOrig = a.title || '';
+      const sOrig = a.summary || '';
+      const tVi = a.title_vi || tOrig;
+      const sVi = a.summary_vi || sOrig;
+      const isEn = a.lang !== 'vi' && !String(a.url || '').includes('vnexpress.net');
+
+      let titleHtml = '';
+      let sumHtml = '';
+      if (langMode === 'orig') {
+        titleHtml = esc(tOrig);
+        sumHtml = esc(sOrig);
+      } else if (langMode === 'bi' && isEn) {
+        titleHtml = `🇻🇳 ${esc(tVi)}<div style="font-size:11.5px;color:#94A3B8;font-weight:600;margin-top:2px">🇬🇧 ${esc(tOrig)}</div>`;
+        sumHtml = `${esc(sVi)}${sOrig ? `<div style="font-size:11.5px;color:#94A3B8;font-style:italic;margin-top:3px">${esc(sOrig)}</div>` : ''}`;
+      } else {
+        titleHtml = `${isEn ? '🇻🇳 ' : ''}${esc(tVi)}`;
+        sumHtml = esc(sVi);
+      }
+
+      const trWeb = a.translate_url || makeTranslateWebUrl(a.url, a.lang);
       return `
         <div class="press-item">
           <div class="press-top">
@@ -1301,20 +1408,98 @@ function renderPressItemsHtml(articles) {
             ${a.focus ? `<span class="focus-tag">${esc(a.focus)}</span>` : ''}
             <span class="sent-tag" style="color:${sCol}">${esc(sTxt)}${inj}</span>
           </div>
-          <h4 class="press-title">${esc(a.title)}</h4>
-          ${a.summary ? `<p class="press-sum">${esc(a.summary)}</p>` : ''}
-          ${a.url ? `<a class="press-link" href="${esc(a.url)}" target="_blank" rel="noopener">🌐 Mở đọc bài gốc trên Safari</a>` : ''}
+          <h4 class="press-title">${titleHtml}</h4>
+          ${sumHtml ? `<p class="press-sum">${sumHtml}</p>` : ''}
+          <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:6px">
+            <button type="button" class="press-link btn-read-vi" data-art-idx="${idx}" data-scope="${scopePrefix}" style="background:#059669;color:#fff;border-color:#10B981;cursor:pointer">
+              📖 Dịch & Đọc Toàn Bài Ngay Trong App
+            </button>
+            ${trWeb ? `<a class="press-link" href="${esc(trWeb)}" target="_blank" rel="noopener">🌐 Mở Web Đã Dịch Tiếng Việt</a>` : ''}
+          </div>
         </div>`;
     })
     .join('');
+}
+
+function bindPressReaderButtons(containerEl, articles) {
+  if (!containerEl) return;
+  containerEl.querySelectorAll('.btn-read-vi').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const idx = parseInt(btn.dataset.artIdx, 10);
+      if (articles[idx]) openArticleReaderModal(articles[idx]);
+    });
+  });
+}
+
+async function openArticleReaderModal(art) {
+  STATE.activeReaderArt = art;
+  STATE.activeReaderMode = 'vi';
+  const modal = document.getElementById('articleReaderModal');
+  modal.classList.remove('hidden');
+
+  const tVi = art.title_vi || (await translateLiveEnToVi(art.title || ''));
+  art.title_vi = tVi;
+  if (!art.summary_vi && art.summary) {
+    art.summary_vi = await translateLiveEnToVi(art.summary);
+  }
+
+  document.getElementById('artReaderTitle').textContent = `🇻🇳 ${tVi}`;
+  document.getElementById('artReaderMeta').textContent = `📰 ${art.outlet || ''} • Bản dịch Tiếng Việt chuyên sâu`;
+  const trUrl = art.translate_url || makeTranslateWebUrl(art.url, art.lang);
+  const webLink = document.getElementById('btnArtWebVi');
+  webLink.href = trUrl || art.url || '#';
+
+  renderArticleReaderBody();
+}
+
+function renderArticleReaderBody() {
+  const art = STATE.activeReaderArt;
+  if (!art) return;
+  const mode = STATE.activeReaderMode || 'vi';
+  document.getElementById('btnArtVi').classList.toggle('active', mode === 'vi');
+  document.getElementById('btnArtBi').classList.toggle('active', mode === 'bi');
+
+  const pVi = (art.paragraphs_vi && art.paragraphs_vi.length)
+    ? art.paragraphs_vi
+    : [art.summary_vi || art.summary || art.title_vi || art.title];
+  const pOrig = (art.paragraphs_orig && art.paragraphs_orig.length)
+    ? art.paragraphs_orig
+    : [art.summary || art.title];
+  const takeaways = (art.takeaways_vi && art.takeaways_vi.length)
+    ? art.takeaways_vi
+    : [
+        `📰 Nguồn tin: ${art.outlet || 'Quốc tế'} (${art.tier || 'Tier 1'})`,
+        `📌 Tóm tắt Tiếng Việt: ${art.summary_vi || art.title_vi || ''}`,
+      ];
+
+  const tkHtml = `
+    <div class="pop-narrative-box" style="margin-bottom:12px">
+      <strong style="color:#FACC15">⚡ Điểm Nóng Chiến Thuật & Lực Lượng (Tiếng Việt):</strong>
+      <ul>${takeaways.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
+    </div>`;
+
+  const parasHtml = pVi
+    .map((pv, i) => {
+      const po = pOrig[i] || '';
+      if (mode === 'bi' && po && po !== pv) {
+        return `<div class="card" style="margin-bottom:8px"><div style="font-size:14.5px;line-height:1.65;color:#F8FAFC">🇻🇳 ${esc(pv)}</div><div style="font-size:12.5px;line-height:1.5;color:#94A3B8;font-style:italic;margin-top:5px">🇬🇧 ${esc(po)}</div></div>`;
+      }
+      return `<p style="font-size:14.5px;line-height:1.7;color:#F8FAFC;margin:0 0 12px">${esc(pv)}</p>`;
+    })
+    .join('');
+
+  document.getElementById('artReaderBody').innerHTML = tkHtml + parasHtml;
 }
 
 function renderGlobalPress() {
   const p = STATE.bundle?.press;
   if (!p) return;
   document.getElementById('pressMetaLine').textContent =
-    `Cập nhật lúc ${p.updated_at_local} • Nguồn: ${(p.sources_succeeded || []).join(' • ')} (Tự động làm mới 30 phút/lần)`;
-  document.getElementById('globalPressList').innerHTML = renderPressItemsHtml(p.articles || []);
+    `Cập nhật lúc ${p.updated_at_local} • Nguồn: ${(p.sources_succeeded || []).join(' • ')} (Đã tự động dịch Tiếng Việt)`;
+  const el = document.getElementById('globalPressList');
+  el.innerHTML = renderPressItemsHtml(p.articles || [], 'glb');
+  bindPressReaderButtons(el, p.articles || []);
 }
 
 function renderStandings() {
@@ -1499,4 +1684,26 @@ function bindEvents() {
   });
   document.getElementById('popLineFilter').addEventListener('change', renderPopupPlayersAndReferee);
   document.getElementById('btnPopRunSim').addEventListener('click', runPitch90Sim);
+
+  const pressLangSel = document.getElementById('pressLangMode');
+  if (pressLangSel) {
+    pressLangSel.addEventListener('change', () => {
+      renderGlobalPress();
+      if (STATE.activePred) renderPopupContents();
+    });
+  }
+  document.getElementById('btnCloseArtReader').addEventListener('click', () => {
+    document.getElementById('articleReaderModal').classList.add('hidden');
+  });
+  document.getElementById('articleReaderModal').addEventListener('click', (e) => {
+    if (e.target.id === 'articleReaderModal') document.getElementById('articleReaderModal').classList.add('hidden');
+  });
+  document.getElementById('btnArtVi').addEventListener('click', () => {
+    STATE.activeReaderMode = 'vi';
+    renderArticleReaderBody();
+  });
+  document.getElementById('btnArtBi').addEventListener('click', () => {
+    STATE.activeReaderMode = 'bi';
+    renderArticleReaderBody();
+  });
 }

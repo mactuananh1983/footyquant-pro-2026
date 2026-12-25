@@ -1,4 +1,4 @@
-const CACHE_NAME = 'footyquant-ios-v2026-4';
+const CACHE_NAME = 'footyquant-ios-v2026-5';
 const CORE_ASSETS = [
   './',
   './index.html',

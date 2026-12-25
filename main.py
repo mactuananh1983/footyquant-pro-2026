@@ -120,15 +120,15 @@ def _run_smoke_test() -> int:
     qr_dlg.close()
     srv.stop()
 
-    # Assert JSON DB & 12-Algorithm World-Class Engine integrity
+    # Assert JSON DB & 14-Algorithm Self-Calibrating Engine integrity
     if win.dataset.get("total_files", 0) < 6 or win.dataset.get("total_matches", 0) < 1500:
         return 2
-    if not win.current_prediction or len(win.current_prediction.get("algorithms_breakdown", [])) != 12:
+    if not win.current_prediction or len(win.current_prediction.get("algorithms_breakdown", [])) != 14:
         return 3
 
     print(
         f"[SMOKE-TEST OK] Native PySide6 GUI verified | JSON files={win.dataset['total_files']} | "
-        f"Matches={win.dataset['total_matches']} | Algorithms=12 | Active match="
+        f"Matches={win.dataset['total_matches']} | Algorithms=14 | Active match="
         f"{win.current_prediction['home_team']} vs {win.current_prediction['away_team']}"
     )
     QTimer.singleShot(100, win.close)

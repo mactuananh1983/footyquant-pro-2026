@@ -12,6 +12,7 @@ Native PySide6 Dialogs for FootyQuant Pro 2026:
 """
 from __future__ import annotations
 
+import html as _html
 import random
 import socket
 import threading
@@ -20,7 +21,7 @@ from http.server import ThreadingHTTPServer
 from typing import Any, Dict, List, Optional
 
 import qrcode
-from PySide6.QtCore import Qt
+from PySide6.QtCore import QThread, Qt, Signal
 from PySide6.QtGui import QColor, QFont, QGuiApplication, QImage, QPainter, QPixmap
 from PySide6.QtWidgets import (
     QAbstractItemView,
@@ -43,6 +44,7 @@ from PySide6.QtWidgets import (
 )
 
 from backend.engine import FootballProbabilityEngine
+from backend.press_intel import fetch_and_translate_full_article, make_google_translate_web_url
 from backend.server import FootyQuantRequestHandler, reload_engine
 
 from .table_utils import (
@@ -122,8 +124,9 @@ class MatchDeepPopupDialog(QDialog):
         top_row.addStretch(1)
 
         rec = pred["recommendation"]
+        best_mkt = rec.get("best_market_bet", rec["pick_label"])
         lbl_badge = QLabel(
-            f"★ CHỐT: {rec['pick_label'].upper()}  |  ĐỒNG THUẬN: {rec['consensus']} THUẬT TOÁN ({rec['confidence']}%)"
+            f"★ CHỐT: {rec['pick_label'].upper()}  |  💎 SÁNG NHẤT: {best_mkt}  |  ĐỒNG THUẬN: {rec['consensus']} ({rec['confidence']}%)"
         )
         lbl_badge.setStyleSheet(
             "background-color: #059669; color: #FFFFFF; font-weight: 900; font-size: 12px; "
@@ -171,8 +174,8 @@ class MatchDeepPopupDialog(QDialog):
         self.sub_tabs = QTabWidget()
         self.sub_tabs.addTab(self._build_subtab_all_markets(), "🎯 Tổng Hợp Mọi Kèo & Tỉ Số 6×6")
         self.sub_tabs.addTab(self._build_subtab_players_corners_cards(), "🧤 22 Cầu Thủ (4 Tuyến) • Góc • Thẻ & Trọng Tài")
-        self.sub_tabs.addTab(self._build_subtab_12_algorithms(), "⚖️ Hội Đồng 12 Thuật Toán Thế Giới")
-        self.sub_tabs.addTab(self._build_subtab_press_media(), "📰 Nhận Định Báo Chí Uy Tín Quốc Tế")
+        self.sub_tabs.addTab(self._build_subtab_12_algorithms(), "⚖️ Hội Đồng 14 Thuật Toán Tự Hiệu Chỉnh")
+        self.sub_tabs.addTab(self._build_subtab_press_media(), "📰 Báo Chí Quốc Tế (Đã Dịch Tiếng Việt)")
         self.sub_tabs.addTab(self._build_subtab_2d_simulator(), "🏟️ Sân 2D & Mô Phỏng 90 Phút")
         self.sub_tabs.setCurrentIndex(initial_tab)
         root.addWidget(self.sub_tabs, stretch=1)
@@ -450,7 +453,7 @@ class MatchDeepPopupDialog(QDialog):
         return w
 
     # ------------------------------------------------------------------
-    # SUB-TAB 4: REPUTABLE INTERNATIONAL & VN PRESS INTELLIGENCE
+    # SUB-TAB 4: REPUTABLE INTERNATIONAL & VN PRESS INTELLIGENCE (AUTO-TRANSLATED TO VIETNAMESE!)
     # ------------------------------------------------------------------
     def _build_subtab_press_media(self) -> QWidget:
         w = QWidget()
@@ -464,28 +467,53 @@ class MatchDeepPopupDialog(QDialog):
         hl = QVBoxLayout(hdr)
         hl.setContentsMargins(14, 10, 14, 10)
 
+        top_hdr_row = QHBoxLayout()
         lbl1 = QLabel(
-            f"📰 TỔNG HỢP NHẬN ĐỊNH BÁO CHÍ UY TÍN (Cập nhật lúc: {pd.get('updated_at_local', '--')} • Tự động làm mới mỗi 30 phút)"
+            f"📰 BÁO CHÍ QUỐC TẾ & VN — ĐÃ TỰ ĐỘNG DỊCH TIẾNG VIỆT (Cập nhật: {pd.get('updated_at_local', '--')})"
         )
         lbl1.setStyleSheet("color: #38BDF8; font-weight: 900; font-size: 13px;")
-        hl.addWidget(lbl1)
+        top_hdr_row.addWidget(lbl1, stretch=1)
 
-        lbl2 = QLabel(f"• {pd.get('media_verdict', '')}\n• Tình hình lực lượng trên báo chí: {pd.get('personnel_note', '')}")
+        top_hdr_row.addWidget(QLabel("Chế độ ngôn ngữ:"))
+        self.cmb_pop_press_lang = QComboBox()
+        self.cmb_pop_press_lang.addItem("🇻🇳 Bản dịch Tiếng Việt (Mặc định)", "vi")
+        self.cmb_pop_press_lang.addItem("🇻🇳 + 🇬🇧 Song ngữ Việt - Anh", "bi")
+        self.cmb_pop_press_lang.addItem("🇬🇧 Nguyên bản Tiếng Anh", "orig")
+        self.cmb_pop_press_lang.currentIndexChanged.connect(self._populate_popup_press_rows)
+        top_hdr_row.addWidget(self.cmb_pop_press_lang)
+        hl.addLayout(top_hdr_row)
+
+        lbl2 = QLabel(
+            f"• {pd.get('media_verdict', '')}\n"
+            f"• Tình hình lực lượng: {pd.get('personnel_note', '')}\n"
+            f"💡 Nháy đúp vào dòng bất kỳ hoặc bấm '📖 Dịch & Đọc Toàn Bài' để đọc trọn vẹn bài báo bằng Tiếng Việt ngay trong phần mềm!"
+        )
         lbl2.setWordWrap(True)
-        lbl2.setStyleSheet("color: #E2E8F0; font-size: 12.5px;")
+        lbl2.setStyleSheet("color: #E2E8F0; font-size: 12.2px;")
         hl.addWidget(lbl2)
         lay.addWidget(hdr)
 
-        arts = pd.get("articles", [])
-        self.tbl_press = QTableWidget(len(arts), 5)
-        self.tbl_press.setHorizontalHeaderLabels(["Tờ Báo Uy Tín", "Trọng Tâm", "Tín Hiệu", "Tiêu Đề & Nhận Định Chuyên Gia", "Mở Đọc Gốc"])
+        self._pop_press_articles = pd.get("articles", [])
+        self.tbl_press = QTableWidget(len(self._pop_press_articles), 6)
+        self.tbl_press.setHorizontalHeaderLabels([
+            "Tờ Báo Uy Tín", "Trọng Tâm", "Tín Hiệu", "Tiêu Đề & Tóm Tắt (Tiếng Việt)", "Đọc Toàn Bài (Dịch Việt)", "Mở Web Dịch Việt"
+        ])
         configure_readable_table(
             self.tbl_press,
             sortable=False,
             wrap_cols=(3,),
-            min_widths={0: 140, 1: 125, 2: 145, 3: 390, 4: 132},
+            min_widths={0: 145, 1: 120, 2: 140, 3: 390, 4: 150, 5: 135},
             max_single_line_width=280,
         )
+        self.tbl_press.cellDoubleClicked.connect(self._on_pop_press_double_clicked)
+        self._populate_popup_press_rows()
+        lay.addWidget(self.tbl_press, stretch=1)
+        return w
+
+    def _populate_popup_press_rows(self) -> None:
+        arts = self._pop_press_articles
+        lang_mode = str(self.cmb_pop_press_lang.currentData() or "vi")
+        self.tbl_press.setRowCount(len(arts))
 
         for i, art in enumerate(arts):
             self.tbl_press.setItem(i, 0, QTableWidgetItem(f"{art.get('outlet', '')}"))
@@ -497,21 +525,49 @@ class MatchDeepPopupDialog(QDialog):
             it_s.setForeground(QColor("#6EE7B7") if s > 0.05 else (QColor("#FDA4AF") if s < -0.05 else QColor("#CBD5E1")))
             self.tbl_press.setItem(i, 2, it_s)
 
-            summary = art.get("summary", "")
-            full_t = f"{art.get('title', '')}" + (f" — {summary}" if summary else "")
-            self.tbl_press.setItem(i, 3, QTableWidgetItem(full_t))
+            t_orig = art.get("title", "")
+            s_orig = art.get("summary", "")
+            t_vi = art.get("title_vi") or t_orig
+            s_vi = art.get("summary_vi") or s_orig
+
+            if lang_mode == "orig":
+                full_t = f"{t_orig}" + (f" — {s_orig}" if s_orig else "")
+            elif lang_mode == "bi" and art.get("lang") != "vi":
+                full_t = f"🇻🇳 {t_vi}" + (f" — {s_vi}" if s_vi else "") + f"\n🇬🇧 [Gốc] {t_orig}"
+            else:
+                prefix = "🇻🇳 " if art.get("lang") != "vi" else ""
+                full_t = f"{prefix}{t_vi}" + (f" — {s_vi}" if s_vi else "")
+
+            it_txt = QTableWidgetItem(full_t)
+            it_txt.setToolTip(
+                f"<div style='max-width:460px;'><b>🇻🇳 Tiếng Việt:</b> {_html.escape(t_vi)}<br>{_html.escape(s_vi)}"
+                f"<hr><b>🇬🇧 Nguyên bản:</b> {_html.escape(t_orig)}</div>"
+            )
+            self.tbl_press.setItem(i, 3, it_txt)
+
+            btn_read = QPushButton("📖 Dịch & Đọc Bài")
+            btn_read.setObjectName("EmeraldBtn")
+            btn_read.clicked.connect(lambda _=False, a_obj=art: self._open_in_app_article_reader(a_obj))
+            self.tbl_press.setCellWidget(i, 4, btn_read)
 
             url = art.get("url", "")
-            btn_open = QPushButton("🌐 Mở bài báo")
-            if url:
-                btn_open.clicked.connect(lambda _=False, u=url: webbrowser.open(u))
+            tr_url = art.get("translate_url") or make_google_translate_web_url(url, art.get("lang", "en"))
+            btn_open = QPushButton("🌐 Web Tiếng Việt")
+            if tr_url:
+                btn_open.clicked.connect(lambda _=False, u=tr_url: webbrowser.open(u))
             else:
                 btn_open.setEnabled(False)
-            self.tbl_press.setCellWidget(i, 4, btn_open)
+            self.tbl_press.setCellWidget(i, 5, btn_open)
 
         autofit_table_columns(self.tbl_press)
-        lay.addWidget(self.tbl_press, stretch=1)
-        return w
+
+    def _on_pop_press_double_clicked(self, row: int, _col: int) -> None:
+        if 0 <= row < len(self._pop_press_articles):
+            self._open_in_app_article_reader(self._pop_press_articles[row])
+
+    def _open_in_app_article_reader(self, art: dict) -> None:
+        dlg = PressArticleReaderDialog(art, self)
+        dlg.exec()
 
     # ------------------------------------------------------------------
     # SUB-TAB 5: INTERACTIVE 2D PITCH & 90-MIN MATCH SIMULATOR
@@ -562,6 +618,222 @@ class MatchDeepPopupDialog(QDialog):
         )
         self.txt_pop_feed.clear()
         self.popup_pitch.start_simulation(sim, interval_ms=55)
+
+
+# ==============================================================================
+# 1B. IN-APP BILINGUAL VIETNAMESE PRESS ARTICLE READER & LIVE TRANSLATOR DIALOG
+# ==============================================================================
+class _FullArticleTranslateWorker(QThread):
+    finishedDoc = Signal(dict)
+    failedDoc = Signal(str)
+
+    def __init__(self, article: dict) -> None:
+        super().__init__()
+        self._article = article
+
+    def run(self) -> None:
+        try:
+            doc = fetch_and_translate_full_article(self._article)
+            self.finishedDoc.emit(doc)
+        except Exception as exc:
+            self.failedDoc.emit(str(exc))
+
+
+class PressArticleReaderDialog(QDialog):
+    """
+    Dedicated In-App Vietnamese Sports Press Reader & Full-Text Translator.
+    Scrapes the full article from BBC Sport / Sky Sports / The Guardian / ESPN / VnExpress
+    and displays a clean, ad-free Vietnamese translation (or Bilingual Vietnamese-English comparison).
+    """
+
+    def __init__(self, article: dict, parent: QWidget | None = None) -> None:
+        super().__init__(parent)
+        self._article = article
+        self._doc: Optional[dict] = None
+        self._mode: str = "vi"  # 'vi', 'bi', 'orig'
+        self._font_px: int = 14
+        self._worker: Optional[_FullArticleTranslateWorker] = None
+
+        outlet = article.get("outlet", "Báo Thể Thao Quốc Tế")
+        self.setWindowTitle(f"📖 Đọc & Dịch Toàn Văn Bài Báo Tiếng Việt — {outlet}")
+        self.resize(940, 720)
+        self.setMinimumSize(680, 520)
+
+        lay = QVBoxLayout(self)
+        lay.setContentsMargins(14, 12, 14, 12)
+        lay.setSpacing(10)
+
+        # Header & Language Mode Switcher
+        top_card = QFrame()
+        top_card.setObjectName("HeroCardPrimary")
+        tl = QVBoxLayout(top_card)
+        tl.setContentsMargins(14, 10, 14, 10)
+        tl.setSpacing(6)
+
+        t_vi = article.get("title_vi") or article.get("title", "")
+        self.lbl_title = QLabel(f"🇻🇳 {t_vi}")
+        self.lbl_title.setWordWrap(True)
+        self.lbl_title.setStyleSheet("font-size: 15.5px; font-weight: 900; color: #FACC15;")
+        tl.addWidget(self.lbl_title)
+
+        ctrl_row = QHBoxLayout()
+        self.lbl_meta = QLabel(f"📰 {outlet}  •  🕒 Đang tải & dịch toàn bộ nội dung bài báo sang Tiếng Việt...")
+        self.lbl_meta.setStyleSheet("color: #A7F3D0; font-weight: 700; font-size: 12px;")
+        ctrl_row.addWidget(self.lbl_meta, stretch=1)
+
+        self.btn_mode_vi = QPushButton("🇻🇳 Tiếng Việt Đầy Đủ")
+        self.btn_mode_vi.setObjectName("EmeraldBtn")
+        self.btn_mode_vi.clicked.connect(lambda: self._set_mode("vi"))
+        ctrl_row.addWidget(self.btn_mode_vi)
+
+        self.btn_mode_bi = QPushButton("🇻🇳 + 🇬🇧 Song Ngữ")
+        self.btn_mode_bi.clicked.connect(lambda: self._set_mode("bi"))
+        ctrl_row.addWidget(self.btn_mode_bi)
+
+        self.btn_mode_orig = QPushButton("🇬🇧 Bản Gốc")
+        self.btn_mode_orig.clicked.connect(lambda: self._set_mode("orig"))
+        ctrl_row.addWidget(self.btn_mode_orig)
+
+        btn_zoom_out = QPushButton("A-")
+        btn_zoom_out.setMaximumWidth(38)
+        btn_zoom_out.clicked.connect(lambda: self._change_font(-1))
+        ctrl_row.addWidget(btn_zoom_out)
+
+        btn_zoom_in = QPushButton("A+")
+        btn_zoom_in.setMaximumWidth(38)
+        btn_zoom_in.clicked.connect(lambda: self._change_font(1))
+        ctrl_row.addWidget(btn_zoom_in)
+
+        tl.addLayout(ctrl_row)
+        lay.addWidget(top_card)
+
+        self.browser = QTextBrowser()
+        self.browser.setOpenExternalLinks(True)
+        self.browser.setStyleSheet(
+            "background-color: #0F172A; color: #F1F5F9; border: 1px solid #1E293B; "
+            "border-radius: 10px; padding: 14px;"
+        )
+        s_vi = article.get("summary_vi") or article.get("summary", "")
+        self.browser.setHtml(
+            f"<p style='color:#38BDF8;font-weight:700;'>⏳ Đang trích xuất và dịch toàn văn từ { _html.escape(outlet) }...</p>"
+            f"<p style='font-size:14px;line-height:1.6;'>{ _html.escape(s_vi) }</p>"
+        )
+        lay.addWidget(self.browser, stretch=1)
+
+        foot = QHBoxLayout()
+        btn_copy = QPushButton("📋 Sao chép Bản Dịch Tiếng Việt")
+        btn_copy.clicked.connect(self._copy_vi_text)
+        foot.addWidget(btn_copy)
+
+        url = article.get("url", "")
+        tr_url = article.get("translate_url") or make_google_translate_web_url(url, article.get("lang", "en"))
+        btn_web_vi = QPushButton("🌐 Mở Trang Web Đã Dịch Tiếng Việt Trên Trình Duyệt")
+        if tr_url:
+            btn_web_vi.clicked.connect(lambda: webbrowser.open(tr_url))
+        else:
+            btn_web_vi.setEnabled(False)
+        foot.addWidget(btn_web_vi)
+
+        if url and article.get("lang") != "vi":
+            btn_web_en = QPushButton("🔗 Trang Gốc (EN)")
+            btn_web_en.clicked.connect(lambda: webbrowser.open(url))
+            foot.addWidget(btn_web_en)
+
+        foot.addStretch(1)
+        btn_close = QPushButton("✖ Đóng Trình Đọc Báo")
+        btn_close.setObjectName("PrimaryBtn")
+        btn_close.clicked.connect(self.accept)
+        foot.addWidget(btn_close)
+        lay.addLayout(foot)
+
+        self._start_translation()
+
+    def closeEvent(self, event: Any) -> None:  # noqa: N802
+        if self._worker and self._worker.isRunning():
+            self._worker.wait(3500)
+        super().closeEvent(event)
+
+    def _start_translation(self) -> None:
+        w = _FullArticleTranslateWorker(self._article)
+        self._worker = w
+        w.finishedDoc.connect(self._on_doc_ready)
+        w.failedDoc.connect(self._on_doc_failed)
+        w.start()
+
+    def _on_doc_ready(self, doc: dict) -> None:
+        self._doc = doc
+        n_p = len(doc.get("paragraphs_vi", []))
+        self.lbl_title.setText(f"🇻🇳 {doc.get('title_vi') or self._article.get('title', '')}")
+        self.lbl_meta.setText(
+            f"📰 {doc.get('outlet', '')}  •  ✔ Đã dịch đầy đủ {n_p} đoạn văn sang Tiếng Việt"
+        )
+        self._render_doc()
+
+    def _on_doc_failed(self, err: str) -> None:
+        self.lbl_meta.setText(f"⚠ Lưu ý tải toàn văn ({err}) — Hiển thị bản dịch tóm tắt có sẵn")
+
+    def _set_mode(self, mode: str) -> None:
+        self._mode = mode
+        for b, m in ((self.btn_mode_vi, "vi"), (self.btn_mode_bi, "bi"), (self.btn_mode_orig, "orig")):
+            b.setObjectName("EmeraldBtn" if mode == m else "")
+            b.style().unpolish(b)
+            b.style().polish(b)
+        self._render_doc()
+
+    def _change_font(self, delta: int) -> None:
+        self._font_px = max(12, min(22, self._font_px + delta))
+        self._render_doc()
+
+    def _copy_vi_text(self) -> None:
+        if not self._doc:
+            return
+        lines = [self._doc.get("title_vi", ""), ""] + list(self._doc.get("paragraphs_vi", []))
+        QGuiApplication.clipboard().setText("\n\n".join(lines))
+
+    def _render_doc(self) -> None:
+        if not self._doc:
+            return
+        doc = self._doc
+        fpx = self._font_px
+        takeaways = doc.get("takeaways_vi", [])
+        tk_html = "".join(f"<li style='margin-bottom:5px;'>{_html.escape(t)}</li>" for t in takeaways)
+        box_html = (
+            f"<div style='background:#064E3B;border:1px solid #10B981;border-radius:8px;padding:10px 14px;margin-bottom:14px;'>"
+            f"<div style='color:#FACC15;font-weight:800;font-size:{fpx}px;margin-bottom:4px;'>⚡ Tóm Tắt Điểm Nóng Chiến Thuật & Lực Lượng (Tiếng Việt):</div>"
+            f"<ul style='margin:4px 0 0 16px;color:#ECFDF5;font-size:{max(12, fpx-1)}px;'>{tk_html}</ul></div>"
+        )
+
+        p_vi = doc.get("paragraphs_vi", [])
+        p_or = doc.get("paragraphs_orig", [])
+
+        body_parts = [box_html]
+        if self._mode == "orig":
+            body_parts.append(f"<h2 style='color:#38BDF8;font-size:{fpx+3}px;'>{_html.escape(doc.get('title_orig', ''))}</h2>")
+            for p in p_or:
+                body_parts.append(f"<p style='font-size:{fpx}px;line-height:1.65;color:#E2E8F0;margin-bottom:12px;'>{_html.escape(p)}</p>")
+        elif self._mode == "bi":
+            body_parts.append(
+                f"<h2 style='color:#FACC15;font-size:{fpx+3}px;margin-bottom:2px;'>🇻🇳 {_html.escape(doc.get('title_vi', ''))}</h2>"
+                f"<div style='color:#94A3B8;font-style:italic;font-size:{fpx-1}px;margin-bottom:14px;'>🇬🇧 {_html.escape(doc.get('title_orig', ''))}</div>"
+            )
+            for idx, pv in enumerate(p_vi):
+                po = p_or[idx] if idx < len(p_or) else ""
+                body_parts.append(
+                    f"<div style='margin-bottom:14px;padding-bottom:10px;border-bottom:1px solid #1E293B;'>"
+                    f"<div style='font-size:{fpx}px;line-height:1.65;color:#F8FAFC;font-weight:500;'>🇻🇳 {_html.escape(pv)}</div>"
+                    + (f"<div style='font-size:{max(11, fpx-2)}px;line-height:1.5;color:#94A3B8;font-style:italic;margin-top:4px;'>🇬🇧 {_html.escape(po)}</div>" if po and po != pv else "")
+                    + "</div>"
+                )
+        else:
+            body_parts.append(f"<h2 style='color:#FACC15;font-size:{fpx+3}px;'>🇻🇳 {_html.escape(doc.get('title_vi', ''))}</h2>")
+            if doc.get("lang") != "vi" and doc.get("title_orig"):
+                body_parts.append(
+                    f"<div style='color:#94A3B8;font-size:{max(11, fpx-2)}px;margin-bottom:12px;'>Tiêu đề gốc ({_html.escape(doc.get('outlet', ''))}): <i>{_html.escape(doc.get('title_orig', ''))}</i></div>"
+                )
+            for pv in p_vi:
+                body_parts.append(f"<p style='font-size:{fpx}px;line-height:1.7;color:#F8FAFC;margin-bottom:12px;'>{_html.escape(pv)}</p>")
+
+        self.browser.setHtml("".join(body_parts))
 
 
 # ==============================================================================
@@ -740,20 +1012,20 @@ class MobileQRInstallerDialog(QDialog):
 class HelpDialog(QDialog):
     def __init__(self, parent: QWidget | None = None, initial_tab: int = 0) -> None:
         super().__init__(parent)
-        self.setWindowTitle("❓ Hướng Dẫn & Giải Thích 12 Thuật Toán Xác Suất Thế Giới + Báo Chí (F1)")
+        self.setWindowTitle("❓ Hướng Dẫn 14 Thuật Toán Tự Hiệu Chỉnh & Dịch Báo Chí Tiếng Việt (F1)")
         self.resize(880, 640)
 
         lay = QVBoxLayout(self)
         lay.setContentsMargins(14, 12, 14, 12)
         lay.setSpacing(10)
 
-        hdr = QLabel("📘 CẨM NANG 12 THUẬT TOÁN XÁC SUẤT QUỐC TẾ • CẦU THỦ • GÓC/THẺ & BÁO CHÍ UY TÍN")
+        hdr = QLabel("📘 CẨM NANG 14 THUẬT TOÁN XÁC SUẤT TỰ HIỆU CHỈNH • DỊCH BÁO QUỐC TẾ TIẾNG VIỆT")
         hdr.setStyleSheet("font-size: 15px; font-weight: 800; color: #FACC15;")
         lay.addWidget(hdr)
 
         tabs = QTabWidget()
-        tabs.addTab(self._make_browser(self._guide_workflow()), "1. Thao Tác 1 Chạm & Tự Động 30 Phút")
-        tabs.addTab(self._make_browser(self._guide_12_algorithms()), "2. Hội Đồng 12 Thuật Toán Thế Giới")
+        tabs.addTab(self._make_browser(self._guide_workflow()), "1. Thao Tác 1 Chạm & Đọc Báo Tiếng Việt")
+        tabs.addTab(self._make_browser(self._guide_12_algorithms()), "2. Hội Đồng 14 Thuật Toán Tự Hiệu Chỉnh")
         tabs.addTab(self._make_browser(self._guide_micro_and_press()), "3. Cầu Thủ • Góc • Thẻ • Trọng Tài & Báo Chí")
         tabs.setCurrentIndex(initial_tab)
         lay.addWidget(tabs, stretch=1)
@@ -784,22 +1056,23 @@ class HelpDialog(QDialog):
 
     def _guide_12_algorithms(self) -> str:
         return """
-        <h3 style='color:#10B981'>⚖️ Hội Đồng 12 Thuật Toán Xác Suất & Học Máy Hàng Đầu Thế Giới</h3>
+        <h3 style='color:#10B981'>⚖️ Hội Đồng 14 Thuật Toán Xác Suất, Dòng Tiền Thị Trường & Tự Học Sửa Sai (v4.0)</h3>
         <ol>
-          <li><b>Dixon-Coles Bivariate Poisson (14%):</b> Mô hình chuẩn mực bóng đá Anh, ước lượng sức Công/Thủ có suy giảm thời gian & hiệu chỉnh tương quan tỉ số thấp.</li>
-          <li><b>Berrar Pi-Rating — Vô địch Soccer Prediction Challenge Thế giới (12%):</b> Thuật toán nổi tiếng của Constantinou & Berrar tách biệt điểm sức mạnh Sân nhà và Sân khách với hàm học Logarit chống nhiễu thắng đậm.</li>
-          <li><b>Dynamic Elo + Davidson Draw (10%):</b> Hệ số đẳng cấp liên giải đấu (Ngoại Hạng Anh & C1 Châu Âu).</li>
-          <li><b>Phân phối Hiệu số Skellam Bessel I_k (9%):</b> Tính trực tiếp phân phối hiệu số bàn thắng (Chủ - Khách) qua hàm Bessel biến đổi, khử hoàn toàn nhiễu nhịp độ trận đấu.</li>
-          <li><b>Karlis-Ntzoufras Diagonal-Inflated Bivariate Poisson (8%):</b> Mô hình đồng phương sai châu Âu bắt hiệu ứng hai đội đôi công và đệm xác suất Hòa chiến thuật cuối trận.</li>
-          <li><b>Negative Binomial Overdispersion (8%):</b> Bắt các trận cầu phương sai lớn / vỡ trận.</li>
-          <li><b>Glicko-2 Rating & Độ bất định RD (8%):</b> Chiết khấu độ tự tin đối với các đội có phong độ thất thường.</li>
-          <li><b>Bayesian EWMA Form & Đối đầu H2H (8%):</b> Trọng số mũ 8 vòng gần nhất + lịch sử chạm trán trực tiếp.</li>
-          <li><b>Chuỗi Markov 5 Vùng chiến thuật (6%):</b> Mô phỏng xác suất triển khai bóng vào 1/3 cuối sân → dứt điểm → ghi bàn.</li>
-          <li><b>Đối sánh 45 Trận Song Sinh Lịch Sử k-NN (6%):</b> Tìm 45 trận quá khứ có bối cảnh Elo & phong độ giống hệt trận này nhất.</li>
-          <li><b>Học máy Multinomial Softmax L2 (5%):</b> Phân lớp AI huấn luyện trực tiếp trên ~1.400 trận trong kho JSON.</li>
-          <li><b>Mô phỏng Monte Carlo 10.000 Kịch bản (6%):</b> Giả lập 90 phút theo từng 15 phút, biến cố thẻ đỏ & tâm lý rượt đuổi.</li>
+          <li><b>Dixon-Coles xG-Regressed Poisson:</b> Hồi quy bàn thắng may mắn về chất lượng cơ hội xG/SOT thực chất, chặn nhiễu thắng đậm & tính hệ số mệt mỏi ngày nghỉ.</li>
+          <li><b>Berrar Pi-Rating (Vô địch Thế giới):</b> Tách sức mạnh Sân nhà và Sân khách theo hàm Log sai số.</li>
+          <li><b>UEFA-Tiered Dynamic Elo + Davidson Draw:</b> Khởi tạo phân tầng chuẩn hệ số UEFA (chống đội mới lên hạng/vòng loại nhảy vọt ảo).</li>
+          <li><b>Phân phối Hiệu số Skellam Bessel I_k:</b> Tính trực tiếp phân phối hiệu số bàn thắng (Chủ - Khách).</li>
+          <li><b>Karlis-Ntzoufras Diagonal-Inflated Bivariate Poisson:</b> Mô hình đồng phương sai bắt tâm lý ghìm tỉ số Hòa.</li>
+          <li><b>Negative Binomial Overdispersion:</b> Bắt các trận cầu phương sai lớn / mưa bàn thắng.</li>
+          <li><b>Glicko-2 Rating & Độ bất định RD:</b> Chiết khấu độ tự tin với đội phong độ thất thường.</li>
+          <li><b>Schedule-Adjusted Bayesian EWMA Form & H2H:</b> Chuẩn hóa phong độ 8 trận theo sức mạnh đối thủ đã gặp.</li>
+          <li><b>Chuỗi Markov 5 Vùng chiến thuật:</b> Mô phỏng xác suất luân chuyển bóng vào 1/3 cuối sân → dứt điểm → bàn thắng.</li>
+          <li><b>Đối sánh 45 Trận Song Sinh Lịch Sử k-NN:</b> Tìm 45 trận quá khứ có bối cảnh giống hệt trận này nhất.</li>
+          <li><b>Học máy Multinomial Softmax L2:</b> Phân lớp AI học có giám sát từ kho JSON đa mùa.</li>
+          <li><b>Mô phỏng Monte Carlo 10.000 Kịch bản:</b> Giả lập 90 phút theo từng 15 phút & biến cố thẻ đỏ.</li>
+          <li><b>Shin (1993) De-Vigged Market & Smart-Money Consensus:</b> Khử biên lợi nhuận nhà cái từ Odds trực tiếp & bắt dòng tiền thông minh biến động từ lúc mở kèo đến sát giờ bóng lăn.</li>
+          <li><b>Walk-Forward Brier Self-Calibrating Meta-Stacker:</b> Tự chấm điểm sai số Brier trên 220 trận gần nhất để tăng trọng số mô hình đang chính xác nhất & phát hiện <b>Vùng Nhạy Cảm Dễ Hòa (Draw-Zone)</b>.</li>
         </ol>
-        <p><b>Siêu tổng hợp Meta-LogOdds + Linear Pool:</b> Kết hợp 50% trung bình tuyến tính và 50% trung bình nhân Log-Odds chuẩn hóa giúp tối ưu độ chính xác xác suất.</p>
         """
 
     def _guide_micro_and_press(self) -> str:

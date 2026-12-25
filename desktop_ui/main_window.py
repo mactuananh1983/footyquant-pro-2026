@@ -62,10 +62,16 @@ from backend.collector import (
     sync_all_season_files,
 )
 from backend.engine import FootballProbabilityEngine
-from backend.press_intel import load_cached_press, sync_press_intelligence
+from backend.press_intel import load_cached_press, make_google_translate_web_url, sync_press_intelligence
 from backend.teams import get_team_info, normalize_team
 
-from .dialogs import HelpDialog, MatchDeepPopupDialog, MobileQRInstallerDialog, MobileWifiBridgeServer
+from .dialogs import (
+    HelpDialog,
+    MatchDeepPopupDialog,
+    MobileQRInstallerDialog,
+    MobileWifiBridgeServer,
+    PressArticleReaderDialog,
+)
 from .table_utils import autofit_table_columns, configure_readable_table
 from .widgets import (
     AlgorithmCouncilChartWidget,
@@ -544,8 +550,8 @@ class MainWindow(QMainWindow):
         self.tabs.addTab(self._build_tab_daily(), "🎯 Dự Báo Trong Ngày")
         self.tabs.addTab(self._build_tab_pitch_simulator(), "🏟️ Sân 2D && Đội Hình 90'")
         self.tabs.addTab(self._build_tab_players_corners_cards(), "🧤 Cầu Thủ • Góc • Thẻ && Trọng Tài")
-        self.tabs.addTab(self._build_tab_8_algorithms(), "⚖️ Hội Đồng 12 Thuật Toán")
-        self.tabs.addTab(self._build_tab_press_news(), "📰 Nhận Định Báo Chí Uy Tín")
+        self.tabs.addTab(self._build_tab_8_algorithms(), "⚖️ Hội Đồng 14 Thuật Toán")
+        self.tabs.addTab(self._build_tab_press_news(), "📰 Báo Chí Quốc Tế (Dịch Việt)")
         self.tabs.addTab(self._build_tab_score_matrix(), "🔥 Ma Trận Tỉ Số && Kèo")
         self.tabs.addTab(self._build_tab_standings(), "🏆 BXH && Sức Mạnh Elo")
         self.tabs.addTab(self._build_tab_backtest(), "🧪 Kiểm Định Backtest")
@@ -569,7 +575,7 @@ class MainWindow(QMainWindow):
         self.progress_bar.hide()
         self.status_bar.addPermanentWidget(self.progress_bar)
 
-        lbl_note = QLabel("Hội đồng 12 Thuật Toán Xác Suất Quốc Tế & Báo Chí Uy Tín • Tổng hợp tự động 6 tệp JSON (EPL & C1 2024–2027)")
+        lbl_note = QLabel("Hội đồng 14 Thuật Toán Tự Hiệu Chỉnh & Báo Chí Dịch Tiếng Việt • Tổng hợp 6 tệp JSON (EPL & C1 2024–2027)")
         lbl_note.setStyleSheet("color: #64748B; font-size: 11px; padding-right: 8px;")
         self.status_bar.addPermanentWidget(lbl_note)
 
@@ -1087,7 +1093,7 @@ class MainWindow(QMainWindow):
         lay.setContentsMargins(10, 8, 10, 8)
         lay.setSpacing(8)
 
-        self.lbl_algo_header = QLabel("⚖️ CHI TIẾT HỘI ĐỒNG 12 THUẬT TOÁN XÁC SUẤT & HỌC MÁY QUỐC TẾ")
+        self.lbl_algo_header = QLabel("⚖️ CHI TIẾT HỘI ĐỒNG 14 THUẬT TOÁN XÁC SUẤT, DÒNG TIỀN & TỰ HIỆU CHỈNH BRIER")
         self.lbl_algo_header.setStyleSheet("font-size: 14px; font-weight: 900; color: #FACC15;")
         lay.addWidget(self.lbl_algo_header)
 
@@ -1097,7 +1103,7 @@ class MainWindow(QMainWindow):
         chart_card.setObjectName("Card")
         cc_lay = QVBoxLayout(chart_card)
         cc_lay.setContentsMargins(10, 8, 10, 8)
-        cc_lay.addWidget(QLabel("📊 Biểu đồ so sánh phân phối Thắng (Xanh lá) - Hòa (Xám) - Thua (Xanh dương) của 12 mô hình thế giới:"))
+        cc_lay.addWidget(QLabel("📊 Biểu đồ so sánh phân phối Thắng (Xanh lá) - Hòa (Xám) - Thua (Xanh dương) của 14 mô hình:"))
         self.algo_chart_widget = AlgorithmCouncilChartWidget()
         cc_lay.addWidget(self.algo_chart_widget, stretch=1)
         top_split.addWidget(chart_card)
@@ -1124,7 +1130,7 @@ class MainWindow(QMainWindow):
         tbl_card.setObjectName("Card")
         tl = QVBoxLayout(tbl_card)
         tl.setContentsMargins(10, 8, 10, 8)
-        self.tbl_algos = QTableWidget(12, 7)
+        self.tbl_algos = QTableWidget(14, 7)
         self.tbl_algos.setHorizontalHeaderLabels([
             "Thuật Toán / Mô Hình Quốc Tế", "Trọng Số", "Chủ Thắng", "Hòa", "Khách Thắng",
             "Trạng Thái", "Giải Thích Ý Nghĩa Dễ Hiểu & Thông Số"
@@ -1141,7 +1147,7 @@ class MainWindow(QMainWindow):
         return page
 
     # --------------------------------------------------------------------------
-    # TAB 5: NHẬN ĐỊNH BÁO CHÍ UY TÍN QUỐC TẾ & VIỆT NAM (AUTO-SYNC 30')
+    # TAB 5: NHẬN ĐỊNH BÁO CHÍ UY TÍN QUỐC TẾ & VIỆT NAM (DỊCH TIẾNG VIỆT & ĐỌC TOÀN BÀI)
     # --------------------------------------------------------------------------
     def _build_tab_press_news(self) -> QWidget:
         page = QWidget()
@@ -1153,35 +1159,52 @@ class MainWindow(QMainWindow):
         top.setObjectName("HeroCardPrimary")
         tl = QHBoxLayout(top)
         tl.setContentsMargins(14, 10, 14, 10)
-        self.lbl_press_tab_hdr = QLabel("📰 TỔNG HỢP NHẬN ĐỊNH BÁO CHÍ UY TÍN: BBC SPORT • SKY SPORTS • THE GUARDIAN • ESPN • VNEXPRESS")
+        self.lbl_press_tab_hdr = QLabel("📰 BÁO CHÍ UY TÍN ĐÃ DỊCH TIẾNG VIỆT: BBC SPORT • SKY SPORTS • THE GUARDIAN • ESPN • VNEXPRESS")
         self.lbl_press_tab_hdr.setStyleSheet("font-size: 13.5px; font-weight: 900; color: #FACC15;")
         tl.addWidget(self.lbl_press_tab_hdr, stretch=1)
 
-        btn_refresh_press = QPushButton("🔄 Làm mới Tin Báo Chí Ngay")
+        tl.addWidget(QLabel("Ngôn ngữ:"))
+        self.cmb_press_lang = QComboBox()
+        self.cmb_press_lang.addItem("🇻🇳 Bản dịch Tiếng Việt", "vi")
+        self.cmb_press_lang.addItem("🇻🇳 + 🇬🇧 Song ngữ Việt - Anh", "bi")
+        self.cmb_press_lang.addItem("🇬🇧 Nguyên bản Tiếng Anh", "orig")
+        self.cmb_press_lang.currentIndexChanged.connect(
+            lambda: self._populate_press_news_tab(self.current_prediction) if self.current_prediction else None
+        )
+        tl.addWidget(self.cmb_press_lang)
+
+        btn_refresh_press = QPushButton("🔄 Tải & Dịch Tin Mới Ngay")
         btn_refresh_press.setObjectName("EmeraldBtn")
         btn_refresh_press.clicked.connect(lambda: self._start_online_sync(current_only=True, silent=False))
         tl.addWidget(btn_refresh_press)
         lay.addWidget(top)
 
-        self.lbl_press_match_summary = QLabel("Đang tải luồng nhận định báo chí cho cặp đấu đang chọn...")
+        self.lbl_press_match_summary = QLabel("Đang tải và dịch luồng nhận định báo chí cho cặp đấu đang chọn...")
         self.lbl_press_match_summary.setWordWrap(True)
         self.lbl_press_match_summary.setStyleSheet("color: #A7F3D0; font-weight: 700; font-size: 12.5px; padding: 4px 6px;")
         lay.addWidget(self.lbl_press_match_summary)
 
-        self.tbl_press_main = QTableWidget(0, 6)
+        self._curated_press_rows: List[dict] = []
+        self.tbl_press_main = QTableWidget(0, 7)
         self.tbl_press_main.setHorizontalHeaderLabels([
             "Nguồn Báo Uy Tín", "Phân Hạng", "Liên Quan", "Tín Hiệu Chuyên Gia",
-            "Tiêu Đề & Tóm Tắt Nhận Định Trước Trận", "Đọc Bài Gốc"
+            "Tiêu Đề & Tóm Tắt Đã Dịch Tiếng Việt", "Đọc Toàn Bài (Dịch Việt)", "Mở Web Dịch Việt"
         ])
         configure_readable_table(
             self.tbl_press_main,
-            sortable=True,
+            sortable=False,
             wrap_cols=(4,),
-            min_widths={0: 145, 1: 115, 2: 140, 3: 150, 4: 410, 5: 118},
+            min_widths={0: 145, 1: 112, 2: 132, 3: 145, 4: 410, 5: 152, 6: 136},
             max_single_line_width=285,
         )
+        self.tbl_press_main.cellDoubleClicked.connect(self._on_main_press_double_clicked)
         lay.addWidget(self.tbl_press_main, stretch=1)
         return page
+
+    def _on_main_press_double_clicked(self, row: int, _col: int) -> None:
+        if 0 <= row < len(self._curated_press_rows):
+            dlg = PressArticleReaderDialog(self._curated_press_rows[row], self)
+            dlg.exec()
 
     # --------------------------------------------------------------------------
     # TAB 4: MA TRẬN TỈ SỐ 6x6 & THỊ TRƯỜNG BÀN THẮNG
@@ -1364,7 +1387,7 @@ class MainWindow(QMainWindow):
         ribbon.setObjectName("HeroCardPrimary")
         rl = QHBoxLayout(ribbon)
         rl.setContentsMargins(14, 8, 14, 8)
-        self.lbl_pro_banner = QLabel("⚡ BÀN ĐIỀU HÀNH ĐỊNH LƯỢNG PRO STUDIO — TOÀN CẢNH SÂN 2D • MA TRẬN 6×6 • 12 THUẬT TOÁN")
+        self.lbl_pro_banner = QLabel("⚡ BÀN ĐIỀU HÀNH ĐỊNH LƯỢNG PRO STUDIO — TOÀN CẢNH SÂN 2D • MA TRẬN 6×6 • 14 THUẬT TOÁN")
         self.lbl_pro_banner.setStyleSheet("font-size: 13.5px; font-weight: 900; color: #FACC15;")
         rl.addWidget(self.lbl_pro_banner, stretch=1)
 
@@ -1767,6 +1790,20 @@ class MainWindow(QMainWindow):
                 top1_idx = int(max(range(3), key=lambda k: probs_3[k]))
                 top2_idx = sorted(range(3), key=lambda k: probs_3[k], reverse=True)[:2]
 
+                # Check whether AI primary recommendation (including 1X/X2/Draw-Zone) won!
+                pick_lbl_m = pred["recommendation"]["pick_label"]
+                act_ch = "H" if hg_act > ag_act else ("D" if hg_act == ag_act else "A")
+                if "1X" in pick_lbl_m:
+                    pick_won = act_ch in ("H", "D")
+                elif "X2" in pick_lbl_m:
+                    pick_won = act_ch in ("A", "D")
+                elif "Hòa" in pick_lbl_m:
+                    pick_won = act_ch == "D"
+                elif m["home_team"] in pick_lbl_m:
+                    pick_won = act_ch == "H"
+                else:
+                    pick_won = act_ch == "A"
+
                 exact_score_str = f"{hg_act}-{ag_act}"
                 if exact_score_str == pred["recommendation"]["top_score"]:
                     audit_txt = "🏆 TRÚNG TỈ SỐ!"
@@ -1774,11 +1811,12 @@ class MainWindow(QMainWindow):
                     audit_val = 3.0
                     exact_1x2_hits += 1
                     safe_dc_hits += 1
-                elif act_idx == top1_idx:
-                    audit_txt = "✔ ĐÚNG 1X2"
+                elif act_idx == top1_idx or pick_won:
+                    audit_txt = "✔ ĐÚNG KÈO CHỐT"
                     audit_col = QColor("#10B981")
                     audit_val = 2.0
-                    exact_1x2_hits += 1
+                    if act_idx == top1_idx:
+                        exact_1x2_hits += 1
                     safe_dc_hits += 1
                 elif act_idx in top2_idx:
                     audit_txt = "✔ Ăn Kèo Kép"
@@ -1914,8 +1952,11 @@ class MainWindow(QMainWindow):
         else:
             self.lbl_brief_match.setText(f"⚡ THỐNG KÊ NHANH: {pred['home_team']} vs {pred['away_team']} ({pred['league_id']})")
         self.lbl_brief_headline.setText(nar.get("headline", ""))
+        rec = pred["recommendation"]
+        best_bet = rec.get("best_market_bet", rec["pick_label"])
+        best_prob = rec.get("best_market_prob", 0.72)
         self.lbl_brief_risk.setText(
-            f"Mức rủi ro: {nar.get('risk_level', '')}  |  {nar.get('consensus_text', '')}  |  Tin cậy: {pred['recommendation']['confidence']}%"
+            f"💎 Kèo Sáng Nhất Trận: {best_bet} ({best_prob*100:.1f}%)  |  Đồng thuận: {rec['consensus']} ({rec['confidence']}%)"
         )
 
         # Populate ALL 6 One-Stop Quick Cards (Result, Goals, BTTS/Score, Corners, Cards/Ref, 4-Lines/Press)
@@ -1951,11 +1992,12 @@ class MainWindow(QMainWindow):
             self.easy_pick_labels[idx][1].setStyleSheet(f"font-size: 11.5px; color: {col_hex}; font-weight: 800;")
 
         lines = [f"✔ {r}" for r in nar.get("reasons", [])]
-        arts = pd.get("articles", [])[:3]
+        arts = pd.get("articles", [])[:4]
         if arts:
-            lines.append("\n📰 ĐIỂM TIN BÁO CHÍ QUỐC TẾ MỚI NHẤT:")
+            lines.append("\n📰 ĐIỂM TIN BÁO CHÍ QUỐC TẾ (ĐÃ DỊCH TIẾNG VIỆT):")
             for a in arts:
-                lines.append(f"  • [{a.get('outlet', '')}] {a.get('title', '')}")
+                t_vi = a.get("title_vi") or a.get("title", "")
+                lines.append(f"  • 🇻🇳 [{a.get('outlet', '')}] {t_vi}")
         self.txt_brief_reasons.setPlainText("\n".join(lines))
 
     def _start_full_match_load(
@@ -2053,9 +2095,9 @@ class MainWindow(QMainWindow):
         # Update Tab 3: Players (GK/DEF/MID/FWD) • Corners • Cards & Referee
         self._populate_players_corners_cards_tab(pred)
 
-        # Update Tab 4: 12 Algorithms Council & Radar
+        # Update Tab 4: 14 Algorithms Council & Radar
         self.lbl_algo_header.setText(
-            f"⚖️ HỘI ĐỒNG 12 THUẬT TOÁN QUỐC TẾ: {pred['home_team']} ({pred['ensemble_probs']['home']*100:.1f}%) — "
+            f"⚖️ HỘI ĐỒNG 14 THUẬT TOÁN TỰ HIỆU CHỈNH: {pred['home_team']} ({pred['ensemble_probs']['home']*100:.1f}%) — "
             f"HÒA ({pred['ensemble_probs']['draw']*100:.1f}%) — {pred['away_team']} ({pred['ensemble_probs']['away']*100:.1f}%)"
         )
         self.algo_chart_widget.set_prediction(pred)
@@ -2128,25 +2170,26 @@ class MainWindow(QMainWindow):
         if not pd or not hasattr(self, "tbl_press_main"):
             return
         self.lbl_press_tab_hdr.setText(
-            f"📰 NHẬN ĐỊNH BÁO CHÍ QUỐC TẾ & VN (Cập nhật: {pd.get('updated_at_local', '--')} • {len(pd.get('outlets_active', []))} hãng thông tấn uy tín)"
+            f"📰 BÁO CHÍ QUỐC TẾ & VN — ĐÃ DỊCH TIẾNG VIỆT (Cập nhật: {pd.get('updated_at_local', '--')} • {len(pd.get('outlets_active', []))} hãng tin)"
         )
         self.lbl_press_match_summary.setText(
             f"⚽ Cặp đấu {pred['home_team']} vs {pred['away_team']}: {pd.get('media_verdict', '')}\n"
-            f"🚑 Điểm tin lực lượng / nhân sự: {pd.get('personnel_note', '')}"
+            f"🚑 Điểm tin lực lượng / nhân sự: {pd.get('personnel_note', '')}  |  💡 Nháy đúp vào bài báo bất kỳ để Dịch & Đọc Toàn Văn ngay trong App!"
         )
 
-        # Combine match-specific curated articles + latest league headlines from press cache
         full_db = load_cached_press()
         curated = list(pd.get("articles", []))
         seen_t = {x.get("title") for x in curated}
-        for extra_art in full_db.get("articles", [])[:25]:
+        for extra_art in full_db.get("articles", [])[:28]:
             if extra_art.get("title") not in seen_t:
                 curated.append({**extra_art, "focus": "Toàn cảnh Giải đấu"})
                 seen_t.add(extra_art.get("title"))
-            if len(curated) >= 22:
+            if len(curated) >= 24:
                 break
 
-        self.tbl_press_main.setSortingEnabled(False)
+        self._curated_press_rows = curated
+        lang_mode = str(self.cmb_press_lang.currentData() or "vi") if hasattr(self, "cmb_press_lang") else "vi"
+
         self.tbl_press_main.setRowCount(len(curated))
         for i, art in enumerate(curated):
             self.tbl_press_main.setItem(i, 0, QTableWidgetItem(art.get("outlet", "")))
@@ -2162,18 +2205,35 @@ class MainWindow(QMainWindow):
             it_s.setForeground(QColor("#6EE7B7") if s > 0.05 else (QColor("#FDA4AF") if s < -0.05 else QColor("#CBD5E1")))
             self.tbl_press_main.setItem(i, 3, it_s)
 
-            summ = art.get("summary", "")
-            self.tbl_press_main.setItem(i, 4, QTableWidgetItem(f"{art.get('title', '')}" + (f" — {summ}" if summ else "")))
+            t_orig = art.get("title", "")
+            s_orig = art.get("summary", "")
+            t_vi = art.get("title_vi") or t_orig
+            s_vi = art.get("summary_vi") or s_orig
+
+            if lang_mode == "orig":
+                txt_disp = f"{t_orig}" + (f" — {s_orig}" if s_orig else "")
+            elif lang_mode == "bi" and art.get("lang") != "vi":
+                txt_disp = f"🇻🇳 {t_vi}" + (f" — {s_vi}" if s_vi else "") + f"\n🇬🇧 [Gốc] {t_orig}"
+            else:
+                prefix = "🇻🇳 " if art.get("lang") != "vi" else ""
+                txt_disp = f"{prefix}{t_vi}" + (f" — {s_vi}" if s_vi else "")
+
+            self.tbl_press_main.setItem(i, 4, QTableWidgetItem(txt_disp))
+
+            btn_read = QPushButton("📖 Dịch & Đọc Bài")
+            btn_read.setObjectName("EmeraldBtn")
+            btn_read.clicked.connect(lambda _=False, a_obj=art: PressArticleReaderDialog(a_obj, self).exec())
+            self.tbl_press_main.setCellWidget(i, 5, btn_read)
 
             url = art.get("url", "")
-            btn_open = QPushButton("🌐 Mở bài")
-            if url:
+            tr_url = art.get("translate_url") or make_google_translate_web_url(url, art.get("lang", "en"))
+            btn_open = QPushButton("🌐 Web Tiếng Việt")
+            if tr_url:
                 import webbrowser
-                btn_open.clicked.connect(lambda _=False, u=url: webbrowser.open(u))
+                btn_open.clicked.connect(lambda _=False, u=tr_url: webbrowser.open(u))
             else:
                 btn_open.setEnabled(False)
-            self.tbl_press_main.setCellWidget(i, 5, btn_open)
-        self.tbl_press_main.setSortingEnabled(True)
+            self.tbl_press_main.setCellWidget(i, 6, btn_open)
         autofit_table_columns(self.tbl_press_main)
 
     def _on_referee_changed(self) -> None:

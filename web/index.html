@@ -22,8 +22,8 @@
         <div class="brand-row">
           <img src="./icon-192.png" alt="xG" class="brand-icon" />
           <div>
-            <h1 class="app-title">FootyQuant Pro <span class="badge-gold">2026</span></h1>
-            <p class="app-sub" id="hdrSubtitle">Đang nạp 6 tệp JSON • 12 Thuật toán Thế giới...</p>
+            <h1 class="app-title">FootyQuant Pro <span class="badge-gold">v4.0</span></h1>
+            <p class="app-sub" id="hdrSubtitle">Đang nạp 6 tệp JSON • 14 Thuật toán Tự hiệu chỉnh & Báo chí Dịch Việt...</p>
           </div>
         </div>
         <div class="sync-cluster">
@@ -114,8 +114,15 @@
       <!-- ================================================================ -->
       <section class="view-page" id="view-press">
         <div class="card hero-border">
-          <h2 class="card-title">📰 Điểm Tin & Nhận Định Báo Chí Uy Tín</h2>
-          <p class="card-desc" id="pressMetaLine">BBC Sport • Sky Sports • The Guardian • ESPN FC • VnExpress Thể Thao (Tự động cập nhật 30 phút/lần)</p>
+          <div class="row-between">
+            <h2 class="card-title">📰 Báo Chí Quốc Tế — Đã Tự Động Dịch Tiếng Việt</h2>
+            <select id="pressLangMode" class="dm-select" style="max-width:210px">
+              <option value="vi">🇻🇳 Bản dịch Tiếng Việt</option>
+              <option value="bi">🇻🇳 + 🇬🇧 Song ngữ Việt - Anh</option>
+              <option value="orig">🇬🇧 Nguyên bản Tiếng Anh</option>
+            </select>
+          </div>
+          <p class="card-desc" id="pressMetaLine">BBC Sport • Sky Sports • The Guardian • ESPN FC • VnExpress (Chạm "📖 Đọc & Dịch Toàn Bài" để đọc trọn vẹn bằng Tiếng Việt!)</p>
         </div>
         <div class="press-list" id="globalPressList"></div>
       </section>
@@ -244,8 +251,8 @@
       <div class="popup-subtabs" id="popSubTabs">
         <button class="pop-tab active" data-ptab="markets" type="button">🎯 Mọi Kèo & Tỉ Số 6×6</button>
         <button class="pop-tab" data-ptab="players" type="button">🧤 22 Cầu Thủ • Góc • Thẻ</button>
-        <button class="pop-tab" data-ptab="algos" type="button">⚖️ 12 Thuật Toán & Radar</button>
-        <button class="pop-tab" data-ptab="press" type="button">📰 Báo Chí Uy Tín</button>
+        <button class="pop-tab" data-ptab="algos" type="button">⚖️ 14 Thuật Toán & Radar</button>
+        <button class="pop-tab" data-ptab="press" type="button">📰 Báo Chí (Dịch Việt)</button>
         <button class="pop-tab" data-ptab="pitch" type="button">🏟️ Sân 2D 90'</button>
       </div>
 
@@ -282,10 +289,10 @@
           <div class="players-cards-list" id="popPlayersList"></div>
         </div>
 
-        <!-- Sub-tab 3: 12 World-Class Algorithms + 5-Axis Tactical Radar -->
+        <!-- Sub-tab 3: 14 Self-Calibrating Algorithms + 5-Axis Tactical Radar -->
         <div class="pop-pane" id="ppane-algos">
           <div class="radar-box" id="popRadarSvgWrap"></div>
-          <h3 class="sub-hdr">⚖️ Chi Tiết Hội Đồng 12 Thuật Toán Xác Suất Thế Giới</h3>
+          <h3 class="sub-hdr">⚖️ Chi Tiết Hội Đồng 14 Thuật Toán Xác Suất, Dòng Tiền & Tự Hiệu Chỉnh Brier</h3>
           <div class="algos-list" id="popAlgosList"></div>
         </div>
 
@@ -307,6 +314,25 @@
           <div class="sim-feed" id="popSimFeed">Bấm "▶ Mô Phỏng 90 Phút" để xem trực quan 22 cầu thủ di chuyển, chuyền bóng, dứt điểm và ghi bàn...</div>
         </div>
       </div>
+    </div>
+  </div>
+
+  <!-- IN-APP VIETNAMESE PRESS ARTICLE READER MODAL (FOR iPHONE & iPAD) -->
+  <div class="popup-backdrop hidden" id="articleReaderModal" role="dialog" aria-modal="true" style="z-index:130">
+    <div class="popup-sheet" style="max-width:760px">
+      <div class="popup-header">
+        <div class="popup-title-wrap">
+          <div class="popup-match-title" id="artReaderTitle">🇻🇳 Bản Dịch Bài Báo Tiếng Việt</div>
+          <div class="popup-match-sub" id="artReaderMeta">BBC Sport • Đã dịch tự động sang Tiếng Việt</div>
+        </div>
+        <button class="btn-close-popup" id="btnCloseArtReader" type="button">✕ Đóng</button>
+      </div>
+      <div class="popup-subtabs">
+        <button class="pop-tab active" id="btnArtVi" type="button">🇻🇳 Tiếng Việt Đầy Đủ</button>
+        <button class="pop-tab" id="btnArtBi" type="button">🇻🇳 + 🇬🇧 Song Ngữ</button>
+        <a class="pop-tab" id="btnArtWebVi" href="#" target="_blank" rel="noopener" style="text-decoration:none;color:#6EE7B7">🌐 Mở Toàn Trang Web Đã Dịch</a>
+      </div>
+      <div class="popup-body" id="artReaderBody"></div>
     </div>
   </div>
 

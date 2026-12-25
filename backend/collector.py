@@ -203,45 +203,104 @@ def _fetch_fduk_stats(csv_url: str) -> Dict[Tuple[str, str], dict]:
     return stats_map
 
 
-def _fetch_espn_recent_scores(espn_slug: str, days_back: int = 14) -> Dict[Tuple[str, str], Tuple[int, int]]:
+def _american_to_decimal(val: object) -> Optional[float]:
+    """Converts American moneyline odds (e.g. '+270', '-115', 250) to Decimal odds (e.g. 3.70, 1.87)."""
+    if val is None or val == "":
+        return None
+    s = str(val).strip().upper()
+    if s == "EVEN" or s == "EV":
+        return 2.0
+    try:
+        am = float(s)
+    except ValueError:
+        return None
+    if am == 0:
+        return None
+    if am > 0:
+        # Handle if already decimal (e.g. 1.85 .. 15.0) vs American (+100 .. +2500)
+        if am < 25.0 and not s.startswith("+"):
+            return round(am, 3)
+        return round(1.0 + (am / 100.0), 3)
+    return round(1.0 + (100.0 / abs(am)), 3)
+
+
+def _extract_espn_comp_odds(comp: dict) -> dict:
+    """Extracts pre-match & closing 1X2 + O/U 2.5 decimal odds & opening line movement from ESPN competition JSON."""
+    odds_list = comp.get("odds") or []
+    if not odds_list:
+        return {}
+    o0 = odds_list[0] or {}
+    ml = o0.get("moneyline") or {}
+    tot = o0.get("total") or {}
+
+    h_close = _american_to_decimal(((ml.get("home") or {}).get("close") or {}).get("odds"))
+    a_close = _american_to_decimal(((ml.get("away") or {}).get("close") or {}).get("odds"))
+    d_close = _american_to_decimal(((ml.get("draw") or {}).get("close") or {}).get("odds"))
+    if d_close is None:
+        d_close = _american_to_decimal((o0.get("drawOdds") or {}).get("moneyLine"))
+
+    h_open = _american_to_decimal(((ml.get("home") or {}).get("open") or {}).get("odds"))
+    a_open = _american_to_decimal(((ml.get("away") or {}).get("open") or {}).get("odds"))
+    d_open = _american_to_decimal(((ml.get("draw") or {}).get("open") or {}).get("odds"))
+
+    ov_line = str((((tot.get("over") or {}).get("close") or {}).get("line") or o0.get("overUnder") or "")).lower()
+    ov_close, un_close = None, None
+    if "2.5" in ov_line or o0.get("overUnder") == 2.5:
+        ov_close = _american_to_decimal(((tot.get("over") or {}).get("close") or {}).get("odds"))
+        un_close = _american_to_decimal(((tot.get("under") or {}).get("close") or {}).get("odds"))
+
+    if not (h_close and d_close and a_close):
+        return {}
+    return {
+        "home": h_close,
+        "draw": d_close,
+        "away": a_close,
+        "over25": ov_close,
+        "under25": un_close,
+        "open_home": h_open,
+        "open_draw": d_open,
+        "open_away": a_open,
+        "provider": ((o0.get("provider") or {}).get("name") or "ESPN Sportsbook"),
+    }
+
+
+def _fetch_espn_recent_scores(espn_slug: str, days_back: int = 14, days_ahead: int = 21) -> Tuple[Dict[Tuple[str, str], Tuple[int, int]], Dict[Tuple[str, str], dict]]:
     """
-    Fetches real-time completed match scores from ESPN Scoreboard API over the last `days_back` days.
-    Guarantees immediate score updates within minutes of full-time whistle even if CSV/JSON feeds lag!
+    Fetches BOTH real-time completed match scores AND live pre-match bookmaker odds
+    from ESPN Scoreboard API over `[now - days_back .. now + days_ahead]`.
     """
     live_scores: Dict[Tuple[str, str], Tuple[int, int]] = {}
+    live_odds: Dict[Tuple[str, str], dict] = {}
     if not espn_slug:
-        return live_scores
+        return live_scores, live_odds
     now_utc = datetime.now(timezone.utc)
-    start_str = (now_utc - timedelta(days=days_back)).strftime("%Y%m%d")
-    end_str = (now_utc + timedelta(days=1)).strftime("%Y%m%d")
-    # Try single range query first, fallback to last 5 individual days if range unsupported
-    urls = [f"https://site.api.espn.com/apis/site/v2/sports/soccer/{espn_slug}/scoreboard?dates={start_str}-{end_str}"]
-    try:
-        data = json.loads(_http_get(urls[0], timeout=10).decode("utf-8"))
-        events = data.get("events", [])
-    except Exception:
-        events = []
-        for d_off in range(6):
-            d_q = (now_utc - timedelta(days=d_off)).strftime("%Y%m%d")
-            try:
-                d_doc = json.loads(
-                    _http_get(
-                        f"https://site.api.espn.com/apis/site/v2/sports/soccer/{espn_slug}/scoreboard?dates={d_q}",
-                        timeout=7,
-                    ).decode("utf-8")
-                )
-                events.extend(d_doc.get("events", []))
-            except Exception:
-                continue
+    events = []
+    # Query past 14d window and upcoming 21d window cleanly
+    windows = [
+        ((now_utc - timedelta(days=days_back)).strftime("%Y%m%d"), now_utc.strftime("%Y%m%d")),
+        (now_utc.strftime("%Y%m%d"), (now_utc + timedelta(days=days_ahead)).strftime("%Y%m%d")),
+    ]
+    for s_str, e_str in windows:
+        try:
+            url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{espn_slug}/scoreboard?dates={s_str}-{e_str}"
+            data = json.loads(_http_get(url, timeout=10).decode("utf-8"))
+            events.extend(data.get("events", []))
+        except Exception:
+            continue
+    if not events:
+        try:
+            d_doc = json.loads(
+                _http_get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{espn_slug}/scoreboard", timeout=8).decode("utf-8")
+            )
+            events.extend(d_doc.get("events", []))
+        except Exception:
+            pass
 
     for ev in events:
         comps = ev.get("competitions") or []
         if not comps:
             continue
         comp = comps[0]
-        st = (comp.get("status") or {}).get("type") or {}
-        if not st.get("completed"):
-            continue
         competitors = comp.get("competitors") or []
         if len(competitors) != 2:
             continue
@@ -251,15 +310,24 @@ def _fetch_espn_recent_scores(espn_slug: str, days_back: int = 14) -> Dict[Tuple
             continue
         h_name = normalize_team((c_home.get("team") or {}).get("displayName", ""))
         a_name = normalize_team((c_away.get("team") or {}).get("displayName", ""))
-        hg = _safe_int(str(c_home.get("score", "")))
-        ag = _safe_int(str(c_away.get("score", "")))
-        if h_name and a_name and hg is not None and ag is not None:
-            live_scores[(h_name, a_name)] = (hg, ag)
-    return live_scores
+        if not (h_name and a_name):
+            continue
+
+        parsed_odds = _extract_espn_comp_odds(comp)
+        if parsed_odds:
+            live_odds[(h_name, a_name)] = parsed_odds
+
+        st = (comp.get("status") or {}).get("type") or {}
+        if st.get("completed"):
+            hg = _safe_int(str(c_home.get("score", "")))
+            ag = _safe_int(str(c_away.get("score", "")))
+            if hg is not None and ag is not None:
+                live_scores[(h_name, a_name)] = (hg, ag)
+    return live_scores, live_odds
 
 
-def build_season_json(source_cfg: dict) -> dict:
-    """Downloads and merges fixture, CSV stats & real-time ESPN scores for one (league, season)."""
+def build_season_json(source_cfg: dict, prev_odds_map: Optional[Dict[Tuple[str, str], dict]] = None) -> dict:
+    """Downloads and merges fixture, CSV stats, real-time ESPN scores & live pre-match bookmaker odds."""
     league_id = source_cfg["league_id"]
     league_name = source_cfg["league_name"]
     season = source_cfg["season"]
@@ -269,7 +337,11 @@ def build_season_json(source_cfg: dict) -> dict:
 
     raw_fixtures = json.loads(_http_get(fixture_url, timeout=18).decode("utf-8"))
     fduk_map = _fetch_fduk_stats(stats_csv_url) if stats_csv_url else {}
-    espn_live_map = _fetch_espn_recent_scores(espn_slug, days_back=14) if season == "2026-2027" else {}
+    espn_live_map, espn_odds_map = (
+        _fetch_espn_recent_scores(espn_slug, days_back=14, days_ahead=21)
+        if season == "2026-2027"
+        else ({}, {})
+    )
 
     matches = []
     teams_set = set()
@@ -341,13 +413,27 @@ def build_season_json(source_cfg: dict) -> dict:
                 "home_red": extra.get("home_red"),
                 "away_red": extra.get("away_red"),
             },
-            "market_odds": {
-                "home": extra.get("odds_home"),
-                "draw": extra.get("odds_draw"),
-                "away": extra.get("odds_away"),
-                "over25": extra.get("odds_over25"),
-                "under25": extra.get("odds_under25"),
-            },
+            "market_odds": (
+                {
+                    "home": extra.get("odds_home"),
+                    "draw": extra.get("odds_draw"),
+                    "away": extra.get("odds_away"),
+                    "over25": extra.get("odds_over25"),
+                    "under25": extra.get("odds_under25"),
+                }
+                if extra.get("odds_home")
+                else (
+                    espn_odds_map.get((home, away))
+                    or (prev_odds_map or {}).get((home, away))
+                    or {
+                        "home": None,
+                        "draw": None,
+                        "away": None,
+                        "over25": None,
+                        "under25": None,
+                    }
+                )
+            ),
         }
         matches.append(match_obj)
 
@@ -407,6 +493,7 @@ def sync_all_season_files(force: bool = True, current_only: bool = False) -> Lis
                 continue
 
         old_finished_ids = set()
+        prev_odds_saved: Dict[Tuple[str, str], dict] = {}
         if out_path.exists():
             try:
                 with open(out_path, "r", encoding="utf-8") as f:
@@ -414,11 +501,14 @@ def sync_all_season_files(force: bool = True, current_only: bool = False) -> Lis
                 for pm in prev_doc.get("matches", []):
                     if pm.get("status") == "FINISHED":
                         old_finished_ids.add((pm.get("home_team"), pm.get("away_team")))
+                    mo = pm.get("market_odds") or {}
+                    if mo.get("home") and mo.get("draw") and mo.get("away"):
+                        prev_odds_saved[(pm.get("home_team"), pm.get("away_team"))] = mo
             except Exception:
                 pass
 
         try:
-            payload = build_season_json(src)
+            payload = build_season_json(src, prev_odds_map=prev_odds_saved)
             newly_finished = []
             for nm in payload.get("matches", []):
                 if nm.get("status") == "FINISHED" and (nm["home_team"], nm["away_team"]) not in old_finished_ids:

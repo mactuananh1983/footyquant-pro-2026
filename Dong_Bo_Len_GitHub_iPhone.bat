@@ -10,6 +10,7 @@ echo [1/3] Dang cap nhat 6 tep JSON ket qua + Bao chi + Goi du lieu iPhone...
 echo [2/3] Dang dong goi va day len GitHub (mactuananh1983/footyquant-pro-2026)...
 git add -A
 git commit -m "Update latest EPL & UCL predictions, press & iPhone PWA bundle"
+git pull --rebase -X ours origin main
 git push origin main
 
 echo [3/3] Hoan tat! Mo tren Safari iPhone tai:
