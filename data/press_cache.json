@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-25T17:04:58Z",
-  "updated_at_local": "25/12/2026 17:04:58",
+  "updated_at_utc": "2026-12-25T17:58:09Z",
+  "updated_at_local": "25/12/2026 17:58:09",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -188,23 +188,6 @@
       ],
       "title_vi": "Bài học từ lần xuống hạng gần nhất của Man Utd",
       "summary_vi": "Cựu tiền vệ Sammy McIlroy cảnh báo đội trưởng Bruno Fernandes rằng bi kịch xuống hạng của Man Utd mùa 1973-1974 hoàn toàn có thể tái diễn."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Thủ môn Man Utd: 'Trận tiếp theo phải là trận quan trọng nhất đời'",
-      "summary": "Thủ môn Senne Lammens kêu gọi các đồng đội coi mỗi trận đấu như một trận chung kết, trong bối cảnh Man Utd đứng cuối Ngoại hạng Anh dịp Giáng sinh.",
-      "published": "Thu, 24 Dec 2026 06:26",
-      "url": "https://vnexpress.net/thu-mon-man-utd-tran-tiep-theo-phai-la-tran-quan-trong-nhat-doi-5159522.html",
-      "translate_url": "https://vnexpress.net/thu-mon-man-utd-tran-tiep-theo-phai-la-tran-quan-trong-nhat-doi-5159522.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Thủ môn Man Utd: 'Trận tiếp theo phải là trận quan trọng nhất đời'",
-      "summary_vi": "Thủ môn Senne Lammens kêu gọi các đồng đội coi mỗi trận đấu như một trận chung kết, trong bối cảnh Man Utd đứng cuối Ngoại hạng Anh dịp Giáng sinh."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -927,6 +910,23 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
+      "summary": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. Yet not even every side in 20th went down , which is good news for one of the biggest f",
+      "published": "Fri, 25 Dec 2026 17:00",
+      "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Fmanchester-united-bottom-at-christmas-relegation-data-statistics",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
+      "summary_vi": "While few teams bottom at Christmas have escaped relegation, there are variations that can give United hope Twenty-two of the past 30 teams who were in the bottom three of the Premier League on Christmas Day went on to be relegated. Yet not even every side in 20th went down , which is good news for one of the biggest f"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
       "summary": "Hungary captain filled in at right-back against Spurs Head coach ‘loves’ 26-year-old for his versatility Andoni Iraola has said Dominik Szoboszlai’s return to right-back is no reflection on his performances in Liverpool’s midfield this season and that he “loves” the vice-captain’s selfless versatility. Szoboszlai was d",
       "published": "Fri, 25 Dec 2026 12:00",
@@ -959,6 +959,23 @@
       ],
       "title_vi": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
       "summary_vi": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, perhaps”."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
+      "summary": "Ramsey has led Oxford to second in League One Ashley Williams among others to have held talks Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the former Wales captain is the leading candidate to succeed Michael Skubala at the struggling Championship club. Ramsey has led Oxford United t",
+      "published": "Fri, 25 Dec 2026 08:00",
+      "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Faaron-ramsey-bristol-city-top-target-manager-oxford",
+      "sentiment": 0.33,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "Aaron Ramsey là mục tiêu hàng đầu của Bristol City sau khởi đầu ấn tượng trong sự nghiệp huấn luyện",
+      "summary_vi": "Ramsey đã dẫn dắt Oxford lên vị trí thứ hai tại League One Ashley Williams trong số những người khác đã tổ chức các cuộc đàm phán. Bristol City đã có cuộc đàm phán với Aaron Ramsey về vị trí HLV trưởng của họ và cựu đội trưởng đội tuyển xứ Wales là ứng cử viên hàng đầu để kế nhiệm Michael Skubala tại câu lạc bộ Championship đang gặp khó khăn. Ramsey đã dẫn dắt Oxford United"
     },
     {
       "outlet": "The Guardian Football",
@@ -1002,43 +1019,6 @@
       ],
       "title_vi": "100 cầu thủ nam xuất sắc nhất thế giới 2026",
       "summary_vi": "Harry Kane trở thành cầu thủ người Anh đầu tiên giành được giải thưởng của chúng tôi, đánh bại Lamine Yamal và Kylian Mbappé để về đích ở giải đấu cao nhất năm 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Gặp gỡ ban giám khảo | Top 100 tuyển thủ nữ năm 2026 Tiếp tục đọc..."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
-      "summary": "Ramsey has led Oxford to second in League One Ashley Williams among others to have held talks Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the former Wales captain is the leading candidate to succeed Michael Skubala at the struggling Championship club. Ramsey has led Oxford United t",
-      "published": "Fri, 25 Dec 2026 08:00",
-      "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Faaron-ramsey-bristol-city-top-target-manager-oxford",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Aaron Ramsey là mục tiêu hàng đầu của Bristol City sau khởi đầu ấn tượng trong sự nghiệp huấn luyện",
-      "summary_vi": "Ramsey đã dẫn dắt Oxford lên vị trí thứ hai tại League One Ashley Williams trong số những người khác đã tổ chức các cuộc đàm phán. Bristol City đã có cuộc đàm phán với Aaron Ramsey về vị trí HLV trưởng của họ và cựu đội trưởng đội tuyển xứ Wales là ứng cử viên hàng đầu để kế nhiệm Michael Skubala tại câu lạc bộ Championship đang gặp khó khăn. Ramsey đã dẫn dắt Oxford United"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
-      "summary": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham Forest saw their opportunity and took it. It was a calculated risk, but the club recognised Anderson’",
-      "published": "Thu, 24 Dec 2026 18:00",
-      "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fmanchester-united-nottingham-forest-premier-league-recruitment-strategy",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man City",
-        "Man Utd",
-        "Newcastle",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Manchester United có thể tìm đến đối thủ Forest để có chiến lược tuyển dụng lành mạnh",
-      "summary_vi": "Câu lạc bộ Midlands đã có kế hoạch rõ ràng sau khi rút kinh nghiệm từ những sai lầm trong quá khứ; sự thay đổi tương tự dường như khó xảy ra ở Old Trafford Khi có thông tin rõ ràng rằng Elliot Anderson sẵn sàng ký hợp đồng từ Newcastle với giá 15 triệu bảng, Nottingham Forest đã nhìn thấy cơ hội của họ và nắm lấy nó. Đó là một rủi ro đã được tính toán, nhưng câu lạc bộ đã công nhận Anderson"
     },
     {
       "outlet": "The Guardian Football",
@@ -1539,6 +1519,23 @@
       ],
       "title_vi": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
       "summary_vi": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Arteta won't rush Bukayo Saka back into Arsenal action",
+      "summary": "Mikel Arteta gives an injury update on Bukayo Saka as the England winger nears a return to action.",
+      "published": "2026-12-23 16:36",
+      "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50867300%2Farteta-rush-bukayo-saka-back-arsenal-action",
+      "sentiment": 0.33,
+      "injury_alert": true,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "Arteta won't rush Bukayo Saka back into Arsenal action",
+      "summary_vi": "Mikel Arteta gives an injury update on Bukayo Saka as the England winger nears a return to action."
     }
   ]
 }
