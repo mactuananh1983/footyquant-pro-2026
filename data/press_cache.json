@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-25T05:42:17Z",
-  "updated_at_local": "25/12/2026 05:42:17",
+  "updated_at_utc": "2026-12-25T06:47:22Z",
+  "updated_at_local": "25/12/2026 06:47:22",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -576,6 +576,16 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Best tries from the 2026 Super League season!",
+      "summary": "Check out the top tries from the 2026 Super League season.",
+      "published": "Fri, 25 Dec 2026 06:00",
+      "url": "https://www.skysports.com/watch/video/13607926/super-league-top-tries-from-the-2026-season",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "Chelsea latest: Penders signs contract extension",
       "summary": "",
       "published": "Thu, 24 Dec 2026 11:38",
@@ -680,16 +690,6 @@
       "summary": "Jet Chip Wasp. Words that might still haunt the San Francisco 49ers. But the stage it set for Kyle Shanahan's team to bury their Super Bowl demons of the past this season.",
       "published": "Thu, 24 Dec 2026 07:00",
       "url": "https://www.skysports.com/nfl/news/12040/13626730/the-san-francisco-49ers-are-ready-to-fulfil-george-kittles-promise-against-super-bowl-nemesis-nfl-gameday-guide",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Wilson clutch again to lead New York to first WTGL title over Motor City",
-      "summary": "Yana Wilson delivered another clutch putt as New York won the inaugural WTGL title with a 7-3 victory over Motor City on Wednesday night.",
-      "published": "Thu, 24 Dec 2026 07:30",
-      "url": "https://www.skysports.com/golf/news/12040/13627176/wtgl-yana-wilson-delivers-another-clutch-putt-as-new-york-win-the-inaugural-title-with-victory-over-motor-city",
       "sentiment": 0.0,
       "injury_alert": false
     },
