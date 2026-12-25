@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-24T23:28:54Z",
-  "updated_at_local": "24/12/2026 23:28:54",
+  "updated_at_utc": "2026-12-25T00:00:42Z",
+  "updated_at_local": "25/12/2026 00:00:42",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -11,7 +11,7 @@
     "ESPN FC (Champions League)",
     "VnExpress Thể Thao"
   ],
-  "total_articles": 178,
+  "total_articles": 183,
   "articles": [
     {
       "outlet": "BBC Sport (Premier League)",
@@ -1646,6 +1646,66 @@
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Carlos Queiroz và chuyện chưa kể về Ronaldo, Man Utd",
+      "summary": "Hơn hai thập kỷ sau thương vụ Cristiano Ronaldo sang Man Utd, cựu trợ lý HLV Carlos Queiroz kể rằng Sir Alex Ferguson muốn đưa tài năng người Bồ Đào Nha thời đó sang Old Trafford ngay lập tức, vì lo chính ông sẽ kéo tài năng trẻ này về Real Madrid.",
+      "published": "Fri, 25 Dec 2026 06:21",
+      "url": "https://vnexpress.net/carlos-queiroz-va-chuyen-chua-ke-ve-ronaldo-man-utd-5159946.html",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Man City và bữa trưa Giáng sinh không điện thoại",
+      "summary": "Tiếp nối quy định từ thời Pep Guardiola, HLV Enzo Maresca yêu cầu các cầu thủ Man City cất điện thoại sang một bên trong bữa trưa Giáng sinh để trò chuyện trực tiếp, gắn kết tập thể.",
+      "published": "Fri, 25 Dec 2026 06:16",
+      "url": "https://vnexpress.net/man-city-va-bua-trua-giang-sinh-khong-dien-thoai-5159940.html",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Bạn gái Yamal: 'Tôi chưa từng nghĩ sẽ hẹn hò cầu thủ bóng đá'",
+      "summary": "Ines Garcia tiết lộ Lamine Yamal chủ động làm quen qua Instagram, kể phản ứng của gia đình và những thay đổi trong cuộc sống khi hẹn hò ngôi sao Barca.",
+      "published": "Fri, 25 Dec 2026 06:23",
+      "url": "https://vnexpress.net/ban-gai-yamal-toi-chua-tung-nghi-se-hen-ho-cau-thu-bong-da-5159881.html",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Barca đe dọa kỷ lục tồn tại 95 năm",
+      "summary": "Barca dưới thời Hansi Flick đạt tỷ lệ thắng cao chưa từng có trong lịch sử CLB, đồng thời hướng tới phá kỷ lục ghi bàn tồn tại gần một thế kỷ ở châu Âu.",
+      "published": "Fri, 25 Dec 2026 06:14",
+      "url": "https://vnexpress.net/barca-de-doa-ky-luc-ton-tai-95-nam-5159905.html",
+      "sentiment": 1.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Arsenal tái khởi động thương vụ Vinicius",
+      "summary": "Arsenal có thể nối lại thương vụ chiêu mộ Vinicius Junior trong kỳ chuyển nhượng tháng 1/2027, khi tiền đạo Brazil dần mất vị trí tại Real Madrid.",
+      "published": "Fri, 25 Dec 2026 06:03",
+      "url": "https://vnexpress.net/arsenal-tai-khoi-dong-thuong-vu-vinicius-5159915.html",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "title": "Pochettino muốn tìm 'những chiến binh' cứu Man Utd",
+      "summary": "HLV Mauricio Pochettino muốn Man Utd tuyển mộ những cầu thủ đủ bản lĩnh chịu áp lực và có thể lập tức ra sân giúp CLB đua trụ hạng Ngoại hạng Anh.",
+      "published": "Fri, 25 Dec 2026 05:57",
+      "url": "https://vnexpress.net/pochettino-muon-tim-nhung-chien-binh-cuu-man-utd-5159935.html",
+      "sentiment": -0.5,
+      "injury_alert": false
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
       "title": "Vì sao đội công hay, thủ giỏi nhất Ngoại hạng Anh không dẫn đầu?",
       "summary": "Ghi nhiều bàn nhất, thủng lưới ít nhất, sở hữu hiệu số vượt trội và thắng cả hai đối thủ đứng trên, Brighton vẫn đón Giáng sinh ở vị trí thứ ba Ngoại hạng Anh, kém Arsenal 7 điểm.",
       "published": "Thu, 24 Dec 2026 18:00",
@@ -1782,16 +1842,6 @@
       "url": "https://vnexpress.net/gioi-trong-tai-tay-ban-nha-noi-gian-voi-mourinho-5159046.html",
       "sentiment": -0.5,
       "injury_alert": true
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "title": "Hành trình cận kề 1.000 bàn thắng của Ronaldo",
-      "summary": "Với 991 bàn thắng chính thức, Cristiano Ronaldo chỉ còn cách cột mốc 1.000 bàn đúng 9 pha lập công, mục tiêu anh có thể đạt trước sinh nhật 42 tuổi và cũng là động lực lớn nhất để tiếp tục thi đấu cho Al-Nassr.",
-      "published": "Tue, 22 Dec 2026 09:00",
-      "url": "https://vnexpress.net/hanh-trinh-can-ke-1-000-ban-thang-cua-ronaldo-5158665.html",
-      "sentiment": 0.5,
-      "injury_alert": false
     }
   ]
 }
