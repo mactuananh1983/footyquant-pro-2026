@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-25T09:37:53Z",
-  "updated_at_local": "25/12/2026 09:37:53",
+  "updated_at_utc": "2026-12-25T10:34:57Z",
+  "updated_at_local": "25/12/2026 10:34:57",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Premier League)",
@@ -496,10 +496,40 @@
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Aston Villa latest: Buendia pens new Villa deal",
+      "summary": "",
+      "published": "Fri, 25 Dec 2026 10:03",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "England's Tribe ruled out of rest of Test series after emergency eye surgery",
+      "summary": "Asa Tribe has been ruled out of the rest of England's series against South Africa after emergency eye surgery.",
+      "published": "Fri, 25 Dec 2026 09:30",
+      "url": "https://www.skysports.com/cricket/news/12040/13627356/south-africa-vs-england-cricket-asa-tribe-ruled-out-of-rest-of-test-series-after-illness-and-eye-surgery",
+      "sentiment": 0.0,
+      "injury_alert": true
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
       "title": "England's Archer 'up for the challenge' of new bowling role",
       "summary": "Fast bowler Jofra Archer says he is \"open for the challenge\" of his altered role in the England attack after losing new-ball responsibilities to Gus Atkinson.",
       "published": "Fri, 25 Dec 2026 09:00",
       "url": "https://www.skysports.com/cricket/news/12040/13627307/south-africa-vs-england-cricket-jofra-archer-talks-new-bowling-role-as-joe-roots-side-target-test-series-win-at-centurion-from-boxing-day",
+      "sentiment": 0.0,
+      "injury_alert": false
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "title": "Highlights: Jake Paul suffers HUGE KO loss on return to the ring!",
+      "summary": "Jake Paul lost in spectacular fashion to Cedric Doumbe after being caught by a massive left hook in round 6. Watch Jake Paul v Cedric Doumbe exclusively on DAZN.",
+      "published": "Fri, 25 Dec 2026 09:28",
+      "url": "https://www.skysports.com/watch/video/13627357/highlights-jake-paul-suffers-huge-ko-loss-on-return-to-the-ring",
       "sentiment": 0.0,
       "injury_alert": false
     },
@@ -660,36 +690,6 @@
       "summary": "",
       "published": "Thu, 24 Dec 2026 10:30",
       "url": "https://www.skysports.com/football/news/12040/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "'Green mamba' - South Africa expect snake of a pitch for second England Test",
-      "summary": "South Africa captain Temba Bavuma is braced for another Centurion \"green mamba\" pitch as the world's top-ranked Test side attempt to level the series against England from Boxing Day.",
-      "published": "Thu, 24 Dec 2026 09:28",
-      "url": "https://www.skysports.com/cricket/news/12040/13627207/south-africa-warn-of-green-mamba-pitch-for-second-england-test-as-home-side-suffer-lungi-ngidi-blow",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "How will promotion race unfold over Christmas? - Championship Catch-up",
-      "summary": "",
-      "published": "Thu, 24 Dec 2026 10:00",
-      "url": "https://www.skysports.com/football/news/12040/13627031/how-will-promotion-race-unfold-over-christmas-championship-catch-up",
-      "sentiment": 0.0,
-      "injury_alert": false
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "title": "Epic walk-ons, huge shocks and history making! - Memorable moments from Worlds so far",
-      "summary": "Take a look at some of the most memorable moments so far from the 2027 World Darts Championship.",
-      "published": "Thu, 24 Dec 2026 15:00",
-      "url": "https://www.skysports.com/watch/video/13626521/world-darts-championship-memorable-moments-so-far-from-2027-tournament",
       "sentiment": 0.0,
       "injury_alert": false
     },
@@ -1046,6 +1046,16 @@
     {
       "outlet": "ESPN FC (Premier League)",
       "tier": "Tier 1 • Quốc tế",
+      "title": "Which Premier League players are banned for Boxing Day?",
+      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
+      "published": "2026-12-25 07:51",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "sentiment": -0.5,
+      "injury_alert": true
+    },
+    {
+      "outlet": "ESPN FC (Premier League)",
+      "tier": "Tier 1 • Quốc tế",
       "title": "Enzo Maresca: Man City need to recover early-season form to challenge for trophies",
       "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours.",
       "published": "2026-12-24 21:30",
@@ -1182,16 +1192,6 @@
       "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united",
       "sentiment": 0.0,
       "injury_alert": false
-    },
-    {
-      "outlet": "ESPN FC (Premier League)",
-      "tier": "Tier 1 • Quốc tế",
-      "title": "Which Premier League players are banned for Boxing Day?",
-      "summary": "This Christmas, there are a few Premier League players that will be getting an extra chunk of time off -- although they would probably prefer to be on the pitch.",
-      "published": "2026-12-24 07:33",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "sentiment": -0.5,
-      "injury_alert": true
     },
     {
       "outlet": "ESPN FC (Premier League)",
