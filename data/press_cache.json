@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T08:14:54Z",
-  "updated_at_local": "26/12/2026 08:14:54",
+  "updated_at_utc": "2026-12-26T09:05:13Z",
+  "updated_at_local": "26/12/2026 09:05:13",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -597,6 +597,23 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
+      "title": "Why Donnarumma is struggling - and what Man City should do",
+      "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+      "published": "Sat, 26 Dec 2026 08:28",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcm4gg503g18yo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man City"
+      ],
+      "title_vi": "Why Donnarumma is struggling - and what Man City should do",
+      "summary_vi": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
       "title": "The reasons behind Liverpool's curious running stats",
       "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
       "published": "Sat, 26 Dec 2026 06:25",
@@ -644,23 +661,6 @@
       ],
       "title_vi": "Liverpool chọn Fajardo làm giám đốc kỹ thuật mới",
       "summary_vi": "Giám đốc thể thao Real Betis Manu Fajardo dự kiến ​​sẽ trở thành giám đốc kỹ thuật của Liverpool sau kỳ chuyển nhượng tháng 1."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
-      "published": "Thu, 24 Dec 2026 16:25",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcwd00g71kdk4o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Tottenham"
-      ],
-      "title_vi": "'Bốn năm thăng trầm' - Richarlison rời Spurs với hợp đồng 10 triệu bảng",
-      "summary_vi": "Tiền đạo người Brazil Richarlison sẽ gia nhập Trabzonspor từ Tottenham với bản hợp đồng trị giá lên tới 10 triệu bảng vào ngày 1 tháng 1."
     },
     {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
@@ -936,30 +936,18 @@
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Boxing Day buildup to Premier League, Championship and more – matchday live",
-      "summary": "⚽️ Aston Villa v Leeds kicks off top-flight programme ⚽️ Live scores | Premier League table | Top scorers Merry Christmas readers. Dominic will be along shortly with all the buildup to a hectic day of festive football action. There are seven matches in the Premier League alone, spread right across the day. Aston Villa ",
-      "published": "Sat, 26 Dec 2026 07:37",
+      "summary": "⚽️ Aston Villa v Leeds kicks off top-flight programme ⚽️ Live scores | Premier League table | Top scorers | Mail us Do join in the discussion in the comments Below The Line (BTL), by the way (BTW). Lots of you joining on this quiet Boxing Day morning, presumably with the Test cricket on in the background, like me. Cont",
+      "published": "Sat, 26 Dec 2026 08:46",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Fboxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
-      "sentiment": 0.0,
+      "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
         "Aston Villa",
-        "Bournemouth",
-        "Brentford",
-        "Brighton",
-        "Everton",
-        "Fulham",
-        "Hull City",
-        "Ipswich Town",
-        "Leeds United",
-        "Liverpool",
-        "Man City",
-        "Newcastle",
-        "Sunderland",
-        "Tottenham"
+        "Leeds United"
       ],
       "title_vi": "Boxing Day buildup to Premier League, Championship and more – matchday live",
-      "summary_vi": "⚽️ Aston Villa v Leeds kicks off top-flight programme ⚽️ Live scores | Premier League table | Top scorers Merry Christmas readers. Dominic will be along shortly with all the buildup to a hectic day of festive football action. There are seven matches in the Premier League alone, spread right across the day. Aston Villa"
+      "summary_vi": "⚽️ Aston Villa v Leeds kicks off top-flight programme ⚽️ Live scores | Premier League table | Top scorers | Mail us Do join in the discussion in the comments Below The Line (BTL), by the way (BTW). Lots of you joining on this quiet Boxing Day morning, presumably with the Test cricket on in the background, like me. Cont"
     },
     {
       "outlet": "The Guardian Football",
@@ -1258,6 +1246,41 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
+      "summary": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they do,",
+      "published": "2026-12-26 08:37",
+      "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50856406%2Fscoutcenter-liverpool-winger-transfer-options-mo-salah",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Liverpool"
+      ],
+      "title_vi": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
+      "summary_vi": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they do,"
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Premier League live updates: Spurs host Bournemouth for Boxing Day bash",
+      "summary": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
+      "published": "2026-12-26 08:36",
+      "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851055%2Fpremier-league-live-updates-spurs-liverpool-boxing-day",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Bournemouth",
+        "Tottenham"
+      ],
+      "title_vi": "Premier League live updates: Spurs host Bournemouth for Boxing Day bash",
+      "summary_vi": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
       "summary": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
       "published": "2026-12-25 22:44",
@@ -1517,41 +1540,6 @@
       ],
       "title_vi": "Sam Allardyce đáp trả Jamie Carragher: 'Tôi sẽ giúp Man United trụ vững'",
       "summary_vi": "Sam Allardyce đã phản hồi lại tuyên bố của Jamie Carragher rằng Manchester United sẽ không bao giờ thuê anh ấy."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Ogden: Lewandowski would be a 'transformative' signing for Man Utd",
-      "summary": "Mark Ogden discusses Robert Lewandowski as a potential solution to Manchester United's struggles.",
-      "published": "2026-12-23 22:21",
-      "url": "https://www.espn.com/video/clip/_/id/50869114/lewandowski-transformative-signing-man-utd",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50869114%2Flewandowski-transformative-signing-man-utd",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Barcelona"
-      ],
-      "title_vi": "Ogden: Lewandowski sẽ là bản hợp đồng 'có tính thay đổi' cho Man Utd",
-      "summary_vi": "Mark Ogden thảo luận về Robert Lewandowski như một giải pháp tiềm năng cho những khó khăn của Manchester United."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
-      "summary": "Liverpool are closely monitoring Lamine Camara. Transfer Talk has the latest.",
-      "published": "2026-12-23 21:46",
-      "url": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50865436%2Ftransfer-rumors-news-manchester-united-balogun",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Liverpool"
-      ],
-      "title_vi": "Tin đồn chuyển nhượng, tin tức: Liverpool để mắt tới Camara vào tháng 1 để củng cố hàng tiền vệ",
-      "summary_vi": "Liverpool đang theo dõi chặt chẽ Lamine Camara. Transfer Talk có bản mới nhất."
     }
   ]
 }
