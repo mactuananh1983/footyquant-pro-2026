@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T13:36:07Z",
-  "updated_at_local": "26/12/2026 13:36:07",
+  "updated_at_utc": "2026-12-26T14:22:17Z",
+  "updated_at_local": "26/12/2026 14:22:17",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -864,61 +864,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Everton vs Sunderland team news LIVE!",
-      "summary": "",
-      "published": "Sat, 26 Dec 2026 13:29",
-      "url": "https://www.skysports.com/football/everton-vs-sunderland/live/559607",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Feverton-vs-sunderland%2Flive%2F559607",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Sunderland"
-      ],
-      "title_vi": "Everton vs Sunderland team news LIVE!",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Spurs vs Bournemouth team news LIVE!",
-      "summary": "",
-      "published": "Sat, 26 Dec 2026 13:28",
-      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/live/559613",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Ftottenham-hotspur-vs-bournemouth%2Flive%2F559613",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Bournemouth",
-        "Tottenham"
-      ],
-      "title_vi": "Spurs vs Bournemouth team news LIVE!",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Fulham vs Brighton LIVE!",
-      "summary": "",
-      "published": "Sat, 26 Dec 2026 12:51",
-      "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Ffulham-vs-brighton-and-hove-albion%2Flive%2F559608",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brighton",
-        "Fulham"
-      ],
-      "title_vi": "Fulham vs Brighton LIVE!",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Ipswich vs Brentford team news LIVE!",
+      "title": "Balcombe makes Brentford PL debut in goal vs Ipswich LIVE!",
       "summary": "",
       "published": "Sat, 26 Dec 2026 12:50",
       "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/live/559610",
@@ -929,14 +875,68 @@
         "Brentford",
         "Ipswich Town"
       ],
-      "title_vi": "Ipswich vs Brentford team news LIVE!",
+      "title_vi": "Balcombe makes Brentford PL debut in goal vs Ipswich LIVE!",
       "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Howler! Comical Leeds own goal puts Villa two up LIVE!",
+      "title": "Solanke keeps his spot for Spurs as Kroupi and Rayan start for Bournemouth LIVE!",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 13:28",
+      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/live/559613",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Ftottenham-hotspur-vs-bournemouth%2Flive%2F559613",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Bournemouth",
+        "Tottenham"
+      ],
+      "title_vi": "Solanke keeps his spot for Spurs as Kroupi and Rayan start for Bournemouth LIVE!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Grealish and Armstrong return for Everton vs Sunderland LIVE!",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 13:29",
+      "url": "https://www.skysports.com/football/everton-vs-sunderland/live/559607",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Feverton-vs-sunderland%2Flive%2F559607",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Sunderland"
+      ],
+      "title_vi": "Grealish and Armstrong return for Everton vs Sunderland LIVE!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Fulham hand 18-year-old Zepa surprise first start vs Brighton LIVE!",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 12:51",
+      "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Ffulham-vs-brighton-and-hove-albion%2Flive%2F559608",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Brighton",
+        "Fulham"
+      ],
+      "title_vi": "Fulham hand 18-year-old Zepa surprise first start vs Brighton LIVE!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Villa still two up after nightmare Leeds own goal LIVE!",
       "summary": "",
       "published": "Sat, 26 Dec 2026 11:00",
       "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
@@ -947,7 +947,7 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Howler! Comical Leeds own goal puts Villa two up LIVE!",
+      "title_vi": "Villa still two up after nightmare Leeds own goal LIVE!",
       "summary_vi": ""
     },
     {
@@ -1005,29 +1005,12 @@
       "summary_vi": "The top stories and transfer rumours from Saturday's newspapers..."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Aston Villa latest: Buendia pens new Villa deal",
-      "summary": "",
-      "published": "Fri, 25 Dec 2026 10:03",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13025491%2Faston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa"
-      ],
-      "title_vi": "Mới nhất của Aston Villa: Buendia ký hợp đồng với Villa mới",
-      "summary_vi": ""
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Aston Villa v Leeds United: Premier League – live",
       "summary": "⚽️ Updates from the 12.30pm (GMT) kick-off at Villa Park ⚽️ Live scores | Table | Top scorers | Mail Dominic The players are on the pitch ready for kick-off. The Santa hats and Christmas jumpers are out in force in the stands. It can only mean one thing: Boxing Day football is GO. Daniel Farke cut an extremely relaxed ",
-      "published": "Sat, 26 Dec 2026 13:23",
+      "published": "Sat, 26 Dec 2026 14:03",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Faston-villa-v-leeds-united-premier-league-live",
       "sentiment": 0.33,
@@ -1043,37 +1026,22 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
-      "summary": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the squad after the brush with relegation and",
-      "published": "Fri, 25 Dec 2026 22:30",
-      "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Fde-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+      "title": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
+      "summary": "⚽️ Updates from Premier League, EFL and beyond ⚽️ Live scores | Premier League table | Top scorers ⚽️ Share your festive thoughts with Will via email It’s still 1-0 to Sheffield United against Boro. If it stays that way, it will open the door for Wolves, who are three points behind Boro in second, to go top with a win ",
+      "published": "Sat, 26 Dec 2026 14:01",
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Ftottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
       "sentiment": 0.0,
-      "injury_alert": false,
+      "injury_alert": true,
       "teams": [
-        "Arsenal",
-        "Liverpool",
-        "Tottenham"
+        "Bournemouth",
+        "Everton",
+        "Sunderland",
+        "Tottenham",
+        "Wolves"
       ],
-      "title_vi": "De Zerbi says Tottenham must spend in January to keep up with competition",
-      "summary_vi": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the squad after the brush with relegation and"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis",
-      "published": "Fri, 25 Dec 2026 22:30",
-      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Funited-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "summary_vi": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis"
+      "title_vi": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
+      "summary_vi": "⚽️ Updates from Premier League, EFL and beyond ⚽️ Live scores | Premier League table | Top scorers ⚽️ Share your festive thoughts with Will via email It’s still 1-0 to Sheffield United against Boro. If it stays that way, it will open the door for Wolves, who are three points behind Boro in second, to go top with a win"
     },
     {
       "outlet": "The Guardian Football",
@@ -1094,6 +1062,23 @@
       ],
       "title_vi": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
       "summary_vi": "Hungary captain filled in at right-back against Spurs Head coach ‘loves’ 26-year-old for his versatility Andoni Iraola has said Dominik Szoboszlai’s return to right-back is no reflection on his performances in Liverpool’s midfield this season and that he “loves” the vice-captain’s selfless versatility. Szoboszlai was d"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis",
+      "published": "Fri, 25 Dec 2026 22:30",
+      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Funited-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "summary_vi": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis"
     },
     {
       "outlet": "The Guardian Football",
@@ -1319,6 +1304,42 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Premier League live updates: Spurs host Bournemouth for Boxing Day clash",
+      "summary": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
+      "published": "2026-12-26 14:17",
+      "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851055%2Fpremier-league-live-updates-spurs-liverpool-boxing-day",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Bournemouth",
+        "Tottenham"
+      ],
+      "title_vi": "Premier League live updates: Spurs host Bournemouth for Boxing Day clash",
+      "summary_vi": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+      "summary": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
+      "published": "2026-12-26 14:16",
+      "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50882927%2Ftransfer-rumors-news-liverpool-barcelona-alejandro-balde",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Liverpool",
+        "Barcelona"
+      ],
+      "title_vi": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+      "summary_vi": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Alysson misses Aston Villa's clash against Leeds due to 'personal issue'",
       "summary": "Rising star Alysson wasn't available for Aston Villa's game against Leeds on Saturday because of a \"personal issue,\" head coach Unai Emery said.",
       "published": "2026-12-26 13:22",
@@ -1349,42 +1370,6 @@
       ],
       "title_vi": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
       "summary_vi": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
-      "summary": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
-      "published": "2026-12-26 11:57",
-      "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50882927%2Ftransfer-rumors-news-liverpool-barcelona-alejandro-balde",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Liverpool",
-        "Barcelona"
-      ],
-      "title_vi": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
-      "summary_vi": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Premier League live updates: Spurs host Bournemouth for Boxing Day bash",
-      "summary": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
-      "published": "2026-12-26 11:56",
-      "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851055%2Fpremier-league-live-updates-spurs-liverpool-boxing-day",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Bournemouth",
-        "Tottenham"
-      ],
-      "title_vi": "Premier League live updates: Spurs host Bournemouth for Boxing Day bash",
-      "summary_vi": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1542,6 +1527,24 @@
       ],
       "title_vi": "Ogden: Sẽ không có cầu thủ đáng tin cậy nào gia nhập Man City",
       "summary_vi": "Mark Ogden tin rằng Manchester City sẽ gặp khó khăn trong việc thu hút những cầu thủ hàng đầu vào tháng 1 khi các cáo buộc ở Premier League đang đè nặng lên câu lạc bộ."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Senne Lammens: Man United must view Forest game as 'most important of our lives'",
+      "summary": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
+      "published": "2026-12-24 09:12",
+      "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50866379%2Fsenne-lammens-manchester-united-nottingham-forest-premier-league",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Senne Lammens: Man United phải xem trận đấu trong Rừng là 'quan trọng nhất trong cuộc đời chúng ta'",
+      "summary_vi": "Senne Lammens nói rằng Manchester United xếp cuối bảng phải coi trận đấu với Nottingham Forest là “trận đấu quan trọng nhất trong cuộc đời chúng ta”."
     }
   ]
 }
