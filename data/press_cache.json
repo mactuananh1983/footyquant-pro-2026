@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T14:57:31Z",
-  "updated_at_local": "26/12/2026 14:57:31",
+  "updated_at_utc": "2026-12-26T15:25:03Z",
+  "updated_at_local": "26/12/2026 15:25:03",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -227,6 +227,127 @@
       ],
       "title_vi": "Pochettino muốn tìm 'những chiến binh' cứu Man Utd",
       "summary_vi": "HLV Mauricio Pochettino muốn Man Utd tuyển mộ những cầu thủ đủ bản lĩnh chịu áp lực và có thể lập tức ra sân giúp CLB đua trụ hạng Ngoại hạng Anh."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Why Donnarumma is struggling - and what Man City should do",
+      "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+      "published": "Sat, 26 Dec 2026 08:28",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcm4gg503g18yo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man City"
+      ],
+      "title_vi": "Why Donnarumma is struggling - and what Man City should do",
+      "summary_vi": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "The reasons behind Liverpool's curious running stats",
+      "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+      "published": "Sat, 26 Dec 2026 06:25",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcx8ddj6vj82no%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Bournemouth",
+        "Liverpool"
+      ],
+      "title_vi": "The reasons behind Liverpool's curious running stats",
+      "summary_vi": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Barry to remain with England as Ipswich move off",
+      "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+      "published": "Thu, 24 Dec 2026 12:59",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc674480gm220o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Ipswich Town"
+      ],
+      "title_vi": "Barry ở lại Anh khi Ipswich ra đi",
+      "summary_vi": "Anthony Barry sẽ vẫn giữ chức trợ lý giám đốc đội tuyển Anh sau khi cuộc đàm phán để ông trở thành HLV trưởng mới của Ipswich Town kết thúc."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Liverpool favour Fajardo as new technical director",
+      "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+      "published": "Thu, 24 Dec 2026 12:01",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcmwyyxrj9g3wo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Liverpool"
+      ],
+      "title_vi": "Liverpool chọn Fajardo làm giám đốc kỹ thuật mới",
+      "summary_vi": "Giám đốc thể thao Real Betis Manu Fajardo dự kiến ​​sẽ trở thành giám đốc kỹ thuật của Liverpool sau kỳ chuyển nhượng tháng 1."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+      "published": "Thu, 24 Dec 2026 16:25",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcwd00g71kdk4o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Tottenham"
+      ],
+      "title_vi": "'Bốn năm thăng trầm' - Richarlison rời Spurs với hợp đồng 10 triệu bảng",
+      "summary_vi": "Tiền đạo người Brazil Richarlison sẽ gia nhập Trabzonspor từ Tottenham với bản hợp đồng trị giá lên tới 10 triệu bảng vào ngày 1 tháng 1."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
+      "published": "Wed, 23 Dec 2026 15:59",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcmvgglgjeln3o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "Arsenal phải 'giảm thiểu rủi ro' với Saka - Arteta",
+      "summary_vi": "Mikel Arteta nói rằng Arsenal phải \"giảm thiểu mọi rủi ro\" khi Bukayo Saka tiến gần hơn đến việc trở lại thi đấu ở đội một."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Maresca happy with Donnarumma despite mistakes",
+      "summary": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play.",
+      "published": "Wed, 23 Dec 2026 13:06",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmg44q77zw4yo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcmg44q77zw4yo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Man City"
+      ],
+      "title_vi": "Maresca happy with Donnarumma despite mistakes",
+      "summary_vi": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -521,148 +642,6 @@
       "summary_vi": "Trung vệ Luke O'Nien xuất hiện với pha lập công hiếm hoi giúp Sunderland có được trận hòa trong trận đấu thú vị với 4 bàn thắng với đồng hương Nottingham Forest."
     },
     {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
-      "summary": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
-      "published": "Sat, 12 Dec 2026 21:01",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fck1ewq93n71zo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Man City",
-        "Napoli"
-      ],
-      "title_vi": "Man City hòa Chelsea trong trận đấu ly kỳ 6 bàn sau bàn phản lưới nhà muộn",
-      "summary_vi": "Bàn phản lưới nhà của Levi Colwill ở phút thứ sáu giúp Manchester City có được trận hòa 3-3 trước Chelsea ở Premier League, trong một trận đấu đầy sôi động và đầy tranh cãi trên sân vận động Etihad."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Ipswich drop into relegation zone as Newcastle cruise to victory",
-      "summary": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side cruise past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.",
-      "published": "Sat, 12 Dec 2026 19:59",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcvx2x6drwgd4o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Ipswich Town",
-        "Newcastle"
-      ],
-      "title_vi": "Ipswich rơi vào khu vực xuống hạng khi Newcastle giành chiến thắng",
-      "summary_vi": "Matias Fernandez-Pardo ghi bàn thắng đầu tiên ở Premier League cho Newcastle khi đội khách vượt qua Ipswich Town 3-0 tại Portman Road - một thất bại khiến Ipswich rơi xuống khu vực xuống hạng ở Premier League."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Liverpool frustrated by Leeds in goalless draw at Anfield",
-      "summary": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
-      "published": "Sat, 12 Dec 2026 19:59",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fc9gkl02n066zo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Leeds United",
-        "Liverpool"
-      ],
-      "title_vi": "Liverpool thất vọng trước Leeds trong trận hòa không bàn thắng tại Anfield",
-      "summary_vi": "Phong độ thờ ơ của Liverpool tiếp tục diễn ra khi họ bị Leeds United cầm hòa không bàn thắng tại Anfield ở Premier League."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Brentford move into top four with comfortable win at Fulham",
-      "summary": "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.",
-      "published": "Sat, 12 Dec 2026 19:59",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fc3n0lwzrze90o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Fulham"
-      ],
-      "title_vi": "Brentford tiến vào top 4 sau chiến thắng dễ dàng trước Fulham",
-      "summary_vi": "Jaidon Anthony và Keane Lewis-Potter ghi bàn sớm để giúp Brentford giành chiến thắng 2-0 thoải mái trước đối thủ địa phương Fulham - chiến thắng đưa đội khách vào top 4 Premier League."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Why Donnarumma is struggling - and what Man City should do",
-      "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
-      "published": "Sat, 26 Dec 2026 08:28",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcm4gg503g18yo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man City"
-      ],
-      "title_vi": "Why Donnarumma is struggling - and what Man City should do",
-      "summary_vi": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "The reasons behind Liverpool's curious running stats",
-      "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
-      "published": "Sat, 26 Dec 2026 06:25",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcx8ddj6vj82no%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Bournemouth",
-        "Liverpool"
-      ],
-      "title_vi": "The reasons behind Liverpool's curious running stats",
-      "summary_vi": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Barry to remain with England as Ipswich move off",
-      "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
-      "published": "Thu, 24 Dec 2026 12:59",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc674480gm220o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Ipswich Town"
-      ],
-      "title_vi": "Barry ở lại Anh khi Ipswich ra đi",
-      "summary_vi": "Anthony Barry sẽ vẫn giữ chức trợ lý giám đốc đội tuyển Anh sau khi cuộc đàm phán để ông trở thành HLV trưởng mới của Ipswich Town kết thúc."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Liverpool favour Fajardo as new technical director",
-      "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
-      "published": "Thu, 24 Dec 2026 12:01",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcmwyyxrj9g3wo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Liverpool"
-      ],
-      "title_vi": "Liverpool chọn Fajardo làm giám đốc kỹ thuật mới",
-      "summary_vi": "Giám đốc thể thao Real Betis Manu Fajardo dự kiến ​​sẽ trở thành giám đốc kỹ thuật của Liverpool sau kỳ chuyển nhượng tháng 1."
-    },
-    {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
       "tier": "Tier 1 • Châu Âu",
       "lang": "en",
@@ -864,25 +843,60 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Balcombe makes Brentford PL debut in goal vs Ipswich LIVE!",
+      "title": "Leeds latest: Gudmundsson and Stach big doubts for Villa trip",
       "summary": "",
-      "published": "Sat, 26 Dec 2026 12:50",
-      "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/live/559610",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fipswich-town-vs-brentford%2Flive%2F559610",
-      "sentiment": 0.0,
-      "injury_alert": false,
+      "published": "Wed, 23 Dec 2026 14:38",
+      "url": "https://www.skysports.com/football/live-blog/12040/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13353569%2Fleeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "sentiment": -0.5,
+      "injury_alert": true,
       "teams": [
-        "Brentford",
-        "Ipswich Town"
+        "Aston Villa",
+        "Leeds United"
       ],
-      "title_vi": "Balcombe makes Brentford PL debut in goal vs Ipswich LIVE!",
+      "title_vi": "Leeds latest: Gudmundsson and Stach big doubts for Villa trip",
       "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Solanke keeps his spot for Spurs as Kroupi and Rayan start for Bournemouth LIVE!",
+      "title": "Ipswich start life without O'Neil vs Brentford LIVE!",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 12:50",
+      "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/live/559610",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fipswich-town-vs-brentford%2Flive%2F559610",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Brentford",
+        "Ipswich Town"
+      ],
+      "title_vi": "Ipswich start life without O'Neil vs Brentford LIVE!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "West Ham pushing for opener against Norwich LIVE!",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 11:10",
+      "url": "https://www.skysports.com/football/west-ham-united-vs-norwich-city/live/560772",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fwest-ham-united-vs-norwich-city%2Flive%2F560772",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "West Ham"
+      ],
+      "title_vi": "West Ham pushing for opener against Norwich LIVE!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Maddison gives Spurs early lead vs Bournemouth LIVE!",
       "summary": "",
       "published": "Sat, 26 Dec 2026 13:28",
       "url": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/live/559613",
@@ -893,25 +907,25 @@
         "Bournemouth",
         "Tottenham"
       ],
-      "title_vi": "Solanke keeps his spot for Spurs as Kroupi and Rayan start for Bournemouth LIVE!",
+      "title_vi": "Maddison gives Spurs early lead vs Bournemouth LIVE!",
       "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Grealish and Armstrong return for Everton vs Sunderland LIVE!",
+      "title": "Pickford denies Sunderland an early opener LIVE!",
       "summary": "",
       "published": "Sat, 26 Dec 2026 13:29",
       "url": "https://www.skysports.com/football/everton-vs-sunderland/live/559607",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Feverton-vs-sunderland%2Flive%2F559607",
-      "sentiment": 0.5,
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
         "Everton",
         "Sunderland"
       ],
-      "title_vi": "Grealish and Armstrong return for Everton vs Sunderland LIVE!",
+      "title_vi": "Pickford denies Sunderland an early opener LIVE!",
       "summary_vi": ""
     },
     {
@@ -954,7 +968,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Fulham vs Brighton LIVE!",
+      "title": "Hinshelwood gives Brighton early lead at Fulham LIVE!",
       "summary": "",
       "published": "Sat, 26 Dec 2026 12:51",
       "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
@@ -965,24 +979,7 @@
         "Brighton",
         "Fulham"
       ],
-      "title_vi": "Fulham vs Brighton LIVE!",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "West Ham vs Norwich LIVE!",
-      "summary": "",
-      "published": "Sat, 26 Dec 2026 11:10",
-      "url": "https://www.skysports.com/football/west-ham-united-vs-norwich-city/live/560772",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fwest-ham-united-vs-norwich-city%2Flive%2F560772",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "West Ham"
-      ],
-      "title_vi": "West Ham vs Norwich LIVE!",
+      "title_vi": "Hinshelwood gives Brighton early lead at Fulham LIVE!",
       "summary_vi": ""
     },
     {
@@ -1008,27 +1005,9 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Aston Villa 2-0 Leeds United: Premier League – live reaction",
-      "summary": "⚽️ Updates from the 12.30pm (GMT) kick-off at Villa Park ⚽️ Live scores | Table | Top scorers | Mail Dominic The players are on the pitch ready for kick-off. The Santa hats and Christmas jumpers are out in force in the stands. It can only mean one thing: Boxing Day football is GO. Daniel Farke cut an extremely relaxed ",
-      "published": "Sat, 26 Dec 2026 14:30",
-      "url": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Faston-villa-v-leeds-united-premier-league-live",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "Leeds United"
-      ],
-      "title_vi": "Aston Villa 2-0 Leeds United: Premier League – live reaction",
-      "summary_vi": "⚽️ Updates from the 12.30pm (GMT) kick-off at Villa Park ⚽️ Live scores | Table | Top scorers | Mail Dominic The players are on the pitch ready for kick-off. The Santa hats and Christmas jumpers are out in force in the stands. It can only mean one thing: Boxing Day football is GO. Daniel Farke cut an extremely relaxed"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
       "summary": "⚽️ Updates from Premier League, EFL and beyond ⚽️ Live scores | Premier League table | Top scorers ⚽️ Share your festive thoughts with Will via email The Championship early kick-offs are into injury time. Can Boro and Burnley salvage something? Sorry Burnley fans, but the glimmer of hope has already been dimmed. Bolton",
-      "published": "Sat, 26 Dec 2026 14:39",
+      "published": "Sat, 26 Dec 2026 15:14",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Ftottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
       "sentiment": 0.0,
@@ -1041,6 +1020,24 @@
       ],
       "title_vi": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
       "summary_vi": "⚽️ Updates from Premier League, EFL and beyond ⚽️ Live scores | Premier League table | Top scorers ⚽️ Share your festive thoughts with Will via email The Championship early kick-offs are into injury time. Can Boro and Burnley salvage something? Sorry Burnley fans, but the glimmer of hope has already been dimmed. Bolton"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+      "summary": "Managers and sporting directors spend days fine-tuning plans to facilitate the kind of admirable rebuild Aston Villa have undergone this season. It does not just happen by accident, and it is why the future king is not alone among Villa supporters in suggesting Unai Emery might warrant a statue somewhere outside the cl",
+      "published": "Sat, 26 Dec 2026 14:49",
+      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Faston-villa-leeds-premier-league-match-report",
+      "sentiment": 0.33,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Leeds United"
+      ],
+      "title_vi": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+      "summary_vi": "Managers and sporting directors spend days fine-tuning plans to facilitate the kind of admirable rebuild Aston Villa have undergone this season. It does not just happen by accident, and it is why the future king is not alone among Villa supporters in suggesting Unai Emery might warrant a statue somewhere outside the cl"
     },
     {
       "outlet": "The Guardian Football",
@@ -1303,9 +1300,9 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "Premier League live updates: Spurs host Bournemouth for Boxing Day clash",
+      "title": "Premier League live updates: Maddison strikes as Spurs host Bournemouth",
       "summary": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
-      "published": "2026-12-26 14:54",
+      "published": "2026-12-26 15:17",
       "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851055%2Fpremier-league-live-updates-spurs-liverpool-boxing-day",
       "sentiment": -0.5,
@@ -1314,7 +1311,7 @@
         "Bournemouth",
         "Tottenham"
       ],
-      "title_vi": "Premier League live updates: Spurs host Bournemouth for Boxing Day clash",
+      "title_vi": "Premier League live updates: Maddison strikes as Spurs host Bournemouth",
       "summary_vi": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games."
     },
     {
