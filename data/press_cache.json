@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-25T23:56:25Z",
-  "updated_at_local": "25/12/2026 23:56:25",
+  "updated_at_utc": "2026-12-26T00:35:55Z",
+  "updated_at_local": "26/12/2026 00:35:55",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,62 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Enrique: 'Là fan Barca, tôi khoái chí khi Mourinho viện cớ trọng tài'",
+      "summary": "Trong buổi giới thiệu dự án \"Casa de las Xanas\" mang tên cô con gái quá cố ngày 23/12, HLV Luis Enrique của PSG kể về 6 tháng không thể quên bên Xana, khả năng trở lại Barca và mong muốn đối đầu Real Madrid của Jose Mourinho.",
+      "published": "Sat, 26 Dec 2026 07:02",
+      "url": "https://vnexpress.net/enrique-la-fan-barca-toi-khoai-chi-khi-mourinho-vien-co-trong-tai-5160334.html",
+      "translate_url": "https://vnexpress.net/enrique-la-fan-barca-toi-khoai-chi-khi-mourinho-vien-co-trong-tai-5160334.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Real Madrid",
+        "Barcelona",
+        "PSG",
+        "Fenerbahce"
+      ],
+      "title_vi": "Enrique: 'Là fan Barca, tôi khoái chí khi Mourinho viện cớ trọng tài'",
+      "summary_vi": "Trong buổi giới thiệu dự án \"Casa de las Xanas\" mang tên cô con gái quá cố ngày 23/12, HLV Luis Enrique của PSG kể về 6 tháng không thể quên bên Xana, khả năng trở lại Barca và mong muốn đối đầu Real Madrid của Jose Mourinho."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "10 bản hợp đồng tệ nhất Ngoại hạng Anh mùa này",
+      "summary": "Carlos Baleba, Andrey Santos (Man Utd), Bradley Barcola (Liverpool) hay Emiliano Martinez (Chelsea)... nằm trong danh sách 10 tân binh gây thất vọng nhất Ngoại hạng Anh từ đầu mùa, theo bình chọn của báo Anh Daily Mail.",
+      "published": "Sat, 26 Dec 2026 06:59",
+      "url": "https://vnexpress.net/10-ban-hop-dong-te-nhat-ngoai-hang-anh-mua-nay-5160326.html",
+      "translate_url": "https://vnexpress.net/10-ban-hop-dong-te-nhat-ngoai-hang-anh-mua-nay-5160326.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Liverpool",
+        "Man Utd"
+      ],
+      "title_vi": "10 bản hợp đồng tệ nhất Ngoại hạng Anh mùa này",
+      "summary_vi": "Carlos Baleba, Andrey Santos (Man Utd), Bradley Barcola (Liverpool) hay Emiliano Martinez (Chelsea)... nằm trong danh sách 10 tân binh gây thất vọng nhất Ngoại hạng Anh từ đầu mùa, theo bình chọn của báo Anh Daily Mail."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Raphinha thách thức kỷ lục của Messi, Rivaldo",
+      "summary": "Từ chỗ chật vật tìm suất đá chính tại Barca, Raphinha đang thăng hoa trong vai trò trung phong, hướng đến những kỷ lục của những huyền thoại Lionel Messi và Rivaldo.",
+      "published": "Sat, 26 Dec 2026 00:00",
+      "url": "https://vnexpress.net/raphinha-thach-thuc-ky-luc-cua-messi-rivaldo-5160354.html",
+      "translate_url": "https://vnexpress.net/raphinha-thach-thuc-ky-luc-cua-messi-rivaldo-5160354.html",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Barcelona"
+      ],
+      "title_vi": "Raphinha thách thức kỷ lục của Messi, Rivaldo",
+      "summary_vi": "Từ chỗ chật vật tìm suất đá chính tại Barca, Raphinha đang thăng hoa trong vai trò trung phong, hướng đến những kỷ lục của những huyền thoại Lionel Messi và Rivaldo."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -152,42 +208,6 @@
       ],
       "title_vi": "Vinicius: 'Tôi ở trên sân và ngoài đời rất khác nhau'",
       "summary_vi": "Trên kênh ABtalks, Vinicius Junior nói về hành trình đến Real Madrid, cách đối diện với danh tiếng từ tuổi 16 và những thời điểm tưởng như bị sức ép hay phân biệt chủng tộc kéo xuống."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "10 chuyện hiếm thấy ở Ngoại hạng Anh trước Giáng sinh",
-      "summary": "Brentford hai lần ghi bàn gỡ hòa chính xác đến từng giây, Haaland chọc thủng lưới mọi đối thủ từng gặp, trong khi Man Utd trải qua Giáng sinh buồn nhất trong 90 năm... là những sự kiện đáng chú ý ở Ngoại hạng Anh dịp cuối năm nay.",
-      "published": "Thu, 24 Dec 2026 11:09",
-      "url": "https://vnexpress.net/10-chuyen-hiem-thay-o-ngoai-hang-anh-truoc-giang-sinh-5159663.html",
-      "translate_url": "https://vnexpress.net/10-chuyen-hiem-thay-o-ngoai-hang-anh-truoc-giang-sinh-5159663.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Man City",
-        "Man Utd"
-      ],
-      "title_vi": "10 chuyện hiếm thấy ở Ngoại hạng Anh trước Giáng sinh",
-      "summary_vi": "Brentford hai lần ghi bàn gỡ hòa chính xác đến từng giây, Haaland chọc thủng lưới mọi đối thủ từng gặp, trong khi Man Utd trải qua Giáng sinh buồn nhất trong 90 năm... là những sự kiện đáng chú ý ở Ngoại hạng Anh dịp cuối năm nay."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Bài học từ lần xuống hạng gần nhất của Man Utd",
-      "summary": "Cựu tiền vệ Sammy McIlroy cảnh báo đội trưởng Bruno Fernandes rằng bi kịch xuống hạng của Man Utd mùa 1973-1974 hoàn toàn có thể tái diễn.",
-      "published": "Thu, 24 Dec 2026 10:41",
-      "url": "https://vnexpress.net/bai-hoc-tu-lan-xuong-hang-gan-nhat-cua-man-utd-5159545.html",
-      "translate_url": "https://vnexpress.net/bai-hoc-tu-lan-xuong-hang-gan-nhat-cua-man-utd-5159545.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Bài học từ lần xuống hạng gần nhất của Man Utd",
-      "summary_vi": "Cựu tiền vệ Sammy McIlroy cảnh báo đội trưởng Bruno Fernandes rằng bi kịch xuống hạng của Man Utd mùa 1973-1974 hoàn toàn có thể tái diễn."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -1519,23 +1539,6 @@
       ],
       "title_vi": "Các phóng viên dạy Alonso về câu nói 'nó có thể' mang tính biểu tượng của Mick McCarthy",
       "summary_vi": "Các nhà báo tại cuộc họp báo của Xabi Alonso dạy cho huấn luyện viên Chelsea về câu trả lời mang tính biểu tượng 'nó có thể' của Mick McCarthy trước những khó khăn của Blackpool vào năm 2023."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Arteta won't rush Bukayo Saka back into Arsenal action",
-      "summary": "Mikel Arteta gives an injury update on Bukayo Saka as the England winger nears a return to action.",
-      "published": "2026-12-23 16:36",
-      "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50867300%2Farteta-rush-bukayo-saka-back-arsenal-action",
-      "sentiment": 0.33,
-      "injury_alert": true,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Arteta sẽ không hối thúc Bukayo Saka trở lại thi đấu cho Arsenal",
-      "summary_vi": "Mikel Arteta cập nhật chấn thương của Bukayo Saka khi cầu thủ chạy cánh người Anh sắp trở lại thi đấu."
     }
   ]
 }
