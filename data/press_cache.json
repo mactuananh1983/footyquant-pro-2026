@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T17:28:49Z",
-  "updated_at_local": "26/12/2026 17:28:49",
+  "updated_at_utc": "2026-12-26T17:57:16Z",
+  "updated_at_local": "26/12/2026 17:57:16",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -243,8 +243,8 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "'Tai họa tuyệt đối' - Gruev xếp ở đâu trong danh sách phản lưới nhà gây sốc?",
-      "summary_vi": "Ilia Gruev của Leeds United đã đá phản lưới nhà tai hại trong trận thua Aston Villa - nó đứng ở vị trí nào trong danh sách những pha đá phản lưới nhà gây sốc?"
+      "title_vi": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "summary_vi": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?"
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -260,8 +260,8 @@
       "teams": [
         "Man Utd"
       ],
-      "title_vi": "Pochettino muốn cầu thủ Man Utd bỏ qua tin đồn chuyển nhượng",
-      "summary_vi": "Huấn luyện viên trưởng của Manchester United, Mauricio Pochettino nói với đội của ông rằng đừng nghe những tin đồn chuyển nhượng, nói rằng “văn phòng của ông mở cửa 24/7” nếu các cầu thủ lo lắng về tương lai của họ."
+      "title_vi": "Pochettino wants Man Utd players to ignore transfer rumours",
+      "summary_vi": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -277,8 +277,8 @@
       "teams": [
         "Aston Villa"
       ],
-      "title_vi": "Garnacho muốn rời Villa vào tháng 1 - Emery",
-      "summary_vi": "Huấn luyện viên của Aston Villa, Unai Emery cho biết Alejandro Garnacho muốn rời câu lạc bộ trong kỳ chuyển nhượng tháng Giêng."
+      "title_vi": "Garnacho wants to leave Villa in January - Emery",
+      "summary_vi": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -294,8 +294,8 @@
       "teams": [
         "Man City"
       ],
-      "title_vi": "Vì sao Donnarumma chật vật - và Man City nên làm gì",
-      "summary_vi": "Tony Pulis giải thích cách anh ấy sẽ đối phó với một thủ môn đang mắc nhiều sai lầm như Gianluigi Donnarumma của Manchester City trong mùa giải này."
+      "title_vi": "Why Donnarumma is struggling - and what Man City should do",
+      "summary_vi": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -312,8 +312,8 @@
         "Bournemouth",
         "Liverpool"
       ],
-      "title_vi": "Lý do đằng sau thống kê chạy bộ gây tò mò của Liverpool",
-      "summary_vi": "Liverpool đang chạy ít hơn đối thủ ở Premier League nhưng chạy nước rút nhiều hơn - họ đang làm việc thông minh hơn hay Andoni Iraola phải thỏa hiệp?"
+      "title_vi": "The reasons behind Liverpool's curious running stats",
+      "summary_vi": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -893,8 +893,42 @@
         "Brighton",
         "Fulham"
       ],
-      "title_vi": "Fulham bị Brighton đánh bại khi người hâm mộ phản đối Arbeloa",
-      "summary_vi": "Fulham đã bị la ó tại Craven Cottage khi trận thua Brighton 4-0 đã gia tăng áp lực lên HLV trưởng Alvaro Arbeloa."
+      "title_vi": "Fulham thrashed by Brighton as fans turn on Arbeloa",
+      "summary_vi": "Fulham were booed off at Craven Cottage as a 4-0 thrashing by Brighton intensified the pressure on head coach Alvaro Arbeloa."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Bournemouth latest: Rose ready to move on from Evanilson incident",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 17:30",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13279286%2Fbournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Bournemouth"
+      ],
+      "title_vi": "Bournemouth latest: Rose ready to move on from Evanilson incident",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Wolves pegged back twice to be denied by Swansea",
+      "summary": "Wolves missed the chance to go level on points with Championship leaders Middlesbrough after Swansea snatched a last-gasp 2-2 draw at Molineux.",
+      "published": "Sat, 26 Dec 2026 17:00",
+      "url": "https://www.skysports.com/football/wolverhampton-wanderers-vs-swansea-city/report/560773",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fwolverhampton-wanderers-vs-swansea-city%2Freport%2F560773",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Wolves"
+      ],
+      "title_vi": "Wolves pegged back twice to be denied by Swansea",
+      "summary_vi": "Wolves missed the chance to go level on points with Championship leaders Middlesbrough after Swansea snatched a last-gasp 2-2 draw at Molineux."
     },
     {
       "outlet": "Sky Sports Football",
@@ -911,25 +945,8 @@
         "Bournemouth",
         "Tottenham"
       ],
-      "title_vi": "Maddison nâng Spurs vượt lên trên Bournemouth",
-      "summary_vi": "James Maddison ghi bàn thắng duy nhất của trận đấu khi Spurs kết thúc chuỗi 4 trận không thắng bằng chiến thắng 1-0 trước Bournemouth để vượt qua Cherries ở Premier League."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "West Ham denied Boxing Day win by Norwich",
-      "summary": "A half-deserted London Stadium saw West Ham and Norwich fight out a 1-1 draw which did little to advance either side's pursuit of automatic promotion.",
-      "published": "Sat, 26 Dec 2026 17:00",
-      "url": "https://www.skysports.com/football/west-ham-united-vs-norwich-city/report/560772",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fwest-ham-united-vs-norwich-city%2Freport%2F560772",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "West Ham"
-      ],
-      "title_vi": "West Ham từ chối chiến thắng trong Ngày tặng quà của Norwich",
-      "summary_vi": "Một sân vận động London vắng vẻ một nửa đã chứng kiến ​​​​West Ham và Norwich cầm hòa 1-1, điều này không giúp thúc đẩy mục tiêu thăng hạng tự động của cả hai bên."
+      "title_vi": "Maddison lifts Spurs above Bournemouth",
+      "summary_vi": "James Maddison struck the only goal of the match as Spurs ended their four-game winless run with a 1-0 victory over Bournemouth to leapfrog the Cherries in the Premier League."
     },
     {
       "outlet": "Sky Sports Football",
@@ -946,8 +963,25 @@
         "Brentford",
         "Ipswich Town"
       ],
-      "title_vi": "Ipswich có dấu hiệu sống lại trong trận hòa với Brentford",
-      "summary_vi": "Ipswich cho thấy dấu hiệu sống sót dưới thời ông chủ tạm quyền Sone Aluko và đáng tiếc không giành được điểm tối đa trong trận hòa 0-0 với Brentford."
+      "title_vi": "Ipswich show signs of life in draw with Brentford",
+      "summary_vi": "Ipswich showed signs of life under interim boss Sone Aluko and were unfortunate not to take maximum points in a 0-0 draw with Brentford."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "West Ham denied Boxing Day win by Norwich",
+      "summary": "A half-deserted London Stadium saw West Ham and Norwich fight out a 1-1 draw which did little to advance either side's pursuit of automatic promotion.",
+      "published": "Sat, 26 Dec 2026 17:00",
+      "url": "https://www.skysports.com/football/west-ham-united-vs-norwich-city/report/560772",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fwest-ham-united-vs-norwich-city%2Freport%2F560772",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "West Ham"
+      ],
+      "title_vi": "West Ham denied Boxing Day win by Norwich",
+      "summary_vi": "A half-deserted London Stadium saw West Ham and Norwich fight out a 1-1 draw which did little to advance either side's pursuit of automatic promotion."
     },
     {
       "outlet": "Sky Sports Football",
@@ -964,8 +998,8 @@
         "Everton",
         "Sunderland"
       ],
-      "title_vi": "Everton tiếp tục trượt dốc sau thất bại đáng lo ngại trước Sunderland",
-      "summary_vi": "Everton đã bị la ó sau khi thua 0-2 trước Sunderland và kéo dài chuỗi trận không thắng khốn khổ của họ tại giải đấu lên bảy trận."
+      "title_vi": "Everton continue to slide after worrying Sunderland defeat",
+      "summary_vi": "Everton were booed off after losing 2-0 to Sunderland and extending their miserable winless run in the league to seven games."
     },
     {
       "outlet": "Sky Sports Football",
@@ -982,7 +1016,7 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Mới nhất của Leeds: Gudmundsson và Stach nghi ngờ lớn cho chuyến đi Villa",
+      "title_vi": "Leeds latest: Gudmundsson and Stach big doubts for Villa trip",
       "summary_vi": ""
     },
     {
@@ -1000,79 +1034,26 @@
         "Brentford",
         "Ipswich Town"
       ],
-      "title_vi": "Điểm yêu cầu của Ipswich không có HLV trước Brentford",
-      "summary_vi": "XEM MIỄN PHÍ: Điểm nổi bật trong trận đấu của Ipswich với Brentford ở Premier League."
+      "title_vi": "Managerless Ipswich claim point against Brentford",
+      "summary_vi": "FREE TO WATCH: Highlights from Ipswich’s match against Brentford in the Premier League."
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Maddison strike earns Spurs win over Bournemouth",
-      "summary": "FREE TO WATCH: Highlights from Spurs’ match against Bournemouth in the Premier League.",
-      "published": "Sat, 26 Dec 2026 17:15",
-      "url": "https://www.skysports.com/watch/video/13627572/spurs-1-0-bournemouth-premier-league-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13627572%2Fspurs-1-0-bournemouth-premier-league-highlights",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Bournemouth",
-        "Tottenham"
-      ],
-      "title_vi": "Pha lập công của Maddison giúp Spurs giành chiến thắng trước Bournemouth",
-      "summary_vi": "XEM MIỄN PHÍ: Điểm nổi bật trong trận đấu của Spurs với Bournemouth ở Premier League."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Villa leapfrog Leeds into fifth after calamitous Gruev own goal",
-      "summary": "Aston Villa moved above Leeds United into fifth with a 2-0 win at Villa Park thanks in part to an astonishing own goal by Ilia Gruev.",
-      "published": "Sun, 26 Jul 2026 14:23",
-      "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/report/559604",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Faston-villa-vs-leeds-united%2Freport%2F559604",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "Leeds United"
-      ],
-      "title_vi": "Villa vượt qua Leeds ở vị trí thứ năm sau bàn phản lưới nhà tai hại của Gruev",
-      "summary_vi": "Aston Villa đã vượt lên trên Leeds United để đứng thứ năm với chiến thắng 2-0 tại Villa Park một phần nhờ vào bàn phản lưới nhà đáng kinh ngạc của Ilia Gruev."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Hull vs Liverpool LIVE!",
+      "title": "Isak misses big early chance to give Liverpool lead at Hull LIVE!",
       "summary": "",
       "published": "Sat, 26 Dec 2026 15:55",
       "url": "https://www.skysports.com/football/hull-city-vs-liverpool/live/559609",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fhull-city-vs-liverpool%2Flive%2F559609",
-      "sentiment": 0.0,
-      "injury_alert": false,
+      "sentiment": -1.0,
+      "injury_alert": true,
       "teams": [
         "Hull City",
-        "Liverpool"
+        "Liverpool",
+        "Newcastle"
       ],
-      "title_vi": "TRỰC TIẾP Hull vs Liverpool!",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Spurs hold on for win over Bournemouth LIVE!",
-      "summary": "",
-      "published": "Sat, 26 Dec 2026 13:28",
-      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/live/559613",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Ftottenham-hotspur-vs-bournemouth%2Flive%2F559613",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Bournemouth",
-        "Tottenham"
-      ],
-      "title_vi": "Spurs giữ vững chiến thắng trước Bournemouth TRỰC TIẾP!",
+      "title_vi": "Isak misses big early chance to give Liverpool lead at Hull LIVE!",
       "summary_vi": ""
     },
     {
@@ -1080,20 +1061,19 @@
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Hull City v Liverpool: Premier League – live",
-      "summary": "⚽️ Updates from the 5.30pm (GMT) Boxing Day match ⚽️ Live scores | Premier League table | Top scorers Andoni Iraola on Liverpool’s injury problems It’s been a very difficult week. We’ve had some sickness. Florian [Wirtz] is on the bench but he couldn’t train yesterday. We want to give Virgil [van Dijk] more time to rec",
-      "published": "Sat, 26 Dec 2026 17:17",
+      "summary": "⚽️ Updates from the 5.30pm (GMT) Boxing Day match ⚽️ Live scores | Premier League table | Top scorers “I figured that I’d get in early and say that this game has me very nervous,” writes Cormac Culkeen . “ Not only are Hull superbly organised as a team, they have that great collective attitude of not knowing when they’",
+      "published": "Sat, 26 Dec 2026 17:44",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Fhull-city-v-liverpool-premier-league-live",
-      "sentiment": 0.33,
+      "sentiment": 0.5,
       "injury_alert": true,
       "teams": [
-        "Bournemouth",
         "Hull City",
         "Liverpool",
         "Bayer Leverkusen"
       ],
-      "title_vi": "Hull City v Liverpool: Premier League – trực tiếp",
-      "summary_vi": "⚽️ Cập nhật từ trận đấu Ngày tặng quà lúc 5h30 chiều (GMT) ⚽️ Tỷ số trực tiếp | Bảng xếp hạng Premier League | Vua phá lưới Andoni Iraola về vấn đề chấn thương của Liverpool Đó là một tuần rất khó khăn. Chúng tôi đã mắc một số bệnh tật. Florian [Wirtz] ngồi dự bị nhưng hôm qua anh ấy không thể tập luyện. Chúng tôi muốn cho Virgil [van Dijk] thêm thời gian để tập luyện."
+      "title_vi": "Hull City v Liverpool: Premier League – live",
+      "summary_vi": "⚽️ Updates from the 5.30pm (GMT) Boxing Day match ⚽️ Live scores | Premier League table | Top scorers “I figured that I’d get in early and say that this game has me very nervous,” writes Cormac Culkeen . “ Not only are Hull superbly organised as a team, they have that great collective attitude of not knowing when they’"
     },
     {
       "outlet": "The Guardian Football",
@@ -1110,8 +1090,8 @@
         "Everton",
         "Sunderland"
       ],
-      "title_vi": "Người hâm mộ Everton đổ lỗi cho Moyes khi Sadiki đảm bảo chiến thắng cho Sunderland",
-      "summary_vi": "David Moyes có thể đã mong đợi những lời hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, từng phụ trách Sân vận động Ánh sáng khi câu lạc bộ bị xuống hạng khỏi Premier League vào năm 2017. Ông sẽ rất ngạc nhiên khi nghe một số người ủng hộ Everton tham gia sau trận đấu thứ 600 của ông dẫn dắt câu lạc bộ"
+      "title_vi": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
+      "summary_vi": "David Moyes might have expected “sacked in the morning” chants from unforgiving Sunderland fans, having been in charge at the Stadium of Light when the club were relegated from the Premier League in 2017. He will have been taken aback to hear some Everton supporters joining in after his 600th game in charge of the club"
     },
     {
       "outlet": "The Guardian Football",
@@ -1128,8 +1108,8 @@
         "Bournemouth",
         "Tottenham"
       ],
-      "title_vi": "Bàn thắng sớm của Maddison mang lại lợi ích cho Spurs ngoan cường và kéo dài chuỗi trận khó khăn của Bournemouth",
-      "summary_vi": "Roberto de Zerbi sẽ không thoát khỏi sự chú ý của đội bóng khác ở phía bắc London đã tạo nên ấn tượng tốt với chiến thắng đáng quên 1-0 trong thời gian gần đây. Sẽ không thể đạt được điều gì nếu không có một hàng phòng ngự thích hợp và trong khi Tottenham là một câu lạc bộ có truyền thống chơi bóng hấp dẫn, những người ủng hộ bị tổn thương bởi một số hành vi kỳ quặc."
+      "title_vi": "Maddison’s early goal rewards tenacious Spurs and extends Bournemouth’s lean run",
+      "summary_vi": "It will not have escaped Roberto de Zerbi’s attention that the other lot in north London have made a virtue out of forgettable 1-0 wins in recent times. Nothing is ever achieved without a proper defence and while Tottenham are a club with a tradition of attractive football, supporters traumatised by some farcical displ"
     },
     {
       "outlet": "The Guardian Football",
@@ -1146,8 +1126,8 @@
         "Brighton",
         "Fulham"
       ],
-      "title_vi": "Cú đúp của Jack Hinshelwood giúp Brighton vượt lên dẫn trước và Fulham ở thế khó",
-      "summary_vi": "Một giờ trôi qua ở Craven Cottage, Brighton đã dẫn trước 3-0 và các cổ động viên đội khách đang tự giải trí trong một sân vận động Ngày tặng quà gần như im lặng bằng cách hát một bài hát kết thúc bằng “năm nay, để cứu tôi khỏi rơi nước mắt, tôi sẽ đưa nó cho Fabian Hürzeler”, những suy nghĩ chuyển sang triển vọng trước mắt của HLV trưởng Fulham, Álvaro Arbeloa."
+      "title_vi": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
+      "summary_vi": "With an hour gone at Craven Cottage, Brighton already 3-0 up and the away fans amusing themselves in a near silent Boxing Day stadium by singing a song that ends with “this year, to save me from tears, I’ll give it to Fabian Hürzeler”, thoughts turned to the immediate prospects of the Fulham head coach, Álvaro Arbeloa."
     },
     {
       "outlet": "The Guardian Football",
@@ -1164,8 +1144,27 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Pha đá phản lưới nhà hài hước của Gruev nhấn chìm Leeds khi Aston Villa kéo dài chuỗi trận bất bại",
-      "summary_vi": "Các nhà quản lý và giám đốc thể thao đã dành vô số thời gian để tinh chỉnh quá trình xây dựng lại đáng ngưỡng mộ mà Aston Villa đã trải qua trong mùa giải này. Những cuộc đại tu như vậy rất nguy hiểm và đó là một phần lý do tại sao vị vua tương lai không phải là người duy nhất trong số những người ủng hộ Villa cho rằng Unai Emery có thể đảm bảo một bức tượng bên ngoài sân vận động của câu lạc bộ."
+      "title_vi": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+      "summary_vi": "Managers and sporting directors spend countless hours fine-tuning the kind of admirable rebuild Aston Villa have undergone this season. Such overhauls are hazardous and it is part of the reason why the future king is not alone among Villa supporters in suggesting Unai Emery might warrant a statue outside the club’s sta"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Managerless Ipswich frustrate Brentford with long-awaited clean sheet",
+      "summary": "Managerless Ipswich grabbed a point in their bid for Premier League survival with a creditable and hard-fought draw against Brentford. It was the first time in 36 top-flight matches the home side had not conceded, in the first game in interim charge for their first-team coach, Sone Aluko, after Gary O’Neil’s dismissal.",
+      "published": "Sat, 26 Dec 2026 17:22",
+      "url": "https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fipswich-brentford-premier-league-match-report",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Brentford",
+        "Ipswich Town",
+        "Newcastle"
+      ],
+      "title_vi": "Managerless Ipswich frustrate Brentford with long-awaited clean sheet",
+      "summary_vi": "Managerless Ipswich grabbed a point in their bid for Premier League survival with a creditable and hard-fought draw against Brentford. It was the first time in 36 top-flight matches the home side had not conceded, in the first game in interim charge for their first-team coach, Sone Aluko, after Gary O’Neil’s dismissal."
     },
     {
       "outlet": "The Guardian Football",
@@ -1184,8 +1183,8 @@
         "Nott'm Forest",
         "Sunderland"
       ],
-      "title_vi": "Pochettino nói cuộc đấu tranh của Manchester United với Forest là 'phải thắng'",
-      "summary_vi": "Câu lạc bộ cuối bảng phải tạo đà, HLV trưởng nói 'Chúng tôi đang đau khổ, thật khó để tiếp tục tin tưởng' Mauricio Pochettino đã gọi cuộc đụng độ của Manchester United với Nottingham Forest là \"phải thắng\" khi anh ấy cố gắng đưa câu lạc bộ thoát khỏi vị trí cuối bảng. Đội chủ nhà của Pochettino Oliver Glasner vào Chủ nhật trước khi đối mặt với r"
+      "title_vi": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+      "summary_vi": "Bottom club must build momentum, says head coach ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift the club off the bottom of the table. Pochettino host Oliver Glasner’s side on Sunday before facing r"
     },
     {
       "outlet": "The Guardian Football",
@@ -1204,23 +1203,6 @@
       ],
       "title_vi": "100 cầu thủ nam xuất sắc nhất thế giới 2026",
       "summary_vi": "Harry Kane trở thành cầu thủ người Anh đầu tiên giành được giải thưởng của chúng tôi, đánh bại Lamine Yamal và Kylian Mbappé để về đích ở giải đấu cao nhất năm 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Gặp gỡ ban giám khảo | Top 100 tuyển thủ nữ năm 2026 Tiếp tục đọc..."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis",
-      "published": "Fri, 25 Dec 2026 22:30",
-      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Funited-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "United đang gặp khó khăn: làm thế nào Lausanne, một câu lạc bộ Ineos khác, cũng ngồi dưới đáy",
-      "summary_vi": "Manchester United không phải là đội duy nhất hướng tới phần còn lại của giải đấu – và người hâm mộ câu lạc bộ Thụy Sĩ không hài lòng. Có một bài hát thường được các cổ động viên đội khách hát tại Stade de la Tuilière, sân nhà của Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça down, c’est Lausanne, c’est Lausanne.” người Thụy Sĩ"
     },
     {
       "outlet": "The Guardian Football",
@@ -1257,8 +1239,8 @@
         "Bayern Munich",
         "PSG"
       ],
-      "title_vi": "100 cầu thủ nam xuất sắc nhất năm 2026: những gì chúng tôi học được từ dữ liệu",
-      "summary_vi": "PSG và Tây Ban Nha dẫn trước, người hùng đình đám World Cup lọt vào danh sách – và phải chăng Premier League đang bắt đầu mất đi sự thống trị? Harry Kane là cầu thủ nam xuất sắc nhất thế giới theo Guardian. Quên Ballon d’Or hay Spoty đi, đây chắc chắn mới là chính… Giống như Arsenal ở Premier League, tiền đạo của Bayern Munich vừa sa sút"
+      "title_vi": "The 100 best male footballers 2026: what we learned from the data",
+      "summary_vi": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just"
     },
     {
       "outlet": "The Guardian Football",
@@ -1316,6 +1298,23 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis",
+      "published": "Fri, 25 Dec 2026 22:30",
+      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Funited-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "summary_vi": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
       "summary": "Legacy of battle for Amex ground has paved way for historic project that Seagulls will use ‘as a selling point’ The curve of the roof of Brighton’s Amex Stadium flows with the rolling South Downs behind it. It is a stadium that means so much to fans, and the city, after the Seagulls were forced out of their former home",
       "published": "Thu, 24 Dec 2026 12:17",
@@ -1331,29 +1330,12 @@
       "summary_vi": "Di sản của trận chiến giành lấy sân Amex đã mở đường cho dự án lịch sử mà Seagulls sẽ sử dụng 'như một điểm bán hàng' Đường cong của mái Sân vận động Amex của Brighton chảy với South Downs lăn phía sau nó. Đó là một sân vận động có ý nghĩa rất lớn đối với người hâm mộ và thành phố, sau khi đội Seagulls bị buộc phải rời khỏi ngôi nhà cũ của họ"
     },
     {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
-      "summary": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, perhaps”. ",
-      "published": "Fri, 25 Dec 2026 11:00",
-      "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Fsam-bartram-christmas-day-football-fog-charlton-chelsea",
-      "sentiment": -1.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea"
-      ],
-      "title_vi": "Sam Bartram đã lạc lối trong sương mù ngày Giáng sinh ở Stamford Bridge như thế nào",
-      "summary_vi": "Trận đấu của Charlton với Chelsea năm 1937 sẽ được nhớ đến với việc thủ môn này bị bỏ lại trên sân trong sương mù cho đến rất lâu sau khi trận đấu bị hoãn. Vào đêm Giáng sinh năm 1937, tờ Guardian trấn an những độc giả đang lo ngại về thời tiết của kỳ nghỉ lễ, dự đoán rằng trời sẽ “êm dịu và bất ổn” với “có lẽ có một chút sương mù”."
-    },
-    {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
       "title": "Premier League live updates: Liverpool visit Hull with eyes on third place",
       "summary": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
-      "published": "2026-12-26 17:24",
+      "published": "2026-12-26 17:43",
       "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851055%2Fpremier-league-live-updates-spurs-liverpool-boxing-day",
       "sentiment": 0.0,
@@ -1362,8 +1344,8 @@
         "Hull City",
         "Liverpool"
       ],
-      "title_vi": "Cập nhật trực tiếp Premier League: Liverpool tới thăm Hull để mắt tới vị trí thứ ba",
-      "summary_vi": "Hôm nay là Ngày tặng quà, vì vậy hãy chuẩn bị tham gia một số hoạt động bóng đá sau Giáng sinh bằng cách tham gia ESPN để nhận thông tin cập nhật và phân tích trực tiếp về các trận đấu ở Premier League vào Thứ Bảy."
+      "title_vi": "Premier League live updates: Liverpool visit Hull with eyes on third place",
+      "summary_vi": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1371,7 +1353,7 @@
       "lang": "en",
       "title": "James Maddison on target again as Spurs get crucial win against Bournemouth",
       "summary": "James Maddison's fifth goal of the season helped Tottenham Hotspur return to winning ways with a 1-0 victory at home to Bournemouth.",
-      "published": "2026-12-26 17:16",
+      "published": "2026-12-26 17:27",
       "url": "http://www.espn.com/soccer/report/_/gameId/401878731",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401878731",
       "sentiment": 0.5,
@@ -1380,8 +1362,8 @@
         "Bournemouth",
         "Tottenham"
       ],
-      "title_vi": "James Maddison lại ghi bàn giúp Spurs giành chiến thắng quan trọng trước Bournemouth",
-      "summary_vi": "Bàn thắng thứ 5 trong mùa giải của James Maddison đã giúp Tottenham Hotspur trở lại mạch chiến thắng với chiến thắng 1-0 trên sân nhà trước Bournemouth."
+      "title_vi": "James Maddison on target again as Spurs get crucial win against Bournemouth",
+      "summary_vi": "James Maddison's fifth goal of the season helped Tottenham Hotspur return to winning ways with a 1-0 victory at home to Bournemouth."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1398,8 +1380,8 @@
         "Everton",
         "Sunderland"
       ],
-      "title_vi": "Nỗi đau của Everton tiếp tục sau thất bại 0-2 trên sân nhà trước Sunderland",
-      "summary_vi": "Các bàn thắng của Nilson Angulo và Noah Sadiki khiến Everton gặp thêm rắc rối với huấn luyện viên David Moyes dưới áp lực ngày càng tăng khi Sunderland chấm dứt chuỗi một trận thắng trong sáu trận đấu ở Premier League với chiến thắng 2-0 tại sân vận động Hill Dickinson."
+      "title_vi": "Everton's woes continue after 2-0 home defeat to Sunderland",
+      "summary_vi": "Goals from Nilson Angulo and Noah Sadiki plunged Everton further into trouble with manager David Moyes under increasing pressure as Sunderland ended a run of one win in six Premier League matches with a 2-0 victory at Hill Dickinson Stadium."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1407,7 +1389,7 @@
       "lang": "en",
       "title": "Ipswich secure first clean sheet in goalless draw with Brentford",
       "summary": "Managerless Ipswich grabbed a precious point in their bid for Premier League survival following a creditable and hard-fought 0-0 draw against European-chasing Brentford at Portman Road.",
-      "published": "2026-12-26 17:14",
+      "published": "2026-12-26 17:27",
       "url": "http://www.espn.com/soccer/report/_/gameId/401879196",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401879196",
       "sentiment": 0.5,
@@ -1416,8 +1398,8 @@
         "Brentford",
         "Ipswich Town"
       ],
-      "title_vi": "Ipswich giữ sạch lưới đầu tiên trong trận hòa không bàn thắng với Brentford",
-      "summary_vi": "Ipswich không có HLV đã giành được một điểm quý giá trong nỗ lực tồn tại ở Premier League sau trận hòa 0-0 đáng tin cậy và đầy cam go trước đối thủ đang bám đuổi châu Âu là Brentford tại Portman Road."
+      "title_vi": "Ipswich secure first clean sheet in goalless draw with Brentford",
+      "summary_vi": "Managerless Ipswich grabbed a precious point in their bid for Premier League survival following a creditable and hard-fought 0-0 draw against European-chasing Brentford at Portman Road."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1434,8 +1416,8 @@
         "Brighton",
         "Fulham"
       ],
-      "title_vi": "Nỗi lo của Fulham ngày càng sâu sắc sau trận thua Brighton trên sân nhà",
-      "summary_vi": "Điều kiện ẩm ướt trong Ngày tặng quà tại Craven Cottage tỏ ra quá mang tính biểu tượng khi Fulham thấy mình đang rơi vào cuộc chiến trụ hạng."
+      "title_vi": "Fulham's worries deepen after home thrashing to Brighton",
+      "summary_vi": "Drenched Boxing Day conditions at Craven Cottage proved all-too symbolic as Fulham find themselves slipping into the relegation battle."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1452,8 +1434,8 @@
         "Brentford",
         "Ipswich Town"
       ],
-      "title_vi": "Ellery Balcombe có trận ra mắt Premier League cho Brentford, 19 năm sau khi gia nhập câu lạc bộ",
-      "summary_vi": "Thủ môn của Brentford, Ellery Balcombe đã được ra mắt Premier League tại Ipswich không có HLV – 19 năm sau khi gia nhập câu lạc bộ."
+      "title_vi": "Ellery Balcombe gets Premier League debut for Brentford, 19 years after joining club",
+      "summary_vi": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut at managerless Ipswich -- 19 years after joining the club."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1469,8 +1451,8 @@
       "teams": [
         "Man Utd"
       ],
-      "title_vi": "Mauricio Pochettino: Bất kỳ Man United nào đến vào tháng 1 đều phải 'trình diễn' ngay",
-      "summary_vi": "Mauricio Pochettino cho biết bất kỳ bản hợp đồng nào của Manchester United vào tháng 1 cần phải sẵn sàng để tạo ra tác động ngay lập tức."
+      "title_vi": "Mauricio Pochettino: Any Man United arrivals in January must 'perform' right away",
+      "summary_vi": "Mauricio Pochettino has said any Manchester United signings in January need to be ready to make an immediate impact."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1487,8 +1469,8 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Aston Villa đánh bại Leeds khi bàn phản lưới nhà của Ilia Gruev kéo dài chuỗi trận bất bại lên 13 trận",
-      "summary_vi": "Pha đá phản lưới nhà tai hại của Ilia Gruev đã giúp Aston Villa đánh bại Leeds 2-0 để kéo dài chuỗi trận bất bại ở Premier League của họ lên 13 trận."
+      "title_vi": "Aston Villa beat Leeds as Ilia Gruev own goal extends unbeaten run to 13 games",
+      "summary_vi": "Ilia Gruev's calamitous own goal helped Aston Villa beat Leeds 2-0 to extend their unbeaten Premier League run to 13 games."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1505,8 +1487,8 @@
         "Liverpool",
         "Barcelona"
       ],
-      "title_vi": "Tin đồn chuyển nhượng, tin tức: Liverpool chiêu mộ Alejandro Balde của Barcelona",
-      "summary_vi": "Liverpool đang tìm đến Barcelona một lần nữa trong nỗ lực tăng cường tuyến sau, với hậu vệ trái Alejandro Balde là mục tiêu tiếp theo. Transfer Talk có bản mới nhất."
+      "title_vi": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+      "summary_vi": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1523,8 +1505,8 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Alysson bỏ lỡ trận đấu giữa Aston Villa với Leeds vì 'vấn đề cá nhân'",
-      "summary_vi": "Huấn luyện viên trưởng Unai Emery cho biết ngôi sao đang lên Alysson không có mặt trong trận đấu giữa Aston Villa với Leeds vào thứ Bảy vì “vấn đề cá nhân”."
+      "title_vi": "Alysson misses Aston Villa's clash against Leeds due to 'personal issue'",
+      "summary_vi": "Rising star Alysson wasn't available for Aston Villa's game against Leeds on Saturday because of a \"personal issue,\" head coach Unai Emery said."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1540,8 +1522,25 @@
       "teams": [
         "Liverpool"
       ],
-      "title_vi": "ESPN ScoutCenter: Liverpool có thể ký hợp đồng với ai để thay thế Mo Salah? Pulisic có phải là câu trả lời?",
-      "summary_vi": "Liverpool có rất nhiều cầu thủ chạy cánh trái bẩm sinh, nhưng liệu câu lạc bộ có bao giờ thay thế Mohamed Salah ở cánh phải? Chúng tôi xem xét dữ liệu để tìm ra lựa chọn phù hợp nếu họ muốn."
+      "title_vi": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
+      "summary_vi": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
+      "summary": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
+      "published": "2026-12-25 22:44",
+      "url": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50880233%2Ftottenham-roberto-de-zerbi-dominic-solanke",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Tottenham"
+      ],
+      "title_vi": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
+      "summary_vi": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches."
     }
   ]
 }
