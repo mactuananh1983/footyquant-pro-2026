@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T21:58:13Z",
-  "updated_at_local": "26/12/2026 21:58:13",
+  "updated_at_utc": "2026-12-26T22:26:13Z",
+  "updated_at_local": "26/12/2026 22:26:13",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -262,7 +262,7 @@
         "Hull City",
         "Liverpool"
       ],
-      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thắng của Hull",
+      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thua của Hull",
       "summary_vi": "Andoni Iraola nói rằng trọng tài Darren England đã mắc \"rất nhiều sai lầm liên tiếp\" dẫn đến bàn gỡ hòa của Hull trước Liverpool."
     },
     {
@@ -281,7 +281,7 @@
         "Leeds United"
       ],
       "title_vi": "'Tai họa tuyệt đối' - Gruev xếp ở đâu trong danh sách phản lưới nhà gây sốc?",
-      "summary_vi": "Ilia Gruev của Leeds United đã đá phản lưới nhà tai họa trong trận thua Aston Villa - nó đứng ở vị trí nào trong danh sách những pha đá phản lưới nhà gây sốc?"
+      "summary_vi": "Ilia Gruev của Leeds United đã đá phản lưới nhà tai hại trong trận thua Aston Villa - nó đứng ở vị trí nào trong danh sách những pha đá phản lưới nhà gây sốc?"
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -300,6 +300,24 @@
       ],
       "title_vi": "Rooney nói những lời chỉ trích của Moyes là không công bằng, nhưng liệu anh có thể sống sót sau đợt suy thoái mới nhất?",
       "summary_vi": "Boos đón tiếng còi mãn cuộc ở Everton khi họ thua Sunderland, kéo dài chuỗi trận không thắng lên bảy trận, nhưng liệu David Moyes có thể xoay chuyển tình thế?"
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "summary": "How Newcastle and Man City players rated following their Premier League match.",
+      "published": "Sat, 26 Dec 2026 22:00",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcmzxxd5jvzkxo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man City",
+        "Newcastle"
+      ],
+      "title_vi": "Haaland ngầu, Donnarumma xui xẻo - Xếp hạng cầu thủ Newcastle v Man City",
+      "summary_vi": "Cầu thủ Newcastle và Man City đánh giá thế nào sau trận đấu ở Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -353,23 +371,6 @@
       ],
       "title_vi": "Garnacho muốn rời Villa vào tháng 1 - Emery",
       "summary_vi": "Huấn luyện viên của Aston Villa, Unai Emery cho biết Alejandro Garnacho muốn rời câu lạc bộ trong kỳ chuyển nhượng tháng Giêng."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Why Donnarumma is struggling - and what Man City should do",
-      "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
-      "published": "Sat, 26 Dec 2026 08:28",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcm4gg503g18yo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man City"
-      ],
-      "title_vi": "Vì sao Donnarumma chật vật - và Man City nên làm gì",
-      "summary_vi": "Tony Pulis giải thích cách anh ấy sẽ đối phó với một thủ môn đang mắc nhiều sai lầm như Gianluigi Donnarumma của Manchester City trong mùa giải này."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -990,6 +991,25 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
+      "summary": "Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
+      "published": "Sun, 26 Jul 2026 21:47",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnewcastle-united-vs-manchester-city%2Freport%2F559612",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Man City",
+        "Newcastle"
+      ],
+      "title_vi": "Donnarumma lại đỏ mặt khi Man City đánh bại Newcastle",
+      "summary_vi": "Manchester City đánh bại Newcastle 2-1 để thu hẹp khoảng cách với đội đầu bảng Arsenal - bất chấp một lỗi nghiêm trọng khác của thủ môn Gianluigi Donnarumma dẫn đến bàn thua."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Bristol move top of Prem with win over Newcastle",
       "summary": "Bristol moved top of the Gallagher Prem after defeating bottom club Newcastle 36-14 at Ashton Gate.",
       "published": "Sat, 26 Dec 2026 19:40",
@@ -1060,7 +1080,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "City still leading Newcastle despite Donnarumma error LIVE on Sky!",
+      "title": "Man City beat Newcastle despite Donnarumma error LIVE on Sky!",
       "summary": "",
       "published": "Sat, 26 Dec 2026 18:05",
       "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612",
@@ -1068,9 +1088,10 @@
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
+        "Man City",
         "Newcastle"
       ],
-      "title_vi": "City vẫn dẫn trước Newcastle dù Donnarumma mắc lỗi TRỰC TIẾP trên Sky!",
+      "title_vi": "Man City đánh bại Newcastle dù Donnarumma mắc lỗi TRỰC TIẾP trên Sky!",
       "summary_vi": ""
     },
     {
@@ -1180,39 +1201,22 @@
       "summary_vi": "Fulham đã bị la ó tại Craven Cottage khi trận thua Brighton 4-0 đã gia tăng áp lực lên HLV trưởng Alvaro Arbeloa."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Bournemouth latest: Rose ready to move on from Evanilson incident",
-      "summary": "",
-      "published": "Sat, 26 Dec 2026 17:30",
-      "url": "https://www.skysports.com/football/live-blog/12040/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13279286%2Fbournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Bournemouth"
-      ],
-      "title_vi": "Mới nhất của Bournemouth: Rose sẵn sàng ra đi sau sự cố Evanilson",
-      "summary_vi": ""
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Newcastle United v Manchester City: Premier League – live",
-      "summary": "⚽️ Updates from 8pm (GMT) kick-off at St James’ Park ⚽️ Live scores | Table | Top scorers | Email Tom here The players are out … Matthias Jaissle: “It’s something special [playing on Boxing Day], something hopefully we can enjoy with our crowd oustide. [Dan Burn] is doing good otherwise he would not be starting, we don",
-      "published": "Sat, 26 Dec 2026 21:54",
-      "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Fnewcastle-united-v-manchester-city-premier-league-live",
-      "sentiment": 0.0,
+      "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+      "summary": "For Gianluigi Donnarumma the sole consolation was that Manchester City won and his latest error was not a game changer after all. As his club await the verdict of their appeal against those multiple breaches of the Premier League’s financial rules, the Italy goalkeeper’s extraordinary loss of form and confidence has be",
+      "published": "Sat, 26 Dec 2026 22:11",
+      "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fnewcastle-manchester-city-premier-league-match-report",
+      "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
         "Man City",
         "Newcastle"
       ],
-      "title_vi": "Newcastle United v Manchester City: Premier League – trực tiếp",
-      "summary_vi": "⚽️ Cập nhật từ trận đấu lúc 8 giờ tối (GMT) tại St James’ Park ⚽️ Tỷ số trực tiếp | Bảng | Vua phá lưới | Gửi email cho Tom tại đây Các cầu thủ đã nghỉ thi đấu… Matthias Jaissle: “Đó là điều gì đó đặc biệt [chơi vào Ngày tặng quà], điều gì đó hy vọng chúng tôi có thể tận hưởng với sự phản đối của đám đông. [Dan Burn] đang làm tốt nếu không anh ấy sẽ không bắt đầu, chúng tôi không"
+      "title_vi": "Doku mang về chiến thắng cho Manchester City trước Newcastle sau một trận húc khác của Donnarumma",
+      "summary_vi": "Đối với Gianluigi Donnarumma, niềm an ủi duy nhất là Manchester City đã thắng và lỗi mới nhất của anh ấy rốt cuộc không phải là yếu tố thay đổi cuộc chơi. Khi câu lạc bộ của anh ấy đang chờ phán quyết kháng cáo đối với nhiều hành vi vi phạm các quy tắc tài chính của Premier League, thủ môn người Ý đã mất phong độ và sự tự tin một cách bất thường."
     },
     {
       "outlet": "The Guardian Football",
@@ -1249,7 +1253,7 @@
         "Sunderland"
       ],
       "title_vi": "Người hâm mộ Everton đổ lỗi cho Moyes khi Sadiki đảm bảo chiến thắng cho Sunderland",
-      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào năm"
+      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào ngày 14/11."
     },
     {
       "outlet": "The Guardian Football",
@@ -1509,29 +1513,11 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "Liverpool's Joe Gomez on controversial Hull goal: 'Don't know the rules at this point'",
-      "summary": "Joe Gomez has expressed his frustration with the controversial decision to make him wait for a minute on the touchline in Liverpool's 1-1 draw at Hull City, during which time the hosts equalised.",
-      "published": "2026-12-26 21:38",
-      "url": "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886428%2Fjoe-gomez-liverpool-hull",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Hull City",
-        "Liverpool"
-      ],
-      "title_vi": "Joe Gomez của Liverpool về bàn thắng gây tranh cãi của Hull: 'Không biết luật vào thời điểm này'",
-      "summary_vi": "Joe Gomez đã bày tỏ sự thất vọng với quyết định gây tranh cãi khi bắt anh đợi một phút trên đường biên trong trận hòa 1-1 của Liverpool trước Hull City, trong thời gian đội chủ nhà gỡ hòa."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
-      "summary": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
-      "published": "2026-12-26 21:47",
-      "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886374%2Fliverpool-andoni-iraola-hull-city",
+      "title": "Iraola: 'I was very disappointed' on Liverpool's draw against Hull",
+      "summary": "Andoni Iraola spoke to the press after Liverpool's 1-1 draw away to Hull City in the Premier League and how he found the result dissapointing.",
+      "published": "2026-12-26 22:10",
+      "url": "https://www.espn.com/video/clip/_/id/50886704/was-very-disappointed-liverpool-draw-hull",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50886704%2Fwas-very-disappointed-liverpool-draw-hull",
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
@@ -1539,8 +1525,26 @@
         "Hull City",
         "Liverpool"
       ],
-      "title_vi": "HLV Liverpool Andoni Iraola chỉ trích trọng tài 'sai lầm' dẫn đến bàn gỡ hòa cho Hull",
-      "summary_vi": "Huấn luyện viên Liverpool Andoni Iraola cảm thấy quyết định của trọng tài xoay quanh Joe Gomez dẫn đến bàn gỡ hòa cho Hull trong trận hòa 1-1 trong Ngày tặng quà là một \"sai lầm\"."
+      "title_vi": "Iraola: 'Tôi rất thất vọng' về trận hòa của Liverpool trước Hull",
+      "summary_vi": "Andoni Iraola đã nói chuyện với báo chí sau trận hòa 1-1 của Liverpool trước Hull City ở Premier League và anh thấy kết quả này đáng thất vọng như thế nào."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Man City overcome Newcastle United despite latest Gianluigi Donnarumma error",
+      "summary": "Jérémy Doku scored the winning goal as Manchester City claimed a 2-1 Premier League victory at Newcastle despite an error from goalkeeper Gianluigi Donnarumma.",
+      "published": "2026-12-26 22:18",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401878732",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401878732",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Man City",
+        "Newcastle"
+      ],
+      "title_vi": "Man City đánh bại Newcastle United bất chấp lỗi mới nhất của Gianluigi Donnarumma",
+      "summary_vi": "Jérémy Doku đã ghi bàn thắng quyết định giúp Manchester City giành chiến thắng 2-1 tại Premier League trước Newcastle bất chấp lỗi của thủ môn Gianluigi Donnarumma."
     }
   ]
 }

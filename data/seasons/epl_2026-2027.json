@@ -4,14 +4,14 @@
     "league_name": "English Premier League",
     "season": "2026-2027",
     "file": "epl_2026-2027.json",
-    "updated_at_utc": "2026-12-26T21:58:06Z",
+    "updated_at_utc": "2026-12-26T22:26:06Z",
     "sources": [
       "https://fixturedownload.com/feed/json/epl-2026",
       "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
     ],
     "total_matches": 380,
-    "finished_matches": 166,
-    "scheduled_matches": 214,
+    "finished_matches": 167,
+    "scheduled_matches": 213,
     "teams_count": 20
   },
   "teams": [
@@ -6879,10 +6879,10 @@
       "venue": "St. James' Park",
       "home_team": "Newcastle",
       "away_team": "Man City",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null,
-      "result": null,
+      "status": "FINISHED",
+      "home_goals": 1,
+      "away_goals": 2,
+      "result": "A",
       "ht_home_goals": null,
       "ht_away_goals": null,
       "referee": null,
