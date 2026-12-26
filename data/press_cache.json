@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T07:29:41Z",
-  "updated_at_local": "26/12/2026 07:29:41",
+  "updated_at_utc": "2026-12-26T08:14:54Z",
+  "updated_at_local": "26/12/2026 08:14:54",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,25 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Diện mạo của Real sáu tháng dưới thời Mourinho",
+      "summary": "Jose Mourinho giúp Real Madrid cải thiện lối chơi, ổn định phòng thay đồ và phát huy năng lực của nhiều ngôi sao, nhưng vẫn gặp trở ngại lớn mang tên Barca.",
+      "published": "Sat, 26 Dec 2026 14:40",
+      "url": "https://vnexpress.net/dien-mao-cua-real-sau-thang-duoi-thoi-mourinho-5159826.html",
+      "translate_url": "https://vnexpress.net/dien-mao-cua-real-sau-thang-duoi-thoi-mourinho-5159826.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Real Madrid",
+        "Barcelona",
+        "Fenerbahce"
+      ],
+      "title_vi": "Diện mạo của Real sáu tháng dưới thời Mourinho",
+      "summary_vi": "Jose Mourinho giúp Real Madrid cải thiện lối chơi, ổn định phòng thay đồ và phát huy năng lực của nhiều ngôi sao, nhưng vẫn gặp trở ngại lớn mang tên Barca."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -208,24 +227,6 @@
       ],
       "title_vi": "Pochettino muốn tìm 'những chiến binh' cứu Man Utd",
       "summary_vi": "HLV Mauricio Pochettino muốn Man Utd tuyển mộ những cầu thủ đủ bản lĩnh chịu áp lực và có thể lập tức ra sân giúp CLB đua trụ hạng Ngoại hạng Anh."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Vì sao đội công hay, thủ giỏi nhất Ngoại hạng Anh không dẫn đầu?",
-      "summary": "Ghi nhiều bàn nhất, thủng lưới ít nhất, sở hữu hiệu số vượt trội và thắng cả hai đối thủ đứng trên, Brighton vẫn đón Giáng sinh ở vị trí thứ ba Ngoại hạng Anh, kém Arsenal 7 điểm.",
-      "published": "Thu, 24 Dec 2026 18:00",
-      "url": "https://vnexpress.net/vi-sao-doi-cong-hay-thu-gioi-nhat-ngoai-hang-anh-khong-dan-dau-5159821.html",
-      "translate_url": "https://vnexpress.net/vi-sao-doi-cong-hay-thu-gioi-nhat-ngoai-hang-anh-khong-dan-dau-5159821.html",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Brighton"
-      ],
-      "title_vi": "Vì sao đội công hay, thủ giỏi nhất Ngoại hạng Anh không dẫn đầu?",
-      "summary_vi": "Ghi nhiều bàn nhất, thủng lưới ít nhất, sở hữu hiệu số vượt trội và thắng cả hai đối thủ đứng trên, Brighton vẫn đón Giáng sinh ở vị trí thứ ba Ngoại hạng Anh, kém Arsenal 7 điểm."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -863,6 +864,25 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
+      "summary": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
+      "published": "Sat, 26 Dec 2026 08:00",
+      "url": "https://www.skysports.com/football/news/12040/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627141%2Ffrank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Coventry",
+        "Bayer Leverkusen"
+      ],
+      "title_vi": "Lampard offers Alonso backing ahead of Chelsea reunion",
+      "summary_vi": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
       "summary": "Luke Littler and Beau Greaves return to the Alexandra Palace stage on Sunday evening with the pair just a couple of wins away from a blockbuster quarter-final showdown.",
       "published": "Sat, 26 Dec 2026 07:00",
@@ -910,6 +930,36 @@
       ],
       "title_vi": "Mới nhất của Aston Villa: Buendia ký hợp đồng với Villa mới",
       "summary_vi": ""
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Boxing Day buildup to Premier League, Championship and more – matchday live",
+      "summary": "⚽️ Aston Villa v Leeds kicks off top-flight programme ⚽️ Live scores | Premier League table | Top scorers Merry Christmas readers. Dominic will be along shortly with all the buildup to a hectic day of festive football action. There are seven matches in the Premier League alone, spread right across the day. Aston Villa ",
+      "published": "Sat, 26 Dec 2026 07:37",
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Fboxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Bournemouth",
+        "Brentford",
+        "Brighton",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Liverpool",
+        "Man City",
+        "Newcastle",
+        "Sunderland",
+        "Tottenham"
+      ],
+      "title_vi": "Boxing Day buildup to Premier League, Championship and more – matchday live",
+      "summary_vi": "⚽️ Aston Villa v Leeds kicks off top-flight programme ⚽️ Live scores | Premier League table | Top scorers Merry Christmas readers. Dominic will be along shortly with all the buildup to a hectic day of festive football action. There are seven matches in the Premier League alone, spread right across the day. Aston Villa"
     },
     {
       "outlet": "The Guardian Football",
@@ -1025,27 +1075,6 @@
       ],
       "title_vi": "Premier League: 10 điều cần chú ý cuối tuần này",
       "summary_vi": "Lịch sử nghiêng về Hull trên sân nhà trước Liverpool, và Manchester United hy vọng sẽ khởi động kế hoạch thoát xuống hạng Aston Villa gặp Leeds trong cuộc chiến giành suất dự Champions League mang âm hưởng của những năm cuối thập niên 1990. Đã quá lâu kể từ khi cả hai câu lạc bộ đều trở nên cơ động như vậy nhưng thứ năm và thứ bảy là tất cả"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
-      "summary": "Critics of the manager are clamouring for change but the smallest squad in the Premier League exposes the latest in a long line of inadequate owners When David Moyes last walked off the pitch at Hill Dickinson Stadium it was with a furious glare towards the home end that had booed Everton’s failure to beat Fulham . Whe",
-      "published": "Thu, 24 Dec 2026 16:00",
-      "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fdavid-moyes-everton-premier-league-the-friedkin-group",
-      "sentiment": -0.33,
-      "injury_alert": false,
-      "teams": [
-        "Brighton",
-        "Everton",
-        "Fulham",
-        "Nott'm Forest",
-        "Sunderland"
-      ],
-      "title_vi": "David Moyes vật lộn với câu lạc bộ rối loạn chức năng khi mây đen tụ tập ở Everton",
-      "summary_vi": "Những người chỉ trích huấn luyện viên đang kêu gọi thay đổi nhưng đội hình nhỏ nhất ở Premier League lại lộ diện người mới nhất trong hàng dài những chủ sở hữu không đủ khả năng. Khi David Moyes bước ra sân lần cuối tại sân vận động Hill Dickinson, một cái nhìn giận dữ về phía cuối sân đã la ó việc Everton thất bại trước Fulham. cái gì"
     },
     {
       "outlet": "The Guardian Football",
@@ -1523,24 +1552,6 @@
       ],
       "title_vi": "Tin đồn chuyển nhượng, tin tức: Liverpool để mắt tới Camara vào tháng 1 để củng cố hàng tiền vệ",
       "summary_vi": "Liverpool đang theo dõi chặt chẽ Lamine Camara. Transfer Talk có bản mới nhất."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
-      "summary": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
-      "published": "2026-12-23 16:59",
-      "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50867384%2Freporters-teach-alonso-mick-mccarthy-iconic-line",
-      "sentiment": -1.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Bayer Leverkusen"
-      ],
-      "title_vi": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
-      "summary_vi": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023."
     }
   ]
 }
