@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T10:30:05Z",
-  "updated_at_local": "26/12/2026 10:30:05",
+  "updated_at_utc": "2026-12-26T11:02:03Z",
+  "updated_at_local": "26/12/2026 11:02:03",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -625,7 +625,7 @@
         "Bournemouth",
         "Liverpool"
       ],
-      "title_vi": "Lý do đằng sau số liệu thống kê chạy đáng tò mò của Liverpool",
+      "title_vi": "Lý do đằng sau thống kê chạy bộ gây tò mò của Liverpool",
       "summary_vi": "Liverpool đang chạy ít hơn đối thủ ở Premier League nhưng chạy nước rút nhiều hơn - họ đang làm việc thông minh hơn hay Andoni Iraola phải thỏa hiệp?"
     },
     {
@@ -864,6 +864,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Aston Villa vs Leeds team news LIVE!",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 11:00",
+      "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Faston-villa-vs-leeds-united%2Flive%2F559604",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Leeds United"
+      ],
+      "title_vi": "Tin tức đội Aston Villa vs Leeds TRỰC TIẾP!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
       "summary": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
       "published": "Sat, 26 Dec 2026 08:00",
@@ -937,7 +955,7 @@
       "lang": "en",
       "title": "Boxing Day buildup, Roberto Fernández hints at Premier League move – matchday live",
       "summary": "⚽️ Aston Villa v Leeds kicks off top-flight programme ⚽️ Live scores | Premier League table | Top scorers | Mail us The January transfer window is just days away now and United are one of the teams expected to do significant business. It could be make or break for Mauricio Pochettino’s men if they do not. Espanyol stri",
-      "published": "Sat, 26 Dec 2026 10:15",
+      "published": "Sat, 26 Dec 2026 10:52",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Fboxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
       "sentiment": 0.33,
@@ -947,8 +965,8 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Xây dựng Ngày tặng quà, Roberto Fernández gợi ý về việc di chuyển đến Premier League – trực tiếp ngày thi đấu",
-      "summary_vi": "⚽️ Aston Villa v Leeds khởi động chương trình đỉnh cao ⚽️ Tỷ số trực tiếp | Bảng xếp hạng Premier League | Vua phá lưới | Gửi thư cho chúng tôi Kỳ chuyển nhượng tháng 1 chỉ còn vài ngày nữa và United là một trong những đội được kỳ vọng sẽ có những thương vụ đáng kể. Đoàn quân của Mauricio Pochettino có thể sẽ gặp khó khăn hoặc thất bại nếu họ không làm vậy. Espanyol stri"
+      "title_vi": "Xây dựng Ngày tặng quà, Roberto Fernández gợi ý về việc di chuyển đến Premier League – trực tiếp vào ngày thi đấu",
+      "summary_vi": "⚽️ Aston Villa v Leeds khởi động chương trình đỉnh cao ⚽️ Tỷ số trực tiếp | Bảng xếp hạng Premier League | Vua phá lưới | Gửi thư cho chúng tôi Kỳ chuyển nhượng tháng 1 chỉ còn cách vài ngày nữa và United là một trong những đội được kỳ vọng sẽ có những hoạt động kinh doanh quan trọng. Đoàn quân của Mauricio Pochettino có thể sẽ gặp khó khăn hoặc thất bại nếu họ không làm vậy. Espanyol stri"
     },
     {
       "outlet": "The Guardian Football",
@@ -1003,8 +1021,8 @@
         "Liverpool",
         "Tottenham"
       ],
-      "title_vi": "'Không còn nghi ngờ gì nữa': Iraola khẳng định Szoboszlai vẫn có chỗ ở hàng tiền vệ Liverpool",
-      "summary_vi": "Đội trưởng Hungary đá hậu vệ phải trong trận gặp Spurs Huấn luyện viên trưởng 'yêu' cầu thủ 26 tuổi này vì tính linh hoạt của anh ấy Andoni Iraola đã nói rằng việc Dominik Szoboszlai trở lại đá hậu vệ phải không phản ánh màn trình diễn của anh ấy ở hàng tiền vệ Liverpool mùa này và rằng anh ấy \"yêu\" sự linh hoạt quên mình của đội phó. Szoboszlai là d"
+      "title_vi": "'Không còn nghi ngờ gì nữa': Iraola khẳng định Szoboszlai vẫn có một suất ở hàng tiền vệ Liverpool",
+      "summary_vi": "Đội trưởng Hungary được tung vào vị trí hậu vệ phải trong trận gặp Spurs Huấn luyện viên trưởng 'yêu' cầu thủ 26 tuổi này vì tính linh hoạt của anh ấy Andoni Iraola đã nói rằng việc Dominik Szoboszlai trở lại đá hậu vệ phải không phản ánh màn trình diễn của anh ấy ở hàng tiền vệ Liverpool mùa này và rằng anh ấy \"yêu\" sự linh hoạt quên mình của đội phó. Szoboszlai là d"
     },
     {
       "outlet": "The Guardian Football",
@@ -1105,6 +1123,44 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Harry Kane and the gamble that paid off to make him the best in the world",
+      "summary": "Bayern Munich forward tops the Guardian’s list of the best male footballers in the world 2026 after another year of astonishing numbers and classy link-up play Kane beats Lamine and Mbappé to first place It might be an exaggeration to say that reaching the summit of the Guardian’s top 100 male footballers has been an i",
+      "published": "Thu, 24 Dec 2026 08:05",
+      "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fharry-kane-gamble-best-world-bayern-munich-england",
+      "sentiment": 0.33,
+      "injury_alert": false,
+      "teams": [
+        "Barcelona",
+        "Bayern Munich"
+      ],
+      "title_vi": "Harry Kane và canh bạc đã được đền đáp để giúp anh trở thành người giỏi nhất thế giới",
+      "summary_vi": "Tiền đạo của Bayern Munich đứng đầu danh sách những cầu thủ nam xuất sắc nhất thế giới năm 2026 của Guardian sau một năm với những con số đáng kinh ngạc và lối chơi phối hợp đẳng cấp Kane đánh bại Lamine và Mbappé để giành vị trí đầu tiên. Có thể là quá cường điệu khi nói rằng việc lọt vào top 100 cầu thủ nam hàng đầu của Guardian là một điều khó khăn."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "The 100 best male footballers 2026: what we learned from the data",
+      "summary": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just",
+      "published": "Thu, 24 Dec 2026 08:05",
+      "url": "https://www.theguardian.com/football/2026/dec/24/the-100-best-male-footballers-2026-what-we-learned-from-the-data",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fthe-100-best-male-footballers-2026-what-we-learned-from-the-data",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Man City",
+        "Bayern Munich",
+        "PSG"
+      ],
+      "title_vi": "100 cầu thủ nam xuất sắc nhất năm 2026: những gì chúng tôi học được từ dữ liệu",
+      "summary_vi": "PSG và Tây Ban Nha dẫn trước, người hùng đình đám World Cup lọt vào danh sách – và phải chăng Premier League đang bắt đầu mất đi sự thống trị? Harry Kane là cầu thủ nam xuất sắc nhất thế giới theo Guardian. Quên Ballon d’Or hay Spoty đi, đây chắc chắn mới là chính… Giống như Arsenal ở Premier League, tiền đạo của Bayern Munich vừa sa sút"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "‘It is a huge honour’: Alexia Putellas tops the Guardian’s 100 best female footballers list for 2026",
       "summary": "The London City Lionesses midfielder on a momentous year, capped by being voted the best female footballer in the world by the Guardian for a third time Alexia Putellas has been voted the best female footballer in the world 2026 by the Guardian after a year in which she won Liga F and the Champions League before moving",
       "published": "Fri, 11 Dec 2026 08:00",
@@ -1117,43 +1173,6 @@
       ],
       "title_vi": "'Đó là một vinh dự lớn': Alexia Putellas đứng đầu danh sách 100 cầu thủ bóng đá nữ xuất sắc nhất năm 2026 của Guardian",
       "summary_vi": "Tiền vệ của London City Lionesses trong một năm đầy thành công khi được Guardian bầu chọn là cầu thủ nữ xuất sắc nhất thế giới lần thứ ba Alexia Putellas đã được Guardian bầu chọn là cầu thủ nữ xuất sắc nhất thế giới năm 2026 sau một năm cô vô địch Liga F và Champions League trước khi chuyển đi"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "The 100 best female footballers 2026: what we learned from the data",
-      "summary": "Bayern’s success is recognised as Arsenal representation plummets in the year’s ranking The 100 best female footballers in the world 2026 Sixty of the 100 best female footballers in the world from 2025 retained their place among the elite in 2026. Another 16 of the current crop appeared in 2024 or earlier, with a furth",
-      "published": "Fri, 11 Dec 2026 08:00",
-      "url": "https://www.theguardian.com/football/2026/dec/11/the-100-best-female-footballers-2026-what-we-learned-from-the-data",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F11%2Fthe-100-best-female-footballers-2026-what-we-learned-from-the-data",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Bayern Munich"
-      ],
-      "title_vi": "100 cầu thủ bóng đá nữ xuất sắc nhất năm 2026: những gì chúng tôi học được từ dữ liệu",
-      "summary_vi": "Thành công của Bayern được ghi nhận khi đại diện của Arsenal tụt dốc trong bảng xếp hạng năm 100 cầu thủ bóng đá nữ xuất sắc nhất thế giới 2026 Sáu mươi trong số 100 cầu thủ bóng đá nữ xuất sắc nhất thế giới từ năm 2025 vẫn giữ được vị trí trong số những cầu thủ ưu tú vào năm 2026. 16 cầu thủ khác của mùa giải hiện tại xuất hiện vào năm 2024 hoặc sớm hơn, với vị trí xa hơn"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "How the Guardian ranked the 100 best female footballers in the world 2026",
-      "summary": "This year’s voting panel includes the Chelsea head coach, Sonia Bompastor, as well as former players such as Ellen White and Aïssatou Tounkara among many others It is time for our ninth edition of the best female footballers in the world and our biggest ever panel of judges have been tasked with deciding this year’s to",
-      "published": "Mon, 07 Dec 2026 13:00",
-      "url": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F07%2Fhow-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Man City",
-        "Barcelona"
-      ],
-      "title_vi": "The Guardian xếp hạng 100 cầu thủ nữ xuất sắc nhất thế giới 2026 như thế nào",
-      "summary_vi": "Ban bình chọn năm nay bao gồm HLV trưởng Chelsea, Sonia Bompastor, cũng như các cựu cầu thủ như Ellen White và Aïssatou Tounkara cùng nhiều người khác. Đã đến lúc phiên bản thứ chín của chúng ta về những cầu thủ bóng đá nữ xuất sắc nhất thế giới và ban giám khảo lớn nhất từ ​​trước đến nay của chúng ta được giao nhiệm vụ quyết định năm nay"
     },
     {
       "outlet": "The Guardian Football",
@@ -1211,19 +1230,19 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Harry Kane and the gamble that paid off to make him the best in the world",
-      "summary": "Bayern Munich forward tops the Guardian’s list of the best male footballers in the world 2026 after another year of astonishing numbers and classy link-up play Kane beats Lamine and Mbappé to first place It might be an exaggeration to say that reaching the summit of the Guardian’s top 100 male footballers has been an i",
-      "published": "Thu, 24 Dec 2026 08:05",
-      "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fharry-kane-gamble-best-world-bayern-munich-england",
-      "sentiment": 0.33,
+      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
+      "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest challenger, ",
+      "published": "Thu, 24 Dec 2026 10:00",
+      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Farsenal-premier-league-underwhelming-mikel-arteta",
+      "sentiment": 0.2,
       "injury_alert": false,
       "teams": [
-        "Barcelona",
-        "Bayern Munich"
+        "Arsenal",
+        "Man City"
       ],
-      "title_vi": "Harry Kane và canh bạc đã được đền đáp để giúp anh trở thành người giỏi nhất thế giới",
-      "summary_vi": "Tiền đạo của Bayern Munich đứng đầu danh sách những cầu thủ nam xuất sắc nhất thế giới năm 2026 của Guardian sau một năm với những con số đáng kinh ngạc và lối chơi phối hợp đẳng cấp Kane đánh bại Lamine và Mbappé để giành vị trí đầu tiên. Có thể là quá cường điệu khi nói rằng việc lọt vào top 100 cầu thủ nam hàng đầu của Guardian là một điều khó khăn."
+      "title_vi": "Arsenal có chơi kém cỏi không? Ba câu hỏi lớn dành cho các nhà lãnh đạo Premier League",
+      "summary_vi": "Pháo thủ một lần nữa đứng đầu bảng vào dịp Giáng sinh. Tuy nhiên, phong độ gần đây của họ - hai chiến thắng sau sáu trận ra quân - vẫn còn nhiều điều đáng mong đợi. Lần thứ tư sau năm năm, Arsenal đứng đầu Premier League vào dịp Giáng sinh. Hầu hết mong đợi họ ở lại đó. Cách đối thủ gần nhất của họ sáu điểm,"
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1275,8 +1294,8 @@
         "Bournemouth",
         "Tottenham"
       ],
-      "title_vi": "Cập nhật trực tiếp Premier League: Spurs tiếp đón Bournemouth trong trận đấu Ngày tặng quà",
-      "summary_vi": "Hôm nay là Ngày tặng quà, vì vậy hãy chuẩn bị cho một số hoạt động bóng đá sau Giáng sinh bằng cách tham gia ESPN để nhận thông tin cập nhật và phân tích trực tiếp về các trận đấu ở Premier League vào thứ Bảy."
+      "title_vi": "Cập nhật trực tiếp Premier League: Spurs tiếp đón Bournemouth trong trận đấu Ngày Boxing Day",
+      "summary_vi": "Hôm nay là Ngày tặng quà, vì vậy hãy chuẩn bị tham gia một số hoạt động bóng đá sau Giáng sinh bằng cách tham gia ESPN để nhận thông tin cập nhật và phân tích trực tiếp về các trận đấu ở Premier League vào Thứ Bảy."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1293,7 +1312,7 @@
         "Tottenham"
       ],
       "title_vi": "HLV Tottenham De Zerbi nói về Solanke đang gặp khó khăn: 'Tôi đã ôm anh ấy nhiều lần'",
-      "summary_vi": "Roberto De Zerbi thừa nhận tiền đạo Dominic Solanke của Tottenham đang gặp khó khăn trong việc lấy lại sự tự tin sau khi ghi 1 bàn sau 9 trận."
+      "summary_vi": "Roberto De Zerbi thừa nhận tiền đạo Dominic Solanke của Tottenham đang gặp khó khăn trong việc lấy lại sự tự tin sau khi ghi 1 bàn trong 9 trận."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1524,23 +1543,6 @@
       ],
       "title_vi": "Morgan Rogers theo chân Jude Bellingham bằng cách nhận Freedom of Dudley",
       "summary_vi": "Morgan Rogers sẽ tiếp bước đồng đội người Anh Jude Bellingham bằng cách nhận được sự tự do tại quận quê hương của anh ấy."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Sam Allardyce hits back at Jamie Carragher: 'I would keep Man United up'",
-      "summary": "Sam Allardyce has responded to Jamie Carragher's claim that Manchester United would never hire him.",
-      "published": "2026-12-24 07:36",
-      "url": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50865777%2Fsam-allardyce-jamie-carragher-man-united",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Sam Allardyce đáp trả Jamie Carragher: 'Tôi sẽ giúp Man United trụ vững'",
-      "summary_vi": "Sam Allardyce đã phản hồi lại tuyên bố của Jamie Carragher rằng Manchester United sẽ không bao giờ thuê anh ấy."
     }
   ]
 }
