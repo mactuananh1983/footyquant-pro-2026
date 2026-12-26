@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T11:02:03Z",
-  "updated_at_local": "26/12/2026 11:02:03",
+  "updated_at_utc": "2026-12-26T11:56:55Z",
+  "updated_at_local": "26/12/2026 11:56:55",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -864,7 +864,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Aston Villa vs Leeds team news LIVE!",
+      "title": "No Alysson for Aston Villa vs Leeds United LIVE!",
       "summary": "",
       "published": "Sat, 26 Dec 2026 11:00",
       "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
@@ -875,7 +875,7 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Tin tức đội Aston Villa vs Leeds TRỰC TIẾP!",
+      "title_vi": "Không có Alysson trong trận Aston Villa vs Leeds United TRỰC TIẾP!",
       "summary_vi": ""
     },
     {
@@ -953,20 +953,20 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Boxing Day buildup, Roberto Fernández hints at Premier League move – matchday live",
-      "summary": "⚽️ Aston Villa v Leeds kicks off top-flight programme ⚽️ Live scores | Premier League table | Top scorers | Mail us The January transfer window is just days away now and United are one of the teams expected to do significant business. It could be make or break for Mauricio Pochettino’s men if they do not. Espanyol stri",
-      "published": "Sat, 26 Dec 2026 10:52",
-      "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Fboxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
-      "sentiment": 0.33,
-      "injury_alert": true,
+      "title": "Aston Villa v Leeds United: Premier League – live",
+      "summary": "⚽️ Updates from the 12.30pm (GMT) kick-off at Villa Park ⚽️ Live scores | Table | Top scorers | Mail Dominic Aston Villa: Suzuki, Cash, Harwood-Bellis, Mings, Maatsen, Kamara, Barkley, McGinn, Buendia, Manzambi, Jackson. Subs: Bizot, Ruggeri, Torres, Mbaye, Bogarde, Wan-Bissaka, Madjo, Cissé, Hemmings. Leeds: Trafford,",
+      "published": "Sat, 26 Dec 2026 11:29",
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Faston-villa-v-leeds-united-premier-league-live",
+      "sentiment": 1.0,
+      "injury_alert": false,
       "teams": [
         "Arsenal",
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Xây dựng Ngày tặng quà, Roberto Fernández gợi ý về việc di chuyển đến Premier League – trực tiếp vào ngày thi đấu",
-      "summary_vi": "⚽️ Aston Villa v Leeds khởi động chương trình đỉnh cao ⚽️ Tỷ số trực tiếp | Bảng xếp hạng Premier League | Vua phá lưới | Gửi thư cho chúng tôi Kỳ chuyển nhượng tháng 1 chỉ còn cách vài ngày nữa và United là một trong những đội được kỳ vọng sẽ có những hoạt động kinh doanh quan trọng. Đoàn quân của Mauricio Pochettino có thể sẽ gặp khó khăn hoặc thất bại nếu họ không làm vậy. Espanyol stri"
+      "title_vi": "Aston Villa v Leeds United: Premier League – trực tiếp",
+      "summary_vi": "⚽️ Cập nhật từ trận đấu lúc 12:30 trưa (GMT) tại Villa Park ⚽️ Tỷ số trực tiếp | Bảng | Vua phá lưới | Gửi thư cho Dominic Aston Villa: Suzuki, Cash, Harwood-Bellis, Mings, Maatsen, Kamara, Barkley, McGinn, Buendia, Manzambi, Jackson. Dự bị: Bizot, Ruggeri, Torres, Mbaye, Bogarde, Wan-Bissaka, Madjo, Cissé, Hemmings. Leeds: Sân vận động,"
     },
     {
       "outlet": "The Guardian Football",
