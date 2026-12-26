@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T14:22:17Z",
-  "updated_at_local": "26/12/2026 14:22:17",
+  "updated_at_utc": "2026-12-26T14:57:31Z",
+  "updated_at_local": "26/12/2026 14:57:31",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -918,7 +918,43 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Fulham hand 18-year-old Zepa surprise first start vs Brighton LIVE!",
+      "title": "Villa leapfrog Leeds into fifth after calamitous Gruev own goal",
+      "summary": "Aston Villa moved above Leeds United into fifth with a 2-0 win at Villa Park thanks in part to an astonishing own goal by Ilia Gruev.",
+      "published": "Sun, 26 Jul 2026 14:23",
+      "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/report/559604",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Faston-villa-vs-leeds-united%2Freport%2F559604",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Leeds United"
+      ],
+      "title_vi": "Villa leapfrog Leeds into fifth after calamitous Gruev own goal",
+      "summary_vi": "Aston Villa moved above Leeds United into fifth with a 2-0 win at Villa Park thanks in part to an astonishing own goal by Ilia Gruev."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
+      "summary": "Ahead of Manchester United's Premier League clash against Nottingham Forest, Mauricio Pochettino gives an update on the club's plans for the January transfer window.",
+      "published": "Sat, 26 Dec 2026 14:18",
+      "url": "https://www.skysports.com/watch/video/13627503/mauricio-pochettino-gives-manchester-united-january-transfer-plans-update-we-are-working-on-it",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13627503%2Fmauricio-pochettino-gives-manchester-united-january-transfer-plans-update-we-are-working-on-it",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
+      "summary_vi": "Ahead of Manchester United's Premier League clash against Nottingham Forest, Mauricio Pochettino gives an update on the club's plans for the January transfer window."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Fulham vs Brighton LIVE!",
       "summary": "",
       "published": "Sat, 26 Dec 2026 12:51",
       "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
@@ -929,25 +965,24 @@
         "Brighton",
         "Fulham"
       ],
-      "title_vi": "Fulham hand 18-year-old Zepa surprise first start vs Brighton LIVE!",
+      "title_vi": "Fulham vs Brighton LIVE!",
       "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Villa still two up after nightmare Leeds own goal LIVE!",
+      "title": "West Ham vs Norwich LIVE!",
       "summary": "",
-      "published": "Sat, 26 Dec 2026 11:00",
-      "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Faston-villa-vs-leeds-united%2Flive%2F559604",
+      "published": "Sat, 26 Dec 2026 11:10",
+      "url": "https://www.skysports.com/football/west-ham-united-vs-norwich-city/live/560772",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fwest-ham-united-vs-norwich-city%2Flive%2F560772",
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Aston Villa",
-        "Leeds United"
+        "West Ham"
       ],
-      "title_vi": "Villa still two up after nightmare Leeds own goal LIVE!",
+      "title_vi": "West Ham vs Norwich LIVE!",
       "summary_vi": ""
     },
     {
@@ -970,47 +1005,12 @@
       "summary_vi": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
-      "summary": "Luke Littler and Beau Greaves return to the Alexandra Palace stage on Sunday evening with the pair just a couple of wins away from a blockbuster quarter-final showdown.",
-      "published": "Sat, 26 Dec 2026 07:00",
-      "url": "https://www.skysports.com/darts/news/12040/13627181/world-darts-championship-luke-littler-and-beau-greaves-are-a-couple-of-wins-away-from-a-quarter-final-showdown-at-alexandra-palace",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fdarts%2Fnews%2F12040%2F13627181%2Fworld-darts-championship-luke-littler-and-beau-greaves-are-a-couple-of-wins-away-from-a-quarter-final-showdown-at-alexandra-palace",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Crystal Palace"
-      ],
-      "title_vi": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
-      "summary_vi": "Luke Littler and Beau Greaves return to the Alexandra Palace stage on Sunday evening with the pair just a couple of wins away from a blockbuster quarter-final showdown."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
-      "summary": "The top stories and transfer rumours from Saturday's newspapers...",
-      "published": "Fri, 25 Dec 2026 16:35",
-      "url": "https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627396%2Fman-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Crystal Palace",
-        "Man Utd"
-      ],
-      "title_vi": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
-      "summary_vi": "The top stories and transfer rumours from Saturday's newspapers..."
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Aston Villa v Leeds United: Premier League – live",
+      "title": "Aston Villa 2-0 Leeds United: Premier League – live reaction",
       "summary": "⚽️ Updates from the 12.30pm (GMT) kick-off at Villa Park ⚽️ Live scores | Table | Top scorers | Mail Dominic The players are on the pitch ready for kick-off. The Santa hats and Christmas jumpers are out in force in the stands. It can only mean one thing: Boxing Day football is GO. Daniel Farke cut an extremely relaxed ",
-      "published": "Sat, 26 Dec 2026 14:03",
+      "published": "Sat, 26 Dec 2026 14:30",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Faston-villa-v-leeds-united-premier-league-live",
       "sentiment": 0.33,
@@ -1019,7 +1019,7 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Aston Villa v Leeds United: Premier League – live",
+      "title_vi": "Aston Villa 2-0 Leeds United: Premier League – live reaction",
       "summary_vi": "⚽️ Updates from the 12.30pm (GMT) kick-off at Villa Park ⚽️ Live scores | Table | Top scorers | Mail Dominic The players are on the pitch ready for kick-off. The Santa hats and Christmas jumpers are out in force in the stands. It can only mean one thing: Boxing Day football is GO. Daniel Farke cut an extremely relaxed"
     },
     {
@@ -1027,8 +1027,8 @@
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
-      "summary": "⚽️ Updates from Premier League, EFL and beyond ⚽️ Live scores | Premier League table | Top scorers ⚽️ Share your festive thoughts with Will via email It’s still 1-0 to Sheffield United against Boro. If it stays that way, it will open the door for Wolves, who are three points behind Boro in second, to go top with a win ",
-      "published": "Sat, 26 Dec 2026 14:01",
+      "summary": "⚽️ Updates from Premier League, EFL and beyond ⚽️ Live scores | Premier League table | Top scorers ⚽️ Share your festive thoughts with Will via email The Championship early kick-offs are into injury time. Can Boro and Burnley salvage something? Sorry Burnley fans, but the glimmer of hope has already been dimmed. Bolton",
+      "published": "Sat, 26 Dec 2026 14:39",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Ftottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
       "sentiment": 0.0,
@@ -1037,11 +1037,10 @@
         "Bournemouth",
         "Everton",
         "Sunderland",
-        "Tottenham",
-        "Wolves"
+        "Tottenham"
       ],
       "title_vi": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
-      "summary_vi": "⚽️ Updates from Premier League, EFL and beyond ⚽️ Live scores | Premier League table | Top scorers ⚽️ Share your festive thoughts with Will via email It’s still 1-0 to Sheffield United against Boro. If it stays that way, it will open the door for Wolves, who are three points behind Boro in second, to go top with a win"
+      "summary_vi": "⚽️ Updates from Premier League, EFL and beyond ⚽️ Live scores | Premier League table | Top scorers ⚽️ Share your festive thoughts with Will via email The Championship early kick-offs are into injury time. Can Boro and Burnley salvage something? Sorry Burnley fans, but the glimmer of hope has already been dimmed. Bolton"
     },
     {
       "outlet": "The Guardian Football",
@@ -1306,7 +1305,7 @@
       "lang": "en",
       "title": "Premier League live updates: Spurs host Bournemouth for Boxing Day clash",
       "summary": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
-      "published": "2026-12-26 14:17",
+      "published": "2026-12-26 14:54",
       "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851055%2Fpremier-league-live-updates-spurs-liverpool-boxing-day",
       "sentiment": -0.5,
@@ -1317,6 +1316,41 @@
       ],
       "title_vi": "Premier League live updates: Spurs host Bournemouth for Boxing Day clash",
       "summary_vi": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Mauricio Pochettino: Any Man United arrivals in January must 'perform' right away",
+      "summary": "Mauricio Pochettino has said any Manchester United signings in January need to be ready to make an immediate impact.",
+      "published": "2026-12-26 14:52",
+      "url": "https://www.espn.com/soccer/story/_/id/50884162/man-united-january-transfer-window-pochettino-signings",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50884162%2Fman-united-january-transfer-window-pochettino-signings",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Mauricio Pochettino: Any Man United arrivals in January must 'perform' right away",
+      "summary_vi": "Mauricio Pochettino has said any Manchester United signings in January need to be ready to make an immediate impact."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Aston Villa beat Leeds as Ilia Gruev own goal extends unbeaten run to 13 games",
+      "summary": "Ilia Gruev's calamitous own goal helped Aston Villa beat Leeds 2-0 to extend their unbeaten Premier League run to 13 games.",
+      "published": "2026-12-26 14:41",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401878737",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401878737",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Leeds United"
+      ],
+      "title_vi": "Aston Villa beat Leeds as Ilia Gruev own goal extends unbeaten run to 13 games",
+      "summary_vi": "Ilia Gruev's calamitous own goal helped Aston Villa beat Leeds 2-0 to extend their unbeaten Premier League run to 13 games."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1510,41 +1544,6 @@
       ],
       "title_vi": "Richarlison chuẩn bị chuyển nhượng Trabzonspor sau khi Tottenham đồng ý thỏa thuận",
       "summary_vi": "Richarlison đã hoàn tất vụ chuyển nhượng đến Trabzonspor từ Tottenham, câu lạc bộ Premier League đã thông báo."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Ogden: No credible player will join Man City",
-      "summary": "Mark Ogden believes Manchester City will struggle to attract top players in January with the Premier League charges hanging over the club.",
-      "published": "2026-12-24 11:52",
-      "url": "https://www.espn.com/video/clip/_/id/50872472/no-credible-player-join-man-city",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50872472%2Fno-credible-player-join-man-city",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man City"
-      ],
-      "title_vi": "Ogden: Sẽ không có cầu thủ đáng tin cậy nào gia nhập Man City",
-      "summary_vi": "Mark Ogden tin rằng Manchester City sẽ gặp khó khăn trong việc thu hút những cầu thủ hàng đầu vào tháng 1 khi các cáo buộc ở Premier League đang đè nặng lên câu lạc bộ."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Senne Lammens: Man United must view Forest game as 'most important of our lives'",
-      "summary": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
-      "published": "2026-12-24 09:12",
-      "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50866379%2Fsenne-lammens-manchester-united-nottingham-forest-premier-league",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Senne Lammens: Man United phải xem trận đấu trong Rừng là 'quan trọng nhất trong cuộc đời chúng ta'",
-      "summary_vi": "Senne Lammens nói rằng Manchester United xếp cuối bảng phải coi trận đấu với Nottingham Forest là “trận đấu quan trọng nhất trong cuộc đời chúng ta”."
     }
   ]
 }
