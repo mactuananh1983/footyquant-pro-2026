@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T05:30:03Z",
-  "updated_at_local": "26/12/2026 05:30:03",
+  "updated_at_utc": "2026-12-26T06:09:50Z",
+  "updated_at_local": "26/12/2026 06:09:50",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -910,23 +910,6 @@
       "summary_vi": "Ipswich đã không đạt được thỏa thuận với Anthony Barry để trở thành HLV trưởng mới của câu lạc bộ và hiện đang chuyển sự chú ý sang các ứng cử viên khác."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
-      "summary": "",
-      "published": "Thu, 24 Dec 2026 12:00",
-      "url": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F12476234%2Ftransfer-centre-live-football-transfer-news-updates-and-rumours",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Tottenham"
-      ],
-      "title_vi": "Trung tâm chuyển nhượng TRỰC TIẾP! Richarlison rời Spurs để gia nhập Trabzonspor",
-      "summary_vi": ""
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
@@ -1538,6 +1521,24 @@
       ],
       "title_vi": "Tin đồn chuyển nhượng, tin tức: Liverpool để mắt tới Camara vào tháng 1 để củng cố hàng tiền vệ",
       "summary_vi": "Liverpool đang theo dõi chặt chẽ Lamine Camara. Transfer Talk có bản mới nhất."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
+      "summary": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
+      "published": "2026-12-23 16:59",
+      "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50867384%2Freporters-teach-alonso-mick-mccarthy-iconic-line",
+      "sentiment": -1.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Bayer Leverkusen"
+      ],
+      "title_vi": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
+      "summary_vi": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023."
     }
   ]
 }
