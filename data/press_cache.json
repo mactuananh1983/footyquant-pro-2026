@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T15:25:03Z",
-  "updated_at_local": "26/12/2026 15:25:03",
+  "updated_at_utc": "2026-12-26T15:57:21Z",
+  "updated_at_local": "26/12/2026 15:57:21",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -242,8 +242,8 @@
       "teams": [
         "Man City"
       ],
-      "title_vi": "Why Donnarumma is struggling - and what Man City should do",
-      "summary_vi": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season."
+      "title_vi": "Vì sao Donnarumma chật vật - và Man City nên làm gì",
+      "summary_vi": "Tony Pulis giải thích cách anh ấy sẽ đối phó với một thủ môn đang mắc nhiều sai lầm như Gianluigi Donnarumma của Manchester City trong mùa giải này."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -260,8 +260,8 @@
         "Bournemouth",
         "Liverpool"
       ],
-      "title_vi": "The reasons behind Liverpool's curious running stats",
-      "summary_vi": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
+      "title_vi": "Lý do đằng sau số liệu thống kê chạy đáng tò mò của Liverpool",
+      "summary_vi": "Liverpool đang chạy ít hơn đối thủ ở Premier League nhưng chạy nước rút nhiều hơn - họ đang làm việc thông minh hơn hay Andoni Iraola phải thỏa hiệp?"
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -346,8 +346,8 @@
         "Chelsea",
         "Man City"
       ],
-      "title_vi": "Maresca happy with Donnarumma despite mistakes",
-      "summary_vi": "Manchester City manager Enzo Maresca reiterates his support of goalkeeper Gianluigi Donnarumma and insists back-up Geronimo Rulli is \"good enough\" to play."
+      "title_vi": "Maresca hạnh phúc bên Donnarumma dù mắc sai lầm",
+      "summary_vi": "Huấn luyện viên của Manchester City, Enzo Maresca nhắc lại sự ủng hộ của ông đối với thủ môn Gianluigi Donnarumma và khẳng định dự bị Geronimo Rulli \"đủ tốt\" để thi đấu."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -854,14 +854,14 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Leeds latest: Gudmundsson and Stach big doubts for Villa trip",
+      "title_vi": "Mới nhất của Leeds: Gudmundsson và Stach nghi ngờ lớn cho chuyến đi Villa",
       "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Ipswich start life without O'Neil vs Brentford LIVE!",
+      "title": "Ipswich looking improved without O'Neil vs Brentford LIVE!",
       "summary": "",
       "published": "Sat, 26 Dec 2026 12:50",
       "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/live/559610",
@@ -872,14 +872,14 @@
         "Brentford",
         "Ipswich Town"
       ],
-      "title_vi": "Ipswich start life without O'Neil vs Brentford LIVE!",
+      "title_vi": "Ipswich trông đã được cải thiện khi không có O'Neil vs Brentford LIVE!",
       "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "West Ham pushing for opener against Norwich LIVE!",
+      "title": "Norwich hit back to level at West Ham LIVE!",
       "summary": "",
       "published": "Sat, 26 Dec 2026 11:10",
       "url": "https://www.skysports.com/football/west-ham-united-vs-norwich-city/live/560772",
@@ -889,32 +889,32 @@
       "teams": [
         "West Ham"
       ],
-      "title_vi": "West Ham pushing for opener against Norwich LIVE!",
+      "title_vi": "Norwich đã trở lại đẳng cấp tại West Ham LIVE!",
       "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Maddison gives Spurs early lead vs Bournemouth LIVE!",
+      "title": "Spurs on top vs Bournemouth after Maddison opener LIVE!",
       "summary": "",
       "published": "Sat, 26 Dec 2026 13:28",
       "url": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/live/559613",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Ftottenham-hotspur-vs-bournemouth%2Flive%2F559613",
-      "sentiment": -0.5,
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
         "Bournemouth",
         "Tottenham"
       ],
-      "title_vi": "Maddison gives Spurs early lead vs Bournemouth LIVE!",
+      "title_vi": "Spurs dẫn trước Bournemouth sau trận mở màn của Maddison TRỰC TIẾP!",
       "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Pickford denies Sunderland an early opener LIVE!",
+      "title": "Angulo gives Sunderland deserved lead at Everton LIVE!",
       "summary": "",
       "published": "Sat, 26 Dec 2026 13:29",
       "url": "https://www.skysports.com/football/everton-vs-sunderland/live/559607",
@@ -925,7 +925,7 @@
         "Everton",
         "Sunderland"
       ],
-      "title_vi": "Pickford denies Sunderland an early opener LIVE!",
+      "title_vi": "Angulo giúp Sunderland xứng đáng dẫn trước Everton LIVE!",
       "summary_vi": ""
     },
     {
@@ -943,14 +943,14 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Villa leapfrog Leeds into fifth after calamitous Gruev own goal",
-      "summary_vi": "Aston Villa moved above Leeds United into fifth with a 2-0 win at Villa Park thanks in part to an astonishing own goal by Ilia Gruev."
+      "title_vi": "Villa vượt qua Leeds vào vị trí thứ năm sau bàn phản lưới nhà tai hại của Gruev",
+      "summary_vi": "Aston Villa đã vượt lên trên Leeds United để đứng thứ năm với chiến thắng 2-0 tại Villa Park một phần nhờ vào bàn phản lưới nhà đáng kinh ngạc của Ilia Gruev."
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
+      "title": "'We're working on it' - Pochettino gives Man Utd January transfer plans update",
       "summary": "Ahead of Manchester United's Premier League clash against Nottingham Forest, Mauricio Pochettino gives an update on the club's plans for the January transfer window.",
       "published": "Sat, 26 Dec 2026 14:18",
       "url": "https://www.skysports.com/watch/video/13627503/mauricio-pochettino-gives-manchester-united-january-transfer-plans-update-we-are-working-on-it",
@@ -961,14 +961,14 @@
         "Man Utd",
         "Nott'm Forest"
       ],
-      "title_vi": "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
-      "summary_vi": "Ahead of Manchester United's Premier League clash against Nottingham Forest, Mauricio Pochettino gives an update on the club's plans for the January transfer window."
+      "title_vi": "'Chúng tôi đang giải quyết vấn đề đó' - Pochettino cập nhật kế hoạch chuyển nhượng tháng 1 của Man Utd",
+      "summary_vi": "Trước cuộc đụng độ tại Premier League của Manchester United với Nottingham Forest, Mauricio Pochettino đưa ra thông tin cập nhật về kế hoạch của câu lạc bộ trong kỳ chuyển nhượng tháng Giêng."
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Hinshelwood gives Brighton early lead at Fulham LIVE!",
+      "title": "Brighton in front and dominating against Fulham LIVE!",
       "summary": "",
       "published": "Sat, 26 Dec 2026 12:51",
       "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
@@ -979,27 +979,8 @@
         "Brighton",
         "Fulham"
       ],
-      "title_vi": "Hinshelwood gives Brighton early lead at Fulham LIVE!",
+      "title_vi": "Brighton dẫn trước và chiếm ưu thế trước Fulham LIVE!",
       "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
-      "summary": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
-      "published": "Sat, 26 Dec 2026 08:00",
-      "url": "https://www.skysports.com/football/news/12040/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627141%2Ffrank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Coventry",
-        "Bayer Leverkusen"
-      ],
-      "title_vi": "Lampard offers Alonso backing ahead of Chelsea reunion",
-      "summary_vi": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club."
     },
     {
       "outlet": "The Guardian Football",
@@ -1007,7 +988,7 @@
       "lang": "en",
       "title": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
       "summary": "⚽️ Updates from Premier League, EFL and beyond ⚽️ Live scores | Premier League table | Top scorers ⚽️ Share your festive thoughts with Will via email The Championship early kick-offs are into injury time. Can Boro and Burnley salvage something? Sorry Burnley fans, but the glimmer of hope has already been dimmed. Bolton",
-      "published": "Sat, 26 Dec 2026 15:14",
+      "published": "Sat, 26 Dec 2026 15:50",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Ftottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
       "sentiment": 0.0,
@@ -1018,8 +999,8 @@
         "Sunderland",
         "Tottenham"
       ],
-      "title_vi": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
-      "summary_vi": "⚽️ Updates from Premier League, EFL and beyond ⚽️ Live scores | Premier League table | Top scorers ⚽️ Share your festive thoughts with Will via email The Championship early kick-offs are into injury time. Can Boro and Burnley salvage something? Sorry Burnley fans, but the glimmer of hope has already been dimmed. Bolton"
+      "title_vi": "Tottenham v Bournemouth, Everton v Sunderland và hơn thế nữa: Bóng đá Ngày tặng quà – trực tiếp",
+      "summary_vi": "⚽️ Cập nhật từ Premier League, EFL và hơn thế nữa ⚽️ Tỷ số trực tiếp | Bảng xếp hạng Premier League | Những cầu thủ ghi bàn hàng đầu ⚽️ Chia sẻ suy nghĩ về lễ hội của bạn với Will qua email Trận đấu sớm của Giải vô địch đang bước vào thời gian bù giờ. Liệu Boro và Burnley có cứu vãn được điều gì không? Xin lỗi người hâm mộ Burnley, nhưng tia hy vọng đã vụt tắt. Bolton"
     },
     {
       "outlet": "The Guardian Football",
@@ -1036,8 +1017,28 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
-      "summary_vi": "Managers and sporting directors spend days fine-tuning plans to facilitate the kind of admirable rebuild Aston Villa have undergone this season. It does not just happen by accident, and it is why the future king is not alone among Villa supporters in suggesting Unai Emery might warrant a statue somewhere outside the cl"
+      "title_vi": "Pha đá phản lưới nhà hài hước của Gruev nhấn chìm Leeds khi Aston Villa kéo dài chuỗi trận bất bại",
+      "summary_vi": "Các nhà quản lý và giám đốc thể thao dành nhiều ngày để điều chỉnh các kế hoạch nhằm tạo điều kiện thuận lợi cho quá trình tái thiết đáng ngưỡng mộ mà Aston Villa đã trải qua trong mùa giải này. Điều đó không xảy ra một cách ngẫu nhiên, và đó là lý do tại sao vị vua tương lai không phải là người duy nhất trong số những người ủng hộ Villa cho rằng Unai Emery có thể đảm bảo một bức tượng ở đâu đó bên ngoài CLB."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+      "summary": "Bottom club must build momentum, says head coach ‘We are suffering, it’s difficult to keep believing’ Mauricio Pochettino has called Manchester United’s clash with Nottingham Forest as “must-win” as he attempts to lift the club off the bottom of the table. Pochettino host Oliver Glasner’s side on Sunday before facing r",
+      "published": "Sat, 26 Dec 2026 15:14",
+      "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fmanchester-united-forest-must-win-pochettino-premier-league",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Crystal Palace",
+        "Man Utd",
+        "Nott'm Forest",
+        "Sunderland"
+      ],
+      "title_vi": "Pochettino nói cuộc đấu tranh của Manchester United với Forest là 'phải thắng'",
+      "summary_vi": "Câu lạc bộ cuối bảng phải tạo đà, HLV trưởng nói 'Chúng tôi đang đau khổ, thật khó để tiếp tục tin tưởng' Mauricio Pochettino đã gọi cuộc đụng độ của Manchester United với Nottingham Forest là \"phải thắng\" khi anh ấy cố gắng đưa câu lạc bộ thoát khỏi vị trí cuối bảng. Đội chủ nhà của Pochettino Oliver Glasner vào Chủ nhật trước khi đối mặt với r"
     },
     {
       "outlet": "The Guardian Football",
@@ -1056,25 +1057,8 @@
         "Liverpool",
         "Tottenham"
       ],
-      "title_vi": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
-      "summary_vi": "Hungary captain filled in at right-back against Spurs Head coach ‘loves’ 26-year-old for his versatility Andoni Iraola has said Dominik Szoboszlai’s return to right-back is no reflection on his performances in Liverpool’s midfield this season and that he “loves” the vice-captain’s selfless versatility. Szoboszlai was d"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis",
-      "published": "Fri, 25 Dec 2026 22:30",
-      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Funited-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "summary_vi": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis"
+      "title_vi": "'Không còn nghi ngờ gì nữa': Iraola khẳng định Szoboszlai vẫn có chỗ ở hàng tiền vệ Liverpool",
+      "summary_vi": "Đội trưởng Hungary đá hậu vệ phải trong trận gặp Spurs Huấn luyện viên trưởng 'yêu' cầu thủ 26 tuổi này vì tính linh hoạt của anh ấy Andoni Iraola đã nói rằng việc Dominik Szoboszlai trở lại đá hậu vệ phải không phản ánh màn trình diễn của anh ấy ở hàng tiền vệ Liverpool mùa này và rằng anh ấy \"yêu\" sự linh hoạt quên mình của đội phó. Szoboszlai là d"
     },
     {
       "outlet": "The Guardian Football",
@@ -1090,25 +1074,8 @@
       "teams": [
         "Chelsea"
       ],
-      "title_vi": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
-      "summary_vi": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, perhaps”."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
-      "summary": "Ramsey has led Oxford to second in League One Ashley Williams among others to have held talks Bristol City have held talks with Aaron Ramsey about their head coach vacancy and the former Wales captain is the leading candidate to succeed Michael Skubala at the struggling Championship club. Ramsey has led Oxford United t",
-      "published": "Fri, 25 Dec 2026 08:00",
-      "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Faaron-ramsey-bristol-city-top-target-manager-oxford",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Aaron Ramsey là mục tiêu hàng đầu của Bristol City sau khởi đầu ấn tượng trong sự nghiệp huấn luyện",
-      "summary_vi": "Ramsey đã dẫn dắt Oxford lên vị trí thứ hai tại League One Ashley Williams trong số những người khác đã tổ chức các cuộc đàm phán. Bristol City đã có cuộc đàm phán với Aaron Ramsey về vị trí HLV trưởng của họ và cựu đội trưởng đội tuyển xứ Wales là ứng cử viên hàng đầu để kế nhiệm Michael Skubala tại câu lạc bộ Championship đang gặp khó khăn. Ramsey đã dẫn dắt Oxford United"
+      "title_vi": "Sam Bartram đã lạc lối trong sương mù ngày Giáng sinh ở Stamford Bridge như thế nào",
+      "summary_vi": "Trận đấu của Charlton với Chelsea năm 1937 sẽ được nhớ đến với việc thủ môn này bị bỏ lại trên sân trong sương mù cho đến rất lâu sau khi trận đấu bị hoãn. Vào đêm Giáng sinh năm 1937, tờ Guardian đã trấn an những độc giả lo ngại về thời tiết của kỳ nghỉ lễ, dự đoán rằng trời sẽ “êm dịu và bất ổn” với “có lẽ có một chút sương mù”."
     },
     {
       "outlet": "The Guardian Football",
@@ -1132,26 +1099,18 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Premier League: 10 things to look out for this weekend",
-      "summary": "History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but fifth v seventh is al",
-      "published": "Thu, 24 Dec 2026 20:00",
-      "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fpremier-league-10-things-to-look-out-for-this-weekend",
+      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis",
+      "published": "Fri, 25 Dec 2026 22:30",
+      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Funited-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
       "sentiment": 0.0,
-      "injury_alert": true,
+      "injury_alert": false,
       "teams": [
-        "Aston Villa",
-        "Chelsea",
-        "Everton",
-        "Fulham",
-        "Hull City",
-        "Leeds United",
-        "Liverpool",
-        "Man Utd",
-        "Sunderland"
+        "Man Utd"
       ],
-      "title_vi": "Premier League: 10 điều cần chú ý cuối tuần này",
-      "summary_vi": "Lịch sử nghiêng về Hull trên sân nhà trước Liverpool, và Manchester United hy vọng sẽ khởi động kế hoạch thoát xuống hạng Aston Villa gặp Leeds trong cuộc chiến giành suất dự Champions League mang âm hưởng của những năm cuối thập niên 1990. Đã quá lâu kể từ khi cả hai câu lạc bộ đều trở nên cơ động như vậy nhưng thứ năm và thứ bảy là tất cả"
+      "title_vi": "United đang gặp khó khăn: làm thế nào Lausanne, một câu lạc bộ Ineos khác, cũng ngồi dưới đáy",
+      "summary_vi": "Manchester United không phải là đội duy nhất hướng tới phần còn lại của giải đấu – và người hâm mộ câu lạc bộ Thụy Sĩ không hài lòng. Có một bài hát thường được các cổ động viên đội khách hát tại Stade de la Tuilière, sân nhà của Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça down, c’est Lausanne, c’est Lausanne.” người Thụy Sĩ"
     },
     {
       "outlet": "The Guardian Football",
@@ -1206,8 +1165,8 @@
         "Bayern Munich",
         "PSG"
       ],
-      "title_vi": "The 100 best male footballers 2026: what we learned from the data",
-      "summary_vi": "PSG and Spain pull ahead, a World Cup cult hero makes the cut – and is the Premier League starting to lose its dominance? Harry Kane is the Guardian’s best male footballer in the world. Forget the Ballon d’Or or Spoty, this is surely the main one … Like Arsenal in the Premier League, the Bayern Munich striker fell just"
+      "title_vi": "100 cầu thủ nam xuất sắc nhất năm 2026: những gì chúng tôi học được từ dữ liệu",
+      "summary_vi": "PSG và Tây Ban Nha dẫn trước, người hùng đình đám World Cup lọt vào danh sách – và phải chăng Premier League đang bắt đầu mất đi sự thống trị? Harry Kane là cầu thủ nam xuất sắc nhất thế giới theo Guardian. Quên Ballon d’Or hay Spoty đi, đây chắc chắn mới là chính… Giống như Arsenal ở Premier League, tiền đạo của Bayern Munich vừa sa sút"
     },
     {
       "outlet": "The Guardian Football",
@@ -1282,19 +1241,26 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-      "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest challenger, ",
-      "published": "Thu, 24 Dec 2026 10:00",
-      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Farsenal-premier-league-underwhelming-mikel-arteta",
-      "sentiment": 0.2,
-      "injury_alert": false,
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation escape plan Aston Villa meeting Leeds in a battle to occupy the Champions League qualification places has echoes of the late 1990s. It has been far too long since both clubs were so upwardly mobile but fifth v seventh is al",
+      "published": "Thu, 24 Dec 2026 20:00",
+      "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fpremier-league-10-things-to-look-out-for-this-weekend",
+      "sentiment": 0.0,
+      "injury_alert": true,
       "teams": [
-        "Arsenal",
-        "Man City"
+        "Aston Villa",
+        "Chelsea",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Leeds United",
+        "Liverpool",
+        "Man Utd",
+        "Sunderland"
       ],
-      "title_vi": "Arsenal có chơi kém cỏi không? Ba câu hỏi lớn dành cho các nhà lãnh đạo Premier League",
-      "summary_vi": "Pháo thủ một lần nữa đứng đầu bảng vào dịp Giáng sinh. Tuy nhiên, phong độ gần đây của họ - hai chiến thắng sau sáu trận ra quân - vẫn còn nhiều điều đáng mong đợi. Lần thứ tư sau năm năm, Arsenal đứng đầu Premier League vào dịp Giáng sinh. Hầu hết mong đợi họ ở lại đó. Cách đối thủ gần nhất của họ sáu điểm,"
+      "title_vi": "Premier League: 10 điều cần chú ý cuối tuần này",
+      "summary_vi": "Lịch sử nghiêng về Hull trên sân nhà trước Liverpool, và Manchester United hy vọng sẽ khởi động kế hoạch thoát xuống hạng Aston Villa gặp Leeds trong cuộc chiến giành suất dự Champions League mang âm hưởng của những năm cuối thập niên 1990. Đã quá lâu kể từ khi cả hai câu lạc bộ đều trở nên cơ động như vậy nhưng thứ năm và thứ bảy là tất cả"
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1302,7 +1268,7 @@
       "lang": "en",
       "title": "Premier League live updates: Maddison strikes as Spurs host Bournemouth",
       "summary": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
-      "published": "2026-12-26 15:17",
+      "published": "2026-12-26 15:34",
       "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851055%2Fpremier-league-live-updates-spurs-liverpool-boxing-day",
       "sentiment": -0.5,
@@ -1311,8 +1277,8 @@
         "Bournemouth",
         "Tottenham"
       ],
-      "title_vi": "Premier League live updates: Maddison strikes as Spurs host Bournemouth",
-      "summary_vi": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games."
+      "title_vi": "Cập nhật trực tiếp Premier League: Maddison đình công khi Spurs tiếp đón Bournemouth",
+      "summary_vi": "Hôm nay là Ngày tặng quà, vì vậy hãy chuẩn bị cho một số hoạt động bóng đá sau Giáng sinh bằng cách tham gia ESPN để nhận thông tin cập nhật và phân tích trực tiếp về các trận đấu ở Premier League vào thứ Bảy."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1328,8 +1294,8 @@
       "teams": [
         "Man Utd"
       ],
-      "title_vi": "Mauricio Pochettino: Any Man United arrivals in January must 'perform' right away",
-      "summary_vi": "Mauricio Pochettino has said any Manchester United signings in January need to be ready to make an immediate impact."
+      "title_vi": "Mauricio Pochettino: Bất kỳ Man United nào đến vào tháng 1 đều phải 'trình diễn' ngay",
+      "summary_vi": "Mauricio Pochettino cho biết bất kỳ bản hợp đồng nào của Manchester United vào tháng 1 cần phải sẵn sàng để tạo ra tác động ngay lập tức."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1346,8 +1312,8 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Aston Villa beat Leeds as Ilia Gruev own goal extends unbeaten run to 13 games",
-      "summary_vi": "Ilia Gruev's calamitous own goal helped Aston Villa beat Leeds 2-0 to extend their unbeaten Premier League run to 13 games."
+      "title_vi": "Aston Villa đánh bại Leeds khi bàn phản lưới nhà của Ilia Gruev kéo dài chuỗi trận bất bại lên 13 trận",
+      "summary_vi": "Pha đá phản lưới nhà tai hại của Ilia Gruev đã giúp Aston Villa đánh bại Leeds 2-0 để kéo dài chuỗi trận bất bại ở Premier League của họ lên 13 trận."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1364,8 +1330,8 @@
         "Liverpool",
         "Barcelona"
       ],
-      "title_vi": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
-      "summary_vi": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest."
+      "title_vi": "Tin đồn chuyển nhượng, tin tức: Liverpool chiêu mộ Alejandro Balde của Barcelona",
+      "summary_vi": "Liverpool đang tìm đến Barcelona một lần nữa trong nỗ lực tăng cường tuyến sau, với hậu vệ trái Alejandro Balde là mục tiêu tiếp theo. Transfer Talk có bản mới nhất."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1382,8 +1348,8 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Alysson misses Aston Villa's clash against Leeds due to 'personal issue'",
-      "summary_vi": "Rising star Alysson wasn't available for Aston Villa's game against Leeds on Saturday because of a \"personal issue,\" head coach Unai Emery said."
+      "title_vi": "Alysson bỏ lỡ trận đấu giữa Aston Villa với Leeds vì 'vấn đề cá nhân'",
+      "summary_vi": "Huấn luyện viên trưởng Unai Emery cho biết ngôi sao đang lên Alysson không có mặt trong trận đấu giữa Aston Villa với Leeds vào thứ Bảy vì “vấn đề cá nhân”."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1399,8 +1365,8 @@
       "teams": [
         "Liverpool"
       ],
-      "title_vi": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
-      "summary_vi": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to."
+      "title_vi": "ESPN ScoutCenter: Liverpool có thể ký hợp đồng với ai để thay thế Mo Salah? Pulisic có phải là câu trả lời?",
+      "summary_vi": "Liverpool có rất nhiều cầu thủ chạy cánh trái bẩm sinh, nhưng liệu câu lạc bộ có bao giờ thay thế Mohamed Salah ở cánh phải? Chúng tôi xem xét dữ liệu để tìm ra lựa chọn phù hợp nếu họ muốn."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1416,8 +1382,8 @@
       "teams": [
         "Tottenham"
       ],
-      "title_vi": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
-      "summary_vi": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches."
+      "title_vi": "HLV Tottenham De Zerbi nói về Solanke đang gặp khó khăn: 'Tôi đã ôm anh ấy nhiều lần'",
+      "summary_vi": "Roberto De Zerbi thừa nhận tiền đạo Dominic Solanke của Tottenham đang gặp khó khăn trong việc lấy lại sự tự tin sau khi ghi 1 bàn sau 9 trận."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1541,6 +1507,41 @@
       ],
       "title_vi": "Richarlison chuẩn bị chuyển nhượng Trabzonspor sau khi Tottenham đồng ý thỏa thuận",
       "summary_vi": "Richarlison đã hoàn tất vụ chuyển nhượng đến Trabzonspor từ Tottenham, câu lạc bộ Premier League đã thông báo."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Ogden: No credible player will join Man City",
+      "summary": "Mark Ogden believes Manchester City will struggle to attract top players in January with the Premier League charges hanging over the club.",
+      "published": "2026-12-24 11:52",
+      "url": "https://www.espn.com/video/clip/_/id/50872472/no-credible-player-join-man-city",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50872472%2Fno-credible-player-join-man-city",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man City"
+      ],
+      "title_vi": "Ogden: Sẽ không có cầu thủ đáng tin cậy nào gia nhập Man City",
+      "summary_vi": "Mark Ogden tin rằng Manchester City sẽ gặp khó khăn trong việc thu hút những cầu thủ hàng đầu vào tháng 1 khi các cáo buộc ở Premier League đang đè nặng lên câu lạc bộ."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Senne Lammens: Man United must view Forest game as 'most important of our lives'",
+      "summary": "Senne Lammens says bottom-placed Manchester United must approach the Nottingham Forest clash as the \"most important game of our lives.\"",
+      "published": "2026-12-24 09:12",
+      "url": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50866379%2Fsenne-lammens-manchester-united-nottingham-forest-premier-league",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Senne Lammens: Man United phải xem trận đấu trong Rừng là 'quan trọng nhất trong cuộc đời chúng ta'",
+      "summary_vi": "Senne Lammens nói rằng Manchester United xếp cuối bảng phải coi trận đấu với Nottingham Forest là “trận đấu quan trọng nhất trong cuộc đời chúng ta”."
     }
   ]
 }
