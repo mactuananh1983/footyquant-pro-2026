@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T22:26:13Z",
-  "updated_at_local": "26/12/2026 22:26:13",
+  "updated_at_utc": "2026-12-26T22:57:11Z",
+  "updated_at_local": "26/12/2026 22:57:11",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -30,6 +30,24 @@
       ],
       "title_vi": "Liverpool mất điểm vì luật mới gây tranh cãi ở Ngoại hạng Anh",
       "summary_vi": "Liverpool thủng lưới trong lúc trung vệ Joe Gomez bị buộc rời sân một phút theo luật mới, ở trận hòa Hull City 1-1 tại vòng 17 Ngoại hạng Anh."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Bayern cân nhắc chiêu mộ Rashford",
+      "summary": "Bayern Munich đang xem xét khả năng chiêu mộ tiền đạo Marcus Rashford từ Man Utd trong kỳ chuyển nhượng tháng 1/2027, nhằm khỏa lấp khoảng trống do Harry Kane chấn thương.",
+      "published": "Sun, 27 Dec 2026 05:47",
+      "url": "https://vnexpress.net/bayern-can-nhac-chieu-mo-rashford-5160612.html",
+      "translate_url": "https://vnexpress.net/bayern-can-nhac-chieu-mo-rashford-5160612.html",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Man Utd",
+        "Bayern Munich"
+      ],
+      "title_vi": "Bayern cân nhắc chiêu mộ Rashford",
+      "summary_vi": "Bayern Munich đang xem xét khả năng chiêu mộ tiền đạo Marcus Rashford từ Man Utd trong kỳ chuyển nhượng tháng 1/2027, nhằm khỏa lấp khoảng trống do Harry Kane chấn thương."
     },
     {
       "outlet": "VnExpress Thể Thao",
@@ -212,41 +230,6 @@
       "summary_vi": "Barca dưới thời Hansi Flick đạt tỷ lệ thắng cao chưa từng có trong lịch sử CLB, đồng thời hướng tới phá kỷ lục ghi bàn tồn tại gần một thế kỷ ở châu Âu."
     },
     {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Arsenal tái khởi động thương vụ Vinicius",
-      "summary": "Arsenal có thể nối lại thương vụ chiêu mộ Vinicius Junior trong kỳ chuyển nhượng tháng 1/2027, khi tiền đạo Brazil dần mất vị trí tại Real Madrid.",
-      "published": "Fri, 25 Dec 2026 06:03",
-      "url": "https://vnexpress.net/arsenal-tai-khoi-dong-thuong-vu-vinicius-5159915.html",
-      "translate_url": "https://vnexpress.net/arsenal-tai-khoi-dong-thuong-vu-vinicius-5159915.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Real Madrid"
-      ],
-      "title_vi": "Arsenal tái khởi động thương vụ Vinicius",
-      "summary_vi": "Arsenal có thể nối lại thương vụ chiêu mộ Vinicius Junior trong kỳ chuyển nhượng tháng 1/2027, khi tiền đạo Brazil dần mất vị trí tại Real Madrid."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Pochettino muốn tìm 'những chiến binh' cứu Man Utd",
-      "summary": "HLV Mauricio Pochettino muốn Man Utd tuyển mộ những cầu thủ đủ bản lĩnh chịu áp lực và có thể lập tức ra sân giúp CLB đua trụ hạng Ngoại hạng Anh.",
-      "published": "Fri, 25 Dec 2026 05:57",
-      "url": "https://vnexpress.net/pochettino-muon-tim-nhung-chien-binh-cuu-man-utd-5159935.html",
-      "translate_url": "https://vnexpress.net/pochettino-muon-tim-nhung-chien-binh-cuu-man-utd-5159935.html",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Pochettino muốn tìm 'những chiến binh' cứu Man Utd",
-      "summary_vi": "HLV Mauricio Pochettino muốn Man Utd tuyển mộ những cầu thủ đủ bản lĩnh chịu áp lực và có thể lập tức ra sân giúp CLB đua trụ hạng Ngoại hạng Anh."
-    },
-    {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
@@ -262,7 +245,7 @@
         "Hull City",
         "Liverpool"
       ],
-      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thua của Hull",
+      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thắng của Hull",
       "summary_vi": "Andoni Iraola nói rằng trọng tài Darren England đã mắc \"rất nhiều sai lầm liên tiếp\" dẫn đến bàn gỡ hòa của Hull trước Liverpool."
     },
     {
@@ -281,7 +264,7 @@
         "Leeds United"
       ],
       "title_vi": "'Tai họa tuyệt đối' - Gruev xếp ở đâu trong danh sách phản lưới nhà gây sốc?",
-      "summary_vi": "Ilia Gruev của Leeds United đã đá phản lưới nhà tai hại trong trận thua Aston Villa - nó đứng ở vị trí nào trong danh sách những pha đá phản lưới nhà gây sốc?"
+      "summary_vi": "Ilia Gruev của Leeds United đã đá phản lưới nhà tai họa trong trận thua Aston Villa - nó đứng ở vị trí nào trong danh sách những pha đá phản lưới nhà gây sốc?"
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -371,6 +354,133 @@
       ],
       "title_vi": "Garnacho muốn rời Villa vào tháng 1 - Emery",
       "summary_vi": "Huấn luyện viên của Aston Villa, Unai Emery cho biết Alejandro Garnacho muốn rời câu lạc bộ trong kỳ chuyển nhượng tháng Giêng."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+      "published": "Sat, 26 Dec 2026 22:37",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcke89lll3pqzo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man City",
+        "Newcastle"
+      ],
+      "title_vi": "Doku tha cho Donnarumma đỏ mặt khi Man City đánh bại Newcastle",
+      "summary_vi": "Nỗ lực cứa lòng xuất sắc của Jeremy Doku đã loại bỏ một cú cứa lòng khác của Gianluigi Donnarumma, khi Manchester City đánh bại Newcastle United 2-1 để giành chiến thắng trong các trận đối đầu ở Premier League lần đầu tiên kể từ tháng 10."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Contentious Hull equaliser earns draw with Liverpool",
+      "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+      "published": "Sat, 26 Dec 2026 22:37",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcxr5g111v2dlo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Hull City",
+        "Liverpool",
+        "Napoli"
+      ],
+      "title_vi": "Bàn gỡ hòa của Hull gây tranh cãi giành được trận hòa với Liverpool",
+      "summary_vi": "Hull City lội ngược dòng để cầm hòa 1-1 với Liverpool, với bàn gỡ hòa đến khi đội khách tạm thời buộc phải phòng ngự với 10 người do trận đấu bị dừng vì phạm lỗi với Joe Gomez."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Hinshelwood stars as Brighton dominate struggling Fulham",
+      "summary": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+      "published": "Sat, 26 Dec 2026 22:37",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcq0l3ee763rdo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Brighton",
+        "Fulham"
+      ],
+      "title_vi": "Hinshelwood tỏa sáng khi Brighton thống trị Fulham đang gặp khó khăn",
+      "summary_vi": "Jack Hinshelwood lập cú đúp giúp Brighton hạ Fulham 4-0 tại Craven Cottage để tiến lên vị trí thứ hai tại Premier League."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Gruev howler condemns Leeds to defeat at Villa",
+      "summary": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
+      "published": "Sat, 26 Dec 2026 22:37",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fc65y1wwpkdyno%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Leeds United"
+      ],
+      "title_vi": "Gruev hú lên kết án Leeds thua trận tại Villa",
+      "summary_vi": "Bàn phản lưới nhà tai hại của Ilia Gruev giúp Aston Villa giành chiến thắng 2-0 trước Leeds United tại Villa Park, khi đội bóng của Unai Emery vượt qua đối thủ để giành vị trí thứ năm trên bảng xếp hạng Premier League."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+      "summary": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
+      "published": "Sat, 26 Dec 2026 22:37",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fc8p3vlllnx72o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.33,
+      "injury_alert": false,
+      "teams": [
+        "Bournemouth",
+        "Tottenham"
+      ],
+      "title_vi": "Bàn thắng sớm của Maddison giúp Spurs giành chiến thắng sít sao trước Bournemouth",
+      "summary_vi": "James Maddison ghi bàn trong các trận đấu đối đầu khi Tottenham vượt qua Bournemouth để đứng thứ 11 tại Premier League, khi đội bóng của Marco Rose kéo dài chuỗi trận không thắng của họ lên bảy trận trên mọi đấu trường."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Sunderland win at Everton as pressure mounts on Moyes",
+      "summary": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
+      "published": "Sat, 26 Dec 2026 22:37",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fc5j9m447w2vpo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": -0.33,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Sunderland"
+      ],
+      "title_vi": "Sunderland thắng Everton, áp lực đè nặng lên Moyes",
+      "summary_vi": "Sunderland giành chiến thắng 2-0 trên sân khách trước Everton để bỏ xa khu vực xuống hạng 4 điểm, khi đội bóng của David Moyes phải chịu thất bại thứ ba liên tiếp tại Premier League."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
+      "summary": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
+      "published": "Sat, 26 Dec 2026 22:37",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fc68x077789pro%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Brentford",
+        "Ipswich Town"
+      ],
+      "title_vi": "Ipswich chấm dứt chuỗi 4 trận thua bằng trận hòa không bàn thắng trước Brentford",
+      "summary_vi": "Ipswich Town bắt đầu cuộc sống sau Gary O'Neil bằng cách kết thúc chuỗi 4 trận thua liên tiếp ở Premier League, với trận hòa 0-0 trước Brentford trên sân nhà trong trận đấu đầu tiên của HLV trưởng chăm sóc Sone Aluko trên cương vị cầm quân."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -593,133 +703,6 @@
       "summary_vi": "Manchester United vẫn nằm trong khu vực xuống hạng của Premier League sau khi cú đúp của Jean-Philippe Mateta mang về chiến thắng vô giá cho câu lạc bộ cuối bảng Crystal Palace."
     },
     {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Arsenal thrash Bournemouth to extend lead at top of table",
-      "summary": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.",
-      "published": "Sun, 13 Dec 2026 21:29",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fc8e39dd2w1x4o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Bournemouth"
-      ],
-      "title_vi": "Arsenal đánh bại Bournemouth để kéo dài ngôi đầu bảng",
-      "summary_vi": "Martin Odegaard lập cú đúp giúp Arsenal đưa hàng phòng ngự vô địch Premier League trở lại đúng hướng với chiến thắng đậm đà trước Bournemouth trên sân Emirates."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Jackson hits hat-trick as Aston Villa demolish Coventry",
-      "summary": "Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years.",
-      "published": "Sun, 13 Dec 2026 21:28",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcq808mmg0k5no%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "Coventry"
-      ],
-      "title_vi": "Jackson lập hat-trick, Aston Villa hủy diệt Coventry",
-      "summary_vi": "Nicolas Jackson lập hat-trick khi Aston Villa đánh bại Coventry City trong trận đấu đầu tiên ở Premier League giữa hai câu lạc bộ sau 25 năm."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Brighton end winless run with victory against Everton",
-      "summary": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
-      "published": "Sun, 13 Dec 2026 21:28",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcmr4g11qy16go%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Brighton",
-        "Everton"
-      ],
-      "title_vi": "Brighton kết thúc chuỗi trận không thắng với chiến thắng trước Everton",
-      "summary_vi": "Pascal Gross và Charalampos Kostoulas đã ghi bàn khi Brighton kết thúc chuỗi 4 trận không thắng ở Premier League bằng chiến thắng xứng đáng trước Everton."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
-      "summary": "Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.",
-      "published": "Sun, 13 Dec 2026 21:27",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fck053dd930rpo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Nott'm Forest",
-        "Sunderland"
-      ],
-      "title_vi": "O'Nien có bàn thắng đầu tiên ở Premier League khi Sunderland hòa Forest",
-      "summary_vi": "Trung vệ Luke O'Nien xuất hiện với pha lập công hiếm hoi giúp Sunderland có được trận hòa trong trận đấu thú vị với 4 bàn thắng với đồng hương Nottingham Forest."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
-      "summary": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
-      "published": "Sat, 12 Dec 2026 21:01",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fck1ewq93n71zo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Man City",
-        "Napoli"
-      ],
-      "title_vi": "Man City hòa Chelsea trong trận đấu ly kỳ 6 bàn sau bàn phản lưới nhà muộn",
-      "summary_vi": "Bàn phản lưới nhà của Levi Colwill ở phút thứ sáu giúp Manchester City có được trận hòa 3-3 trước Chelsea ở Premier League, trong một trận đấu đầy sôi động và đầy tranh cãi trên sân vận động Etihad."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Ipswich drop into relegation zone as Newcastle cruise to victory",
-      "summary": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side cruise past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.",
-      "published": "Sat, 12 Dec 2026 19:59",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcvx2x6drwgd4o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Ipswich Town",
-        "Newcastle"
-      ],
-      "title_vi": "Ipswich rơi vào khu vực xuống hạng khi Newcastle giành chiến thắng",
-      "summary_vi": "Matias Fernandez-Pardo ghi bàn thắng đầu tiên ở Premier League cho Newcastle khi đội khách vượt qua Ipswich Town 3-0 tại Portman Road - một thất bại khiến Ipswich rơi xuống khu vực xuống hạng ở Premier League."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Liverpool frustrated by Leeds in goalless draw at Anfield",
-      "summary": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
-      "published": "Sat, 12 Dec 2026 19:59",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fc9gkl02n066zo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Leeds United",
-        "Liverpool"
-      ],
-      "title_vi": "Liverpool thất vọng trước Leeds trong trận hòa không bàn thắng tại Anfield",
-      "summary_vi": "Phong độ thờ ơ của Liverpool tiếp tục diễn ra khi họ bị Leeds United cầm hòa không bàn thắng tại Anfield ở Premier League."
-    },
-    {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
       "tier": "Tier 1 • Châu Âu",
       "lang": "en",
@@ -938,6 +921,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
+      "summary": "Highlights from the Premier League match between Newcastle and Manchester City.",
+      "published": "Sat, 26 Dec 2026 22:15",
+      "url": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13627748%2Fnewcastle-1-2-manchester-city-premier-league-highlights",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man City",
+        "Newcastle"
+      ],
+      "title_vi": "Sự tỏa sáng của Doku giúp Man City vượt qua lỗi Donnarumma để đánh bại Newcastle",
+      "summary_vi": "Điểm nổi bật trận đấu Premier League giữa Newcastle và Manchester City."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
       "summary": "Hull extended their unbeaten home record in the Premier League this season following a controversial 1-1 draw with Liverpool.",
       "published": "Sun, 26 Jul 2026 19:24",
@@ -951,6 +952,25 @@
       ],
       "title_vi": "Hull kéo dài chuỗi trận bất bại trên sân nhà với bàn gỡ hòa gây tranh cãi trước Liverpool",
       "summary_vi": "Hull đã nối dài thành tích bất bại trên sân nhà ở Premier League mùa này sau trận hòa 1-1 đầy tranh cãi với Liverpool."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
+      "summary": "Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
+      "published": "Sun, 26 Jul 2026 21:47",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnewcastle-united-vs-manchester-city%2Freport%2F559612",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Man City",
+        "Newcastle"
+      ],
+      "title_vi": "Donnarumma lại đỏ mặt khi Man City đánh bại Newcastle",
+      "summary_vi": "Manchester City đánh bại Newcastle 2-1 để thu hẹp khoảng cách với đội đầu bảng Arsenal - bất chấp một lỗi nghiêm trọng khác của thủ môn Gianluigi Donnarumma dẫn đến bàn thua."
     },
     {
       "outlet": "Sky Sports Football",
@@ -986,25 +1006,6 @@
       ],
       "title_vi": "Mới nhất của Sunderland: Le Bris nói về hiệu quả của lối chơi cố định",
       "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Donnarumma's blushes spared once again as Man City beat Newcastle",
-      "summary": "Manchester City beat Newcastle 2-1 to close the gap on leaders Arsenal - despite another high-profile error from goalkeeper Gianluigi Donnarumma that led to a goal.",
-      "published": "Sun, 26 Jul 2026 21:47",
-      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/report/559612",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnewcastle-united-vs-manchester-city%2Freport%2F559612",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Man City",
-        "Newcastle"
-      ],
-      "title_vi": "Donnarumma lại đỏ mặt khi Man City đánh bại Newcastle",
-      "summary_vi": "Manchester City đánh bại Newcastle 2-1 để thu hẹp khoảng cách với đội đầu bảng Arsenal - bất chấp một lỗi nghiêm trọng khác của thủ môn Gianluigi Donnarumma dẫn đến bàn thua."
     },
     {
       "outlet": "Sky Sports Football",
@@ -1183,29 +1184,11 @@
       "summary_vi": "Huấn luyện viên của Spurs, Roberto De Zerbi đã đưa ra đánh giá thẳng thắn về phong độ của Omar Marmoush sau khi tiền đạo này bị loại khỏi đội hình thi đấu trong trận thắng Boxing Day trước Bournemouth."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Fulham thrashed by Brighton as fans turn on Arbeloa",
-      "summary": "Fulham were booed off at Craven Cottage as a 4-0 thrashing by Brighton intensified the pressure on head coach Alvaro Arbeloa.",
-      "published": "Sat, 26 Dec 2026 17:00",
-      "url": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/report/559608",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Ffulham-vs-brighton-and-hove-albion%2Freport%2F559608",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Brighton",
-        "Fulham"
-      ],
-      "title_vi": "Fulham bị Brighton đánh bại khi người hâm mộ phản đối Arbeloa",
-      "summary_vi": "Fulham đã bị la ó tại Craven Cottage khi trận thua Brighton 4-0 đã gia tăng áp lực lên HLV trưởng Alvaro Arbeloa."
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-      "summary": "For Gianluigi Donnarumma the sole consolation was that Manchester City won and his latest error was not a game changer after all. As his club await the verdict of their appeal against those multiple breaches of the Premier League’s financial rules, the Italy goalkeeper’s extraordinary loss of form and confidence has be",
+      "summary": "For Gianluigi Donnarumma the consolation was that Manchester City won and his latest error was not a gamechanger after all. As his club await the verdict of their appeal against those multiple breaches of the Premier League’s financial rules, the Italy goalkeeper’s extraordinary loss of form and confidence has become a",
       "published": "Sat, 26 Dec 2026 22:11",
       "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fnewcastle-manchester-city-premier-league-match-report",
@@ -1215,14 +1198,14 @@
         "Man City",
         "Newcastle"
       ],
-      "title_vi": "Doku mang về chiến thắng cho Manchester City trước Newcastle sau một trận húc khác của Donnarumma",
-      "summary_vi": "Đối với Gianluigi Donnarumma, niềm an ủi duy nhất là Manchester City đã thắng và lỗi mới nhất của anh ấy rốt cuộc không phải là yếu tố thay đổi cuộc chơi. Khi câu lạc bộ của anh ấy đang chờ phán quyết kháng cáo đối với nhiều hành vi vi phạm các quy tắc tài chính của Premier League, thủ môn người Ý đã mất phong độ và sự tự tin một cách bất thường."
+      "title_vi": "Doku mang về chiến thắng cho Manchester City trước Newcastle sau một tiếng hú khác của Donnarumma",
+      "summary_vi": "Đối với Gianluigi Donnarumma, điều an ủi là Manchester City đã thắng và lỗi gần đây nhất của anh ấy không phải là yếu tố thay đổi cuộc chơi. Khi câu lạc bộ của anh ấy đang chờ phán quyết kháng cáo đối với nhiều hành vi vi phạm các quy tắc tài chính của Premier League, sự mất phong độ và sự tự tin bất thường của thủ môn người Ý đã trở thành một vấn đề đáng lo ngại."
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Andoni Iraola left fuming as John Egan earns Hull point with controversial goal",
+      "title": "Liverpool’s Iraola left fuming as Egan earns Hull point with controversial goal",
       "summary": "Hull ain’t a bad place to be. Though visitors beware – Liverpool became the latest to depart East Yorkshire without a Premier League victory. They rued chances missed, Alexis Mac Allister’s header the sole conversion from 21 efforts before John Egan’s equaliser meant Liverpool are still to win on Humberside since April",
       "published": "Sat, 26 Dec 2026 19:41",
       "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
@@ -1234,7 +1217,7 @@
         "Hull City",
         "Liverpool"
       ],
-      "title_vi": "Andoni Iraola nổi giận khi John Egan ghi điểm cho Hull với bàn thắng gây tranh cãi",
+      "title_vi": "Iraola của Liverpool nổi giận khi Egan ghi điểm cho Hull với bàn thắng gây tranh cãi",
       "summary_vi": "Hull không phải là một nơi tồi tệ. Mặc dù du khách hãy cẩn thận – Liverpool đã trở thành đội mới nhất rời Đông Yorkshire mà không giành được chiến thắng tại Premier League. Họ đã bỏ lỡ nhiều cơ hội, cú đánh đầu của Alexis Mac Allister là sự chuyển hóa duy nhất từ ​​21 nỗ lực trước bàn gỡ hòa của John Egan, đồng nghĩa với việc Liverpool vẫn sẽ giành chiến thắng trên sân Humberside kể từ tháng Tư"
     },
     {
@@ -1253,7 +1236,7 @@
         "Sunderland"
       ],
       "title_vi": "Người hâm mộ Everton đổ lỗi cho Moyes khi Sadiki đảm bảo chiến thắng cho Sunderland",
-      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào ngày 14/11."
+      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào năm"
     },
     {
       "outlet": "The Guardian Football",
@@ -1296,19 +1279,20 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford",
-      "summary": "Sone Aluko, Ipswich’s interim manager, said he was proud of his team after their hard-fought draw against Brentford. It was the first time in 36 top-flight encounters Ipswich had not conceded, in the first game in charge for the first-team coach after Gary O’Neil’s departure last Sunday . Ipswich almost snatched a late",
-      "published": "Sat, 26 Dec 2026 18:53",
-      "url": "https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fipswich-brentford-premier-league-match-report",
-      "sentiment": 1.0,
+      "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+      "summary": "Arsenal not kept clean sheet since November League leaders visit Crystal Palace on Sunday Mikel Arteta has insisted he would prefer to win every match 3-2 rather than 1-0, but acknowledged that Arsenal must improve on their recent defensive performances . Arsenal have not kept a clean sheet since the start of November ",
+      "published": "Sat, 26 Dec 2026 22:30",
+      "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fmikel-arteta-crystal-palace-arsenal-premier-league",
+      "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
-        "Brentford",
-        "Ipswich Town"
+        "Arsenal",
+        "Crystal Palace",
+        "Hull City"
       ],
-      "title_vi": "Aluko tự hào về những cầu thủ 'tuyệt vời' sau khi Ipswich cầm hòa Brentford",
-      "summary_vi": "Sone Aluko, huấn luyện viên tạm thời của Ipswich, cho biết ông tự hào về đội của mình sau trận hòa đầy cam go trước Brentford. Đó là lần đầu tiên trong 36 lần chạm trán ở giải đấu cao nhất, Ipswich không để thủng lưới, trong trận đầu tiên dẫn dắt đội một huấn luyện viên sau sự ra đi của Gary O'Neil vào Chủ nhật tuần trước. Ipswich suýt chút nữa đã giành được bàn thắng muộn"
+      "title_vi": "Mikel Arteta hướng tới giải trí nhưng Arsenal cần ‘kiểm soát toàn diện’ hàng thủ",
+      "summary_vi": "Arsenal đã không giữ sạch lưới kể từ tháng 11 Các nhà lãnh đạo Liên đoàn đến thăm Crystal Palace vào Chủ nhật Mikel Arteta khẳng định anh muốn thắng mọi trận đấu với tỷ số 3-2 hơn là 1-0, nhưng thừa nhận rằng Arsenal phải cải thiện màn trình diễn phòng ngự gần đây của họ. Arsenal đã không giữ sạch lưới kể từ đầu tháng 11"
     },
     {
       "outlet": "The Guardian Football",
@@ -1444,6 +1428,24 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford",
+      "summary": "Sone Aluko, Ipswich’s interim manager, said he was proud of his team after their hard-fought draw against Brentford. It was the first time in 36 top-flight encounters Ipswich had not conceded, in the first game in charge for the first-team coach after Gary O’Neil’s departure last Sunday . Ipswich almost snatched a late",
+      "published": "Sat, 26 Dec 2026 18:53",
+      "url": "https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fipswich-brentford-premier-league-match-report",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Brentford",
+        "Ipswich Town"
+      ],
+      "title_vi": "Aluko tự hào về những cầu thủ 'tuyệt vời' sau khi Ipswich cầm hòa Brentford",
+      "summary_vi": "Sone Aluko, huấn luyện viên tạm thời của Ipswich, cho biết ông tự hào về đội của mình sau trận hòa đầy cam go trước Brentford. Đó là lần đầu tiên trong 36 lần chạm trán ở giải đấu cao nhất, Ipswich không để thủng lưới, trong trận đầu tiên dẫn dắt đội một huấn luyện viên sau sự ra đi của Gary O'Neil vào Chủ nhật tuần trước. Ipswich suýt chút nữa đã giành được bàn thắng muộn"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
       "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downwa",
       "published": "Sat, 26 Dec 2026 17:52",
@@ -1513,38 +1515,37 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "Iraola: 'I was very disappointed' on Liverpool's draw against Hull",
-      "summary": "Andoni Iraola spoke to the press after Liverpool's 1-1 draw away to Hull City in the Premier League and how he found the result dissapointing.",
-      "published": "2026-12-26 22:10",
-      "url": "https://www.espn.com/video/clip/_/id/50886704/was-very-disappointed-liverpool-draw-hull",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50886704%2Fwas-very-disappointed-liverpool-draw-hull",
+      "title": "Arsenal's Mikel Arteta wary of 'very dangerous' Crystal Palace clash",
+      "summary": "Mikel Arteta has sounded the alarm bell ahead of Arsenal's \"very dangerous\" clash with Crystal Palace as he demanded his Premier League champions keep their foot on the gas in their quest for back-to-back titles.",
+      "published": "2026-12-26 22:52",
+      "url": "https://www.espn.com/soccer/story/_/id/50886962/arsenal-mikel-arteta-crystal-palace",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886962%2Farsenal-mikel-arteta-crystal-palace",
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Bournemouth",
-        "Hull City",
-        "Liverpool"
+        "Arsenal",
+        "Crystal Palace"
       ],
-      "title_vi": "Iraola: 'Tôi rất thất vọng' về trận hòa của Liverpool trước Hull",
-      "summary_vi": "Andoni Iraola đã nói chuyện với báo chí sau trận hòa 1-1 của Liverpool trước Hull City ở Premier League và anh thấy kết quả này đáng thất vọng như thế nào."
+      "title_vi": "Mikel Arteta của Arsenal cảnh giác với cuộc đụng độ Crystal Palace 'rất nguy hiểm'",
+      "summary_vi": "Mikel Arteta đã gióng lên hồi chuông cảnh báo trước cuộc đụng độ \"rất nguy hiểm\" của Arsenal với Crystal Palace khi anh yêu cầu nhà vô địch Premier League của mình tiếp tục nỗ lực tìm kiếm các danh hiệu liên tiếp."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "Man City overcome Newcastle United despite latest Gianluigi Donnarumma error",
-      "summary": "Jérémy Doku scored the winning goal as Manchester City claimed a 2-1 Premier League victory at Newcastle despite an error from goalkeeper Gianluigi Donnarumma.",
-      "published": "2026-12-26 22:18",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401878732",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401878732",
-      "sentiment": 1.0,
+      "title": "Gianluigi Donnarumma's Newcastle error sees Man City keeper take unwanted stat",
+      "summary": "Gianluigi Donnarumma leads the Premier League for errors leading to a goal after his fourth of the season during Manchester City's 2-1 win at Newcastle United.",
+      "published": "2026-12-26 22:39",
+      "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886794%2Fgianluigi-donnarumma-man-city",
+      "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
         "Man City",
         "Newcastle"
       ],
-      "title_vi": "Man City đánh bại Newcastle United bất chấp lỗi mới nhất của Gianluigi Donnarumma",
-      "summary_vi": "Jérémy Doku đã ghi bàn thắng quyết định giúp Manchester City giành chiến thắng 2-1 tại Premier League trước Newcastle bất chấp lỗi của thủ môn Gianluigi Donnarumma."
+      "title_vi": "Lỗi của Gianluigi Donnarumma ở Newcastle khiến thủ môn Man City nhận chỉ số không mong muốn",
+      "summary_vi": "Gianluigi Donnarumma dẫn đầu Premier League về những lỗi dẫn đến bàn thua sau trận thứ tư của mùa giải trong chiến thắng 2-1 của Manchester City trước Newcastle United."
     }
   ]
 }
