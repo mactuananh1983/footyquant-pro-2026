@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T20:22:38Z",
-  "updated_at_local": "26/12/2026 20:22:38",
+  "updated_at_utc": "2026-12-26T20:58:22Z",
+  "updated_at_local": "26/12/2026 20:58:22",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -901,41 +901,6 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Bristol move top of Prem with win over Newcastle",
-      "summary": "Bristol moved top of the Gallagher Prem after defeating bottom club Newcastle 36-14 at Ashton Gate.",
-      "published": "Sat, 26 Dec 2026 19:40",
-      "url": "https://www.skysports.com/rugby-union/bristol-vs-newcastle/report/113866",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Frugby-union%2Fbristol-vs-newcastle%2Freport%2F113866",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Newcastle"
-      ],
-      "title_vi": "Bristol dẫn đầu Prem với chiến thắng trước Newcastle",
-      "summary_vi": "Bristol đã vượt lên dẫn đầu Gallagher Prem sau khi đánh bại câu lạc bộ cuối bảng Newcastle 36-14 tại Ashton Gate."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Liverpool latest: Carra slams law that aided Hull equaliser",
-      "summary": "",
-      "published": "Sat, 26 Dec 2026 19:25",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13025501%2Fliverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Hull City",
-        "Liverpool"
-      ],
-      "title_vi": "Mới nhất Liverpool: Carra chỉ trích luật giúp Hull gỡ hòa",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
       "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
       "summary": "Hull extended their unbeaten home record in the Premier League this season following a controversial 1-1 draw with Liverpool.",
       "published": "Sun, 26 Jul 2026 19:24",
@@ -954,6 +919,77 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Sunderland latest: Le Bris talks up set-play effectiveness",
+      "summary": "",
+      "published": "Fri, 25 Dec 2026 09:28",
+      "url": "https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13375102%2Fsunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Sunderland"
+      ],
+      "title_vi": "Mới nhất của Sunderland: Le Bris nói về hiệu quả của lối chơi cố định",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Bristol move top of Prem with win over Newcastle",
+      "summary": "Bristol moved top of the Gallagher Prem after defeating bottom club Newcastle 36-14 at Ashton Gate.",
+      "published": "Sat, 26 Dec 2026 19:40",
+      "url": "https://www.skysports.com/rugby-union/bristol-vs-newcastle/report/113866",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Frugby-union%2Fbristol-vs-newcastle%2Freport%2F113866",
+      "sentiment": 0.33,
+      "injury_alert": false,
+      "teams": [
+        "Newcastle"
+      ],
+      "title_vi": "Bristol dẫn đầu Prem với chiến thắng trước Newcastle",
+      "summary_vi": "Bristol đã vượt lên dẫn đầu Gallagher Prem sau khi đánh bại câu lạc bộ cuối bảng Newcastle 36-14 tại Ashton Gate."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Liverpool latest: 'No action to be taken over Hull equaliser,' says Iraola",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 19:25",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13025501%2Fliverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Bournemouth",
+        "Hull City",
+        "Liverpool"
+      ],
+      "title_vi": "Mới nhất của Liverpool: 'Không có hành động nào được thực hiện đối với bàn gỡ hòa của Hull', Iraola nói",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Gomez on 'frustrating' injury incident: It's ultimately cost us",
+      "summary": "Liverpool defender Joe Gomez was at the centre of a controversial incident at Hull on Boxing Day, and says being forced to go off the pitch for a minute after the referee blew his whistle cost the Reds three points.",
+      "published": "Sat, 26 Dec 2026 20:35",
+      "url": "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627721%2Fhull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Hull City",
+        "Liverpool"
+      ],
+      "title_vi": "Gomez về sự cố chấn thương 'đáng thất vọng': Cuối cùng chúng tôi phải trả giá",
+      "summary_vi": "Hậu vệ Joe Gomez của Liverpool là trung tâm của một vụ việc gây tranh cãi tại Hull vào Ngày tặng quà, và nói rằng việc bị buộc phải rời sân một phút sau khi trọng tài thổi còi khiến Quỷ đỏ mất ba điểm."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "West Ham latest: Parker sees positives despite draw with Norwich",
       "summary": "",
       "published": "Mon, 21 Dec 2026 14:40",
@@ -965,24 +1001,6 @@
         "West Ham"
       ],
       "title_vi": "Mới nhất của West Ham: Parker nhìn thấy những mặt tích cực dù hòa với Norwich",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Haaland puts Man City ahead at Newcastle LIVE on Sky!",
-      "summary": "",
-      "published": "Sat, 26 Dec 2026 18:05",
-      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnewcastle-united-vs-manchester-city%2Flive%2F559612",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man City",
-        "Newcastle"
-      ],
-      "title_vi": "Haaland đưa Man City dẫn trước Newcastle TRỰC TIẾP trên Sky!",
       "summary_vi": ""
     },
     {
@@ -1127,30 +1145,12 @@
       "summary_vi": "James Maddison ghi bàn thắng duy nhất của trận đấu khi Spurs kết thúc chuỗi 4 trận không thắng bằng chiến thắng 1-0 trước Bournemouth để vượt qua Cherries ở Premier League."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Ipswich show signs of life in draw with Brentford",
-      "summary": "Ipswich showed signs of life under interim boss Sone Aluko and were unfortunate not to take maximum points in a 0-0 draw with Brentford.",
-      "published": "Sat, 26 Dec 2026 17:05",
-      "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fipswich-town-vs-brentford%2Freport%2F559610",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Ipswich Town"
-      ],
-      "title_vi": "Ipswich cho thấy dấu hiệu sống sót trong trận hòa với Brentford",
-      "summary_vi": "Ipswich cho thấy dấu hiệu sống sót dưới thời ông chủ tạm quyền Sone Aluko và đáng tiếc không giành được điểm tối đa trong trận hòa 0-0 với Brentford."
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Newcastle United v Manchester City: Premier League – live",
       "summary": "⚽️ Updates from 8pm (GMT) kick-off at St James’ Park ⚽️ Live scores | Table | Top scorers | Email Tom here The players are out … Matthias Jaissle: “It’s something special [playing on Boxing Day], something hopefully we can enjoy with our crowd oustide. [Dan Burn] is doing good otherwise he would not be starting, we don",
-      "published": "Sat, 26 Dec 2026 20:10",
+      "published": "Sat, 26 Dec 2026 20:49",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Fnewcastle-united-v-manchester-city-premier-league-live",
       "sentiment": 0.0,
@@ -1203,7 +1203,7 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Maddison’s early goal rewards tenacious Spurs and extends Bournemouth’s lean run",
+      "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
       "summary": "It will not have escaped Roberto De Zerbi’s attention that the other lot in north London see nothing wrong with grinding out a forgettable 1-0 win every now and then. Sometimes, the result is all that counts and, as much as part of the remit at Tottenham is to play attractive football, supporters traumatised by some fa",
       "published": "Sat, 26 Dec 2026 17:11",
       "url": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
@@ -1215,7 +1215,7 @@
         "Bournemouth",
         "Tottenham"
       ],
-      "title_vi": "Bàn thắng sớm của Maddison mang lại lợi ích cho Spurs ngoan cường và kéo dài chuỗi trận khó khăn của Bournemouth",
+      "title_vi": "Maddison thưởng cho Spurs ngoan cường và kéo dài chuỗi trận thắng của Bournemouth",
       "summary_vi": "Sẽ không thoát khỏi sự chú ý của Roberto De Zerbi rằng các đội khác ở phía bắc London thấy không có gì sai khi thỉnh thoảng giành được chiến thắng đáng quên 1-0. Đôi khi, kết quả là tất cả những gì quan trọng và, một phần trong nỗ lực của Tottenham là chơi thứ bóng đá hấp dẫn, nhưng những cổ động viên bị tổn thương bởi một số vấn đề pháp lý."
     },
     {
@@ -1457,6 +1457,25 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
+      "summary": "The biggest clubs in England, Spain and Germany are monitoring Arsenal defender Ben White. Transfer Talk has the latest.",
+      "published": "2026-12-26 20:28",
+      "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50882927%2Ftransfer-rumors-news-liverpool-barcelona-alejandro-balde",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Liverpool",
+        "Man Utd"
+      ],
+      "title_vi": "Tin đồn, tin chuyển nhượng: Liverpool, Man Utd, Barça theo dõi Ben White của Arsenal",
+      "summary_vi": "Các câu lạc bộ lớn nhất ở Anh, Tây Ban Nha và Đức đang theo dõi hậu vệ Ben White của Arsenal. Transfer Talk có bản mới nhất."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Scott Parker takes positives from Norwich draw as West Ham extend unbeaten run",
       "summary": "West Ham manager Scott Parker found the positives in his side extending their unbeaten run to three games after a 1-1 draw with Norwich at the London Stadium.",
       "published": "2026-12-26 20:00",
@@ -1476,7 +1495,7 @@
       "lang": "en",
       "title": "Hull maintain unbeaten home record, hold Liverpool to 1-1 draw",
       "summary": "Hull's unbeaten home record still stands after they held Liverpool to a hard-fought 1-1 Boxing Day draw at the MKM Stadium.",
-      "published": "2026-12-26 19:39",
+      "published": "2026-12-26 20:42",
       "url": "http://www.espn.com/soccer/report/_/gameId/401878733",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401878733",
       "sentiment": 0.5,
@@ -1525,24 +1544,6 @@
       ],
       "title_vi": "Roberto De Zerbi loại Omar Marmoush: 'Những gì anh ấy làm cho đến nay là chưa đủ'",
       "summary_vi": "Roberto De Zerbi đã đưa ra lời cảnh báo cho những kẻ tấn công đang chùn bước của Tottenham sau khi anh loại Omar Marmoush trong chiến thắng 1-0 trên sân nhà hôm thứ Bảy trước Bournemouth."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Álvaro Arbeloa says he feels Fulham owners' backing despite latest defeat",
-      "summary": "Alvaro Arbeloa believes he still has the backing of Fulham's owners despite their 4-0 Boxing Day defeat to Brighton adding to the increasingly serious threat of relegation.",
-      "published": "2026-12-26 19:01",
-      "url": "https://www.espn.com/soccer/story/_/id/50885646/alvaro-arbeloa-fulham-sacking",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50885646%2Falvaro-arbeloa-fulham-sacking",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Brighton",
-        "Fulham"
-      ],
-      "title_vi": "Álvaro Arbeloa nói rằng anh cảm nhận được sự ủng hộ của chủ sở hữu Fulham bất chấp thất bại mới nhất",
-      "summary_vi": "Alvaro Arbeloa tin rằng anh vẫn nhận được sự ủng hộ của ông chủ Fulham bất chấp thất bại 0-4 trong Ngày tặng quà trước Brighton, làm tăng thêm mối đe dọa xuống hạng ngày càng nghiêm trọng."
     }
   ]
 }
