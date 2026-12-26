@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T06:09:50Z",
-  "updated_at_local": "26/12/2026 06:09:50",
+  "updated_at_utc": "2026-12-26T07:29:41Z",
+  "updated_at_local": "26/12/2026 07:29:41",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,24 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Những ngày khắc nghiệt của bóng đá thành Manchester",
+      "summary": "Man Utd đón Giáng sinh ở đáy Ngoại hạng Anh lần đầu sau 90 năm, còn Man City đứng nhì nhưng phấp phỏng chờ kết quả kháng cáo vụ vi phạm quy định tài chính.",
+      "published": "Sat, 26 Dec 2026 14:01",
+      "url": "https://vnexpress.net/nhung-ngay-khac-nghiet-cua-bong-da-thanh-manchester-5160449.html",
+      "translate_url": "https://vnexpress.net/nhung-ngay-khac-nghiet-cua-bong-da-thanh-manchester-5160449.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man City",
+        "Man Utd"
+      ],
+      "title_vi": "Những ngày khắc nghiệt của bóng đá thành Manchester",
+      "summary_vi": "Man Utd đón Giáng sinh ở đáy Ngoại hạng Anh lần đầu sau 90 năm, còn Man City đứng nhì nhưng phấp phỏng chờ kết quả kháng cáo vụ vi phạm quy định tài chính."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -208,23 +226,6 @@
       ],
       "title_vi": "Vì sao đội công hay, thủ giỏi nhất Ngoại hạng Anh không dẫn đầu?",
       "summary_vi": "Ghi nhiều bàn nhất, thủng lưới ít nhất, sở hữu hiệu số vượt trội và thắng cả hai đối thủ đứng trên, Brighton vẫn đón Giáng sinh ở vị trí thứ ba Ngoại hạng Anh, kém Arsenal 7 điểm."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Vinicius: 'Tôi ở trên sân và ngoài đời rất khác nhau'",
-      "summary": "Trên kênh ABtalks, Vinicius Junior nói về hành trình đến Real Madrid, cách đối diện với danh tiếng từ tuổi 16 và những thời điểm tưởng như bị sức ép hay phân biệt chủng tộc kéo xuống.",
-      "published": "Thu, 24 Dec 2026 14:09",
-      "url": "https://vnexpress.net/vinicius-toi-o-tren-san-va-ngoai-doi-rat-khac-nhau-5159480.html",
-      "translate_url": "https://vnexpress.net/vinicius-toi-o-tren-san-va-ngoai-doi-rat-khac-nhau-5159480.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Real Madrid"
-      ],
-      "title_vi": "Vinicius: 'Tôi ở trên sân và ngoài đời rất khác nhau'",
-      "summary_vi": "Trên kênh ABtalks, Vinicius Junior nói về hành trình đến Real Madrid, cách đối diện với danh tiếng từ tuổi 16 và những thời điểm tưởng như bị sức ép hay phân biệt chủng tộc kéo xuống."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -595,6 +596,24 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
+      "title": "The reasons behind Liverpool's curious running stats",
+      "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+      "published": "Sat, 26 Dec 2026 06:25",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcx8ddj6vj82no%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Bournemouth",
+        "Liverpool"
+      ],
+      "title_vi": "The reasons behind Liverpool's curious running stats",
+      "summary_vi": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
       "title": "Barry to remain with England as Ipswich move off",
       "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
       "published": "Thu, 24 Dec 2026 12:59",
@@ -641,23 +660,6 @@
       ],
       "title_vi": "'Bốn năm thăng trầm' - Richarlison rời Spurs với hợp đồng 10 triệu bảng",
       "summary_vi": "Tiền đạo người Brazil Richarlison sẽ gia nhập Trabzonspor từ Tottenham với bản hợp đồng trị giá lên tới 10 triệu bảng vào ngày 1 tháng 1."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
-      "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
-      "published": "Wed, 23 Dec 2026 15:59",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcmvgglgjeln3o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Arsenal phải 'giảm thiểu rủi ro' với Saka - Arteta",
-      "summary_vi": "Mikel Arteta nói rằng Arsenal phải \"giảm thiểu mọi rủi ro\" khi Bukayo Saka tiến gần hơn đến việc trở lại thi đấu ở đội một."
     },
     {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
@@ -861,6 +863,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
+      "summary": "Luke Littler and Beau Greaves return to the Alexandra Palace stage on Sunday evening with the pair just a couple of wins away from a blockbuster quarter-final showdown.",
+      "published": "Sat, 26 Dec 2026 07:00",
+      "url": "https://www.skysports.com/darts/news/12040/13627181/world-darts-championship-luke-littler-and-beau-greaves-are-a-couple-of-wins-away-from-a-quarter-final-showdown-at-alexandra-palace",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fdarts%2Fnews%2F12040%2F13627181%2Fworld-darts-championship-luke-littler-and-beau-greaves-are-a-couple-of-wins-away-from-a-quarter-final-showdown-at-alexandra-palace",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Crystal Palace"
+      ],
+      "title_vi": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
+      "summary_vi": "Luke Littler and Beau Greaves return to the Alexandra Palace stage on Sunday evening with the pair just a couple of wins away from a blockbuster quarter-final showdown."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
       "summary": "The top stories and transfer rumours from Saturday's newspapers...",
       "published": "Fri, 25 Dec 2026 16:35",
@@ -891,23 +910,6 @@
       ],
       "title_vi": "Mới nhất của Aston Villa: Buendia ký hợp đồng với Villa mới",
       "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
-      "summary": "Ipswich have failed to reach an agreement with Anthony Barry to become the club's new head coach and are now turning their attention to other candidates.",
-      "published": "Thu, 24 Dec 2026 11:55",
-      "url": "https://www.skysports.com/football/news/12040/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627258%2Fipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Ipswich Town"
-      ],
-      "title_vi": "Ipswich không đạt được thỏa thuận với Barry của Anh với tư cách là HLV trưởng mới",
-      "summary_vi": "Ipswich đã không đạt được thỏa thuận với Anthony Barry để trở thành HLV trưởng mới của câu lạc bộ và hiện đang chuyển sự chú ý sang các ứng cử viên khác."
     },
     {
       "outlet": "The Guardian Football",
