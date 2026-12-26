@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T11:56:55Z",
-  "updated_at_local": "26/12/2026 11:56:55",
+  "updated_at_utc": "2026-12-26T12:33:17Z",
+  "updated_at_local": "26/12/2026 12:33:17",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -864,7 +864,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "No Alysson for Aston Villa vs Leeds United LIVE!",
+      "title": "Aston Villa vs Leeds United LIVE!",
       "summary": "",
       "published": "Sat, 26 Dec 2026 11:00",
       "url": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
@@ -875,7 +875,7 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Không có Alysson trong trận Aston Villa vs Leeds United TRỰC TIẾP!",
+      "title_vi": "TRỰC TIẾP Aston Villa vs Leeds United!",
       "summary_vi": ""
     },
     {
@@ -954,19 +954,18 @@
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Aston Villa v Leeds United: Premier League – live",
-      "summary": "⚽️ Updates from the 12.30pm (GMT) kick-off at Villa Park ⚽️ Live scores | Table | Top scorers | Mail Dominic Aston Villa: Suzuki, Cash, Harwood-Bellis, Mings, Maatsen, Kamara, Barkley, McGinn, Buendia, Manzambi, Jackson. Subs: Bizot, Ruggeri, Torres, Mbaye, Bogarde, Wan-Bissaka, Madjo, Cissé, Hemmings. Leeds: Trafford,",
-      "published": "Sat, 26 Dec 2026 11:29",
+      "summary": "⚽️ Updates from the 12.30pm (GMT) kick-off at Villa Park ⚽️ Live scores | Table | Top scorers | Mail Dominic Daniel Farke cut an extremely relaxed figure in his pre-match interview with TNT. And why wouldn’t he feel that way with his team riding high in the table? The feeling around Leeds today is that this game a comp",
+      "published": "Sat, 26 Dec 2026 12:22",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/aston-villa-v-leeds-united-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Faston-villa-v-leeds-united-premier-league-live",
-      "sentiment": 1.0,
+      "sentiment": -0.33,
       "injury_alert": false,
       "teams": [
-        "Arsenal",
         "Aston Villa",
         "Leeds United"
       ],
       "title_vi": "Aston Villa v Leeds United: Premier League – trực tiếp",
-      "summary_vi": "⚽️ Cập nhật từ trận đấu lúc 12:30 trưa (GMT) tại Villa Park ⚽️ Tỷ số trực tiếp | Bảng | Vua phá lưới | Gửi thư cho Dominic Aston Villa: Suzuki, Cash, Harwood-Bellis, Mings, Maatsen, Kamara, Barkley, McGinn, Buendia, Manzambi, Jackson. Dự bị: Bizot, Ruggeri, Torres, Mbaye, Bogarde, Wan-Bissaka, Madjo, Cissé, Hemmings. Leeds: Sân vận động,"
+      "summary_vi": "⚽️ Cập nhật từ trận đấu lúc 12:30 trưa (GMT) tại Villa Park ⚽️ Tỷ số trực tiếp | Bảng | Vua phá lưới | Mail Dominic Daniel Farke tỏ ra vô cùng thoải mái trong cuộc phỏng vấn trước trận đấu với TNT. Và tại sao anh ấy lại không cảm thấy như vậy khi đội của anh ấy đang ở vị trí cao trên bảng? Cảm giác xung quanh Leeds ngày nay là trận đấu này là một trận đấu"
     },
     {
       "outlet": "The Guardian Football",
@@ -1248,9 +1247,26 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
+      "summary": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
+      "published": "2026-12-26 11:57",
+      "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50856406%2Fscoutcenter-liverpool-winger-transfer-options-mo-salah",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Liverpool"
+      ],
+      "title_vi": "ESPN ScoutCenter: Liverpool có thể ký hợp đồng với ai để thay thế Mo Salah? Pulisic có phải là câu trả lời?",
+      "summary_vi": "Liverpool có rất nhiều cầu thủ chạy cánh trái bẩm sinh, nhưng liệu câu lạc bộ có bao giờ thay thế Mohamed Salah ở cánh phải? Chúng tôi xem xét dữ liệu để tìm ra lựa chọn phù hợp nếu họ muốn."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
       "summary": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
-      "published": "2026-12-26 10:23",
+      "published": "2026-12-26 11:57",
       "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50882927%2Ftransfer-rumors-news-liverpool-barcelona-alejandro-balde",
       "sentiment": 0.5,
@@ -1266,26 +1282,9 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
-      "summary": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
-      "published": "2026-12-26 09:11",
-      "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50856406%2Fscoutcenter-liverpool-winger-transfer-options-mo-salah",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Liverpool"
-      ],
-      "title_vi": "ESPN ScoutCenter: Liverpool có thể ký hợp đồng với ai để thay thế Mo Salah? Pulisic có phải là câu trả lời?",
-      "summary_vi": "Liverpool có rất nhiều cầu thủ chạy cánh trái bẩm sinh, nhưng liệu câu lạc bộ có bao giờ thay thế Mohamed Salah ở cánh phải? Chúng tôi xem xét dữ liệu để tìm ra lựa chọn phù hợp nếu họ muốn."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
       "title": "Premier League live updates: Spurs host Bournemouth for Boxing Day bash",
       "summary": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
-      "published": "2026-12-26 08:36",
+      "published": "2026-12-26 11:56",
       "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851055%2Fpremier-league-live-updates-spurs-liverpool-boxing-day",
       "sentiment": -0.5,
