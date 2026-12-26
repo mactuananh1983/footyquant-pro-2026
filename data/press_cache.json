@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T20:58:22Z",
-  "updated_at_local": "26/12/2026 20:58:22",
+  "updated_at_utc": "2026-12-26T21:26:25Z",
+  "updated_at_local": "26/12/2026 21:26:25",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,24 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Liverpool mất điểm vì luật mới gây tranh cãi ở Ngoại hạng Anh",
+      "summary": "Liverpool thủng lưới trong lúc trung vệ Joe Gomez bị buộc rời sân một phút theo luật mới, ở trận hòa Hull City 1-1 tại vòng 17 Ngoại hạng Anh.",
+      "published": "Sun, 27 Dec 2026 03:54",
+      "url": "https://vnexpress.net/liverpool-mat-diem-vi-luat-moi-gay-tranh-cai-o-ngoai-hang-anh-5160611.html",
+      "translate_url": "https://vnexpress.net/liverpool-mat-diem-vi-luat-moi-gay-tranh-cai-o-ngoai-hang-anh-5160611.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Hull City",
+        "Liverpool"
+      ],
+      "title_vi": "Liverpool mất điểm vì luật mới gây tranh cãi ở Ngoại hạng Anh",
+      "summary_vi": "Liverpool thủng lưới trong lúc trung vệ Joe Gomez bị buộc rời sân một phút theo luật mới, ở trận hòa Hull City 1-1 tại vòng 17 Ngoại hạng Anh."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -232,20 +250,20 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
-      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-      "published": "Sat, 26 Dec 2026 19:34",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcm7886yxy2qpo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+      "published": "Sat, 26 Dec 2026 21:16",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcxj00r620qvjo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
+        "Bournemouth",
         "Hull City",
-        "Liverpool",
-        "Newcastle"
+        "Liverpool"
       ],
-      "title_vi": "Ngumoha tỏa sáng nhưng Isak kém - xếp hạng cầu thủ trận Hull v Liverpool",
-      "summary_vi": "Cầu thủ Hull và Liverpool đánh giá thế nào sau trận hòa 1-1 ở Premier League"
+      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thua của Hull",
+      "summary_vi": "Andoni Iraola nói rằng trọng tài Darren England đã mắc \"rất nhiều sai lầm liên tiếp\" dẫn đến bàn gỡ hòa của Hull trước Liverpool."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -282,6 +300,25 @@
       ],
       "title_vi": "Rooney nói những lời chỉ trích của Moyes là không công bằng, nhưng liệu anh có thể sống sót sau đợt suy thoái mới nhất?",
       "summary_vi": "Boos đón tiếng còi mãn cuộc ở Everton khi họ thua Sunderland, kéo dài chuỗi trận không thắng lên bảy trận, nhưng liệu David Moyes có thể xoay chuyển tình thế?"
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+      "published": "Sat, 26 Dec 2026 19:34",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcm7886yxy2qpo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Hull City",
+        "Liverpool",
+        "Newcastle"
+      ],
+      "title_vi": "Ngumoha tỏa sáng nhưng Isak kém - xếp hạng cầu thủ trận Hull v Liverpool",
+      "summary_vi": "Cầu thủ Hull và Liverpool đánh giá thế nào sau trận hòa 1-1 ở Premier League"
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -682,24 +719,6 @@
       "summary_vi": "Phong độ thờ ơ của Liverpool tiếp tục diễn ra khi họ bị Leeds United cầm hòa không bàn thắng tại Anfield ở Premier League."
     },
     {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Brentford move into top four with comfortable win at Fulham",
-      "summary": "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.",
-      "published": "Sat, 12 Dec 2026 19:59",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fc3n0lwzrze90o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Fulham"
-      ],
-      "title_vi": "Brentford tiến vào top 4 sau chiến thắng dễ dàng trước Fulham",
-      "summary_vi": "Jaidon Anthony và Keane Lewis-Potter ghi bàn sớm để giúp Brentford giành chiến thắng 2-0 thoải mái trước đối thủ địa phương Fulham - chiến thắng đưa đội khách vào top 4 Premier League."
-    },
-    {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
       "tier": "Tier 1 • Châu Âu",
       "lang": "en",
@@ -901,6 +920,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Hull latest: Jakirovic skips press conference due to illness",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 21:08",
+      "url": "https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13548674%2Fhull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Hull City"
+      ],
+      "title_vi": "Hull mới nhất: Jakirovic bỏ họp báo vì bệnh",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Hull extend unbeaten home run with controversial equaliser against Liverpool",
       "summary": "Hull extended their unbeaten home record in the Premier League this season following a controversial 1-1 draw with Liverpool.",
       "published": "Sun, 26 Jul 2026 19:24",
@@ -914,6 +950,24 @@
       ],
       "title_vi": "Hull kéo dài chuỗi trận bất bại trên sân nhà với bàn gỡ hòa gây tranh cãi trước Liverpool",
       "summary_vi": "Hull đã nối dài thành tích bất bại trên sân nhà ở Premier League mùa này sau trận hòa 1-1 đầy tranh cãi với Liverpool."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 21:04",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13025501%2Fliverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Hull City",
+        "Liverpool"
+      ],
+      "title_vi": "Mới nhất của Liverpool: Carragher bốc khói trước bàn gỡ hòa 'nực cười' của Hull",
+      "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
@@ -953,11 +1007,28 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Liverpool latest: 'No action to be taken over Hull equaliser,' says Iraola",
+      "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
       "summary": "",
-      "published": "Sat, 26 Dec 2026 19:25",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13025501%2Fliverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "published": "Sat, 26 Dec 2026 18:00",
+      "url": "https://www.skysports.com/football/news/12040/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627465%2Fjohan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Fulham"
+      ],
+      "title_vi": "Manzambi huyền diệu lại xuất hiện khi Fulham nhấn nút tự hủy",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
+      "summary": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a row\" in the incident which saw Joe Gomez forced to leave the field before Hull City scored their controversial equaliser.",
+      "published": "Sat, 26 Dec 2026 20:35",
+      "url": "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627721%2Fhull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
@@ -965,26 +1036,8 @@
         "Hull City",
         "Liverpool"
       ],
-      "title_vi": "Mới nhất của Liverpool: 'Không có hành động nào được thực hiện đối với bàn gỡ hòa của Hull', Iraola nói",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Gomez on 'frustrating' injury incident: It's ultimately cost us",
-      "summary": "Liverpool defender Joe Gomez was at the centre of a controversial incident at Hull on Boxing Day, and says being forced to go off the pitch for a minute after the referee blew his whistle cost the Reds three points.",
-      "published": "Sat, 26 Dec 2026 20:35",
-      "url": "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627721%2Fhull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-      "sentiment": -0.5,
-      "injury_alert": true,
-      "teams": [
-        "Hull City",
-        "Liverpool"
-      ],
-      "title_vi": "Gomez về sự cố chấn thương 'đáng thất vọng': Cuối cùng chúng tôi phải trả giá",
-      "summary_vi": "Hậu vệ Joe Gomez của Liverpool là trung tâm của một vụ việc gây tranh cãi tại Hull vào Ngày tặng quà, và nói rằng việc bị buộc phải rời sân một phút sau khi trọng tài thổi còi khiến Quỷ đỏ mất ba điểm."
+      "title_vi": "'Rất nhiều sai lầm liên tiếp' - Iraola trong lần triệu tập trọng tài đắt giá ở trận hòa Liverpool",
+      "summary_vi": "Huấn luyện viên của Liverpool, Andoni Iraola, nói rằng trọng tài Darren England \"đã mắc rất nhiều sai lầm liên tiếp\" trong tình huống khiến Joe Gomez buộc phải rời sân trước khi Hull City ghi bàn gỡ hòa gây tranh cãi."
     },
     {
       "outlet": "Sky Sports Football",
@@ -1127,30 +1180,12 @@
       "summary_vi": ""
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Maddison lifts Spurs above Bournemouth",
-      "summary": "James Maddison struck the only goal of the match as Spurs ended their four-game winless run with a 1-0 victory over Bournemouth to leapfrog the Cherries in the Premier League.",
-      "published": "Sat, 26 Dec 2026 16:55",
-      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/report/559613",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Ftottenham-hotspur-vs-bournemouth%2Freport%2F559613",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Bournemouth",
-        "Tottenham"
-      ],
-      "title_vi": "Maddison nâng Spurs vượt lên trên Bournemouth",
-      "summary_vi": "James Maddison ghi bàn thắng duy nhất của trận đấu khi Spurs kết thúc chuỗi 4 trận không thắng bằng chiến thắng 1-0 trước Bournemouth để vượt qua Cherries ở Premier League."
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Newcastle United v Manchester City: Premier League – live",
       "summary": "⚽️ Updates from 8pm (GMT) kick-off at St James’ Park ⚽️ Live scores | Table | Top scorers | Email Tom here The players are out … Matthias Jaissle: “It’s something special [playing on Boxing Day], something hopefully we can enjoy with our crowd oustide. [Dan Burn] is doing good otherwise he would not be starting, we don",
-      "published": "Sat, 26 Dec 2026 20:49",
+      "published": "Sat, 26 Dec 2026 21:20",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Fnewcastle-united-v-manchester-city-premier-league-live",
       "sentiment": 0.0,
@@ -1457,6 +1492,25 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
+      "summary": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
+      "published": "2026-12-26 21:21",
+      "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886374%2Fliverpool-andoni-iraola-hull-city",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Bournemouth",
+        "Hull City",
+        "Liverpool"
+      ],
+      "title_vi": "HLV Liverpool Andoni Iraola chỉ trích trọng tài 'sai lầm' dẫn đến bàn gỡ hòa cho Hull",
+      "summary_vi": "Huấn luyện viên Andoni Iraola của Liverpool cảm thấy quyết định của trọng tài xoay quanh Joe Gomez dẫn đến bàn gỡ hòa cho Hull trong trận hòa 1-1 trong Ngày tặng quà là một \"sai lầm\"."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
       "summary": "The biggest clubs in England, Spain and Germany are monitoring Arsenal defender Ben White. Transfer Talk has the latest.",
       "published": "2026-12-26 20:28",
@@ -1488,62 +1542,6 @@
       ],
       "title_vi": "Scott Parker có những điểm tích cực từ trận hòa Norwich khi West Ham kéo dài chuỗi trận bất bại",
       "summary_vi": "Huấn luyện viên của West Ham, Scott Parker đã nhận thấy những mặt tích cực ở đội bóng của mình, kéo dài chuỗi trận bất bại của họ lên ba trận sau trận hòa 1-1 với Norwich tại Sân vận động London."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Hull maintain unbeaten home record, hold Liverpool to 1-1 draw",
-      "summary": "Hull's unbeaten home record still stands after they held Liverpool to a hard-fought 1-1 Boxing Day draw at the MKM Stadium.",
-      "published": "2026-12-26 20:42",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401878733",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401878733",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Hull City",
-        "Liverpool"
-      ],
-      "title_vi": "Hull duy trì thành tích bất bại trên sân nhà, cầm hòa Liverpool 1-1",
-      "summary_vi": "Thành tích bất bại trên sân nhà của Hull vẫn được giữ vững sau khi họ cầm hòa Liverpool với tỷ số 1-1 đầy cam go trong Ngày tặng quà tại sân vận động MKM."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Premier League recap: Liverpool settle for draw at Hull; Spurs best Bournemouth",
-      "summary": "It's Boxing Day, so what better time for some post-Christmas soccer action than a Saturday full of Premier League games. Relive all the action with ESPN.",
-      "published": "2026-12-26 20:10",
-      "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851055%2Fpremier-league-live-updates-spurs-liverpool-boxing-day",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Bournemouth",
-        "Hull City",
-        "Liverpool",
-        "Tottenham"
-      ],
-      "title_vi": "Tổng kết Ngoại hạng Anh: Liverpool hòa Hull; Spurs hay nhất Bournemouth",
-      "summary_vi": "Hôm nay là Ngày tặng quà, vì vậy còn thời điểm nào tốt hơn cho một số hoạt động bóng đá sau Giáng sinh hơn là một ngày Thứ Bảy đầy rẫy các trận đấu ở Premier League. Sống lại mọi hành động với ESPN."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Roberto De Zerbi on dropped Omar Marmoush: 'What he is doing so far is not enough'",
-      "summary": "Roberto De Zerbi fired a warning to his faltering Tottenham attackers after he dropped Omar Marmoush for Saturday's 1-0 home win over Bournemouth.",
-      "published": "2026-12-26 19:07",
-      "url": "https://www.espn.com/soccer/story/_/id/50885644/omar-marmoush-tottenham-de-zerbi-premier-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50885644%2Fomar-marmoush-tottenham-de-zerbi-premier-league",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Bournemouth",
-        "Tottenham"
-      ],
-      "title_vi": "Roberto De Zerbi loại Omar Marmoush: 'Những gì anh ấy làm cho đến nay là chưa đủ'",
-      "summary_vi": "Roberto De Zerbi đã đưa ra lời cảnh báo cho những kẻ tấn công đang chùn bước của Tottenham sau khi anh loại Omar Marmoush trong chiến thắng 1-0 trên sân nhà hôm thứ Bảy trước Bournemouth."
     }
   ]
 }
