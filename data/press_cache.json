@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T21:26:25Z",
-  "updated_at_local": "26/12/2026 21:26:25",
+  "updated_at_utc": "2026-12-26T21:58:13Z",
+  "updated_at_local": "26/12/2026 21:58:13",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -262,7 +262,7 @@
         "Hull City",
         "Liverpool"
       ],
-      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thua của Hull",
+      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thắng của Hull",
       "summary_vi": "Andoni Iraola nói rằng trọng tài Darren England đã mắc \"rất nhiều sai lầm liên tiếp\" dẫn đến bàn gỡ hòa của Hull trước Liverpool."
     },
     {
@@ -1060,6 +1060,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "City still leading Newcastle despite Donnarumma error LIVE on Sky!",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 18:05",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnewcastle-united-vs-manchester-city%2Flive%2F559612",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Newcastle"
+      ],
+      "title_vi": "City vẫn dẫn trước Newcastle dù Donnarumma mắc lỗi TRỰC TIẾP trên Sky!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
       "summary": "A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
       "published": "Sat, 26 Dec 2026 18:07",
@@ -1185,7 +1202,7 @@
       "lang": "en",
       "title": "Newcastle United v Manchester City: Premier League – live",
       "summary": "⚽️ Updates from 8pm (GMT) kick-off at St James’ Park ⚽️ Live scores | Table | Top scorers | Email Tom here The players are out … Matthias Jaissle: “It’s something special [playing on Boxing Day], something hopefully we can enjoy with our crowd oustide. [Dan Burn] is doing good otherwise he would not be starting, we don",
-      "published": "Sat, 26 Dec 2026 21:20",
+      "published": "Sat, 26 Dec 2026 21:54",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Fnewcastle-united-v-manchester-city-premier-league-live",
       "sentiment": 0.0,
@@ -1195,26 +1212,26 @@
         "Newcastle"
       ],
       "title_vi": "Newcastle United v Manchester City: Premier League – trực tiếp",
-      "summary_vi": "⚽️ Cập nhật từ trận đấu lúc 8 giờ tối (GMT) tại St James’ Park ⚽️ Tỷ số trực tiếp | Bảng | Vua phá lưới | Gửi email cho Tom tại đây Các cầu thủ đã nghỉ thi đấu… Matthias Jaissle: “Đó là một điều gì đó đặc biệt [chơi vào Ngày tặng quà], một điều mà hy vọng chúng tôi có thể tận hưởng với sự cổ vũ của đám đông. [Dan Burn] đang thi đấu tốt nếu không anh ấy sẽ không bắt đầu, chúng tôi không"
+      "summary_vi": "⚽️ Cập nhật từ trận đấu lúc 8 giờ tối (GMT) tại St James’ Park ⚽️ Tỷ số trực tiếp | Bảng | Vua phá lưới | Gửi email cho Tom tại đây Các cầu thủ đã nghỉ thi đấu… Matthias Jaissle: “Đó là điều gì đó đặc biệt [chơi vào Ngày tặng quà], điều gì đó hy vọng chúng tôi có thể tận hưởng với sự phản đối của đám đông. [Dan Burn] đang làm tốt nếu không anh ấy sẽ không bắt đầu, chúng tôi không"
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Liverpool left fuming as John Egan earns Hull point with controversial equaliser",
-      "summary": "Hull ain’t a bad place to be, though visitors beware – Liverpool became the latest to depart east Yorkshire without a Premier League win. They will rue chances missed, Alexis Mac Allister’s header the only conversion of a series of opportunities before John Egan’s equaliser meant Liverpool have still not won on Humbers",
+      "title": "Andoni Iraola left fuming as John Egan earns Hull point with controversial goal",
+      "summary": "Hull ain’t a bad place to be. Though visitors beware – Liverpool became the latest to depart East Yorkshire without a Premier League victory. They rued chances missed, Alexis Mac Allister’s header the sole conversion from 21 efforts before John Egan’s equaliser meant Liverpool are still to win on Humberside since April",
       "published": "Sat, 26 Dec 2026 19:41",
       "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fhull-liverpool-premier-league-match-report",
       "sentiment": -0.2,
       "injury_alert": true,
       "teams": [
+        "Bournemouth",
         "Hull City",
-        "Liverpool",
-        "Man Utd"
+        "Liverpool"
       ],
-      "title_vi": "Liverpool nổi giận khi John Egan kiếm được điểm cho Hull với bàn gỡ hòa gây tranh cãi",
-      "summary_vi": "Hull không phải là một nơi tồi tệ, nhưng du khách hãy cẩn thận – Liverpool trở thành đội mới nhất rời khỏi miền đông Yorkshire mà không giành được chiến thắng tại Premier League. Họ sẽ tiếc nuối những cơ hội bị bỏ lỡ, cú đánh đầu của Alexis Mac Allister là sự chuyển hóa duy nhất của hàng loạt cơ hội trước bàn gỡ hòa của John Egan đồng nghĩa với việc Liverpool vẫn chưa thắng được Humbers"
+      "title_vi": "Andoni Iraola nổi giận khi John Egan ghi điểm cho Hull với bàn thắng gây tranh cãi",
+      "summary_vi": "Hull không phải là một nơi tồi tệ. Mặc dù du khách hãy cẩn thận – Liverpool đã trở thành đội mới nhất rời Đông Yorkshire mà không giành được chiến thắng tại Premier League. Họ đã bỏ lỡ nhiều cơ hội, cú đánh đầu của Alexis Mac Allister là sự chuyển hóa duy nhất từ ​​21 nỗ lực trước bàn gỡ hòa của John Egan, đồng nghĩa với việc Liverpool vẫn sẽ giành chiến thắng trên sân Humberside kể từ tháng Tư"
     },
     {
       "outlet": "The Guardian Football",
@@ -1232,7 +1249,7 @@
         "Sunderland"
       ],
       "title_vi": "Người hâm mộ Everton đổ lỗi cho Moyes khi Sadiki đảm bảo chiến thắng cho Sunderland",
-      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào ngày 14/11."
+      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào năm"
     },
     {
       "outlet": "The Guardian Football",
@@ -1251,7 +1268,7 @@
         "Tottenham"
       ],
       "title_vi": "Maddison thưởng cho Spurs ngoan cường và kéo dài chuỗi trận thắng của Bournemouth",
-      "summary_vi": "Sẽ không thoát khỏi sự chú ý của Roberto De Zerbi rằng các đội khác ở phía bắc London thấy không có gì sai khi thỉnh thoảng giành được chiến thắng đáng quên 1-0. Đôi khi, kết quả là tất cả những gì quan trọng và, một phần trong nỗ lực của Tottenham là chơi thứ bóng đá hấp dẫn, nhưng những cổ động viên bị tổn thương bởi một số vấn đề pháp lý."
+      "summary_vi": "Sẽ không thoát khỏi sự chú ý của Roberto De Zerbi rằng các đội khác ở phía bắc London không có gì sai khi thỉnh thoảng giành được chiến thắng đáng quên 1-0. Đôi khi, kết quả là tất cả những gì quan trọng và, một phần trong nỗ lực của Tottenham là chơi thứ bóng đá hấp dẫn, nhưng những cổ động viên bị tổn thương bởi một số vấn đề pháp lý."
     },
     {
       "outlet": "The Guardian Football",
@@ -1492,9 +1509,27 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Liverpool's Joe Gomez on controversial Hull goal: 'Don't know the rules at this point'",
+      "summary": "Joe Gomez has expressed his frustration with the controversial decision to make him wait for a minute on the touchline in Liverpool's 1-1 draw at Hull City, during which time the hosts equalised.",
+      "published": "2026-12-26 21:38",
+      "url": "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886428%2Fjoe-gomez-liverpool-hull",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Hull City",
+        "Liverpool"
+      ],
+      "title_vi": "Joe Gomez của Liverpool về bàn thắng gây tranh cãi của Hull: 'Không biết luật vào thời điểm này'",
+      "summary_vi": "Joe Gomez đã bày tỏ sự thất vọng với quyết định gây tranh cãi khi bắt anh đợi một phút trên đường biên trong trận hòa 1-1 của Liverpool trước Hull City, trong thời gian đội chủ nhà gỡ hòa."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
       "summary": "Liverpool manager Andoni Iraola felt the refereeing decision surrounding Joe Gomez that led to Hull's equaliser in a 1-1 Boxing Day draw was a \"mistake.\"",
-      "published": "2026-12-26 21:21",
+      "published": "2026-12-26 21:47",
       "url": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886374%2Fliverpool-andoni-iraola-hull-city",
       "sentiment": 0.0,
@@ -1505,43 +1540,7 @@
         "Liverpool"
       ],
       "title_vi": "HLV Liverpool Andoni Iraola chỉ trích trọng tài 'sai lầm' dẫn đến bàn gỡ hòa cho Hull",
-      "summary_vi": "Huấn luyện viên Andoni Iraola của Liverpool cảm thấy quyết định của trọng tài xoay quanh Joe Gomez dẫn đến bàn gỡ hòa cho Hull trong trận hòa 1-1 trong Ngày tặng quà là một \"sai lầm\"."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
-      "summary": "The biggest clubs in England, Spain and Germany are monitoring Arsenal defender Ben White. Transfer Talk has the latest.",
-      "published": "2026-12-26 20:28",
-      "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50882927%2Ftransfer-rumors-news-liverpool-barcelona-alejandro-balde",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Liverpool",
-        "Man Utd"
-      ],
-      "title_vi": "Tin đồn, tin chuyển nhượng: Liverpool, Man Utd, Barça theo dõi Ben White của Arsenal",
-      "summary_vi": "Các câu lạc bộ lớn nhất ở Anh, Tây Ban Nha và Đức đang theo dõi hậu vệ Ben White của Arsenal. Transfer Talk có bản mới nhất."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Scott Parker takes positives from Norwich draw as West Ham extend unbeaten run",
-      "summary": "West Ham manager Scott Parker found the positives in his side extending their unbeaten run to three games after a 1-1 draw with Norwich at the London Stadium.",
-      "published": "2026-12-26 20:00",
-      "url": "https://www.espn.com/soccer/story/_/id/50885899/scott-parker-west-ham-championship",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50885899%2Fscott-parker-west-ham-championship",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "West Ham"
-      ],
-      "title_vi": "Scott Parker có những điểm tích cực từ trận hòa Norwich khi West Ham kéo dài chuỗi trận bất bại",
-      "summary_vi": "Huấn luyện viên của West Ham, Scott Parker đã nhận thấy những mặt tích cực ở đội bóng của mình, kéo dài chuỗi trận bất bại của họ lên ba trận sau trận hòa 1-1 với Norwich tại Sân vận động London."
+      "summary_vi": "Huấn luyện viên Liverpool Andoni Iraola cảm thấy quyết định của trọng tài xoay quanh Joe Gomez dẫn đến bàn gỡ hòa cho Hull trong trận hòa 1-1 trong Ngày tặng quà là một \"sai lầm\"."
     }
   ]
 }
