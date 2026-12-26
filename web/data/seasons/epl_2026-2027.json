@@ -4,7 +4,7 @@
     "league_name": "English Premier League",
     "season": "2026-2027",
     "file": "epl_2026-2027.json",
-    "updated_at_utc": "2026-12-26T04:35:08Z",
+    "updated_at_utc": "2026-12-26T05:29:59Z",
     "sources": [
       "https://fixturedownload.com/feed/json/epl-2026",
       "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
@@ -6631,11 +6631,11 @@
         "away_red": null
       },
       "market_odds": {
-        "home": 2.15,
-        "draw": 3.5,
-        "away": 3.35,
-        "over25": 1.833,
-        "under25": 1.952,
+        "home": 2.05,
+        "draw": 3.55,
+        "away": 3.6,
+        "over25": 1.8,
+        "under25": 2.0,
         "open_home": 2.25,
         "open_draw": 3.4,
         "open_away": 3.0,
@@ -6676,11 +6676,11 @@
         "away_red": null
       },
       "market_odds": {
-        "home": 1.909,
-        "draw": 3.4,
+        "home": 1.952,
+        "draw": 3.35,
         "away": 4.3,
-        "over25": 2.15,
-        "under25": 1.714,
+        "over25": 2.2,
+        "under25": 1.667,
         "open_home": 1.952,
         "open_draw": 3.35,
         "open_away": 3.9,
@@ -6721,9 +6721,9 @@
         "away_red": null
       },
       "market_odds": {
-        "home": 4.2,
+        "home": 4.3,
         "draw": 3.75,
-        "away": 1.87,
+        "away": 1.833,
         "over25": 1.8,
         "under25": 2.0,
         "open_home": 3.65,
@@ -6769,8 +6769,8 @@
         "home": 4.7,
         "draw": 4.3,
         "away": 1.667,
-        "over25": 1.588,
-        "under25": 2.35,
+        "over25": 1.571,
+        "under25": 2.4,
         "open_home": 3.85,
         "open_draw": 3.95,
         "open_away": 1.8,
@@ -6857,7 +6857,7 @@
       },
       "market_odds": {
         "home": 6.0,
-        "draw": 4.8,
+        "draw": 4.9,
         "away": 1.476,
         "over25": null,
         "under25": null,
@@ -6901,9 +6901,9 @@
         "away_red": null
       },
       "market_odds": {
-        "home": 3.65,
-        "draw": 4.0,
-        "away": 1.909,
+        "home": 3.55,
+        "draw": 3.95,
+        "away": 1.952,
         "over25": null,
         "under25": null,
         "open_home": 3.8,
