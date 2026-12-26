@@ -4,7 +4,7 @@
     "league_name": "English Premier League",
     "season": "2026-2027",
     "file": "epl_2026-2027.json",
-    "updated_at_utc": "2026-12-26T03:32:23Z",
+    "updated_at_utc": "2026-12-26T04:35:08Z",
     "sources": [
       "https://fixturedownload.com/feed/json/epl-2026",
       "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
@@ -6724,7 +6724,7 @@
         "home": 4.2,
         "draw": 3.75,
         "away": 1.87,
-        "over25": 1.833,
+        "over25": 1.8,
         "under25": 2.0,
         "open_home": 3.65,
         "open_draw": 3.55,
