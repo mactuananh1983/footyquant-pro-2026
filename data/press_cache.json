@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T09:05:13Z",
-  "updated_at_local": "26/12/2026 09:05:13",
+  "updated_at_utc": "2026-12-26T10:00:04Z",
+  "updated_at_local": "26/12/2026 10:00:04",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -607,8 +607,8 @@
       "teams": [
         "Man City"
       ],
-      "title_vi": "Why Donnarumma is struggling - and what Man City should do",
-      "summary_vi": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season."
+      "title_vi": "Vì sao Donnarumma chật vật - và Man City nên làm gì",
+      "summary_vi": "Tony Pulis giải thích cách anh ấy sẽ đối phó với một thủ môn đang mắc nhiều sai lầm như Gianluigi Donnarumma của Manchester City trong mùa giải này."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -625,8 +625,8 @@
         "Bournemouth",
         "Liverpool"
       ],
-      "title_vi": "The reasons behind Liverpool's curious running stats",
-      "summary_vi": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
+      "title_vi": "Lý do đằng sau thống kê chạy bộ gây tò mò của Liverpool",
+      "summary_vi": "Liverpool đang chạy ít hơn đối thủ ở Premier League nhưng chạy nước rút nhiều hơn - họ đang làm việc thông minh hơn hay Andoni Iraola phải thỏa hiệp?"
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -876,8 +876,8 @@
         "Coventry",
         "Bayer Leverkusen"
       ],
-      "title_vi": "Lampard offers Alonso backing ahead of Chelsea reunion",
-      "summary_vi": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club."
+      "title_vi": "Lampard đề nghị hỗ trợ Alonso trước trận tái ngộ Chelsea",
+      "summary_vi": "Frank Lampard đã ủng hộ HLV Xabi Alonso của Chelsea khi HLV Coventry chuẩn bị đối đầu với câu lạc bộ cũ của mình."
     },
     {
       "outlet": "Sky Sports Football",
@@ -893,8 +893,8 @@
       "teams": [
         "Crystal Palace"
       ],
-      "title_vi": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
-      "summary_vi": "Luke Littler and Beau Greaves return to the Alexandra Palace stage on Sunday evening with the pair just a couple of wins away from a blockbuster quarter-final showdown."
+      "title_vi": "Có phải Littler và Greaves đang hướng tới trận tứ kết tại Ally Pally?",
+      "summary_vi": "Luke Littler và Beau Greaves trở lại sân khấu của Cung điện Alexandra vào tối Chủ nhật với cặp đôi này chỉ còn vài chiến thắng nữa là đến trận tứ kết bom tấn."
     },
     {
       "outlet": "Sky Sports Football",
@@ -911,8 +911,8 @@
         "Crystal Palace",
         "Man Utd"
       ],
-      "title_vi": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
-      "summary_vi": "The top stories and transfer rumours from Saturday's newspapers..."
+      "title_vi": "Giấy tờ: Man Utd để mắt tới Balogun thỏa thuận với Mateta của Palace 'rất cởi mở' để gia nhập",
+      "summary_vi": "Những câu chuyện đỉnh cao và tin đồn chuyển nhượng từ các báo ngày thứ Bảy..."
     },
     {
       "outlet": "Sky Sports Football",
@@ -935,36 +935,20 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Boxing Day buildup to Premier League, Championship and more – matchday live",
-      "summary": "⚽️ Aston Villa v Leeds kicks off top-flight programme ⚽️ Live scores | Premier League table | Top scorers | Mail us Do join in the discussion in the comments Below The Line (BTL), by the way (BTW). Lots of you joining on this quiet Boxing Day morning, presumably with the Test cricket on in the background, like me. Cont",
-      "published": "Sat, 26 Dec 2026 08:46",
+      "title": "Boxing Day buildup, Roberto Fernández hints at Premier League move – matchday live",
+      "summary": "⚽️ Aston Villa v Leeds kicks off top-flight programme ⚽️ Live scores | Premier League table | Top scorers | Mail us The January transfer window is just days away now and United are one of the teams expected to do significant business. It could be make or break for Mauricio Pochettino’s men if they do not. Espanyol stri",
+      "published": "Sat, 26 Dec 2026 09:52",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Fboxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
-      "sentiment": 0.5,
-      "injury_alert": false,
+      "sentiment": 0.33,
+      "injury_alert": true,
       "teams": [
+        "Arsenal",
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Boxing Day buildup to Premier League, Championship and more – matchday live",
-      "summary_vi": "⚽️ Aston Villa v Leeds kicks off top-flight programme ⚽️ Live scores | Premier League table | Top scorers | Mail us Do join in the discussion in the comments Below The Line (BTL), by the way (BTW). Lots of you joining on this quiet Boxing Day morning, presumably with the Test cricket on in the background, like me. Cont"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis",
-      "published": "Fri, 25 Dec 2026 22:30",
-      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Funited-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "summary_vi": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis"
+      "title_vi": "Xây dựng Ngày tặng quà, Roberto Fernández gợi ý về việc di chuyển đến Premier League – trực tiếp vào ngày thi đấu",
+      "summary_vi": "⚽️ Aston Villa v Leeds khởi động chương trình đỉnh cao ⚽️ Tỷ số trực tiếp | Premier League table | Top scorers | Gửi thư cho chúng tôi Kỳ chuyển nhượng tháng 1 chỉ còn cách vài ngày nữa và United là một trong những đội được kỳ vọng sẽ có những hoạt động kinh doanh quan trọng. Đoàn quân của Mauricio Pochettino có thể sẽ gặp khó khăn hoặc thất bại nếu họ không làm vậy. Espanyol stri"
     },
     {
       "outlet": "The Guardian Football",
@@ -982,8 +966,25 @@
         "Liverpool",
         "Tottenham"
       ],
-      "title_vi": "De Zerbi says Tottenham must spend in January to keep up with competition",
-      "summary_vi": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the squad after the brush with relegation and"
+      "title_vi": "De Zerbi nói Tottenham phải chi tiêu vào tháng 1 để theo kịp sự cạnh tranh",
+      "summary_vi": "'Arsenal, Liverpool thắng và họ chi tiền' Ủng hộ Dominic Solanke để tìm lại phong độ ghi bàn Roberto De Zerbi nói rằng Tottenham phải tìm cách chi tiêu trong thị trường chuyển nhượng tháng Giêng để giữ cho dự án của họ đi đúng hướng. HLV đã giám sát khoản chi ròng 156 triệu bảng vào mùa hè để đại tu đội hình sau trận xuống hạng và"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis",
+      "published": "Fri, 25 Dec 2026 22:30",
+      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Funited-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "United đang gặp khó khăn: làm thế nào Lausanne, một câu lạc bộ Ineos khác, cũng ngồi dưới đáy",
+      "summary_vi": "Manchester United không phải là đội duy nhất hướng tới phần còn lại của giải đấu – và người hâm mộ câu lạc bộ Thụy Sĩ không hài lòng. Có một bài hát thường được các cổ động viên đội khách hát tại Stade de la Tuilière, sân nhà của Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça down, c’est Lausanne, c’est Lausanne.” người Thụy Sĩ"
     },
     {
       "outlet": "The Guardian Football",
@@ -1002,8 +1003,8 @@
         "Liverpool",
         "Tottenham"
       ],
-      "title_vi": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
-      "summary_vi": "Hungary captain filled in at right-back against Spurs Head coach ‘loves’ 26-year-old for his versatility Andoni Iraola has said Dominik Szoboszlai’s return to right-back is no reflection on his performances in Liverpool’s midfield this season and that he “loves” the vice-captain’s selfless versatility. Szoboszlai was d"
+      "title_vi": "'Không còn nghi ngờ gì nữa': Iraola khẳng định Szoboszlai vẫn có một suất ở hàng tiền vệ Liverpool",
+      "summary_vi": "Đội trưởng Hungary được tung vào vị trí hậu vệ phải trong trận gặp Spurs Huấn luyện viên trưởng 'yêu' cầu thủ 26 tuổi này vì tính linh hoạt của anh ấy Andoni Iraola đã nói rằng việc Dominik Szoboszlai trở lại đá hậu vệ phải không phản ánh màn trình diễn của anh ấy ở hàng tiền vệ Liverpool mùa này và rằng anh ấy \"yêu\" sự linh hoạt quên mình của đội phó. Szoboszlai là d"
     },
     {
       "outlet": "The Guardian Football",
@@ -1019,8 +1020,8 @@
       "teams": [
         "Chelsea"
       ],
-      "title_vi": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
-      "summary_vi": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, perhaps”."
+      "title_vi": "Sam Bartram đã lạc lối trong sương mù ngày Giáng sinh ở Stamford Bridge như thế nào",
+      "summary_vi": "Trận đấu của Charlton với Chelsea năm 1937 sẽ được nhớ đến với việc thủ môn này bị bỏ lại trên sân trong sương mù cho đến rất lâu sau khi trận đấu bị hoãn. Vào đêm Giáng sinh năm 1937, tờ Guardian trấn an những độc giả đang lo ngại về thời tiết của kỳ nghỉ lễ, dự đoán rằng trời sẽ “êm dịu và bất ổn” với “có lẽ có một chút sương mù”."
     },
     {
       "outlet": "The Guardian Football",
@@ -1038,6 +1039,24 @@
       ],
       "title_vi": "Aaron Ramsey là mục tiêu hàng đầu của Bristol City sau khởi đầu ấn tượng trong sự nghiệp huấn luyện",
       "summary_vi": "Ramsey đã dẫn dắt Oxford lên vị trí thứ hai tại League One Ashley Williams trong số những người khác đã tổ chức các cuộc đàm phán. Bristol City đã có cuộc đàm phán với Aaron Ramsey về vị trí HLV trưởng của họ và cựu đội trưởng đội tuyển xứ Wales là ứng cử viên hàng đầu để kế nhiệm Michael Skubala tại câu lạc bộ Championship đang gặp khó khăn. Ramsey đã dẫn dắt Oxford United"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "The 100 best male footballers in the world 2026",
+      "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
+      "published": "Thu, 24 Dec 2026 08:00",
+      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Fng-interactive%2F2026%2Fdec%2F21%2F100-best-male-footballers-in-the-world-2026",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Barcelona",
+        "Bayern Munich"
+      ],
+      "title_vi": "100 cầu thủ nam xuất sắc nhất thế giới 2026",
+      "summary_vi": "Harry Kane trở thành cầu thủ người Anh đầu tiên giành được giải thưởng của chúng tôi, đánh bại Lamine Yamal và Kylian Mbappé để về đích ở giải đấu cao nhất năm 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Gặp gỡ ban giám khảo | Top 100 tuyển thủ nữ năm 2026 Tiếp tục đọc..."
     },
     {
       "outlet": "The Guardian Football",
@@ -1063,42 +1082,6 @@
       ],
       "title_vi": "Premier League: 10 điều cần chú ý cuối tuần này",
       "summary_vi": "Lịch sử nghiêng về Hull trên sân nhà trước Liverpool, và Manchester United hy vọng sẽ khởi động kế hoạch thoát xuống hạng Aston Villa gặp Leeds trong cuộc chiến giành suất dự Champions League mang âm hưởng của những năm cuối thập niên 1990. Đã quá lâu kể từ khi cả hai câu lạc bộ đều trở nên cơ động như vậy nhưng thứ năm và thứ bảy là tất cả"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "The 100 best male footballers in the world 2026",
-      "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
-      "published": "Thu, 24 Dec 2026 08:00",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Fng-interactive%2F2026%2Fdec%2F21%2F100-best-male-footballers-in-the-world-2026",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Barcelona",
-        "Bayern Munich"
-      ],
-      "title_vi": "100 cầu thủ nam xuất sắc nhất thế giới 2026",
-      "summary_vi": "Harry Kane trở thành cầu thủ người Anh đầu tiên giành được giải thưởng của chúng tôi, đánh bại Lamine Yamal và Kylian Mbappé để về đích ở giải đấu cao nhất năm 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Gặp gỡ ban giám khảo | Top 100 tuyển thủ nữ năm 2026 Tiếp tục đọc..."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Harry Kane and the gamble that paid off to make him the best in the world",
-      "summary": "Bayern Munich forward tops the Guardian’s list of the best male footballers in the world 2026 after another year of astonishing numbers and classy link-up play Kane beats Lamine and Mbappé to first place It might be an exaggeration to say that reaching the summit of the Guardian’s top 100 male footballers has been an i",
-      "published": "Thu, 24 Dec 2026 08:05",
-      "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fharry-kane-gamble-best-world-bayern-munich-england",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Barcelona",
-        "Bayern Munich"
-      ],
-      "title_vi": "Harry Kane và canh bạc đã được đền đáp để giúp anh trở thành người giỏi nhất thế giới",
-      "summary_vi": "Tiền đạo của Bayern Munich đứng đầu danh sách những cầu thủ nam xuất sắc nhất thế giới năm 2026 của Guardian sau một năm với những con số đáng kinh ngạc và lối chơi phối hợp đẳng cấp Kane đánh bại Lamine và Mbappé để giành vị trí đầu tiên. Có thể là quá cường điệu khi nói rằng việc lọt vào top 100 cầu thủ nam hàng đầu của Guardian là một điều khó khăn."
     },
     {
       "outlet": "The Guardian Football",
@@ -1228,27 +1211,45 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Have Arsenal been underwhelming? Three big questions for the Premier League leaders",
-      "summary": "The Gunners are once again top of the table at Christmas. Their recent run of form though – two wins from six league outings – has left much to be desired For the fourth time in five years, Arsenal are top of the Premier League at Christmas. Most expect them to stay there. Six points clear of their nearest challenger, ",
-      "published": "Thu, 24 Dec 2026 10:00",
-      "url": "https://www.theguardian.com/football/2026/dec/24/arsenal-premier-league-underwhelming-mikel-arteta",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Farsenal-premier-league-underwhelming-mikel-arteta",
-      "sentiment": 0.2,
+      "title": "Harry Kane and the gamble that paid off to make him the best in the world",
+      "summary": "Bayern Munich forward tops the Guardian’s list of the best male footballers in the world 2026 after another year of astonishing numbers and classy link-up play Kane beats Lamine and Mbappé to first place It might be an exaggeration to say that reaching the summit of the Guardian’s top 100 male footballers has been an i",
+      "published": "Thu, 24 Dec 2026 08:05",
+      "url": "https://www.theguardian.com/football/2026/dec/24/harry-kane-gamble-best-world-bayern-munich-england",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fharry-kane-gamble-best-world-bayern-munich-england",
+      "sentiment": 0.33,
       "injury_alert": false,
       "teams": [
-        "Arsenal",
-        "Man City"
+        "Barcelona",
+        "Bayern Munich"
       ],
-      "title_vi": "Arsenal có chơi kém cỏi không? Ba câu hỏi lớn dành cho các nhà lãnh đạo Premier League",
-      "summary_vi": "Pháo thủ một lần nữa đứng đầu bảng vào dịp Giáng sinh. Tuy nhiên, phong độ gần đây của họ - hai chiến thắng sau sáu trận ra quân - vẫn còn nhiều điều đáng mong đợi. Lần thứ tư sau năm năm, Arsenal đứng đầu Premier League vào dịp Giáng sinh. Hầu hết mong đợi họ ở lại đó. Cách đối thủ gần nhất của họ sáu điểm,"
+      "title_vi": "Harry Kane và canh bạc đã được đền đáp để giúp anh trở thành người giỏi nhất thế giới",
+      "summary_vi": "Tiền đạo của Bayern Munich đứng đầu danh sách những cầu thủ nam xuất sắc nhất thế giới năm 2026 của Guardian sau một năm với những con số đáng kinh ngạc và lối chơi phối hợp đẳng cấp Kane đánh bại Lamine và Mbappé để giành vị trí đầu tiên. Có thể là quá cường điệu khi nói rằng việc lọt vào top 100 cầu thủ nam hàng đầu của Guardian là một điều khó khăn."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+      "summary": "Liverpool are looking to Barcelona again in an effort to boost their back line, with left back Alejandro Balde the next target. Transfer Talk has the latest.",
+      "published": "2026-12-26 09:14",
+      "url": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50882927%2Ftransfer-rumors-news-liverpool-barcelona-alejandro-balde",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Liverpool",
+        "Barcelona"
+      ],
+      "title_vi": "Tin đồn chuyển nhượng, tin tức: Liverpool chiêu mộ Alejandro Balde của Barcelona",
+      "summary_vi": "Liverpool đang tìm đến Barcelona một lần nữa trong nỗ lực tăng cường tuyến sau, với hậu vệ trái Alejandro Balde là mục tiêu tiếp theo. Transfer Talk có bản mới nhất."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
       "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
-      "summary": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they do,",
-      "published": "2026-12-26 08:37",
+      "summary": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
+      "published": "2026-12-26 09:11",
       "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50856406%2Fscoutcenter-liverpool-winger-transfer-options-mo-salah",
       "sentiment": 0.0,
@@ -1256,8 +1257,8 @@
       "teams": [
         "Liverpool"
       ],
-      "title_vi": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
-      "summary_vi": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they do,"
+      "title_vi": "ESPN ScoutCenter: Liverpool có thể ký hợp đồng với ai để thay thế Mo Salah? Is Pulisic the answer?",
+      "summary_vi": "Liverpool có rất nhiều cầu thủ chạy cánh trái bẩm sinh, nhưng liệu câu lạc bộ có bao giờ thay thế Mohamed Salah ở cánh phải? Chúng tôi xem xét dữ liệu để tìm ra lựa chọn phù hợp nếu họ muốn."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1274,8 +1275,8 @@
         "Bournemouth",
         "Tottenham"
       ],
-      "title_vi": "Premier League live updates: Spurs host Bournemouth for Boxing Day bash",
-      "summary_vi": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games."
+      "title_vi": "Cập nhật trực tiếp Premier League: Spurs tiếp đón Bournemouth trong trận đấu Ngày Boxing Day",
+      "summary_vi": "Hôm nay là Ngày tặng quà, vì vậy hãy chuẩn bị tham gia một số hoạt động bóng đá sau Giáng sinh bằng cách tham gia ESPN để nhận thông tin cập nhật và phân tích trực tiếp về các trận đấu ở Premier League vào Thứ Bảy."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1291,8 +1292,8 @@
       "teams": [
         "Tottenham"
       ],
-      "title_vi": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
-      "summary_vi": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches."
+      "title_vi": "HLV Tottenham De Zerbi nói về Solanke đang gặp khó khăn: 'Tôi đã ôm anh ấy nhiều lần'",
+      "summary_vi": "Roberto De Zerbi thừa nhận tiền đạo Dominic Solanke của Tottenham đang gặp khó khăn trong việc lấy lại sự tự tin sau khi ghi 1 bàn trong 9 trận."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
