@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T02:34:52Z",
-  "updated_at_local": "26/12/2026 02:34:52",
+  "updated_at_utc": "2026-12-26T03:32:27Z",
+  "updated_at_local": "26/12/2026 03:32:27",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,23 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Man Utd - Cỗ máy đã hỏng, sửa thế nào cũng khó",
+      "summary": "Từ biểu tượng thống trị thập niên 1990–2000, Man Utd giờ đây rơi xuống tận hạng 20 Ngoại hạng Anh, và vấn đề không chỉ là mỗi khâu chuyển nhượng.",
+      "published": "Sat, 26 Dec 2026 09:13",
+      "url": "https://vnexpress.net/man-utd-co-may-da-hong-sua-the-nao-cung-kho-5160314.html",
+      "translate_url": "https://vnexpress.net/man-utd-co-may-da-hong-sua-the-nao-cung-kho-5160314.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Man Utd - Cỗ máy đã hỏng, sửa thế nào cũng khó",
+      "summary_vi": "Từ biểu tượng thống trị thập niên 1990–2000, Man Utd giờ đây rơi xuống tận hạng 20 Ngoại hạng Anh, và vấn đề không chỉ là mỗi khâu chuyển nhượng."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -855,8 +872,8 @@
         "Crystal Palace",
         "Man Utd"
       ],
-      "title_vi": "Giấy tờ: Man Utd để mắt đến thỏa thuận Balogun với Mateta của Palace 'rất cởi mở' để gia nhập",
-      "summary_vi": "Những câu chuyện đỉnh cao và tin đồn chuyển nhượng từ các báo ngày thứ Bảy..."
+      "title_vi": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
+      "summary_vi": "The top stories and transfer rumours from Saturday's newspapers..."
     },
     {
       "outlet": "Sky Sports Football",
@@ -923,8 +940,8 @@
       "teams": [
         "Man Utd"
       ],
-      "title_vi": "United đang gặp khó khăn: làm thế nào Lausanne, một câu lạc bộ Ineos khác, cũng ngồi dưới đáy",
-      "summary_vi": "Manchester United không phải là đội duy nhất hướng tới phần còn lại của giải đấu – và người hâm mộ câu lạc bộ Thụy Sĩ không hài lòng. Có một bài hát thường được các cổ động viên đội khách hát tại Stade de la Tuilière, sân nhà của Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça down, c’est Lausanne, c’est Lausanne.” người Thụy Sĩ"
+      "title_vi": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "summary_vi": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis"
     },
     {
       "outlet": "The Guardian Football",
@@ -942,8 +959,8 @@
         "Liverpool",
         "Tottenham"
       ],
-      "title_vi": "De Zerbi nói Tottenham phải chi tiêu vào tháng 1 để theo kịp sự cạnh tranh",
-      "summary_vi": "'Arsenal, Liverpool thắng và họ chi tiền' Ủng hộ Dominic Solanke để tìm lại phong độ ghi bàn Roberto De Zerbi nói rằng Tottenham phải tìm cách chi tiêu trong thị trường chuyển nhượng tháng Giêng để giữ cho dự án của họ đi đúng hướng. HLV đã giám sát khoản chi ròng 156 triệu bảng vào mùa hè để đại tu đội hình sau trận xuống hạng và"
+      "title_vi": "De Zerbi says Tottenham must spend in January to keep up with competition",
+      "summary_vi": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the squad after the brush with relegation and"
     },
     {
       "outlet": "The Guardian Football",
@@ -962,8 +979,8 @@
         "Liverpool",
         "Tottenham"
       ],
-      "title_vi": "'Không còn nghi ngờ gì nữa': Iraola khẳng định Szoboszlai vẫn có chỗ ở hàng tiền vệ Liverpool",
-      "summary_vi": "Đội trưởng Hungary được điền vào vị trí hậu vệ phải trong trận gặp Spurs Huấn luyện viên trưởng 'yêu' cầu thủ 26 tuổi này vì tính linh hoạt của anh ấy Andoni Iraola đã nói rằng việc Dominik Szoboszlai trở lại đá hậu vệ phải không phản ánh màn trình diễn của anh ấy ở hàng tiền vệ Liverpool mùa này và rằng anh ấy \"yêu\" sự linh hoạt quên mình của đội phó. Szoboszlai là d"
+      "title_vi": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+      "summary_vi": "Hungary captain filled in at right-back against Spurs Head coach ‘loves’ 26-year-old for his versatility Andoni Iraola has said Dominik Szoboszlai’s return to right-back is no reflection on his performances in Liverpool’s midfield this season and that he “loves” the vice-captain’s selfless versatility. Szoboszlai was d"
     },
     {
       "outlet": "The Guardian Football",
@@ -979,8 +996,8 @@
       "teams": [
         "Chelsea"
       ],
-      "title_vi": "Sam Bartram đã lạc lối trong sương mù ngày Giáng sinh ở Stamford Bridge như thế nào",
-      "summary_vi": "Trận đấu của Charlton với Chelsea năm 1937 sẽ được nhớ đến với việc thủ môn này bị bỏ lại trên sân trong sương mù cho đến rất lâu sau khi trận đấu bị hoãn. Vào đêm Giáng sinh năm 1937, tờ Guardian đã trấn an những độc giả lo ngại về thời tiết của kỳ nghỉ lễ, dự đoán rằng trời sẽ “êm dịu và bất ổn” với “có lẽ có một chút sương mù”."
+      "title_vi": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+      "summary_vi": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, perhaps”."
     },
     {
       "outlet": "The Guardian Football",
@@ -1237,8 +1254,8 @@
       "teams": [
         "Tottenham"
       ],
-      "title_vi": "HLV Tottenham De Zerbi nói về Solanke đang gặp khó khăn: 'Tôi đã ôm anh ấy nhiều lần'",
-      "summary_vi": "Roberto De Zerbi thừa nhận tiền đạo Dominic Solanke của Tottenham đang gặp khó khăn trong việc lấy lại sự tự tin sau khi ghi 1 bàn sau 9 trận."
+      "title_vi": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
+      "summary_vi": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1521,24 +1538,6 @@
       ],
       "title_vi": "Tin đồn chuyển nhượng, tin tức: Liverpool để mắt tới Camara vào tháng 1 để củng cố hàng tiền vệ",
       "summary_vi": "Liverpool đang theo dõi chặt chẽ Lamine Camara. Transfer Talk có bản mới nhất."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Reporters teach Alonso about Mick McCarthy's iconic 'it can' line",
-      "summary": "Journalists at Xabi Alonso's press conference teach the Chelsea manager about Mick McCarthy's iconic 'it can' response to Blackpool's struggles back in 2023.",
-      "published": "2026-12-23 16:59",
-      "url": "https://www.espn.com/video/clip/_/id/50867384/reporters-teach-alonso-mick-mccarthy-iconic-line",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50867384%2Freporters-teach-alonso-mick-mccarthy-iconic-line",
-      "sentiment": -1.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Bayer Leverkusen"
-      ],
-      "title_vi": "Các phóng viên dạy Alonso về câu nói 'nó có thể' mang tính biểu tượng của Mick McCarthy",
-      "summary_vi": "Các nhà báo tại cuộc họp báo của Xabi Alonso dạy cho huấn luyện viên Chelsea về câu trả lời mang tính biểu tượng 'nó có thể' của Mick McCarthy trước những khó khăn của Blackpool vào năm 2023."
     }
   ]
 }
