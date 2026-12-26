@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T17:57:16Z",
-  "updated_at_local": "26/12/2026 17:57:16",
+  "updated_at_utc": "2026-12-26T18:28:55Z",
+  "updated_at_local": "26/12/2026 18:28:55",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -882,6 +882,59 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Newcastle vs Man City team news LIVE!",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 18:05",
+      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnewcastle-united-vs-manchester-city%2Flive%2F559612",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man City",
+        "Newcastle"
+      ],
+      "title_vi": "Newcastle vs Man City team news LIVE!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Brentford latest: Difficult to maintain high standards in Premier League, says Andrews",
+      "summary": "",
+      "published": "Wed, 23 Dec 2026 15:00",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13279280%2Fbrentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Brentford"
+      ],
+      "title_vi": "Brentford latest: Difficult to maintain high standards in Premier League, says Andrews",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Ipswich latest: Aluko 'preparing for Chelsea' until he's told otherwise",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 17:00",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13279317%2Fipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Ipswich Town"
+      ],
+      "title_vi": "Ipswich latest: Aluko 'preparing for Chelsea' until he's told otherwise",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Fulham thrashed by Brighton as fans turn on Arbeloa",
       "summary": "Fulham were booed off at Craven Cottage as a 4-0 thrashing by Brighton intensified the pressure on head coach Alvaro Arbeloa.",
       "published": "Sat, 26 Dec 2026 17:00",
@@ -912,6 +965,24 @@
       ],
       "title_vi": "Bournemouth latest: Rose ready to move on from Evanilson incident",
       "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Ipswich show signs of life in draw with Brentford",
+      "summary": "Ipswich showed signs of life under interim boss Sone Aluko and were unfortunate not to take maximum points in a 0-0 draw with Brentford.",
+      "published": "Sat, 26 Dec 2026 17:05",
+      "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fipswich-town-vs-brentford%2Freport%2F559610",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Brentford",
+        "Ipswich Town"
+      ],
+      "title_vi": "Ipswich show signs of life in draw with Brentford",
+      "summary_vi": "Ipswich showed signs of life under interim boss Sone Aluko and were unfortunate not to take maximum points in a 0-0 draw with Brentford."
     },
     {
       "outlet": "Sky Sports Football",
@@ -952,24 +1023,6 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Ipswich show signs of life in draw with Brentford",
-      "summary": "Ipswich showed signs of life under interim boss Sone Aluko and were unfortunate not to take maximum points in a 0-0 draw with Brentford.",
-      "published": "Sat, 26 Dec 2026 17:05",
-      "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fipswich-town-vs-brentford%2Freport%2F559610",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Ipswich Town"
-      ],
-      "title_vi": "Ipswich show signs of life in draw with Brentford",
-      "summary_vi": "Ipswich showed signs of life under interim boss Sone Aluko and were unfortunate not to take maximum points in a 0-0 draw with Brentford."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
       "title": "West Ham denied Boxing Day win by Norwich",
       "summary": "A half-deserted London Stadium saw West Ham and Norwich fight out a 1-1 draw which did little to advance either side's pursuit of automatic promotion.",
       "published": "Sat, 26 Dec 2026 17:00",
@@ -1002,67 +1055,12 @@
       "summary_vi": "Everton were booed off after losing 2-0 to Sunderland and extending their miserable winless run in the league to seven games."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Leeds latest: Gudmundsson and Stach big doubts for Villa trip",
-      "summary": "",
-      "published": "Wed, 23 Dec 2026 14:38",
-      "url": "https://www.skysports.com/football/live-blog/12040/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13353569%2Fleeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "sentiment": -0.5,
-      "injury_alert": true,
-      "teams": [
-        "Aston Villa",
-        "Leeds United"
-      ],
-      "title_vi": "Leeds latest: Gudmundsson and Stach big doubts for Villa trip",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Managerless Ipswich claim point against Brentford",
-      "summary": "FREE TO WATCH: Highlights from Ipswich’s match against Brentford in the Premier League.",
-      "published": "Sat, 26 Dec 2026 17:09",
-      "url": "https://www.skysports.com/watch/video/13627573/ipswich-0-0-brentford-premier-league-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13627573%2Fipswich-0-0-brentford-premier-league-highlights",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Ipswich Town"
-      ],
-      "title_vi": "Managerless Ipswich claim point against Brentford",
-      "summary_vi": "FREE TO WATCH: Highlights from Ipswich’s match against Brentford in the Premier League."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Isak misses big early chance to give Liverpool lead at Hull LIVE!",
-      "summary": "",
-      "published": "Sat, 26 Dec 2026 15:55",
-      "url": "https://www.skysports.com/football/hull-city-vs-liverpool/live/559609",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fhull-city-vs-liverpool%2Flive%2F559609",
-      "sentiment": -1.0,
-      "injury_alert": true,
-      "teams": [
-        "Hull City",
-        "Liverpool",
-        "Newcastle"
-      ],
-      "title_vi": "Isak misses big early chance to give Liverpool lead at Hull LIVE!",
-      "summary_vi": ""
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Hull City v Liverpool: Premier League – live",
       "summary": "⚽️ Updates from the 5.30pm (GMT) Boxing Day match ⚽️ Live scores | Premier League table | Top scorers “I figured that I’d get in early and say that this game has me very nervous,” writes Cormac Culkeen . “ Not only are Hull superbly organised as a team, they have that great collective attitude of not knowing when they’",
-      "published": "Sat, 26 Dec 2026 17:44",
+      "published": "Sat, 26 Dec 2026 18:20",
       "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F26%2Fhull-city-v-liverpool-premier-league-live",
       "sentiment": 0.5,
@@ -1165,6 +1163,23 @@
       ],
       "title_vi": "Managerless Ipswich frustrate Brentford with long-awaited clean sheet",
       "summary_vi": "Managerless Ipswich grabbed a point in their bid for Premier League survival with a creditable and hard-fought draw against Brentford. It was the first time in 36 top-flight matches the home side had not conceded, in the first game in interim charge for their first-team coach, Sone Aluko, after Gary O’Neil’s dismissal."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
+      "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; Eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downwa",
+      "published": "Sat, 26 Dec 2026 17:52",
+      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fchampionship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+      "sentiment": -0.6,
+      "injury_alert": true,
+      "teams": [
+        "Wolves"
+      ],
+      "title_vi": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
+      "summary_vi": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; Eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downwa"
     },
     {
       "outlet": "The Guardian Football",
@@ -1333,9 +1348,9 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "Premier League live updates: Liverpool visit Hull with eyes on third place",
+      "title": "Premier League live updates: Alexis Mac Allister has Liverpool in front at Hull",
       "summary": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games.",
-      "published": "2026-12-26 17:43",
+      "published": "2026-12-26 18:22",
       "url": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851055%2Fpremier-league-live-updates-spurs-liverpool-boxing-day",
       "sentiment": 0.0,
@@ -1344,8 +1359,26 @@
         "Hull City",
         "Liverpool"
       ],
-      "title_vi": "Premier League live updates: Liverpool visit Hull with eyes on third place",
+      "title_vi": "Premier League live updates: Alexis Mac Allister has Liverpool in front at Hull",
       "summary_vi": "It's Boxing Day, so settle in for some post-Christmas soccer action by joining ESPN for live updates and analysis from Saturday's Premier League games."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Pochettino: Forest clash is a 'must-win game'",
+      "summary": "Mauricio Pochettino admitted that Manchester United are in \"surviving\" mode and need any incoming signings to perform immediately ahead of Sunday's Premier League clash with Nottingham Forest.",
+      "published": "2026-12-26 18:19",
+      "url": "https://www.espn.com/video/clip/_/id/50885395/forest-clash-win-game",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50885395%2Fforest-clash-win-game",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Pochettino: Forest clash is a 'must-win game'",
+      "summary_vi": "Mauricio Pochettino admitted that Manchester United are in \"surviving\" mode and need any incoming signings to perform immediately ahead of Sunday's Premier League clash with Nottingham Forest."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1507,40 +1540,6 @@
       ],
       "title_vi": "Alysson misses Aston Villa's clash against Leeds due to 'personal issue'",
       "summary_vi": "Rising star Alysson wasn't available for Aston Villa's game against Leeds on Saturday because of a \"personal issue,\" head coach Unai Emery said."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
-      "summary": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to.",
-      "published": "2026-12-26 11:57",
-      "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50856406%2Fscoutcenter-liverpool-winger-transfer-options-mo-salah",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Liverpool"
-      ],
-      "title_vi": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
-      "summary_vi": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
-      "summary": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches.",
-      "published": "2026-12-25 22:44",
-      "url": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50880233%2Ftottenham-roberto-de-zerbi-dominic-solanke",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Tottenham"
-      ],
-      "title_vi": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
-      "summary_vi": "Roberto De Zerbi has acknowledged Tottenham forward Dominic Solanke is struggling for confidence after a run of one goal in nine matches."
     }
   ]
 }
