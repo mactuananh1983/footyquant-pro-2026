@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-26T23:23:19Z",
-  "updated_at_local": "26/12/2026 23:23:19",
+  "updated_at_utc": "2026-12-26T23:54:25Z",
+  "updated_at_local": "26/12/2026 23:54:25",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,24 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Haaland lập kỷ lục ghi bàn ở Man City",
+      "summary": "Tiền đạo Erling Haaland ghi bàn trận thứ sáu liên tiếp, giúp Man City hạ chủ nhà Newcastle 2-1 ở vòng 17 Ngoại hạng Anh.",
+      "published": "Sun, 27 Dec 2026 06:03",
+      "url": "https://vnexpress.net/haaland-lap-ky-luc-ghi-ban-o-man-city-5160621.html",
+      "translate_url": "https://vnexpress.net/haaland-lap-ky-luc-ghi-ban-o-man-city-5160621.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man City",
+        "Newcastle"
+      ],
+      "title_vi": "Haaland lập kỷ lục ghi bàn ở Man City",
+      "summary_vi": "Tiền đạo Erling Haaland ghi bàn trận thứ sáu liên tiếp, giúp Man City hạ chủ nhà Newcastle 2-1 ở vòng 17 Ngoại hạng Anh."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -35,20 +53,36 @@
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
       "lang": "vi",
-      "title": "Diện mạo của Real sáu tháng dưới thời Mourinho",
-      "summary": "Jose Mourinho giúp Real Madrid cải thiện lối chơi, ổn định phòng thay đồ và phát huy năng lực của nhiều ngôi sao, nhưng vẫn gặp trở ngại lớn mang tên Barca.",
-      "published": "Sat, 26 Dec 2026 14:40",
-      "url": "https://vnexpress.net/dien-mao-cua-real-sau-thang-duoi-thoi-mourinho-5159826.html",
-      "translate_url": "https://vnexpress.net/dien-mao-cua-real-sau-thang-duoi-thoi-mourinho-5159826.html",
+      "title": "Pochettino: 'Man Utd lúc này chỉ nghĩ đến trụ hạng'",
+      "summary": "Trước trận đấu Nottingham ở vòng 17, HLV Mauricio Pochettino khẳng định chưa nghĩ đến kế hoạch dài hạn, mà ưu tiên giúp Man Utd thoát khỏi nguy cơ xuống hạng Ngoại hạng Anh.",
+      "published": "Sun, 27 Dec 2026 06:00",
+      "url": "https://vnexpress.net/pochettino-man-utd-luc-nay-chi-nghi-den-tru-hang-5160613.html",
+      "translate_url": "https://vnexpress.net/pochettino-man-utd-luc-nay-chi-nghi-den-tru-hang-5160613.html",
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Real Madrid",
-        "Barcelona",
-        "Fenerbahce"
+        "Man Utd"
       ],
-      "title_vi": "Diện mạo của Real sáu tháng dưới thời Mourinho",
-      "summary_vi": "Jose Mourinho giúp Real Madrid cải thiện lối chơi, ổn định phòng thay đồ và phát huy năng lực của nhiều ngôi sao, nhưng vẫn gặp trở ngại lớn mang tên Barca."
+      "title_vi": "Pochettino: 'Man Utd lúc này chỉ nghĩ đến trụ hạng'",
+      "summary_vi": "Trước trận đấu Nottingham ở vòng 17, HLV Mauricio Pochettino khẳng định chưa nghĩ đến kế hoạch dài hạn, mà ưu tiên giúp Man Utd thoát khỏi nguy cơ xuống hạng Ngoại hạng Anh."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Bayern cân nhắc chiêu mộ Rashford",
+      "summary": "Bayern Munich đang xem xét khả năng chiêu mộ tiền đạo Marcus Rashford từ Man Utd trong kỳ chuyển nhượng tháng 1/2027, nhằm khỏa lấp khoảng trống do Harry Kane chấn thương.",
+      "published": "Sun, 27 Dec 2026 05:47",
+      "url": "https://vnexpress.net/bayern-can-nhac-chieu-mo-rashford-5160612.html",
+      "translate_url": "https://vnexpress.net/bayern-can-nhac-chieu-mo-rashford-5160612.html",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Man Utd",
+        "Bayern Munich"
+      ],
+      "title_vi": "Bayern cân nhắc chiêu mộ Rashford",
+      "summary_vi": "Bayern Munich đang xem xét khả năng chiêu mộ tiền đạo Marcus Rashford từ Man Utd trong kỳ chuyển nhượng tháng 1/2027, nhằm khỏa lấp khoảng trống do Harry Kane chấn thương."
     },
     {
       "outlet": "VnExpress Thể Thao",
@@ -128,6 +162,25 @@
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
       "lang": "vi",
+      "title": "Diện mạo của Real sáu tháng dưới thời Mourinho",
+      "summary": "Jose Mourinho giúp Real Madrid cải thiện lối chơi, ổn định phòng thay đồ và phát huy năng lực của nhiều ngôi sao, nhưng vẫn gặp trở ngại lớn mang tên Barca.",
+      "published": "Sat, 26 Dec 2026 14:40",
+      "url": "https://vnexpress.net/dien-mao-cua-real-sau-thang-duoi-thoi-mourinho-5159826.html",
+      "translate_url": "https://vnexpress.net/dien-mao-cua-real-sau-thang-duoi-thoi-mourinho-5159826.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Real Madrid",
+        "Barcelona",
+        "Fenerbahce"
+      ],
+      "title_vi": "Diện mạo của Real sáu tháng dưới thời Mourinho",
+      "summary_vi": "Jose Mourinho giúp Real Madrid cải thiện lối chơi, ổn định phòng thay đồ và phát huy năng lực của nhiều ngôi sao, nhưng vẫn gặp trở ngại lớn mang tên Barca."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
       "title": "Raphinha thách thức kỷ lục của Messi, Rivaldo",
       "summary": "Từ chỗ chật vật tìm suất đá chính tại Barca, Raphinha đang thăng hoa trong vai trò trung phong, hướng đến những kỷ lục của những huyền thoại Lionel Messi và Rivaldo.",
       "published": "Sat, 26 Dec 2026 00:00",
@@ -178,73 +231,23 @@
       "summary_vi": "Tiếp nối quy định từ thời Pep Guardiola, HLV Enzo Maresca yêu cầu các cầu thủ Man City cất điện thoại sang một bên trong bữa trưa Giáng sinh để trò chuyện trực tiếp, gắn kết tập thể."
     },
     {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Bạn gái Yamal: 'Tôi chưa từng nghĩ sẽ hẹn hò cầu thủ bóng đá'",
-      "summary": "Ines Garcia tiết lộ Lamine Yamal chủ động làm quen qua Instagram, kể phản ứng của gia đình và những thay đổi trong cuộc sống khi hẹn hò ngôi sao Barca.",
-      "published": "Fri, 25 Dec 2026 06:23",
-      "url": "https://vnexpress.net/ban-gai-yamal-toi-chua-tung-nghi-se-hen-ho-cau-thu-bong-da-5159881.html",
-      "translate_url": "https://vnexpress.net/ban-gai-yamal-toi-chua-tung-nghi-se-hen-ho-cau-thu-bong-da-5159881.html",
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+      "published": "Sat, 26 Dec 2026 23:41",
+      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Farticles%2Fcv366e94dpn1o%3Fat_medium%3DRSS%26at_campaign%3Drss",
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Barcelona"
+        "Chelsea",
+        "Man City",
+        "Newcastle"
       ],
-      "title_vi": "Bạn gái Yamal: 'Tôi chưa từng nghĩ sẽ hẹn hò cầu thủ bóng đá'",
-      "summary_vi": "Ines Garcia tiết lộ Lamine Yamal chủ động làm quen qua Instagram, kể phản ứng của gia đình và những thay đổi trong cuộc sống khi hẹn hò ngôi sao Barca."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Barca đe dọa kỷ lục tồn tại 95 năm",
-      "summary": "Barca dưới thời Hansi Flick đạt tỷ lệ thắng cao chưa từng có trong lịch sử CLB, đồng thời hướng tới phá kỷ lục ghi bàn tồn tại gần một thế kỷ ở châu Âu.",
-      "published": "Fri, 25 Dec 2026 06:14",
-      "url": "https://vnexpress.net/barca-de-doa-ky-luc-ton-tai-95-nam-5159905.html",
-      "translate_url": "https://vnexpress.net/barca-de-doa-ky-luc-ton-tai-95-nam-5159905.html",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Barcelona"
-      ],
-      "title_vi": "Barca đe dọa kỷ lục tồn tại 95 năm",
-      "summary_vi": "Barca dưới thời Hansi Flick đạt tỷ lệ thắng cao chưa từng có trong lịch sử CLB, đồng thời hướng tới phá kỷ lục ghi bàn tồn tại gần một thế kỷ ở châu Âu."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Arsenal tái khởi động thương vụ Vinicius",
-      "summary": "Arsenal có thể nối lại thương vụ chiêu mộ Vinicius Junior trong kỳ chuyển nhượng tháng 1/2027, khi tiền đạo Brazil dần mất vị trí tại Real Madrid.",
-      "published": "Fri, 25 Dec 2026 06:03",
-      "url": "https://vnexpress.net/arsenal-tai-khoi-dong-thuong-vu-vinicius-5159915.html",
-      "translate_url": "https://vnexpress.net/arsenal-tai-khoi-dong-thuong-vu-vinicius-5159915.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Real Madrid"
-      ],
-      "title_vi": "Arsenal tái khởi động thương vụ Vinicius",
-      "summary_vi": "Arsenal có thể nối lại thương vụ chiêu mộ Vinicius Junior trong kỳ chuyển nhượng tháng 1/2027, khi tiền đạo Brazil dần mất vị trí tại Real Madrid."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Pochettino muốn tìm 'những chiến binh' cứu Man Utd",
-      "summary": "HLV Mauricio Pochettino muốn Man Utd tuyển mộ những cầu thủ đủ bản lĩnh chịu áp lực và có thể lập tức ra sân giúp CLB đua trụ hạng Ngoại hạng Anh.",
-      "published": "Fri, 25 Dec 2026 05:57",
-      "url": "https://vnexpress.net/pochettino-muon-tim-nhung-chien-binh-cuu-man-utd-5159935.html",
-      "translate_url": "https://vnexpress.net/pochettino-muon-tim-nhung-chien-binh-cuu-man-utd-5159935.html",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Pochettino muốn tìm 'những chiến binh' cứu Man Utd",
-      "summary_vi": "HLV Mauricio Pochettino muốn Man Utd tuyển mộ những cầu thủ đủ bản lĩnh chịu áp lực và có thể lập tức ra sân giúp CLB đua trụ hạng Ngoại hạng Anh."
+      "title_vi": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "summary_vi": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -702,24 +705,6 @@
       "summary_vi": "Hull leo lên vị trí thứ sáu tại Premier League sau khi tận dụng hai lỗi trong hiệp một để đánh bại Tottenham 2-0, kéo dài chuỗi trận bất bại của họ lên năm trận. Thủ môn Antonin Kinsky đá phản lưới nhà ở phút thứ 10, sau đó là quả phạt đền của Oli McBurnie sau pha dùng tay chạm bóng của Mohammed Kudus."
     },
     {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
-      "summary": "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace.",
-      "published": "Sun, 13 Dec 2026 21:37",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcr5y199ld370o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Crystal Palace",
-        "Man Utd"
-      ],
-      "title_vi": "Man Utd ở lại khu vực xuống hạng sau thất bại trước đội cuối bảng Palace",
-      "summary_vi": "Manchester United vẫn nằm trong khu vực xuống hạng của Premier League sau khi cú đúp của Jean-Philippe Mateta mang về chiến thắng vô giá cho câu lạc bộ cuối bảng Crystal Palace."
-    },
-    {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
       "tier": "Tier 1 • Châu Âu",
       "lang": "en",
@@ -1110,24 +1095,6 @@
         "West Ham"
       ],
       "title_vi": "West Ham latest: Parker sees positives despite draw with Norwich",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Man City beat Newcastle despite Donnarumma error LIVE on Sky!",
-      "summary": "",
-      "published": "Sat, 26 Dec 2026 18:05",
-      "url": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnewcastle-united-vs-manchester-city%2Flive%2F559612",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man City",
-        "Newcastle"
-      ],
-      "title_vi": "Man City beat Newcastle despite Donnarumma error LIVE on Sky!",
       "summary_vi": ""
     },
     {
@@ -1545,6 +1512,44 @@
       ],
       "title_vi": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
       "summary_vi": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis"
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
+      "summary": "Enzo Maresca has said he will consider dropping Gianluigi Donnarumma after the Manchester City goalkeeper made another error to gift Newcastle United an equaliser during City's 2-1 win on Tyneside.",
+      "published": "2026-12-26 23:40",
+      "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886794%2Fgianluigi-donnarumma-man-city",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Man City",
+        "Newcastle"
+      ],
+      "title_vi": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
+      "summary_vi": "Enzo Maresca has said he will consider dropping Gianluigi Donnarumma after the Manchester City goalkeeper made another error to gift Newcastle United an equaliser during City's 2-1 win on Tyneside."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
+      "summary": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle.",
+      "published": "2026-12-26 22:58",
+      "url": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886875%2Fxabi-alonso-frank-lampard-chelsea-liverpool",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Liverpool",
+        "Bayer Leverkusen"
+      ],
+      "title_vi": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
+      "summary_vi": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle."
     }
   ]
 }
