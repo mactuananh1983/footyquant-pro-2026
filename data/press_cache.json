@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T15:58:53Z",
-  "updated_at_local": "27/12/2026 15:58:53",
+  "updated_at_utc": "2026-12-27T16:29:33Z",
+  "updated_at_local": "27/12/2026 16:29:33",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -893,6 +893,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
+      "summary": "Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
+      "published": "Sun, 27 Dec 2026 16:00",
+      "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fcoventry-city-vs-chelsea%2Freport%2F559605",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Coventry"
+      ],
+      "title_vi": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
+      "summary_vi": "Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Dorgu starts for Man Utd but Cunha absent vs Forest LIVE!",
       "summary": "",
       "published": "Sun, 27 Dec 2026 14:55",
@@ -911,7 +929,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Joao Pedro scores hat-trick in Chelsea win at Coventry LIVE!",
+      "title": "Reaction as Joao Pedro scores hat-trick in Chelsea win LIVE!",
       "summary": "",
       "published": "Sun, 27 Dec 2026 12:00",
       "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
@@ -919,10 +937,9 @@
       "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
-        "Chelsea",
-        "Coventry"
+        "Chelsea"
       ],
-      "title_vi": "Joao Pedro scores hat-trick in Chelsea win at Coventry LIVE!",
+      "title_vi": "Reaction as Joao Pedro scores hat-trick in Chelsea win LIVE!",
       "summary_vi": ""
     },
     {
@@ -1032,33 +1049,33 @@
       "summary_vi": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\"."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
-      "summary": "Highlights from the Premier League match between Newcastle and Manchester City.",
-      "published": "Sat, 26 Dec 2026 22:15",
-      "url": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13627748%2Fnewcastle-1-2-manchester-city-premier-league-highlights",
-      "sentiment": 0.0,
+      "title": "Manchester United v Nottingham Forest: Premier League – live",
+      "summary": "⚽️ Premier League updates from 4.30pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Tim The mailbag is warming up. “With so many Clint Eastwood movies on here (in USA USA USA) over Christmas,” says Justin Kavanagh, “ finally we get a good comedy to watch in this festive season. Go ahead Harry, make my day.",
+      "published": "Sun, 27 Dec 2026 16:17",
+      "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F27%2Fmanchester-united-v-nottingham-forest-premier-league-live",
+      "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
-        "Man City",
-        "Newcastle"
+        "Man Utd",
+        "Nott'm Forest"
       ],
-      "title_vi": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
-      "summary_vi": "Highlights from the Premier League match between Newcastle and Manchester City."
+      "title_vi": "Manchester United v Nottingham Forest: Premier League – live",
+      "summary_vi": "⚽️ Premier League updates from 4.30pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Tim The mailbag is warming up. “With so many Clint Eastwood movies on here (in USA USA USA) over Christmas,” says Justin Kavanagh, “ finally we get a good comedy to watch in this festive season. Go ahead Harry, make my day."
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Coventry City v Chelsea: Premier League – live",
-      "summary": "⚽️ Premier League updates from 2pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Michael Frank Lampard , Coventry manager, has also spoken pre-match. Rudoni is struggling with a knock to his shoulder, but fit enough for the bench: Rudoni had his shoulder operated on in the summer and he took a big bang on ",
-      "published": "Sun, 27 Dec 2026 15:44",
+      "title": "Coventry 1-3 Chelsea: Premier League – as it happened",
+      "summary": "Joao Pedro hit a hat-trick on his first Chelsea start for two months as Frank Lampard struggled against his former side ⚽️ Premier League table | Top scorers Frank Lampard , Coventry manager, has also spoken pre-match. Rudoni is struggling with a knock to his shoulder, but fit enough for the bench: Rudoni had his shoul",
+      "published": "Sun, 27 Dec 2026 16:17",
       "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F27%2Fcoventry-city-v-chelsea-premier-league-live",
-      "sentiment": 0.2,
+      "sentiment": 0.0,
       "injury_alert": true,
       "teams": [
         "Bournemouth",
@@ -1068,27 +1085,8 @@
         "Nott'm Forest",
         "Sunderland"
       ],
-      "title_vi": "Coventry City v Chelsea: Premier League – live",
-      "summary_vi": "⚽️ Premier League updates from 2pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Michael Frank Lampard , Coventry manager, has also spoken pre-match. Rudoni is struggling with a knock to his shoulder, but fit enough for the bench: Rudoni had his shoulder operated on in the summer and he took a big bang on"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Manchester United v Nottingham Forest: Premier League – live",
-      "summary": "⚽️ Premier League updates from 4.30pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Tim That United formation may not be 4-2-3-1, though the team sheet released by the club suggested it was. It could be 4-D-2, with Mainoo at the base of the diamond, Mount and Tielemans in mid-mid, Fernandes in front of the",
-      "published": "Sun, 27 Dec 2026 15:44",
-      "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F27%2Fmanchester-united-v-nottingham-forest-premier-league-live",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Man Utd",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Manchester United v Nottingham Forest: Premier League – live",
-      "summary_vi": "⚽️ Premier League updates from 4.30pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Tim That United formation may not be 4-2-3-1, though the team sheet released by the club suggested it was. It could be 4-D-2, with Mainoo at the base of the diamond, Mount and Tielemans in mid-mid, Fernandes in front of the"
+      "title_vi": "Coventry 1-3 Chelsea: Premier League – as it happened",
+      "summary_vi": "Joao Pedro hit a hat-trick on his first Chelsea start for two months as Frank Lampard struggled against his former side ⚽️ Premier League table | Top scorers Frank Lampard , Coventry manager, has also spoken pre-match. Rudoni is struggling with a knock to his shoulder, but fit enough for the bench: Rudoni had his shoul"
     },
     {
       "outlet": "The Guardian Football",
@@ -1243,6 +1241,59 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+      "summary": "Managers and sporting directors spend countless hours fine-tuning the kind of admirable rebuild Aston Villa have undergone this season. Such overhauls are hazardous and it is part of the reason why the future king is not alone among Villa supporters in suggesting Unai Emery might warrant a statue outside the club’s sta",
+      "published": "Sat, 26 Dec 2026 14:49",
+      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Faston-villa-leeds-premier-league-match-report",
+      "sentiment": 0.33,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Leeds United"
+      ],
+      "title_vi": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+      "summary_vi": "Managers and sporting directors spend countless hours fine-tuning the kind of admirable rebuild Aston Villa have undergone this season. Such overhauls are hazardous and it is part of the reason why the future king is not alone among Villa supporters in suggesting Unai Emery might warrant a statue outside the club’s sta"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford",
+      "summary": "Sone Aluko, Ipswich’s interim manager, said he was proud of his team after their hard-fought draw against Brentford. It was the first time in 36 top-flight encounters Ipswich had not conceded, in the first game in charge for the first-team coach after Gary O’Neil’s departure last Sunday . Ipswich almost snatched a late",
+      "published": "Sat, 26 Dec 2026 18:53",
+      "url": "https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fipswich-brentford-premier-league-match-report",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Brentford",
+        "Ipswich Town"
+      ],
+      "title_vi": "Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford",
+      "summary_vi": "Sone Aluko, Ipswich’s interim manager, said he was proud of his team after their hard-fought draw against Brentford. It was the first time in 36 top-flight encounters Ipswich had not conceded, in the first game in charge for the first-team coach after Gary O’Neil’s departure last Sunday . Ipswich almost snatched a late"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
+      "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downwa",
+      "published": "Sat, 26 Dec 2026 17:52",
+      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fchampionship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+      "sentiment": -0.6,
+      "injury_alert": true,
+      "teams": [
+        "Wolves"
+      ],
+      "title_vi": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
+      "summary_vi": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downwa"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Harry Kane and the gamble that paid off to make him the best in the world",
       "summary": "Bayern Munich forward tops the Guardian’s list of the best male footballers in the world 2026 after another year of astonishing numbers and classy link-up play Kane beats Lamine and Mbappé to first place It might be an exaggeration to say that reaching the summit of the Guardian’s top 100 male footballers has been an i",
       "published": "Thu, 24 Dec 2026 08:05",
@@ -1298,54 +1349,18 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
-      "summary": "Managers and sporting directors spend countless hours fine-tuning the kind of admirable rebuild Aston Villa have undergone this season. Such overhauls are hazardous and it is part of the reason why the future king is not alone among Villa supporters in suggesting Unai Emery might warrant a statue outside the club’s sta",
-      "published": "Sat, 26 Dec 2026 14:49",
-      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Faston-villa-leeds-premier-league-match-report",
-      "sentiment": 0.33,
+      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis",
+      "published": "Fri, 25 Dec 2026 22:30",
+      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Funited-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Aston Villa",
-        "Leeds United"
+        "Man Utd"
       ],
-      "title_vi": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
-      "summary_vi": "Managers and sporting directors spend countless hours fine-tuning the kind of admirable rebuild Aston Villa have undergone this season. Such overhauls are hazardous and it is part of the reason why the future king is not alone among Villa supporters in suggesting Unai Emery might warrant a statue outside the club’s sta"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford",
-      "summary": "Sone Aluko, Ipswich’s interim manager, said he was proud of his team after their hard-fought draw against Brentford. It was the first time in 36 top-flight encounters Ipswich had not conceded, in the first game in charge for the first-team coach after Gary O’Neil’s departure last Sunday . Ipswich almost snatched a late",
-      "published": "Sat, 26 Dec 2026 18:53",
-      "url": "https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fipswich-brentford-premier-league-match-report",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Ipswich Town"
-      ],
-      "title_vi": "Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford",
-      "summary_vi": "Sone Aluko, Ipswich’s interim manager, said he was proud of his team after their hard-fought draw against Brentford. It was the first time in 36 top-flight encounters Ipswich had not conceded, in the first game in charge for the first-team coach after Gary O’Neil’s departure last Sunday . Ipswich almost snatched a late"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
-      "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downwa",
-      "published": "Sat, 26 Dec 2026 17:52",
-      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fchampionship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
-      "sentiment": -0.6,
-      "injury_alert": true,
-      "teams": [
-        "Wolves"
-      ],
-      "title_vi": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
-      "summary_vi": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downwa"
+      "title_vi": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "summary_vi": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis"
     },
     {
       "outlet": "The Guardian Football",
@@ -1369,18 +1384,56 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis",
-      "published": "Fri, 25 Dec 2026 22:30",
-      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Funited-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "sentiment": 0.0,
+      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+      "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leave as he undergoes chemotherapy treatment",
+      "published": "Thu, 24 Dec 2026 12:05",
+      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fnorwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+      "sentiment": 1.0,
       "injury_alert": false,
       "teams": [
-        "Man Utd"
+        "West Ham"
       ],
-      "title_vi": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "summary_vi": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis"
+      "title_vi": "Norwich bổ nhiệm Tomasson đến cuối mùa giải sau khi Clement bị chẩn đoán ung thư",
+      "summary_vi": "Tomasson đã không làm việc kể từ khi bị Thụy Điển sa thải. Ông từng huấn luyện ở Championship với Blackburn. Norwich đã bổ nhiệm Jon Dahl Tomasson làm HLV trưởng của họ trong phần còn lại của mùa giải sau khi Philippe Clement được chẩn đoán mắc bệnh ung thư. Clement, 52 tuổi, đang trong thời gian nghỉ phép kéo dài để điều trị bằng hóa trị"
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Premier League live updates: Struggling Man United host Forest after Chelsea win",
+      "summary": "Man United will try to get off the foot of the table vs. Nottingham Forest. Earlier, Chelsea's João Pedro scored a hat trick in a 3-1 win against Coventry, but went off injured. Join ESPN for updates.",
+      "published": "2026-12-27 16:15",
+      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851408%2Fpremier-league-live-updates-man-united-chelsea-arsenal",
+      "sentiment": 0.0,
+      "injury_alert": true,
+      "teams": [
+        "Chelsea",
+        "Coventry",
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Premier League live updates: Struggling Man United host Forest after Chelsea win",
+      "summary_vi": "Man United will try to get off the foot of the table vs. Nottingham Forest. Earlier, Chelsea's João Pedro scored a hat trick in a 3-1 win against Coventry, but went off injured. Join ESPN for updates."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Chelsea's João Pedro nets sublime hat-trick on return to sink Coventry",
+      "summary": "João Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
+      "published": "2026-12-27 16:03",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401878736",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401878736",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Coventry"
+      ],
+      "title_vi": "Chelsea's João Pedro nets sublime hat-trick on return to sink Coventry",
+      "summary_vi": "João Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1418,24 +1471,6 @@
       ],
       "title_vi": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
       "summary_vi": "Manchester United forward Marcus Rashford is being tracked by Bayern for a January move. Transfer Talk has the latest."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Premier League live updates: João Pedro hits hat trick, leaves injured, in Chelsea win",
-      "summary": "Chelsea striker João Pedro returned to the side and scored a hat trick in a 3-1 win against Frank Lampard's Coventry City, but then went off injured. Join ESPN for live updates.",
-      "published": "2026-12-27 15:53",
-      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851408%2Fpremier-league-live-updates-man-united-chelsea-arsenal",
-      "sentiment": 0.33,
-      "injury_alert": true,
-      "teams": [
-        "Chelsea",
-        "Coventry"
-      ],
-      "title_vi": "Premier League live updates: João Pedro hits hat trick, leaves injured, in Chelsea win",
-      "summary_vi": "Chelsea striker João Pedro returned to the side and scored a hat trick in a 3-1 win against Frank Lampard's Coventry City, but then went off injured. Join ESPN for live updates."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1526,44 +1561,6 @@
       ],
       "title_vi": "Fjørtoft: Donnarumma is making unbelievable mistakes for Man City",
       "summary_vi": "Jan Åge Fjørtoft expresses his concerns over Gianluigi Donnarumma's major error against Newcastle in the Premier League."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
-      "summary": "Enzo Maresca has said he will consider dropping Gianluigi Donnarumma after the Manchester City goalkeeper made another error to gift Newcastle United an equaliser during City's 2-1 win on Tyneside.",
-      "published": "2026-12-26 23:40",
-      "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886794%2Fgianluigi-donnarumma-man-city",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Man City",
-        "Newcastle"
-      ],
-      "title_vi": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
-      "summary_vi": "Enzo Maresca has said he will consider dropping Gianluigi Donnarumma after the Manchester City goalkeeper made another error to gift Newcastle United an equaliser during City's 2-1 win on Tyneside."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
-      "summary": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle.",
-      "published": "2026-12-26 22:58",
-      "url": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886875%2Fxabi-alonso-frank-lampard-chelsea-liverpool",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Liverpool",
-        "Bayer Leverkusen"
-      ],
-      "title_vi": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
-      "summary_vi": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle."
     }
   ]
 }
