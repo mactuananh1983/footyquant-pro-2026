@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T08:32:36Z",
-  "updated_at_local": "27/12/2026 08:32:36",
+  "updated_at_utc": "2026-12-27T09:26:42Z",
+  "updated_at_local": "27/12/2026 09:26:42",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -1084,93 +1084,28 @@
       "summary_vi": "Huấn luyện viên của Liverpool, Andoni Iraola, nói rằng trọng tài Darren England \"đã mắc rất nhiều sai lầm liên tiếp\" trong tình huống khiến Joe Gomez buộc phải rời sân trước khi Hull City ghi bàn gỡ hòa gây tranh cãi."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "West Ham latest: Parker sees positives despite draw with Norwich",
-      "summary": "",
-      "published": "Mon, 21 Dec 2026 14:40",
-      "url": "https://www.skysports.com/football/live-blog/12040/13210475/west-ham-latest-news",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13210475%2Fwest-ham-latest-news",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "West Ham"
-      ],
-      "title_vi": "Mới nhất của West Ham: Parker nhìn thấy những mặt tích cực dù hòa với Norwich",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
-      "summary": "A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
-      "published": "Sun, 27 Dec 2026 07:03",
-      "url": "https://www.skysports.com/football/news/12040/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627669%2Falvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Brighton",
-        "Fulham"
-      ],
-      "title_vi": "'Đó không phải là đội của tôi, đó không phải là cầu thủ của tôi' Arbeloa nói khi người hâm mộ kêu gọi sa thải",
-      "summary_vi": "Alvaro Arbeloa bất chấp cho biết ông đã không nhìn thấy các cầu thủ hoặc đội của mình trong trận thua 0-4 của Fulham trước Brighton, kết thúc bằng việc người hâm mộ gọi đầu ông."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Spurs latest: 'Forwards need Maddison levels of confidence,' says De Zerbi",
-      "summary": "",
-      "published": "Sat, 26 Dec 2026 08:28",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13025489%2Ftottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Tottenham"
-      ],
-      "title_vi": "Mới nhất của Spurs: 'Tiền đạo cần mức độ tự tin của Maddison', De Zerbi nói",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Brentford latest: Balcombe gives emotional interview after PL debut",
-      "summary": "",
-      "published": "Wed, 23 Dec 2026 15:00",
-      "url": "https://www.skysports.com/football/live-blog/12040/13279280/brentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13279280%2Fbrentford-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford"
-      ],
-      "title_vi": "Brentford mới nhất: Balcombe trả lời phỏng vấn đầy cảm xúc sau trận ra mắt PL",
-      "summary_vi": ""
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
-      "summary": "⚽ Latest news and interviews ahead of the action ⚽ Get in touch | Premier League table | Top scorers Here’s the Premier League table following the Boxing Day action. And the Golden Boot, too. Continue reading...",
-      "published": "Sun, 27 Dec 2026 08:19",
+      "summary": "⚽ Latest news and interviews ahead of the action ⚽ Get in touch | Premier League table | Top scorers James Maddison’s return to scoring form is being leaned on heavily by Tottenham. Bournemouth are on another streak, this time it’s a winless streak. This was a game to boost the argument that the Premier League has been",
+      "published": "Sun, 27 Dec 2026 09:13",
       "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F27%2Fmanchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
-      "sentiment": 1.0,
+      "sentiment": 0.4,
       "injury_alert": false,
       "teams": [
         "Arsenal",
+        "Bournemouth",
+        "Brighton",
         "Crystal Palace",
+        "Fulham",
         "Man Utd",
-        "Nott'm Forest"
+        "Nott'm Forest",
+        "Tottenham"
       ],
       "title_vi": "Trận đấu giữa Manchester United v Nottingham Forest, chủ nhà Palace Arsenal – trực tiếp ngày thi đấu",
-      "summary_vi": "⚽ Tin tức mới nhất và các cuộc phỏng vấn trước trận đấu ⚽ Liên lạc | Bảng xếp hạng Premier League | Những cầu thủ ghi bàn nhiều nhất Đây là bảng xếp hạng Premier League sau trận đấu Ngày tặng quà. Và Chiếc giày vàng nữa. Tiếp tục đọc..."
+      "summary_vi": "⚽ Tin tức mới nhất và các cuộc phỏng vấn trước trận đấu ⚽ Liên lạc | Bảng xếp hạng Premier League | Việc Vua phá lưới James Maddison trở lại phong độ ghi bàn đang được Tottenham trông cậy rất nhiều. Bournemouth đang có một chuỗi trận khác, lần này là chuỗi trận không thắng. Đây là trận đấu nhằm củng cố lập luận rằng Premier League đã"
     },
     {
       "outlet": "The Guardian Football",
@@ -1555,6 +1490,79 @@
       ],
       "title_vi": "Fjørtoft: Donnarumma đang mắc sai lầm khó tin cho Man City",
       "summary_vi": "Jan Åge Fjørtoft bày tỏ mối lo ngại về sai lầm nghiêm trọng của Gianluigi Donnarumma trước Newcastle ở Premier League."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
+      "summary": "Enzo Maresca has said he will consider dropping Gianluigi Donnarumma after the Manchester City goalkeeper made another error to gift Newcastle United an equaliser during City's 2-1 win on Tyneside.",
+      "published": "2026-12-26 23:40",
+      "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886794%2Fgianluigi-donnarumma-man-city",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Man City",
+        "Newcastle"
+      ],
+      "title_vi": "Enzo Maresca cho biết sẽ cân nhắc việc loại Gianluigi Donnarumma sau sai lầm của Newcastle",
+      "summary_vi": "Enzo Maresca cho biết anh sẽ cân nhắc loại Gianluigi Donnarumma sau khi thủ môn của Manchester City mắc một lỗi khác để mang về bàn gỡ hòa cho Newcastle United trong chiến thắng 2-1 của Man City trước Tyneside."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
+      "summary": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle.",
+      "published": "2026-12-26 22:58",
+      "url": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886875%2Fxabi-alonso-frank-lampard-chelsea-liverpool",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Liverpool",
+        "Bayer Leverkusen"
+      ],
+      "title_vi": "Không có ý kiến gì với Frank Lampard về chấn thương mắt cá chân năm '05 trong cuộc đụng độ Chelsea - Liverpool - Xabi Alonso",
+      "summary_vi": "Xabi Alonso cho biết anh đã chôn vùi mối thù với Frank Lampard sau pha vào bóng của cựu tiền vệ Chelsea năm 2005 khiến anh bị gãy mắt cá chân."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Arsenal's Mikel Arteta wary of 'very dangerous' Crystal Palace clash",
+      "summary": "Mikel Arteta has sounded the alarm bell ahead of Arsenal's \"very dangerous\" clash with Crystal Palace as he demanded his Premier League champions keep their foot on the gas in their quest for back-to-back titles.",
+      "published": "2026-12-26 22:52",
+      "url": "https://www.espn.com/soccer/story/_/id/50886962/arsenal-mikel-arteta-crystal-palace",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886962%2Farsenal-mikel-arteta-crystal-palace",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "title_vi": "Mikel Arteta của Arsenal cảnh giác với cuộc đụng độ Crystal Palace 'rất nguy hiểm'",
+      "summary_vi": "Mikel Arteta đã gióng lên hồi chuông cảnh báo trước cuộc đụng độ \"rất nguy hiểm\" của Arsenal với Crystal Palace khi anh yêu cầu nhà vô địch Premier League của mình tiếp tục nỗ lực tìm kiếm các danh hiệu liên tiếp."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Mikel Arteta hints at January transfers: 'Risky' to rely on players staying fit",
+      "summary": "Mikel Arteta has hinted that Arsenal will actively look to strengthen in the January transfer market after suggesting it would be \"risky\" to rely on players staying fit in the second half of the season.",
+      "published": "2026-12-27 09:19",
+      "url": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50872589%2Farsenal-mikel-arteta-transfers",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "Mikel Arteta gợi ý về kỳ chuyển nhượng tháng 1: 'Rủi ro' khi trông cậy vào các cầu thủ luôn khỏe mạnh",
+      "summary_vi": "Mikel Arteta đã ám chỉ rằng Arsenal sẽ tích cực tìm cách tăng cường sức mạnh trên thị trường chuyển nhượng tháng 1 sau khi cho rằng sẽ là \"rủi ro\" nếu dựa vào các cầu thủ giữ được phong độ tốt trong nửa sau của mùa giải."
     }
   ]
 }
