@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T18:25:56Z",
-  "updated_at_local": "27/12/2026 18:25:56",
+  "updated_at_utc": "2026-12-27T19:12:42Z",
+  "updated_at_local": "27/12/2026 19:12:42",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -215,6 +215,24 @@
       ],
       "title_vi": "Raphinha thách thức kỷ lục của Messi, Rivaldo",
       "summary_vi": "Từ chỗ chật vật tìm suất đá chính tại Barca, Raphinha đang thăng hoa trong vai trò trung phong, hướng đến những kỷ lục của những huyền thoại Lionel Messi và Rivaldo."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Rashford on target in vital Man Utd win - how they rated at Old Trafford",
+      "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+      "published": "Sun, 27 Dec 2026 18:24",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcwyvv44ddpyqo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Rashford ghi bàn trong chiến thắng quan trọng của Man Utd - cách họ đánh giá ở Old Trafford",
+      "summary_vi": "Youri Tielemans và Marcus Rashford ghi bàn trong chiến thắng của Manchester United trước Nottingham Forest - đây là cách các cầu thủ đánh giá tại Old Trafford."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -674,24 +692,6 @@
       "summary_vi": "Hull leo lên vị trí thứ sáu tại Premier League sau khi tận dụng hai lỗi trong hiệp một để đánh bại Tottenham 2-0, kéo dài chuỗi trận bất bại của họ lên năm trận. Thủ môn Antonin Kinsky đá phản lưới nhà ở phút thứ 10, sau đó là quả phạt đền của Oli McBurnie sau pha dùng tay chạm bóng của Mohammed Kudus."
     },
     {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
-      "summary": "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace.",
-      "published": "Sun, 13 Dec 2026 21:37",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcr5y199ld370o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Crystal Palace",
-        "Man Utd"
-      ],
-      "title_vi": "Man Utd ở lại khu vực xuống hạng sau thất bại trước đội cuối bảng Palace",
-      "summary_vi": "Manchester United vẫn nằm trong khu vực xuống hạng của Premier League sau khi cú đúp của Jean-Philippe Mateta mang về chiến thắng vô giá cho câu lạc bộ cuối bảng Crystal Palace."
-    },
-    {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
       "tier": "Tier 1 • Châu Âu",
       "lang": "en",
@@ -893,6 +893,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Rashford to the rescue as Man Utd win to move out of drop zone",
+      "summary": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
+      "published": "Sun, 27 Dec 2026 18:30",
+      "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fmanchester-united-vs-nottingham-forest%2Freport%2F559611",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Rashford được giải cứu khi Man Utd giành chiến thắng để thoát khỏi khu vực rớt hạng",
+      "summary_vi": "Marcus Rashford đã đến hỗ trợ câu lạc bộ thời thơ ấu của anh ấy để ghi bàn trong chiến thắng quý giá 2-0 trước Nottingham Forest khi Manchester United vươn lên từ cuối bảng để thoát khỏi nanh vuốt của khu vực xuống hạng."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Alonso says Joao Pedro among world's best strikers and gives injury update",
       "summary": "Chelsea manager Xabi Alonso labelled Joao Pedro one of the world's best strikers as he marked his first start after two months out with a hat-trick in their 3-1 win at Coventry - but issued a word of caution over a potential knock.",
       "published": "Sun, 27 Dec 2026 17:13",
@@ -912,7 +930,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Dowman starts for Arsenal against Crystal Palace LIVE!",
+      "title": "Crystal Palace vs Arsenal LIVE! & highlights",
       "summary": "",
       "published": "Sun, 27 Dec 2026 17:15",
       "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606",
@@ -923,7 +941,7 @@
         "Arsenal",
         "Crystal Palace"
       ],
-      "title_vi": "Dowman đá chính cho Arsenal trong trận gặp Crystal Palace TRỰC TIẾP!",
+      "title_vi": "Crystal Palace vs Arsenal TRỰC TIẾP! & điểm nổi bật",
       "summary_vi": ""
     },
     {
@@ -948,18 +966,18 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Man Utd score two quick-fire goals to lead Forest LIVE!",
+      "title": "Man Utd out of bottom three after beating Forest LIVE!",
       "summary": "",
       "published": "Sun, 27 Dec 2026 14:55",
       "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fmanchester-united-vs-nottingham-forest%2Flive%2F559611",
-      "sentiment": 0.0,
+      "sentiment": -0.5,
       "injury_alert": false,
       "teams": [
         "Man Utd",
         "Nott'm Forest"
       ],
-      "title_vi": "Man Utd ghi hai bàn thắng chớp nhoáng để dẫn trước Forest LIVE!",
+      "title_vi": "Man Utd bị loại khỏi nhóm cuối bảng sau khi đánh bại Forest LIVE!",
       "summary_vi": ""
     },
     {
@@ -1016,80 +1034,61 @@
       "summary_vi": "Cú đá phạt thú vị ở hiệp hai của Jordi Altena là đủ để Hearts dẫn trước Hibs với tỷ số 1-0 trong trận derby Edinburgh đầy tranh chấp chặt chẽ tại Tynecastle."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Joao Pedro opens scoring after Chelsea carve through Coventry defence",
-      "summary": "Joao Pedro scores early on to silence the home crowd and give Chelsea a 1-0 lead.",
-      "published": "Sun, 27 Dec 2026 14:12",
-      "url": "https://www.skysports.com/watch/video/13627843/goal-j-pedro-7-coventry-0-1-chelsea",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13627843%2Fgoal-j-pedro-7-coventry-0-1-chelsea",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Coventry"
-      ],
-      "title_vi": "Joao Pedro mở tỉ số sau khi Chelsea chọc thủng hàng phòng ngự Coventry",
-      "summary_vi": "Joao Pedro ghi bàn sớm khiến khán giả nhà im lặng và đưa Chelsea dẫn trước 1-0."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Manchester United v Nottingham Forest: Premier League – live",
-      "summary": "⚽️ Premier League updates from 4.30pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Tim The mailbag is warming up. “With so many Clint Eastwood movies on here (in USA USA USA) over Christmas,” says Justin Kavanagh, “ finally we get a good comedy to watch in this festive season. Go ahead Harry, make my day.",
-      "published": "Sun, 27 Dec 2026 18:14",
-      "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F27%2Fmanchester-united-v-nottingham-forest-premier-league-live",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Manchester United v Nottingham Forest: Premier League – trực tiếp",
-      "summary_vi": "⚽️ Cập nhật Premier League từ 4h30 chiều GMT bắt đầu ⚽️ Bảng xếp hạng Premier League | Vua phá lưới | Email Tim Túi thư đang nóng lên. Justin Kavanagh nói: \"Với rất nhiều phim của Clint Eastwood được chiếu ở đây (ở Mỹ, Mỹ) trong dịp Giáng sinh, \"cuối cùng thì chúng ta cũng có được một bộ phim hài hay để xem trong mùa lễ hội này. Tiếp tục đi Harry, chúc tôi có một ngày vui vẻ.\""
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Crystal Palace v Arsenal: Premier League – live",
-      "summary": "⚽️ Premier League updates from 7pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Scott Arsenal make four changes to their starting line-up following the 3-2 home win over Manchester United. William Saliba, Riccardo Calafiori, Mikel Merino and Max Dowman – who only turns 17 on New Year’s Eve – are in; Piero",
-      "published": "Sun, 27 Dec 2026 18:11",
+      "summary": "⚽️ Premier League updates from 7pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Scott Pre-match postbag. “Welcome to Manchester United’s most important game of the season so far” – Dave Estherby “There is a vibe in the air – perhaps not very Christmassy – of neutrals sending thoughts and prayers to Crysta",
+      "published": "Sun, 27 Dec 2026 18:55",
       "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F27%2Fcrystal-palace-v-arsenal-premier-league-live",
-      "sentiment": -0.2,
-      "injury_alert": true,
+      "sentiment": 1.0,
+      "injury_alert": false,
       "teams": [
         "Arsenal",
         "Crystal Palace",
-        "Man Utd",
-        "Sunderland"
+        "Man Utd"
       ],
       "title_vi": "Crystal Palace v Arsenal: Premier League – trực tiếp",
-      "summary_vi": "⚽️ Cập nhật Premier League từ 7 giờ tối GMT bắt đầu ⚽️ Bảng xếp hạng Premier League | Vua phá lưới | Scott Arsenal thực hiện bốn thay đổi trong đội hình xuất phát sau chiến thắng 3-2 trên sân nhà trước Manchester United. William Saliba, Riccardo Calafiori, Mikel Merino và Max Dowman – những người chỉ bước sang tuổi 17 vào đêm giao thừa – tham gia; Piero"
+      "summary_vi": "⚽️ Cập nhật Premier League từ 7 giờ tối GMT bắt đầu ⚽️ Bảng xếp hạng Premier League | Vua phá lưới | Gửi email cho Scott Túi bưu phẩm trước trận đấu. “Chào mừng đến với trận đấu quan trọng nhất mùa giải của Manchester United cho đến nay” – Dave Estherby “Có một bầu không khí - có lẽ không giống Giáng sinh lắm - khi những người trung lập gửi suy nghĩ và lời cầu nguyện đến Crysta"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest",
+      "summary": "Marcus Rashford’s first goal for Manchester United for more than two years came on 51 minutes, sealed a third league victory of the season, and lifted Mauricio Pochettino’s team off the bottom. The last time the forward from Wythenshawe scored was in a 4-0 win against Everton here when Ruben Amorim was in charge, on 1 ",
+      "published": "Sun, 27 Dec 2026 18:40",
+      "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F27%2Fmanchester-united-nottingham-forest-premier-league-match-report",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Manchester United đứng cuối bảng sau khi Tielemans và Rashford đánh bại Nottingham Forest",
+      "summary_vi": "Bàn thắng đầu tiên của Marcus Rashford cho Manchester United trong hơn hai năm đến ở phút 51, đánh dấu chiến thắng thứ ba trong mùa giải và đưa đội bóng của Mauricio Pochettino thoát khỏi nhóm cuối bảng. Lần cuối cùng tiền đạo của Wythenshawe ghi bàn là trong chiến thắng 4-0 trước Everton tại đây khi Ruben Amorim dẫn dắt, vào ngày 1/1."
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
-      "summary": "For João Pedro, a devastating hat-trick on his return to the Chelsea starting lineup was potentially bittersweet. A couple of minutes after netting his third of the afternoon, the No 9 was grounded by injury and required medical treatment before heading down the tunnel after a brief word with Xabi Alonso. The Brazilian",
+      "summary": "For João Pedro, a hat-trick on his return to the Chelsea starting lineup was somewhat bittersweet. A couple of minutes after scoring his third of the game, the No 9 was grounded by a knee injury and required medical treatment before heading down the tunnel after a brief word with his manager, Xabi Alonso. The Brazilian",
       "published": "Sun, 27 Dec 2026 16:07",
       "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F27%2Fcoventry-chelsea-premier-league-match-report",
-      "sentiment": -0.2,
+      "sentiment": -0.33,
       "injury_alert": true,
       "teams": [
         "Chelsea",
         "Coventry",
-        "Man City",
         "Bayer Leverkusen"
       ],
       "title_vi": "João Pedro lập hat-trick nhưng lại dính chấn thương trong trận Chelsea đánh bại Coventry",
-      "summary_vi": "Đối với João Pedro, cú hat-trick hủy diệt khi anh trở lại đội hình xuất phát của Chelsea có thể là một điều buồn vui lẫn lộn. Vài phút sau khi ghi bàn thứ ba trong buổi chiều, số 9 phải nghỉ thi đấu vì chấn thương và phải điều trị y tế trước khi đi xuống đường hầm sau cuộc nói chuyện ngắn gọn với Xabi Alonso. người Brazil"
+      "summary_vi": "Đối với João Pedro, cú hat-trick trong ngày trở lại đội hình xuất phát của Chelsea có phần buồn vui lẫn lộn. Vài phút sau khi ghi bàn thứ ba của trận đấu, số 9 phải nghỉ thi đấu vì chấn thương đầu gối và phải điều trị y tế trước khi đi xuống đường hầm sau cuộc nói chuyện ngắn gọn với huấn luyện viên Xabi Alonso. người Brazil"
     },
     {
       "outlet": "The Guardian Football",
@@ -1261,18 +1260,20 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
-      "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downwa",
-      "published": "Sat, 26 Dec 2026 17:52",
-      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fchampionship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
-      "sentiment": -0.6,
-      "injury_alert": true,
+      "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
+      "summary": "It will not have escaped Roberto De Zerbi’s attention that the other lot in north London see nothing wrong with grinding out a forgettable 1-0 win every now and then. Sometimes, the result is all that counts and, as much as part of the remit at Tottenham is to play attractive football, supporters traumatised by some fa",
+      "published": "Sat, 26 Dec 2026 17:11",
+      "url": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Ftottenham-bournemouth-premier-league-match-report",
+      "sentiment": 0.5,
+      "injury_alert": false,
       "teams": [
-        "Wolves"
+        "Arsenal",
+        "Bournemouth",
+        "Tottenham"
       ],
-      "title_vi": "Vòng chung kết: Đội đầu bảng Middlesbrough bị đánh bại; Wolves bị Swansea cầm chân",
-      "summary_vi": "Boro thua 0-1 trước Sheffield United; Wolves 2-2 Swansea Birmingham thắng sân khách; Phim kinh dị ghi 8 bàn tại Portsmouth Kim Hellberg thừa nhận các cầu thủ Middlesbrough của ông “không đủ giỏi” khi đội dẫn đầu thất bại 0-1 trước Sheffield United tại Bramall Lane. Ben Brereton Díaz ghi bàn thắng quyết định ở phút thứ 18 bằng một pha dứt điểm"
+      "title_vi": "Maddison thưởng cho Spurs ngoan cường và kéo dài chuỗi trận thắng của Bournemouth",
+      "summary_vi": "Sẽ không thoát khỏi sự chú ý của Roberto De Zerbi rằng các đội khác ở phía bắc London thấy không có gì sai khi thỉnh thoảng giành được chiến thắng đáng quên 1-0. Đôi khi, kết quả là tất cả những gì quan trọng và, một phần trong nỗ lực của Tottenham là chơi thứ bóng đá hấp dẫn, nhưng những cổ động viên bị tổn thương bởi một số vấn đề pháp lý."
     },
     {
       "outlet": "The Guardian Football",
@@ -1333,25 +1334,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
-      "summary": "It will not have escaped Roberto De Zerbi’s attention that the other lot in north London see nothing wrong with grinding out a forgettable 1-0 win every now and then. Sometimes, the result is all that counts and, as much as part of the remit at Tottenham is to play attractive football, supporters traumatised by some fa",
-      "published": "Sat, 26 Dec 2026 17:11",
-      "url": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Ftottenham-bournemouth-premier-league-match-report",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Bournemouth",
-        "Tottenham"
-      ],
-      "title_vi": "Maddison thưởng cho Spurs ngoan cường và kéo dài chuỗi trận thắng của Bournemouth",
-      "summary_vi": "Sẽ không thoát khỏi sự chú ý của Roberto De Zerbi rằng các đội khác ở phía bắc London thấy không có gì sai khi thỉnh thoảng giành được chiến thắng đáng quên 1-0. Đôi khi, kết quả là tất cả những gì quan trọng và, một phần trong nỗ lực của Tottenham là chơi thứ bóng đá hấp dẫn, nhưng những cổ động viên bị tổn thương bởi một số vấn đề pháp lý."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
       "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis",
       "published": "Fri, 25 Dec 2026 22:30",
@@ -1364,6 +1346,23 @@
       ],
       "title_vi": "United đang gặp khó khăn: làm thế nào Lausanne, một câu lạc bộ Ineos khác, cũng ngồi dưới đáy",
       "summary_vi": "Manchester United không phải là đội duy nhất hướng tới phần còn lại của giải đấu – và người hâm mộ câu lạc bộ Thụy Sĩ không hài lòng. Có một bài hát thường được các cổ động viên đội khách hát tại Stade de la Tuilière, sân nhà của Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça down, c’est Lausanne, c’est Lausanne.” người Thụy Sĩ"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
+      "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downwa",
+      "published": "Sat, 26 Dec 2026 17:52",
+      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fchampionship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+      "sentiment": -0.6,
+      "injury_alert": true,
+      "teams": [
+        "Wolves"
+      ],
+      "title_vi": "Vòng chung kết: Đội đầu bảng Middlesbrough bị đánh bại; Wolves bị Swansea cầm chân",
+      "summary_vi": "Boro thua 0-1 trước Sheffield United; Wolves 2-2 Swansea Birmingham thắng sân khách; Phim kinh dị ghi 8 bàn tại Portsmouth Kim Hellberg thừa nhận các cầu thủ Middlesbrough của ông “không đủ giỏi” khi đội dẫn đầu thất bại 0-1 trước Sheffield United tại Bramall Lane. Ben Brereton Díaz ghi bàn thắng quyết định ở phút thứ 18 bằng một pha dứt điểm"
     },
     {
       "outlet": "The Guardian Football",
@@ -1404,19 +1403,38 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "Premier League live updates: Man United seize control vs. Forest",
-      "summary": "Youri Tielemans struck first for Man United, who would move out of the relegation places with a win over Nottingham Forest. Join ESPN for updates.",
-      "published": "2026-12-27 18:13",
-      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851408%2Fpremier-league-live-updates-man-united-chelsea-arsenal",
+      "title": "Alonso: Fofana should apologise to Chelsea fans for his mistakes",
+      "summary": "Chelsea manager Xabi Alonso believes Wesley Fofana needs to apologise to the Chelsea fans after getting booed in Chelsea's 3-1 victory over Coventry City in the Premier League.",
+      "published": "2026-12-27 18:32",
+      "url": "https://www.espn.com/video/clip/_/id/50892651/fofana-apologise-chelsea-fans-mistakes",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50892651%2Ffofana-apologise-chelsea-fans-mistakes",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Coventry",
+        "Bayer Leverkusen"
+      ],
+      "title_vi": "Alonso: Fofana nên xin lỗi người hâm mộ Chelsea vì những sai lầm của mình",
+      "summary_vi": "Huấn luyện viên Chelsea Xabi Alonso tin rằng Wesley Fofana cần phải xin lỗi người hâm mộ Chelsea sau khi bị la ó trong chiến thắng 3-1 của Chelsea trước Coventry City ở Premier League."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Man United move out of relegation zone with 2-0 win over Nottingham Forest",
+      "summary": "Marcus Rashford's first Manchester United goal in more than two years helped Mauricio Pochettino's side beat Nottingham Forest to move off the bottom and out of the Premier League relegation zone.",
+      "published": "2026-12-27 18:41",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879195",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401879195",
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
         "Man Utd",
         "Nott'm Forest"
       ],
-      "title_vi": "Cập nhật trực tiếp Ngoại hạng Anh: Man United giành quyền kiểm soát vs Forest",
-      "summary_vi": "Youri Tielemans ghi bàn đầu tiên cho Man United, đội sẽ thoát khỏi vị trí xuống hạng với chiến thắng trước Nottingham Forest. Tham gia ESPN để cập nhật."
+      "title_vi": "Man United thoát khỏi khu vực xuống hạng với chiến thắng 2-0 trước Nottingham Forest",
+      "summary_vi": "Bàn thắng đầu tiên của Marcus Rashford sau hơn 2 năm giúp đoàn quân của Mauricio Pochettino đánh bại Nottingham Forest để thoát khỏi nhóm cuối bảng và thoát khỏi khu vực xuống hạng Premier League."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1424,7 +1442,7 @@
       "lang": "en",
       "title": "Man United fans turn Old Trafford green and gold in latest protest against ownership",
       "summary": "Thousands of Manchester United fans turned the inside of Old Trafford green and gold on Sunday in their latest protest against the club's ownership.",
-      "published": "2026-12-27 17:10",
+      "published": "2026-12-27 18:38",
       "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50892088%2Fman-united-protests-glazers-ownership-green-gold",
       "sentiment": 0.0,
@@ -1543,24 +1561,6 @@
       ],
       "title_vi": "Ellery Balcombe giữ sạch lưới trong trận ra mắt Premier League, 19 năm sau khi gia nhập Brentford",
       "summary_vi": "Thủ môn của Brentford, Ellery Balcombe, đã được ra mắt Premier League sau 19 năm kể từ khi gia nhập câu lạc bộ và giữ sạch lưới ấn tượng trong trận hòa không bàn thắng với Ipswich vào thứ Bảy."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Hislop: The referee's whistle was blown too quickly in Liverpool fixture",
-      "summary": "Shaka Hislop voices his concern over the refereeing in Hull's recent fixture vs. Liverpool, calling it 'poor officiating'.",
-      "published": "2026-12-26 23:59",
-      "url": "https://www.espn.com/video/clip/_/id/50887445/referee-whistle-was-blown-too-quickly-liverpool-fixture",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50887445%2Freferee-whistle-was-blown-too-quickly-liverpool-fixture",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Hull City",
-        "Liverpool"
-      ],
-      "title_vi": "Hislop: Trọng tài thổi còi quá nhanh ở trận đấu Liverpool",
-      "summary_vi": "Shaka Hislop bày tỏ mối quan ngại của mình về công tác trọng tài trong trận đấu gần đây của Hull với Liverpool, gọi đó là 'điều hành kém'."
     }
   ]
 }
