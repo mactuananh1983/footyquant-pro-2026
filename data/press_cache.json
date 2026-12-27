@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T11:31:43Z",
-  "updated_at_local": "27/12/2026 11:31:43",
+  "updated_at_utc": "2026-12-27T12:28:31Z",
+  "updated_at_local": "27/12/2026 12:28:31",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -1048,45 +1048,25 @@
       "summary_vi": "Bristol đã vượt lên dẫn đầu Gallagher Prem sau khi đánh bại câu lạc bộ cuối bảng Newcastle 36-14 tại Ashton Gate."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Magical Manzambi produces again as Fulham push self-destruct button",
-      "summary": "",
-      "published": "Sun, 27 Dec 2026 07:03",
-      "url": "https://www.skysports.com/football/news/12040/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627465%2Fjohan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Fulham"
-      ],
-      "title_vi": "Manzambi huyền diệu lại xuất hiện khi Fulham nhấn nút tự hủy",
-      "summary_vi": ""
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
-      "summary": "⚽ Latest news and interviews ahead of the action ⚽ Get in touch | Premier League table | Top scorers James Maddison’s return to scoring form is being leaned on heavily by Tottenham. Bournemouth are on another streak, this time it’s a winless streak. This was a game to boost the argument that the Premier League has been",
-      "published": "Sun, 27 Dec 2026 11:02",
-      "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F27%2Fmanchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
-      "sentiment": 0.4,
+      "title": "Coventry City v Chelsea: Premier League – live",
+      "summary": "⚽️ Premier League updates from 2pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Michael The Frank Lampard Derby. The Coventry manager didn’t quite have the longevity of Ron Harris and probably didn’t hit the highs of Prime Eden Hazard in terms of individual brilliance but he is still (probably) Chelsea’s ",
+      "published": "Sun, 27 Dec 2026 12:00",
+      "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F27%2Fcoventry-city-v-chelsea-premier-league-live",
+      "sentiment": 0.2,
       "injury_alert": false,
       "teams": [
-        "Arsenal",
+        "Aston Villa",
         "Bournemouth",
         "Brighton",
-        "Crystal Palace",
-        "Fulham",
-        "Man Utd",
-        "Nott'm Forest",
-        "Tottenham"
+        "Chelsea",
+        "Coventry"
       ],
-      "title_vi": "Trận đấu giữa Manchester United v Nottingham Forest, chủ nhà Palace Arsenal – trực tiếp ngày thi đấu",
-      "summary_vi": "⚽ Tin tức mới nhất và các cuộc phỏng vấn trước trận đấu ⚽ Liên lạc | Bảng xếp hạng Premier League | Việc Vua phá lưới James Maddison trở lại phong độ ghi bàn đang được Tottenham trông cậy rất nhiều. Bournemouth đang có một chuỗi trận khác, lần này là chuỗi trận không thắng. Đây là trận đấu nhằm củng cố lập luận rằng Premier League đã"
+      "title_vi": "Coventry City v Chelsea: Premier League – trực tiếp",
+      "summary_vi": "⚽️ Cập nhật Premier League từ 2 giờ chiều GMT bắt đầu ⚽️ Bảng xếp hạng Premier League | Vua phá lưới | Gửi email cho Michael Frank Lampard Derby. Huấn luyện viên của Coventry không có tuổi thọ cao như Ron Harris và có lẽ không đạt được đỉnh cao như Prime Eden Hazard về mặt cá nhân xuất sắc nhưng ông ấy (có lẽ) vẫn là của Chelsea."
     },
     {
       "outlet": "The Guardian Football",
@@ -1404,6 +1384,42 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Premier League live updates: Chelsea visit Lampard's Coventry",
+      "summary": "Chelsea visit a former legend as they look to beat Frank Lampard's Coventry City. Join ESPN for live updates from all Sunday's Premier League action.",
+      "published": "2026-12-27 12:10",
+      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851408%2Fpremier-league-live-updates-man-united-chelsea-arsenal",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Coventry"
+      ],
+      "title_vi": "Cập nhật trực tiếp Ngoại hạng Anh: Chelsea tới thăm Coventry của Lampard",
+      "summary_vi": "Chelsea đến thăm cựu huyền thoại khi họ muốn đánh bại Coventry City của Frank Lampard. Tham gia ESPN để biết thông tin cập nhật trực tiếp về tất cả các trận đấu của Premier League vào Chủ nhật."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Brighton boss Fabian Hurzeler backs Jack Hinshelwood for England call-up",
+      "summary": "Brighton boss Fabian Hurzeler backed Jack Hinshelwood to \"definitely\" earn a senior England call-up following the 21-year-old's two-goal outing against Fulham.",
+      "published": "2026-12-27 12:09",
+      "url": "https://www.espn.com/soccer/story/_/id/50890557/brighton-fabian-hurzeler-jack-hinshelwood",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50890557%2Fbrighton-fabian-hurzeler-jack-hinshelwood",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Brighton",
+        "Fulham"
+      ],
+      "title_vi": "Huấn luyện viên Brighton, Fabian Hurzeler ủng hộ Jack Hinshelwood được triệu tập vào đội tuyển Anh",
+      "summary_vi": "Huấn luyện viên của Brighton, Fabian Hurzeler đã ủng hộ Jack Hinshelwood \"chắc chắn\" được triệu tập lên đội tuyển Anh sau trận ra quân ghi hai bàn thắng của cầu thủ 21 tuổi này vào lưới Fulham."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves",
       "summary": "Real Madrid could turn to Manchester City striker Erling Haaland or Bayern Munich winger Michael Olise if Vinícius Júnior leaves the Bernabeu. Transfer Talk has the latest.",
       "published": "2026-12-27 11:26",
@@ -1418,24 +1434,6 @@
       ],
       "title_vi": "Tin đồn chuyển nhượng, tin tức: Real Madrid muốn Haaland, Olise nếu Vinícius Júnior ra đi",
       "summary_vi": "Real Madrid có thể chuyển hướng sang tiền đạo Erling Haaland của Manchester City hoặc cầu thủ chạy cánh Michael Olise của Bayern Munich nếu Vinícius Júnior rời Bernabeu. Transfer Talk có bản mới nhất."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Premier League live updates: Chelsea visit Lampard's Coventry",
-      "summary": "Chelsea visit a former legend as they look to beat Frank Lampard's Coventry City. Join ESPN for live updates from all Sunday's Premier League action.",
-      "published": "2026-12-27 10:21",
-      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851408%2Fpremier-league-live-updates-man-united-chelsea-arsenal",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Coventry"
-      ],
-      "title_vi": "Cập nhật trực tiếp Ngoại hạng Anh: Chelsea tới thăm Coventry của Lampard",
-      "summary_vi": "Chelsea đến thăm cựu huyền thoại khi họ muốn đánh bại Coventry City của Frank Lampard. Tham gia ESPN để biết thông tin cập nhật trực tiếp về tất cả các trận đấu của Premier League vào Chủ nhật."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
