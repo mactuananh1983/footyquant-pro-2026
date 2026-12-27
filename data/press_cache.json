@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T23:22:04Z",
-  "updated_at_local": "27/12/2026 23:22:04",
+  "updated_at_utc": "2026-12-27T23:56:15Z",
+  "updated_at_local": "27/12/2026 23:56:15",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,24 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Pochettino chưa xem chiến thắng là bước ngoặt của Man Utd",
+      "summary": "HLV Mauricio Pochettino cho rằng Man Utd còn nhiều điều phải cải thiện dù thắng Nottingham Forest 2-0 và thoát nhóm xuống hạng Ngoại hạng Anh.",
+      "published": "Mon, 28 Dec 2026 06:21",
+      "url": "https://vnexpress.net/pochettino-chua-xem-chien-thang-la-buoc-ngoat-cua-man-utd-5160812.html",
+      "translate_url": "https://vnexpress.net/pochettino-chua-xem-chien-thang-la-buoc-ngoat-cua-man-utd-5160812.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Pochettino chưa xem chiến thắng là bước ngoặt của Man Utd",
+      "summary_vi": "HLV Mauricio Pochettino cho rằng Man Utd còn nhiều điều phải cải thiện dù thắng Nottingham Forest 2-0 và thoát nhóm xuống hạng Ngoại hạng Anh."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -48,6 +66,60 @@
       ],
       "title_vi": "Man Utd thoát nhóm xuống hạng",
       "summary_vi": "Marcus Rashford ghi bàn đầu tiên cho Man Utd sau hơn hai năm, ấn định chiến thắng 2-0 trước Nottingham Forest ở vòng 18 Ngoại hạng Anh tối 27/12."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Fernandes, Rashford lập kỷ lục ở Man Utd",
+      "summary": "Bruno Fernandes trở thành cầu thủ Man Utd kiến tạo nhiều bàn nhất cho một đồng đội tại Ngoại hạng Anh, khi giúp Marcus Rashford lập công trước Nottingham Forest.",
+      "published": "Mon, 28 Dec 2026 06:22",
+      "url": "https://vnexpress.net/fernandes-rashford-lap-ky-luc-o-man-utd-5160813.html",
+      "translate_url": "https://vnexpress.net/fernandes-rashford-lap-ky-luc-o-man-utd-5160813.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Fernandes, Rashford lập kỷ lục ở Man Utd",
+      "summary_vi": "Bruno Fernandes trở thành cầu thủ Man Utd kiến tạo nhiều bàn nhất cho một đồng đội tại Ngoại hạng Anh, khi giúp Marcus Rashford lập công trước Nottingham Forest."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Lập hat-trick, Joao Pedro nói 'tôi đã trở lại' như Ronaldo",
+      "summary": "Sau khi lập hat-trick giúp Chelsea thắng Coventry 3-1 ở Ngoại hạng Anh, tiền đạo Joao Pedro hướng về máy quay và hét \"Tôi đã trở lại\", gợi nhớ màn ăn mừng của Cristiano Ronaldo tại World Cup 2026.",
+      "published": "Mon, 28 Dec 2026 06:18",
+      "url": "https://vnexpress.net/lap-hat-trick-joao-pedro-noi-toi-da-tro-lai-nhu-ronaldo-5160803.html",
+      "translate_url": "https://vnexpress.net/lap-hat-trick-joao-pedro-noi-toi-da-tro-lai-nhu-ronaldo-5160803.html",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Coventry"
+      ],
+      "title_vi": "Lập hat-trick, Joao Pedro nói 'tôi đã trở lại' như Ronaldo",
+      "summary_vi": "Sau khi lập hat-trick giúp Chelsea thắng Coventry 3-1 ở Ngoại hạng Anh, tiền đạo Joao Pedro hướng về máy quay và hét \"Tôi đã trở lại\", gợi nhớ màn ăn mừng của Cristiano Ronaldo tại World Cup 2026."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Arteta bực tức sau trận hòa của Arsenal",
+      "summary": "HLV Mikel Arteta yêu cầu các cầu thủ Arsenal nâng cao chất lượng thi đấu và cải thiện khả năng bảo vệ lợi thế dẫn bàn, sau trận hòa bét bảng Crystal Palace 1-1 ở vòng 17 Ngoại hạng Anh.",
+      "published": "Mon, 28 Dec 2026 06:29",
+      "url": "https://vnexpress.net/arteta-buc-tuc-sau-tran-hoa-cua-arsenal-5160815.html",
+      "translate_url": "https://vnexpress.net/arteta-buc-tuc-sau-tran-hoa-cua-arsenal-5160815.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "title_vi": "Arteta bực tức sau trận hòa của Arsenal",
+      "summary_vi": "HLV Mikel Arteta yêu cầu các cầu thủ Arsenal nâng cao chất lượng thi đấu và cải thiện khả năng bảo vệ lợi thế dẫn bàn, sau trận hòa bét bảng Crystal Palace 1-1 ở vòng 17 Ngoại hạng Anh."
     },
     {
       "outlet": "VnExpress Thể Thao",
@@ -236,21 +308,21 @@
       "summary_vi": "Jose Mourinho giúp Real Madrid cải thiện lối chơi, ổn định phòng thay đồ và phát huy năng lực của nhiều ngôi sao, nhưng vẫn gặp trở ngại lớn mang tên Barca."
     },
     {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Raphinha thách thức kỷ lục của Messi, Rivaldo",
-      "summary": "Từ chỗ chật vật tìm suất đá chính tại Barca, Raphinha đang thăng hoa trong vai trò trung phong, hướng đến những kỷ lục của những huyền thoại Lionel Messi và Rivaldo.",
-      "published": "Sat, 26 Dec 2026 00:00",
-      "url": "https://vnexpress.net/raphinha-thach-thuc-ky-luc-cua-messi-rivaldo-5160354.html",
-      "translate_url": "https://vnexpress.net/raphinha-thach-thuc-ky-luc-cua-messi-rivaldo-5160354.html",
-      "sentiment": 1.0,
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+      "published": "Sun, 27 Dec 2026 23:21",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fck86634eg437o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
-        "Barcelona"
+        "Arsenal"
       ],
-      "title_vi": "Raphinha thách thức kỷ lục của Messi, Rivaldo",
-      "summary_vi": "Từ chỗ chật vật tìm suất đá chính tại Barca, Raphinha đang thăng hoa trong vai trò trung phong, hướng đến những kỷ lục của những huyền thoại Lionel Messi và Rivaldo."
+      "title_vi": "Hai chiến thắng và không giữ sạch lưới trong chín trận - Arsenal tiếp tục mang lại hy vọng cho các câu lạc bộ khác",
+      "summary_vi": "Arsenal đang đứng đầu Premier League, nhưng 9 trận không giữ sạch lưới đã mang lại hy vọng cho đối thủ vô địch của họ."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -397,42 +469,6 @@
       ],
       "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thua của Hull",
       "summary_vi": "Andoni Iraola nói rằng trọng tài Darren England đã mắc \"rất nhiều sai lầm liên tiếp\" dẫn đến bàn gỡ hòa của Hull trước Liverpool."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-      "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
-      "published": "Sat, 26 Dec 2026 16:28",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcmvggpk43q1vo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "Leeds United"
-      ],
-      "title_vi": "'Tai họa tuyệt đối' - Gruev xếp ở đâu trong danh sách phản lưới nhà gây sốc?",
-      "summary_vi": "Ilia Gruev của Leeds United đã đá phản lưới nhà tai hại trong trận thua Aston Villa - nó đứng ở vị trí nào trong danh sách những pha đá phản lưới nhà gây sốc?"
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-      "summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
-      "published": "Sat, 26 Dec 2026 19:22",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcw8rrj268mdpo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Sunderland"
-      ],
-      "title_vi": "Rooney nói những lời chỉ trích của Moyes là không công bằng, nhưng liệu anh có thể sống sót sau đợt suy thoái mới nhất?",
-      "summary_vi": "Boos đón tiếng còi mãn cuộc ở Everton khi họ thua Sunderland, kéo dài chuỗi trận không thắng lên bảy trận, nhưng liệu David Moyes có thể xoay chuyển tình thế?"
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -724,6 +760,24 @@
       "summary_vi": "Liam Delap ghi bàn khi Nottingham Forest tiếp tục giành chiến thắng xứng đáng 2-1 trước Everton tại City Ground để bỏ xa khu vực xuống hạng Premier League 5 điểm."
     },
     {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
+      "published": "Sat, 26 Dec 2026 16:28",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcmvggpk43q1vo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Leeds United"
+      ],
+      "title_vi": "'Tai họa tuyệt đối' - Gruev xếp ở đâu trong danh sách phản lưới nhà gây sốc?",
+      "summary_vi": "Ilia Gruev của Leeds United đã đá phản lưới nhà tai hại trong trận thua Aston Villa - nó đứng ở vị trí nào trong danh sách những pha đá phản lưới nhà gây sốc?"
+    },
+    {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
       "tier": "Tier 1 • Châu Âu",
       "lang": "en",
@@ -925,6 +979,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Littler continues title charge after Greaves makes Ally Pally history",
+      "summary": "Beau Greaves made more history at the World Darts Championship, as Luke Littler continued his title charge and Martin Schindler produced nine-dart magic at Alexandra Palace.",
+      "published": "Sun, 27 Dec 2026 23:05",
+      "url": "https://www.skysports.com/darts/news/12040/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fdarts%2Fnews%2F12040%2F13627847%2Fworld-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Crystal Palace"
+      ],
+      "title_vi": "Littler tiếp tục đảm nhận chức vô địch sau khi Greaves làm nên lịch sử cho Ally Pally",
+      "summary_vi": "Beau Greaves đã làm nên lịch sử hơn tại Giải vô địch Phi tiêu Thế giới, khi Luke Littler tiếp tục giành chức vô địch và Martin Schindler thực hiện phép thuật chín phi tiêu tại Cung điện Alexandra."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Keane: 'Complacent' Arsenal slacking and giving teams hope",
       "summary": "Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their lead in a 1-1 draw at Crystal Palace.",
       "published": "Sun, 27 Dec 2026 22:00",
@@ -938,6 +1009,24 @@
       ],
       "title_vi": "Keane: 'Tự mãn' Arsenal chểnh mảng và mang lại hy vọng cho các đội bóng",
       "summary_vi": "Roy Keane cáo buộc Arsenal đã \"chểnh mảng\" và \"mang lại hy vọng cho các đội\" sau khi đánh mất lợi thế dẫn trước trong trận hòa 1-1 trước Crystal Palace."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
+      "summary": "The top stories and transfer rumours from Monday's newspapers...",
+      "published": "Sun, 27 Dec 2026 22:00",
+      "url": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627979%2Finter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man City",
+        "Inter Milan"
+      ],
+      "title_vi": "Báo chí: Inter Milan đề nghị Donnarumma rời Man City?",
+      "summary_vi": "Những câu chuyện đỉnh cao và tin đồn chuyển nhượng từ các tờ báo ngày thứ Hai..."
     },
     {
       "outlet": "Sky Sports Football",
@@ -1129,23 +1218,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
-      "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downwa",
-      "published": "Sat, 26 Dec 2026 17:52",
-      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fchampionship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
-      "sentiment": -0.6,
-      "injury_alert": true,
-      "teams": [
-        "Wolves"
-      ],
-      "title_vi": "Vòng chung kết: Đội đầu bảng Middlesbrough bị đánh bại; Wolves bị Swansea cầm chân",
-      "summary_vi": "Boro thua 0-1 trước Sheffield United; Wolves 2-2 Swansea Birmingham thắng sân khách; Phim kinh dị ghi 8 bàn tại Portsmouth Kim Hellberg thừa nhận các cầu thủ Middlesbrough của ông “không đủ giỏi” khi đội dẫn đầu thất bại 0-1 trước Sheffield United tại Bramall Lane. Ben Brereton Díaz ghi bàn thắng quyết định ở phút thứ 18 bằng một pha dứt điểm"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
       "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no side in the Premier League is playing especially well. Only Hull had won their previous two games going into the weekend; going into the first we",
       "published": "Sat, 26 Dec 2026 20:00",
@@ -1165,20 +1237,20 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Dowman may prove answer to Arteta’s problems but Arsenal miss finishing touch | Ed Aarons",
-      "summary": "Teenager could not quite take his chance against Crystal Palace with the champions needing to find inspiration from within Never one to leave a stone unturned after celebrating his seventh anniversary in charge, Mikel Arteta has spent the last couple of weeks canvassing opinions about – in his words – how to take Arsen",
+      "title": "Dowman may prove answer to Arteta’s problems but Carragher’s canteen warning rings true | Ed Aarons",
+      "summary": "Teenager could not take his chance against Crystal Palace with the champions needing to find inspiration Never one to leave a stone unturned after celebrating his seventh anniversary in charge, Mikel Arteta has spent the last couple of weeks canvassing opinions about – in his words – how to take Arsenal “to the next le",
       "published": "Sun, 27 Dec 2026 22:44",
       "url": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F27%2Fmax-dowman-arsenal-crystal-palace-premier-league",
-      "sentiment": -0.33,
-      "injury_alert": true,
+      "sentiment": 0.0,
+      "injury_alert": false,
       "teams": [
         "Arsenal",
         "Crystal Palace",
         "Liverpool"
       ],
-      "title_vi": "Dowman có thể chứng minh câu trả lời cho vấn đề của Arteta nhưng Arsenal lại bỏ lỡ cơ hội dứt điểm | Ed Aarons",
-      "summary_vi": "Thiếu niên không thể tận dụng cơ hội của mình trước Crystal Palace khi các nhà vô địch cần tìm nguồn cảm hứng từ bên trong Không bao giờ để lại một viên đá nào sau khi kỷ niệm 7 năm nắm quyền, Mikel Arteta đã dành vài tuần qua để thu thập ý kiến ​​về – theo cách nói của anh ấy – làm thế nào để tiếp quản Arsen"
+      "title_vi": "Dowman có thể chứng minh câu trả lời cho vấn đề của Arteta nhưng cảnh báo về căng tin của Carragher là đúng | Ed Aarons",
+      "summary_vi": "Thiếu niên không thể tận dụng cơ hội của mình trước Crystal Palace khi các nhà vô địch cần tìm nguồn cảm hứng Không bao giờ bỏ sót một hòn đá nào sau khi kỷ niệm 7 năm nắm quyền, Mikel Arteta đã dành vài tuần qua để thu thập ý kiến ​​về – theo cách nói của anh ấy – làm thế nào để đưa Arsenal “đến chặng tiếp theo”."
     },
     {
       "outlet": "The Guardian Football",
@@ -1349,6 +1421,23 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
+      "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downwa",
+      "published": "Sat, 26 Dec 2026 17:52",
+      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fchampionship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+      "sentiment": -0.6,
+      "injury_alert": true,
+      "teams": [
+        "Wolves"
+      ],
+      "title_vi": "Vòng chung kết: Đội đầu bảng Middlesbrough bị đánh bại; Wolves bị Swansea cầm chân",
+      "summary_vi": "Boro thua 0-1 trước Sheffield United; Wolves 2-2 Swansea Birmingham thắng sân khách; Phim kinh dị ghi 8 bàn tại Portsmouth Kim Hellberg thừa nhận các cầu thủ Middlesbrough của ông “không đủ giỏi” khi đội dẫn đầu thất bại 0-1 trước Sheffield United tại Bramall Lane. Ben Brereton Díaz ghi bàn thắng quyết định ở phút thứ 18 bằng một pha dứt điểm"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
       "summary": "Club were not convinced Tuchel’s No 2 wanted the job Vítor Pereira and Carlos Corberán back in the running Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the England men’s team, after talks stalled. The 40-year-old was expected to be named as the replacement for Gary O’Neil, w",
       "published": "Thu, 24 Dec 2026 11:51",
@@ -1383,21 +1472,22 @@
       "summary_vi": "Arsenal đã không giữ sạch lưới kể từ tháng 11 Các nhà lãnh đạo Liên đoàn đến thăm Crystal Palace vào Chủ nhật Mikel Arteta khẳng định anh muốn thắng mọi trận đấu với tỷ số 3-2 hơn là 1-0, nhưng thừa nhận rằng Arsenal phải cải thiện màn trình diễn phòng ngự gần đây của họ. Arsenal đã không giữ sạch lưới kể từ đầu tháng 11"
     },
     {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
-      "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leave as he undergoes chemotherapy treatment",
-      "published": "Thu, 24 Dec 2026 12:05",
-      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fnorwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
-      "sentiment": 1.0,
+      "title": "Man United move out of relegation zone with win over Forest",
+      "summary": "Marcus Rashford's first goal for Manchester United in two years lifts the Red Devils to a much-needed 2-0 win over Nottingham Forest.",
+      "published": "2026-12-27 23:27",
+      "url": "https://www.espn.com/video/clip/_/id/50895524/man-united-move-relegation-zone-win-forest",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50895524%2Fman-united-move-relegation-zone-win-forest",
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "West Ham"
+        "Man Utd",
+        "Nott'm Forest"
       ],
-      "title_vi": "Norwich bổ nhiệm Tomasson đến cuối mùa giải sau khi Clement bị chẩn đoán ung thư",
-      "summary_vi": "Tomasson đã không làm việc kể từ khi bị Thụy Điển sa thải. Ông từng huấn luyện ở Championship với Blackburn. Norwich đã bổ nhiệm Jon Dahl Tomasson làm HLV trưởng của họ trong phần còn lại của mùa giải sau khi Philippe Clement được chẩn đoán mắc bệnh ung thư. Clement, 52 tuổi, đang trong thời gian nghỉ phép kéo dài để điều trị bằng hóa trị"
+      "title_vi": "Man United thoát khỏi khu vực xuống hạng sau chiến thắng trước Forest",
+      "summary_vi": "Bàn thắng đầu tiên của Marcus Rashford cho Manchester United sau hai năm giúp Quỷ đỏ giành chiến thắng 2-0 rất cần thiết trước Nottingham Forest."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1423,7 +1513,7 @@
       "lang": "en",
       "title": "Hislop: Arsenal are currently playing predictable football",
       "summary": "Shaka Hislop reacts to Arsenal's 1-1 draw against Crystal Palace, questioning whether the squad are playing 'like the best team in English football' should.",
-      "published": "2026-12-27 23:00",
+      "published": "2026-12-27 23:36",
       "url": "https://www.espn.com/video/clip/_/id/50895361/arsenal-currently-playing-predictable-football",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50895361%2Farsenal-currently-playing-predictable-football",
       "sentiment": 0.0,
@@ -1460,7 +1550,7 @@
       "lang": "en",
       "title": "Nicol: Chelsea won't win the Premier League relying on João Pedro",
       "summary": "Steve Nicol warns Chelsea cannot rely solely on João Pedro if they want to contend for the Premier League title, despite his hat-trick against Coventry.",
-      "published": "2026-12-27 22:57",
+      "published": "2026-12-27 23:36",
       "url": "https://www.espn.com/video/clip/_/id/50895292/chelsea-win-premier-league-relying-joao-pedro",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50895292%2Fchelsea-win-premier-league-relying-joao-pedro",
       "sentiment": 0.5,
@@ -1472,100 +1562,6 @@
       ],
       "title_vi": "Nicol: Chelsea sẽ không vô địch Premier League nếu dựa vào João Pedro",
       "summary_vi": "Steve Nicol cảnh báo Chelsea không thể chỉ dựa vào João Pedro nếu muốn cạnh tranh chức vô địch Premier League, bất chấp cú hat-trick của anh vào lưới Coventry."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Hutchison: Pochettino should not amend his current starting XI before Sunderland",
-      "summary": "Don Hutchison believes that Pochettino should not make changes to Manchester United's current starting XI, following their 2-0 victory against Nottingham Forest in the Premier League.",
-      "published": "2026-12-27 22:30",
-      "url": "https://www.espn.com/video/clip/_/id/50895056/pochettino-not-amend-current-starting-xi-sunderland",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50895056%2Fpochettino-not-amend-current-starting-xi-sunderland",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Nott'm Forest",
-        "Sunderland"
-      ],
-      "title_vi": "Hutchison: Pochettino không nên sửa đổi đội hình xuất phát hiện tại trước Sunderland",
-      "summary_vi": "Don Hutchison tin rằng Pochettino không nên thay đổi đội hình xuất phát hiện tại của Manchester United, sau chiến thắng 2-0 của họ trước Nottingham Forest ở Premier League."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Relegation fears remain, but Man United's big win bodes well for survival",
-      "summary": "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still possess.",
-      "published": "2026-12-27 21:30",
-      "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50891838%2Fman-united-premier-league-survival-relegation",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Nỗi lo xuống hạng vẫn còn, nhưng chiến thắng đậm của Man United là điềm báo tốt cho sự sống còn",
-      "summary_vi": "Manchester United đã dành vài tuần qua để chứng minh tại sao họ có thể xuống hạng. Đối đầu với Nottingham Forest, họ đã thể hiện tài năng và bản lĩnh mà mình vẫn sở hữu."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Premier League recap: Arsenal draw Palace, Man United beat Forest",
-      "summary": "Arsenal failed to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates.",
-      "published": "2026-12-27 21:12",
-      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851408%2Fpremier-league-live-updates-man-united-chelsea-arsenal",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Crystal Palace",
-        "Man Utd",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Tổng kết Ngoại hạng Anh: Arsenal hòa Palace, Man United đánh bại Forest",
-      "summary_vi": "Arsenal không thể kéo dài khoảng cách với ngôi đầu bảng, trong khi Man United đã thoát khỏi nhóm xuống hạng với chiến thắng 2-0 trước Forest. Tham gia ESPN để cập nhật."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Arsenal drop points as late Palace goal leaves gap to Man City at 4",
-      "summary": "Axel Disasi salvaged a precious point for Crystal Palace in a 1-1 draw at Selhurst Park where Arsenal failed to record a clean sheet for a ninth straight contest across all competitions.",
-      "published": "2026-12-27 21:22",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401878735",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401878735",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Crystal Palace",
-        "Man City",
-        "Napoli"
-      ],
-      "title_vi": "Arsenal mất điểm khi bàn thắng muộn của Palace để lại khoảng cách với Man City ở mức 4",
-      "summary_vi": "Axel Disasi đã giành lại một điểm quý giá cho Crystal Palace trong trận hòa 1-1 tại Selhurst Park, nơi Arsenal không thể giữ sạch lưới trong trận đấu thứ chín liên tiếp trên mọi đấu trường."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Pochettino: I want Rashford to stay at Manchester United",
-      "summary": "Manchester United manager Mauricio Pochettino has revealed that he wants Marcus Rashford to stay at the club.",
-      "published": "2026-12-27 20:51",
-      "url": "https://www.espn.com/video/clip/_/id/50894003/want-rashford-stay-manchester-united",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50894003%2Fwant-rashford-stay-manchester-united",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Pochettino: Tôi muốn Rashford ở lại MU",
-      "summary_vi": "HLV Mauricio Pochettino của Manchester United tiết lộ rằng ông muốn Marcus Rashford ở lại câu lạc bộ."
     }
   ]
 }
