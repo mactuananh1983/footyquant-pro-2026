@@ -4,14 +4,14 @@
     "league_name": "English Premier League",
     "season": "2026-2027",
     "file": "epl_2026-2027.json",
-    "updated_at_utc": "2026-12-27T20:25:53Z",
+    "updated_at_utc": "2026-12-27T20:58:57Z",
     "sources": [
       "https://fixturedownload.com/feed/json/epl-2026",
       "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
     ],
     "total_matches": 380,
-    "finished_matches": 169,
-    "scheduled_matches": 211,
+    "finished_matches": 170,
+    "scheduled_matches": 210,
     "teams_count": 20
   },
   "teams": [
@@ -7014,10 +7014,10 @@
       "venue": "Selhurst Park",
       "home_team": "Crystal Palace",
       "away_team": "Arsenal",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null,
-      "result": null,
+      "status": "FINISHED",
+      "home_goals": 1,
+      "away_goals": 1,
+      "result": "D",
       "ht_home_goals": null,
       "ht_away_goals": null,
       "referee": null,
