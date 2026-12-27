@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T07:43:02Z",
-  "updated_at_local": "27/12/2026 07:43:02",
+  "updated_at_utc": "2026-12-27T08:32:36Z",
+  "updated_at_local": "27/12/2026 08:32:36",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -1017,6 +1017,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Perine steals the show as Bengals beat Colts in Indianapolis",
+      "summary": "Cincinnati Bengals’ Samaje Perine stole the show during their 41-23 victory over Indianapolis Colts.",
+      "published": "Sun, 27 Dec 2026 07:34",
+      "url": "https://www.skysports.com/nfl/news/12040/13627781/nfl-samaje-perine-steals-show-with-masterful-performance-as-cincinnati-bengals-beat-indianapolis-colts",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fnfl%2Fnews%2F12040%2F13627781%2Fnfl-samaje-perine-steals-show-with-masterful-performance-as-cincinnati-bengals-beat-indianapolis-colts",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Napoli"
+      ],
+      "title_vi": "Perine đánh cắp chương trình khi Bengals đánh bại Colts ở Indianapolis",
+      "summary_vi": "Samaje Perine của Cincinnati Bengals đã gây ấn tượng mạnh trong chiến thắng 41-23 của họ trước Indianapolis Colts."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Bristol move top of Prem with win over Newcastle",
       "summary": "Bristol moved top of the Gallagher Prem after defeating bottom club Newcastle 36-14 at Ashton Gate.",
       "published": "Sat, 26 Dec 2026 19:40",
@@ -1134,6 +1151,26 @@
       ],
       "title_vi": "Brentford mới nhất: Balcombe trả lời phỏng vấn đầy cảm xúc sau trận ra mắt PL",
       "summary_vi": ""
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
+      "summary": "⚽ Latest news and interviews ahead of the action ⚽ Get in touch | Premier League table | Top scorers Here’s the Premier League table following the Boxing Day action. And the Golden Boot, too. Continue reading...",
+      "published": "Sun, 27 Dec 2026 08:19",
+      "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F27%2Fmanchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace",
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Trận đấu giữa Manchester United v Nottingham Forest, chủ nhà Palace Arsenal – trực tiếp ngày thi đấu",
+      "summary_vi": "⚽ Tin tức mới nhất và các cuộc phỏng vấn trước trận đấu ⚽ Liên lạc | Bảng xếp hạng Premier League | Những cầu thủ ghi bàn nhiều nhất Đây là bảng xếp hạng Premier League sau trận đấu Ngày tặng quà. Và Chiếc giày vàng nữa. Tiếp tục đọc..."
     },
     {
       "outlet": "The Guardian Football",
@@ -1271,24 +1308,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
-      "summary": "Managers and sporting directors spend countless hours fine-tuning the kind of admirable rebuild Aston Villa have undergone this season. Such overhauls are hazardous and it is part of the reason why the future king is not alone among Villa supporters in suggesting Unai Emery might warrant a statue outside the club’s sta",
-      "published": "Sat, 26 Dec 2026 14:49",
-      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Faston-villa-leeds-premier-league-match-report",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "Leeds United"
-      ],
-      "title_vi": "Pha đá phản lưới nhà hài hước của Gruev nhấn chìm Leeds khi Aston Villa kéo dài chuỗi trận bất bại",
-      "summary_vi": "Các nhà quản lý và giám đốc thể thao đã dành vô số thời gian để tinh chỉnh quá trình xây dựng lại đáng ngưỡng mộ mà Aston Villa đã trải qua trong mùa giải này. Những cuộc đại tu như vậy rất nguy hiểm và đó là một phần lý do tại sao vị vua tương lai không phải là người duy nhất trong số những người ủng hộ Villa cho rằng Unai Emery có thể đảm bảo một bức tượng bên ngoài sân vận động của câu lạc bộ."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
       "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no team in the Premier League is playing especially well. Only Hull had won their previous two games going into last weekend; going into the first w",
       "published": "Sat, 26 Dec 2026 20:00",
@@ -1381,6 +1400,24 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+      "summary": "Managers and sporting directors spend countless hours fine-tuning the kind of admirable rebuild Aston Villa have undergone this season. Such overhauls are hazardous and it is part of the reason why the future king is not alone among Villa supporters in suggesting Unai Emery might warrant a statue outside the club’s sta",
+      "published": "Sat, 26 Dec 2026 14:49",
+      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Faston-villa-leeds-premier-league-match-report",
+      "sentiment": 0.33,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Leeds United"
+      ],
+      "title_vi": "Pha đá phản lưới nhà hài hước của Gruev nhấn chìm Leeds khi Aston Villa kéo dài chuỗi trận bất bại",
+      "summary_vi": "Các nhà quản lý và giám đốc thể thao đã dành vô số thời gian để tinh chỉnh quá trình xây dựng lại đáng ngưỡng mộ mà Aston Villa đã trải qua trong mùa giải này. Những cuộc đại tu như vậy rất nguy hiểm và đó là một phần lý do tại sao vị vua tương lai không phải là người duy nhất trong số những người ủng hộ Villa cho rằng Unai Emery có thể đảm bảo một bức tượng bên ngoài sân vận động của câu lạc bộ."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford",
       "summary": "Sone Aluko, Ipswich’s interim manager, said he was proud of his team after their hard-fought draw against Brentford. It was the first time in 36 top-flight encounters Ipswich had not conceded, in the first game in charge for the first-team coach after Gary O’Neil’s departure last Sunday . Ipswich almost snatched a late",
       "published": "Sat, 26 Dec 2026 18:53",
@@ -1429,23 +1466,6 @@
       ],
       "title_vi": "Ipswich kéo Anthony Barry di chuyển và tiếp tục tìm kiếm HLV mới",
       "summary_vi": "Câu lạc bộ không tin rằng số 2 của Tuchel muốn có công việc Vítor Pereira và Carlos Corberán trở lại Ipswich đang điều hành đã chấm dứt sự quan tâm của họ đối với Anthony Barry, trợ lý của Thomas Tuchel ở đội tuyển nam Anh, sau khi các cuộc đàm phán bị đình trệ. Người đàn ông 40 tuổi này được cho là sẽ được chọn thay thế cho Gary O'Neil."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
-      "summary": "Tomasson has not worked since sacking by Sweden He coached in Championship with Blackburn Norwich have appointed Jon Dahl Tomasson as their head coach for the remainder of the season after Philippe Clement’s cancer diagnosis . Clement, 52, is on an extended period of medical leave as he undergoes chemotherapy treatment",
-      "published": "Thu, 24 Dec 2026 12:05",
-      "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Fnorwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "West Ham"
-      ],
-      "title_vi": "Norwich bổ nhiệm Tomasson đến cuối mùa giải sau khi Clement bị chẩn đoán ung thư",
-      "summary_vi": "Tomasson đã không làm việc kể từ khi bị Thụy Điển sa thải. Ông từng huấn luyện ở Championship với Blackburn. Norwich đã bổ nhiệm Jon Dahl Tomasson làm HLV trưởng của họ trong phần còn lại của mùa giải sau khi Philippe Clement được chẩn đoán mắc bệnh ung thư. Clement, 52 tuổi, đang trong thời gian nghỉ phép kéo dài để điều trị bằng hóa trị"
     },
     {
       "outlet": "The Guardian Football",
@@ -1535,25 +1555,6 @@
       ],
       "title_vi": "Fjørtoft: Donnarumma đang mắc sai lầm khó tin cho Man City",
       "summary_vi": "Jan Åge Fjørtoft bày tỏ mối lo ngại về sai lầm nghiêm trọng của Gianluigi Donnarumma trước Newcastle ở Premier League."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
-      "summary": "Enzo Maresca has said he will consider dropping Gianluigi Donnarumma after the Manchester City goalkeeper made another error to gift Newcastle United an equaliser during City's 2-1 win on Tyneside.",
-      "published": "2026-12-26 23:40",
-      "url": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886794%2Fgianluigi-donnarumma-man-city",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Man City",
-        "Newcastle"
-      ],
-      "title_vi": "Enzo Maresca cho biết sẽ cân nhắc việc loại Gianluigi Donnarumma sau sai lầm của Newcastle",
-      "summary_vi": "Enzo Maresca cho biết anh sẽ cân nhắc loại Gianluigi Donnarumma sau khi thủ môn của Manchester City mắc một lỗi khác để mang về bàn gỡ hòa cho Newcastle United trong chiến thắng 2-1 của Man City trước Tyneside."
     }
   ]
 }
