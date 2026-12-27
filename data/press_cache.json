@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T01:34:15Z",
-  "updated_at_local": "27/12/2026 01:34:15",
+  "updated_at_utc": "2026-12-27T02:36:37Z",
+  "updated_at_local": "27/12/2026 02:36:37",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,28 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Lối thoát hiểm mở ra trước mắt Man Utd",
+      "summary": "Việc Fulham thua Brighton 0-4 và Ipswich bị Brentford cầm hòa 0-0 ở vòng 17 Ngoại hạng Anh mở đường cho Man Utd thoát nhóm xuống hạng nếu thắng Nottingham Forest tối 27/12.",
+      "published": "Sun, 27 Dec 2026 07:26",
+      "url": "https://vnexpress.net/loi-thoat-hiem-mo-ra-truoc-mat-man-utd-5160446.html",
+      "translate_url": "https://vnexpress.net/loi-thoat-hiem-mo-ra-truoc-mat-man-utd-5160446.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Brentford",
+        "Brighton",
+        "Fulham",
+        "Ipswich Town",
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Lối thoát hiểm mở ra trước mắt Man Utd",
+      "summary_vi": "Việc Fulham thua Brighton 0-4 và Ipswich bị Brentford cầm hòa 0-0 ở vòng 17 Ngoại hạng Anh mở đường cho Man Utd thoát nhóm xuống hạng nếu thắng Nottingham Forest tối 27/12."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -1531,24 +1553,6 @@
       ],
       "title_vi": "Doku saves Donnarumma with an excellent goal",
       "summary_vi": "Another Gianluigi Donnarumma mistake draws Newcastle level before Jérémy Doku give Manchester City the win with a spectacular strike."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Ellery Balcombe keeps clean sheet on Premier League debut, 19 years after joining Brentford",
-      "summary": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut 19 years after joining the club and kept an impressive clean sheet in a goalless draw with Ipswich on Saturday.",
-      "published": "2026-12-26 23:53",
-      "url": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50884687%2Fbrentford-ellery-balcombe-premier-league-debut-ipswich",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Ipswich Town"
-      ],
-      "title_vi": "Ellery Balcombe keeps clean sheet on Premier League debut, 19 years after joining Brentford",
-      "summary_vi": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut 19 years after joining the club and kept an impressive clean sheet in a goalless draw with Ipswich on Saturday."
     }
   ]
 }
