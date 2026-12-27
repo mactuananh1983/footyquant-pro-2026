@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T17:03:40Z",
-  "updated_at_local": "27/12/2026 17:03:40",
+  "updated_at_utc": "2026-12-27T17:55:13Z",
+  "updated_at_local": "27/12/2026 17:55:13",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -893,6 +893,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Dowman starts for Arsenal against Crystal Palace LIVE!",
+      "summary": "",
+      "published": "Sun, 27 Dec 2026 17:15",
+      "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fcrystal-palace-vs-arsenal%2Flive%2F559606",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "title_vi": "Dowman starts for Arsenal against Crystal Palace LIVE!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
       "summary": "Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
       "published": "Sun, 27 Dec 2026 16:00",
@@ -911,18 +929,18 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Man Utd putting Forest under some early pressure LIVE!",
+      "title": "Man Utd score two quick-fire goals to lead Forest LIVE!",
       "summary": "",
       "published": "Sun, 27 Dec 2026 14:55",
       "url": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/live/559611",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fmanchester-united-vs-nottingham-forest%2Flive%2F559611",
-      "sentiment": -0.5,
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
         "Man Utd",
         "Nott'm Forest"
       ],
-      "title_vi": "Man Utd putting Forest under some early pressure LIVE!",
+      "title_vi": "Man Utd score two quick-fire goals to lead Forest LIVE!",
       "summary_vi": ""
     },
     {
@@ -1014,30 +1032,12 @@
       "summary_vi": ""
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
-      "summary": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\".",
-      "published": "Sun, 27 Dec 2026 07:05",
-      "url": "https://www.skysports.com/football/news/12040/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627751%2Fgianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Man City"
-      ],
-      "title_vi": "Donnarumma might 'need a rest' after latest error, admits Maresca",
-      "summary_vi": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out of the team to \"give him some rest\"."
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Manchester United v Nottingham Forest: Premier League – live",
       "summary": "⚽️ Premier League updates from 4.30pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Tim The mailbag is warming up. “With so many Clint Eastwood movies on here (in USA USA USA) over Christmas,” says Justin Kavanagh, “ finally we get a good comedy to watch in this festive season. Go ahead Harry, make my day.",
-      "published": "Sun, 27 Dec 2026 16:43",
+      "published": "Sun, 27 Dec 2026 17:44",
       "url": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F27%2Fmanchester-united-v-nottingham-forest-premier-league-live",
       "sentiment": 0.5,
@@ -1048,6 +1048,24 @@
       ],
       "title_vi": "Manchester United v Nottingham Forest: Premier League – live",
       "summary_vi": "⚽️ Premier League updates from 4.30pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Tim The mailbag is warming up. “With so many Clint Eastwood movies on here (in USA USA USA) over Christmas,” says Justin Kavanagh, “ finally we get a good comedy to watch in this festive season. Go ahead Harry, make my day."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Crystal Palace v Arsenal: Premier League – live",
+      "summary": "⚽️ Premier League updates from 7pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Scott Four-and-a-half years ago, this happened … … and it was a result that proved costly for Arsenal, who ended the season two points shy of Champions League qualification. But since then, the Gunners have won seven of their ",
+      "published": "Sun, 27 Dec 2026 17:30",
+      "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F27%2Fcrystal-palace-v-arsenal-premier-league-live",
+      "sentiment": 0.5,
+      "injury_alert": true,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "title_vi": "Crystal Palace v Arsenal: Premier League – live",
+      "summary_vi": "⚽️ Premier League updates from 7pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Scott Four-and-a-half years ago, this happened … … and it was a result that proved costly for Arsenal, who ended the season two points shy of Champions League qualification. But since then, the Gunners have won seven of their"
     },
     {
       "outlet": "The Guardian Football",
@@ -1162,25 +1180,6 @@
       ],
       "title_vi": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
       "summary_vi": "It will not have escaped Roberto De Zerbi’s attention that the other lot in north London see nothing wrong with grinding out a forgettable 1-0 win every now and then. Sometimes, the result is all that counts and, as much as part of the remit at Tottenham is to play attractive football, supporters traumatised by some fa"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
-      "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no side in the Premier League is playing especially well. Only Hull had won their previous two games going into the weekend; going into the first we",
-      "published": "Sat, 26 Dec 2026 20:00",
-      "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fpremier-league-tighter-than-ever-pep-guardiola-football",
-      "sentiment": -1.0,
-      "injury_alert": true,
-      "teams": [
-        "Hull City",
-        "Man City",
-        "Newcastle"
-      ],
-      "title_vi": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
-      "summary_vi": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no side in the Premier League is playing especially well. Only Hull had won their previous two games going into the weekend; going into the first we"
     },
     {
       "outlet": "The Guardian Football",
@@ -1382,9 +1381,26 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Man United fans turn Old Trafford green and gold in latest protest against ownership",
+      "summary": "Thousands of Manchester United fans turned the inside of Old Trafford green and gold on Sunday in their latest protest against the club's ownership.",
+      "published": "2026-12-27 17:10",
+      "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50892088%2Fman-united-protests-glazers-ownership-green-gold",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Man United fans turn Old Trafford green and gold in latest protest against ownership",
+      "summary_vi": "Thousands of Manchester United fans turned the inside of Old Trafford green and gold on Sunday in their latest protest against the club's ownership."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Chelsea's João Pedro nets sublime hat-trick on return to sink Coventry",
       "summary": "João Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
-      "published": "2026-12-27 16:03",
+      "published": "2026-12-27 17:21",
       "url": "http://www.espn.com/soccer/report/_/gameId/401878736",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401878736",
       "sentiment": 0.5,
@@ -1541,25 +1557,6 @@
       ],
       "title_vi": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
       "summary_vi": "Enzo Maresca has said he will consider dropping Gianluigi Donnarumma after the Manchester City goalkeeper made another error to gift Newcastle United an equaliser during City's 2-1 win on Tyneside."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
-      "summary": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle.",
-      "published": "2026-12-26 22:58",
-      "url": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886875%2Fxabi-alonso-frank-lampard-chelsea-liverpool",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Liverpool",
-        "Bayer Leverkusen"
-      ],
-      "title_vi": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
-      "summary_vi": "Xabi Alonso said he has buried the hatchet with Frank Lampard after a tackle from the former Chelsea midfielder in 2005 left him with a broken ankle."
     }
   ]
 }
