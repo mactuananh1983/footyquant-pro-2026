@@ -4,14 +4,14 @@
     "league_name": "English Premier League",
     "season": "2026-2027",
     "file": "epl_2026-2027.json",
-    "updated_at_utc": "2026-12-27T17:55:06Z",
+    "updated_at_utc": "2026-12-27T18:25:50Z",
     "sources": [
       "https://fixturedownload.com/feed/json/epl-2026",
       "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
     ],
     "total_matches": 380,
-    "finished_matches": 168,
-    "scheduled_matches": 212,
+    "finished_matches": 169,
+    "scheduled_matches": 211,
     "teams_count": 20
   },
   "teams": [
@@ -6969,10 +6969,10 @@
       "venue": "Old Trafford",
       "home_team": "Man Utd",
       "away_team": "Nott'm Forest",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null,
-      "result": null,
+      "status": "FINISHED",
+      "home_goals": 2,
+      "away_goals": 0,
+      "result": "H",
       "ht_home_goals": null,
       "ht_away_goals": null,
       "referee": null,
@@ -7037,8 +7037,8 @@
       },
       "market_odds": {
         "home": 7.5,
-        "draw": 4.8,
-        "away": 1.417,
+        "draw": 4.6,
+        "away": 1.435,
         "over25": 1.667,
         "under25": 2.2,
         "open_home": 6.5,
