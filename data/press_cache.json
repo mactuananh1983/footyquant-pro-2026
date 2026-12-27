@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T22:31:30Z",
-  "updated_at_local": "27/12/2026 22:31:30",
+  "updated_at_utc": "2026-12-27T23:22:04Z",
+  "updated_at_local": "27/12/2026 23:22:04",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,24 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Arsenal mất điểm trước đội bét bảng Ngoại hạng Anh",
+      "summary": "Tiền đạo Kai Havertz ghi bàn gây tranh cãi rồi bỏ lỡ cơ hội định đoạt trận đấu, khi Arsenal hòa chủ nhà Crystal Palace 1-1 ở Ngoại hạng Anh tối 27/12.",
+      "published": "Mon, 28 Dec 2026 05:02",
+      "url": "https://vnexpress.net/arsenal-mat-diem-truoc-doi-bet-bang-ngoai-hang-anh-5160811.html",
+      "translate_url": "https://vnexpress.net/arsenal-mat-diem-truoc-doi-bet-bang-ngoai-hang-anh-5160811.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "title_vi": "Arsenal mất điểm trước đội bét bảng Ngoại hạng Anh",
+      "summary_vi": "Tiền đạo Kai Havertz ghi bàn gây tranh cãi rồi bỏ lỡ cơ hội định đoạt trận đấu, khi Arsenal hòa chủ nhà Crystal Palace 1-1 ở Ngoại hạng Anh tối 27/12."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -255,6 +273,25 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
+      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+      "published": "Sun, 27 Dec 2026 23:01",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcqrkkej1kjmro%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Arsenal",
+        "Brentford",
+        "Crystal Palace"
+      ],
+      "title_vi": "'VAR cần nhiều camera hơn' - Frank không hài lòng nhưng Havertz đã để bóng chạm tay?",
+      "summary_vi": "Huấn luyện viên của Crystal Palace, Thomas Frank khen ngợi màn trình diễn của đội bóng trước Arsenal, nhưng cảm thấy bàn thắng của đội dẫn đầu Premier League đáng lẽ phải bị loại vì dùng tay chơi bóng."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
       "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
       "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
       "published": "Sun, 27 Dec 2026 21:09",
@@ -358,26 +395,8 @@
         "Hull City",
         "Liverpool"
       ],
-      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thắng của Hull",
+      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thua của Hull",
       "summary_vi": "Andoni Iraola nói rằng trọng tài Darren England đã mắc \"rất nhiều sai lầm liên tiếp\" dẫn đến bàn gỡ hòa của Hull trước Liverpool."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-      "summary": "How Newcastle and Man City players rated following their Premier League match.",
-      "published": "Sat, 26 Dec 2026 22:00",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcmzxxd5jvzkxo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man City",
-        "Newcastle"
-      ],
-      "title_vi": "Haaland ngầu, Donnarumma xui xẻo - Xếp hạng cầu thủ Newcastle v Man City",
-      "summary_vi": "Cầu thủ Newcastle và Man City đánh giá thế nào sau trận đấu ở Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -395,7 +414,7 @@
         "Leeds United"
       ],
       "title_vi": "'Tai họa tuyệt đối' - Gruev xếp ở đâu trong danh sách phản lưới nhà gây sốc?",
-      "summary_vi": "Ilia Gruev của Leeds United đã đá phản lưới nhà tai họa trong trận thua Aston Villa - nó đứng ở vị trí nào trong danh sách những pha đá phản lưới nhà gây sốc?"
+      "summary_vi": "Ilia Gruev của Leeds United đã đá phản lưới nhà tai hại trong trận thua Aston Villa - nó đứng ở vị trí nào trong danh sách những pha đá phản lưới nhà gây sốc?"
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -468,6 +487,41 @@
       ],
       "title_vi": "Joao Pedro lập hat-trick, Chelsea thắng Coventry",
       "summary_vi": "Cú hat-trick của Joao Pedro giúp Chelsea giành chiến thắng xứng đáng trước Coventry để thu hẹp khoảng cách với top 4 Premier League."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Should Arsenal's goal have been ruled out for handball?",
+      "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
+      "published": "Sun, 27 Dec 2026 23:01",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcq233n1l1j0zo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "title_vi": "Bàn thắng của Arsenal có nên bị loại vì dùng tay chơi bóng?",
+      "summary_vi": "Các chuyên gia về trận đấu trong ngày Dion Dublin và Martin Keown mổ xẻ những tranh cãi liên quan đến bàn thắng của Kyle Havertz cho Arsenal tại Crystal Palace."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "How Rashford gave Man Utd something different in number nine role",
+      "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+      "published": "Sun, 27 Dec 2026 23:21",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcmn00ygz8y07o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Rashford đã mang đến cho Man Utd điều gì đó khác biệt ở vai trò số chín như thế nào",
+      "summary_vi": "Dion Dublin nói về Marcus Rashford ấn tượng như thế nào khi anh ghi bàn thắng đầu tiên cho Manchester United trong trận đấu trong ngày."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -668,42 +722,6 @@
       ],
       "title_vi": "Forest chống chọi căng thẳng để giành chiến thắng trước Everton",
       "summary_vi": "Liam Delap ghi bàn khi Nottingham Forest tiếp tục giành chiến thắng xứng đáng 2-1 trước Everton tại City Ground để bỏ xa khu vực xuống hạng Premier League 5 điểm."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-      "published": "Sat, 26 Dec 2026 19:34",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcm7886yxy2qpo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Hull City",
-        "Liverpool",
-        "Newcastle"
-      ],
-      "title_vi": "Ngumoha tỏa sáng nhưng Isak kém - xếp hạng cầu thủ trận Hull v Liverpool",
-      "summary_vi": "Cầu thủ Hull và Liverpool đánh giá thế nào sau trận hòa 1-1 ở Premier League"
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Pochettino wants Man Utd players to ignore transfer rumours",
-      "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
-      "published": "Sat, 26 Dec 2026 18:55",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc6800v9kz447o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Pochettino muốn cầu thủ Man Utd bỏ qua tin đồn chuyển nhượng",
-      "summary_vi": "Huấn luyện viên trưởng của Manchester United, Mauricio Pochettino nói với đội của ông rằng đừng nghe những tin đồn chuyển nhượng, nói rằng “văn phòng của ông mở cửa 24/7” nếu các cầu thủ lo lắng về tương lai của họ."
     },
     {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
@@ -907,6 +925,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Keane: 'Complacent' Arsenal slacking and giving teams hope",
+      "summary": "Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their lead in a 1-1 draw at Crystal Palace.",
+      "published": "Sun, 27 Dec 2026 22:00",
+      "url": "https://www.skysports.com/football/news/12040/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627908%2Farsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "title_vi": "Keane: 'Tự mãn' Arsenal chểnh mảng và mang lại hy vọng cho các đội bóng",
+      "summary_vi": "Roy Keane cáo buộc Arsenal đã \"chểnh mảng\" và \"mang lại hy vọng cho các đội\" sau khi đánh mất lợi thế dẫn trước trong trận hòa 1-1 trước Crystal Palace."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Crystal Palace fight back to frustrate Arsenal in draw",
       "summary": "Crystal Palace fought back from a goal down to claim a 1-1 draw against leaders Arsenal at Selhurst Park.",
       "published": "Sun, 27 Dec 2026 21:00",
@@ -937,7 +973,7 @@
         "Nott'm Forest"
       ],
       "title_vi": "Rashford được giải cứu khi Man Utd giành chiến thắng để thoát khỏi khu vực rớt hạng",
-      "summary_vi": "Marcus Rashford đã đến trợ giúp câu lạc bộ thời thơ ấu của anh ấy để ghi bàn trong chiến thắng quý giá 2-0 trước Nottingham Forest khi Manchester United vươn lên từ cuối bảng để thoát khỏi nanh vuốt của khu vực xuống hạng."
+      "summary_vi": "Marcus Rashford đã đến hỗ trợ câu lạc bộ thời thơ ấu của anh ấy để ghi bàn trong chiến thắng quý giá 2-0 trước Nottingham Forest khi Manchester United vươn lên từ cuối bảng để thoát khỏi nanh vuốt của khu vực xuống hạng."
     },
     {
       "outlet": "Sky Sports Football",
@@ -956,7 +992,7 @@
         "Bayer Leverkusen"
       ],
       "title_vi": "Joao Pedro nằm trong số những cầu thủ xuất sắc nhất thế giới, Alonso nói... nhưng tiền đạo này lại bị chấn thương?",
-      "summary_vi": "Huấn luyện viên Chelsea Xabi Alonso đã coi Joao Pedro là một trong những tiền đạo xuất sắc nhất thế giới khi anh đánh dấu trận đấu đầu tiên sau hai tháng nghỉ thi đấu với một hat-trick trong chiến thắng 3-1 của họ trước Coventry - nhưng đưa ra lời cảnh báo về một pha va chạm có thể xảy ra."
+      "summary_vi": "Huấn luyện viên Chelsea Xabi Alonso coi Joao Pedro là một trong những tiền đạo xuất sắc nhất thế giới khi anh đánh dấu trận đá chính đầu tiên sau hai tháng nghỉ thi đấu với cú hat-trick trong chiến thắng 3-1 của họ trước Coventry - nhưng đưa ra lời cảnh báo về một pha va chạm có thể xảy ra."
     },
     {
       "outlet": "Sky Sports Football",
@@ -975,24 +1011,6 @@
       ],
       "title_vi": "Pochettino nói rằng việc Rashford rời Man Utd 'không có trên bàn'",
       "summary_vi": "Huấn luyện viên của Manchester United, Mauricio Pochettino, đã khẳng định sự ra đi của Marcus Rashford là “không được cân nhắc” trong bối cảnh có nhiều báo cáo liên kết tiền đạo này với việc chuyển đến Bayern Munich vào tháng 1."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
-      "summary": "Joao Pedro scored a hat-trick to guide Chelsea to a 3-1 win over Coventry City at the CBS Arena.",
-      "published": "Sun, 27 Dec 2026 16:00",
-      "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fcoventry-city-vs-chelsea%2Freport%2F559605",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Coventry"
-      ],
-      "title_vi": "Joao Pedro lập hat-trick giúp Chelsea thắng Coventry",
-      "summary_vi": "Joao Pedro lập hat-trick giúp Chelsea giành chiến thắng 3-1 trước Coventry City tại CBS Arena."
     },
     {
       "outlet": "The Guardian Football",
@@ -1067,7 +1085,7 @@
         "Man City",
         "Newcastle"
       ],
-      "title_vi": "Doku mang về chiến thắng cho Manchester City trước Newcastle sau một tiếng hú khác của Donnarumma",
+      "title_vi": "Doku mang về chiến thắng cho Manchester City trước Newcastle sau một trận húc khác của Donnarumma",
       "summary_vi": "Đối với Gianluigi Donnarumma, điều an ủi là Manchester City đã thắng và lỗi gần đây nhất của anh ấy không phải là yếu tố thay đổi cuộc chơi. Khi câu lạc bộ của anh ấy đang chờ phán quyết kháng cáo đối với nhiều hành vi vi phạm các quy tắc tài chính của Premier League, sự mất phong độ và sự tự tin bất thường của thủ môn người Ý đã trở thành một vấn đề đáng lo ngại."
     },
     {
@@ -1105,7 +1123,7 @@
         "Sunderland"
       ],
       "title_vi": "Người hâm mộ Everton đổ lỗi cho Moyes khi Sadiki đảm bảo chiến thắng cho Sunderland",
-      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào năm"
+      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào ngày 14/11."
     },
     {
       "outlet": "The Guardian Football",
@@ -1147,6 +1165,25 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Dowman may prove answer to Arteta’s problems but Arsenal miss finishing touch | Ed Aarons",
+      "summary": "Teenager could not quite take his chance against Crystal Palace with the champions needing to find inspiration from within Never one to leave a stone unturned after celebrating his seventh anniversary in charge, Mikel Arteta has spent the last couple of weeks canvassing opinions about – in his words – how to take Arsen",
+      "published": "Sun, 27 Dec 2026 22:44",
+      "url": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F27%2Fmax-dowman-arsenal-crystal-palace-premier-league",
+      "sentiment": -0.33,
+      "injury_alert": true,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace",
+        "Liverpool"
+      ],
+      "title_vi": "Dowman có thể chứng minh câu trả lời cho vấn đề của Arteta nhưng Arsenal lại bỏ lỡ cơ hội dứt điểm | Ed Aarons",
+      "summary_vi": "Thiếu niên không thể tận dụng cơ hội của mình trước Crystal Palace khi các nhà vô địch cần tìm nguồn cảm hứng từ bên trong Không bao giờ để lại một viên đá nào sau khi kỷ niệm 7 năm nắm quyền, Mikel Arteta đã dành vài tuần qua để thu thập ý kiến ​​về – theo cách nói của anh ấy – làm thế nào để tiếp quản Arsen"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
       "summary": "Fernandes and Rashford among those to show they are up for relegation battle in win against Nottingham Forest When the pitchside announcer declares Old Trafford as “the Theatre of Dreams” there are many raised eyebrows considering the football Manchester United supporters have been subjected to in recent times. Amid a ",
       "published": "Sun, 27 Dec 2026 19:37",
@@ -1160,26 +1197,8 @@
         "Man Utd",
         "Nott'm Forest"
       ],
-      "title_vi": "Tự do và khát vọng: Pochettino khơi dậy niềm tin mới vào hàng công Manchester United | Sẽ giải quyết",
+      "title_vi": "Tự do và khát vọng: Pochettino khơi dậy niềm tin mới vào hàng công của Manchester United | Sẽ giải quyết",
       "summary_vi": "Fernandes và Rashford trong số những người cho thấy họ sẵn sàng cho cuộc chiến trụ hạng trong chiến thắng trước Nottingham Forest Khi phát thanh viên bên lề sân tuyên bố Old Trafford là “Nhà hát của những giấc mơ”, rất nhiều người nhướn mày khi xem xét thứ bóng đá mà những người ủng hộ Manchester United đã phải chịu trong thời gian gần đây. Giữa một"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "The 100 best male footballers in the world 2026",
-      "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading...",
-      "published": "Thu, 24 Dec 2026 08:00",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Fng-interactive%2F2026%2Fdec%2F21%2F100-best-male-footballers-in-the-world-2026",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Barcelona",
-        "Bayern Munich"
-      ],
-      "title_vi": "100 cầu thủ nam xuất sắc nhất thế giới 2026",
-      "summary_vi": "Harry Kane trở thành cầu thủ người Anh đầu tiên giành được giải thưởng của chúng tôi, đánh bại Lamine Yamal và Kylian Mbappé để về đích ở giải đấu cao nhất năm 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Gặp gỡ ban giám khảo | Top 100 tuyển thủ nữ năm 2026 Tiếp tục đọc..."
     },
     {
       "outlet": "The Guardian Football",
@@ -1384,6 +1403,99 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Arsenal's draw with Palace another sign that their defense is starting to falter",
+      "summary": "Arsenal's Premier League title was built on an almost impregnable defense. This season, however, there are signs that the champions can be got at.",
+      "published": "2026-12-27 23:21",
+      "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50895000%2Farsenal-crystal-palace-premier-league-defence-fallible",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "title_vi": "Trận hòa của Arsenal với Palace là một dấu hiệu nữa cho thấy hàng thủ của họ đang bắt đầu chùn bước",
+      "summary_vi": "Chức vô địch Premier League của Arsenal được xây dựng trên một hàng phòng ngự gần như bất khả xâm phạm. Tuy nhiên, mùa giải này có những dấu hiệu cho thấy nhà vô địch có thể đạt được."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Hislop: Arsenal are currently playing predictable football",
+      "summary": "Shaka Hislop reacts to Arsenal's 1-1 draw against Crystal Palace, questioning whether the squad are playing 'like the best team in English football' should.",
+      "published": "2026-12-27 23:00",
+      "url": "https://www.espn.com/video/clip/_/id/50895361/arsenal-currently-playing-predictable-football",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50895361%2Farsenal-currently-playing-predictable-football",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "title_vi": "Hislop: Arsenal hiện đang chơi thứ bóng đá dễ đoán",
+      "summary_vi": "Shaka Hislop phản ứng với trận hòa 1-1 của Arsenal trước Crystal Palace, đặt câu hỏi liệu đội hình có chơi 'như đội mạnh nhất bóng đá Anh' hay không."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+      "summary": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
+      "published": "2026-12-27 23:02",
+      "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50895035%2Ffrank-miffed-var-arsenal-goal-havertz-advantage",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Arsenal",
+        "Brentford",
+        "Crystal Palace"
+      ],
+      "title_vi": "Frank tỏ ra khó chịu sau khi VAR cho phép Arsenal ghi bàn: 'Chắc chắn' Havertz đã có được lợi thế",
+      "summary_vi": "Huấn luyện viên của Crystal Palace, Thomas Frank, cho biết Premier League cần có nhiều camera hơn để sử dụng VAR sau khi bàn thắng gây tranh cãi của tiền đạo Kai Havertz của Arsenal được phép đứng trong trận hòa 1-1 hôm Chủ nhật tại Selhurst Park."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Nicol: Chelsea won't win the Premier League relying on João Pedro",
+      "summary": "Steve Nicol warns Chelsea cannot rely solely on João Pedro if they want to contend for the Premier League title, despite his hat-trick against Coventry.",
+      "published": "2026-12-27 22:57",
+      "url": "https://www.espn.com/video/clip/_/id/50895292/chelsea-win-premier-league-relying-joao-pedro",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50895292%2Fchelsea-win-premier-league-relying-joao-pedro",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Coventry",
+        "Napoli"
+      ],
+      "title_vi": "Nicol: Chelsea sẽ không vô địch Premier League nếu dựa vào João Pedro",
+      "summary_vi": "Steve Nicol cảnh báo Chelsea không thể chỉ dựa vào João Pedro nếu muốn cạnh tranh chức vô địch Premier League, bất chấp cú hat-trick của anh vào lưới Coventry."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Hutchison: Pochettino should not amend his current starting XI before Sunderland",
+      "summary": "Don Hutchison believes that Pochettino should not make changes to Manchester United's current starting XI, following their 2-0 victory against Nottingham Forest in the Premier League.",
+      "published": "2026-12-27 22:30",
+      "url": "https://www.espn.com/video/clip/_/id/50895056/pochettino-not-amend-current-starting-xi-sunderland",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50895056%2Fpochettino-not-amend-current-starting-xi-sunderland",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Nott'm Forest",
+        "Sunderland"
+      ],
+      "title_vi": "Hutchison: Pochettino không nên sửa đổi đội hình xuất phát hiện tại trước Sunderland",
+      "summary_vi": "Don Hutchison tin rằng Pochettino không nên thay đổi đội hình xuất phát hiện tại của Manchester United, sau chiến thắng 2-0 của họ trước Nottingham Forest ở Premier League."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Relegation fears remain, but Man United's big win bodes well for survival",
       "summary": "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still possess.",
       "published": "2026-12-27 21:30",
@@ -1454,115 +1566,6 @@
       ],
       "title_vi": "Pochettino: Tôi muốn Rashford ở lại MU",
       "summary_vi": "HLV Mauricio Pochettino của Manchester United tiết lộ rằng ông muốn Marcus Rashford ở lại câu lạc bộ."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Everton captain James Tarkowski: Fans have 'every right' to boo us",
-      "summary": "Everton captain James Tarkowski sided with fans who booed the team's 2-0 defeat at home to Sunderland but stressed manager David Moyes should not be the only one to shoulder the blame.",
-      "published": "2026-12-27 20:00",
-      "url": "https://www.espn.com/soccer/story/_/id/50893298/everton-david-moyes-james-tarkowski-fans-boos",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50893298%2Feverton-david-moyes-james-tarkowski-fans-boos",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Sunderland"
-      ],
-      "title_vi": "Đội trưởng Everton James Tarkowski: Người hâm mộ có 'mọi quyền' la ó chúng tôi",
-      "summary_vi": "Đội trưởng của Everton, James Tarkowski đứng về phía những người hâm mộ la ó trận thua 0-2 của đội trên sân nhà trước Sunderland nhưng nhấn mạnh huấn luyện viên David Moyes không nên là người duy nhất phải chịu trách nhiệm."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Alonso: Fofana should apologise to Chelsea fans for his mistakes",
-      "summary": "Chelsea manager Xabi Alonso believes Wesley Fofana needs to apologise to the Chelsea fans after getting booed in Chelsea's 3-1 victory over Coventry City in the Premier League.",
-      "published": "2026-12-27 18:32",
-      "url": "https://www.espn.com/video/clip/_/id/50892651/fofana-apologise-chelsea-fans-mistakes",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50892651%2Ffofana-apologise-chelsea-fans-mistakes",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Coventry",
-        "Bayer Leverkusen"
-      ],
-      "title_vi": "Alonso: Fofana nên xin lỗi người hâm mộ Chelsea vì những sai lầm của mình",
-      "summary_vi": "Huấn luyện viên Chelsea Xabi Alonso tin rằng Wesley Fofana cần phải xin lỗi người hâm mộ Chelsea sau khi bị la ó trong chiến thắng 3-1 của Chelsea trước Coventry City ở Premier League."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Man United move out of relegation zone with 2-0 win over Nottingham Forest",
-      "summary": "Marcus Rashford's first Manchester United goal in more than two years helped Mauricio Pochettino's side beat Nottingham Forest to move off the bottom and out of the Premier League relegation zone.",
-      "published": "2026-12-27 19:35",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879195",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401879195",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Man United thoát khỏi khu vực xuống hạng với chiến thắng 2-0 trước Nottingham Forest",
-      "summary_vi": "Bàn thắng đầu tiên của Marcus Rashford sau hơn 2 năm giúp đoàn quân của Mauricio Pochettino đánh bại Nottingham Forest để thoát khỏi nhóm cuối bảng và thoát khỏi khu vực xuống hạng Premier League."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Man United fans turn Old Trafford green and gold in latest protest against ownership",
-      "summary": "Thousands of Manchester United fans turned the inside of Old Trafford green and gold on Sunday in their latest protest against the club's ownership.",
-      "published": "2026-12-27 18:38",
-      "url": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50892088%2Fman-united-protests-glazers-ownership-green-gold",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Người hâm mộ Man United biến Old Trafford thành màu xanh và vàng trong cuộc biểu tình mới nhất chống lại quyền sở hữu",
-      "summary_vi": "Hàng ngàn người hâm mộ Manchester United đã biến bên trong Old Trafford thành màu xanh và vàng vào Chủ nhật trong cuộc biểu tình mới nhất của họ chống lại quyền sở hữu của câu lạc bộ."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Chelsea's João Pedro nets sublime hat-trick on return to sink Coventry",
-      "summary": "João Pedro marked his return to Chelsea's starting line-up with a hat-trick which helped the Blues to a much-needed 3-1 victory over Coventry.",
-      "published": "2026-12-27 17:21",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401878736",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401878736",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Coventry"
-      ],
-      "title_vi": "João Pedro của Chelsea lập hat-trick tuyệt vời trong trận đấu đánh bại Coventry",
-      "summary_vi": "João Pedro đánh dấu sự trở lại đội hình xuất phát của Chelsea bằng một hat-trick giúp The Blues giành chiến thắng 3-1 rất cần thiết trước Coventry."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Maresca: Donnarumma may need resting after his mistakes",
-      "summary": "Manchester City manager Enzo Maresca believes Gianluigi Donnarumma may need 'resting' after his mistake against Newcastle in the Premier League.",
-      "published": "2026-12-27 15:56",
-      "url": "https://www.espn.com/video/clip/_/id/50891753/donnarumma-need-resting-mistakes",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50891753%2Fdonnarumma-need-resting-mistakes",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Man City",
-        "Newcastle"
-      ],
-      "title_vi": "Maresca: Donnarumma có thể cần nghỉ ngơi sau những sai lầm của mình",
-      "summary_vi": "Huấn luyện viên của Manchester City, Enzo Maresca tin rằng Gianluigi Donnarumma có thể cần 'nghỉ ngơi' sau sai lầm trước Newcastle ở Premier League."
     }
   ]
 }
