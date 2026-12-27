@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T04:38:40Z",
-  "updated_at_local": "27/12/2026 04:38:40",
+  "updated_at_utc": "2026-12-27T05:32:44Z",
+  "updated_at_local": "27/12/2026 05:32:44",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -57,6 +57,23 @@
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
       "lang": "vi",
+      "title": "Pochettino: 'Man Utd lúc này chỉ nghĩ đến trụ hạng'",
+      "summary": "Trước trận đấu Nottingham ở vòng 17, HLV Mauricio Pochettino khẳng định chưa nghĩ đến kế hoạch dài hạn, mà ưu tiên giúp Man Utd thoát khỏi nguy cơ xuống hạng Ngoại hạng Anh.",
+      "published": "Sun, 27 Dec 2026 06:00",
+      "url": "https://vnexpress.net/pochettino-man-utd-luc-nay-chi-nghi-den-tru-hang-5160613.html",
+      "translate_url": "https://vnexpress.net/pochettino-man-utd-luc-nay-chi-nghi-den-tru-hang-5160613.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Pochettino: 'Man Utd lúc này chỉ nghĩ đến trụ hạng'",
+      "summary_vi": "Trước trận đấu Nottingham ở vòng 17, HLV Mauricio Pochettino khẳng định chưa nghĩ đến kế hoạch dài hạn, mà ưu tiên giúp Man Utd thoát khỏi nguy cơ xuống hạng Ngoại hạng Anh."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
       "title": "Liverpool mất điểm vì luật mới gây tranh cãi ở Ngoại hạng Anh",
       "summary": "Liverpool thủng lưới trong lúc trung vệ Joe Gomez bị buộc rời sân một phút theo luật mới, ở trận hòa Hull City 1-1 tại vòng 17 Ngoại hạng Anh.",
       "published": "Sun, 27 Dec 2026 03:54",
@@ -70,23 +87,6 @@
       ],
       "title_vi": "Liverpool mất điểm vì luật mới gây tranh cãi ở Ngoại hạng Anh",
       "summary_vi": "Liverpool thủng lưới trong lúc trung vệ Joe Gomez bị buộc rời sân một phút theo luật mới, ở trận hòa Hull City 1-1 tại vòng 17 Ngoại hạng Anh."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Pochettino: 'Man Utd lúc này chỉ nghĩ đến trụ hạng'",
-      "summary": "Trước trận đấu Nottingham ở vòng 17, HLV Mauricio Pochettino khẳng định chưa nghĩ đến kế hoạch dài hạn, mà ưu tiên giúp Man Utd thoát khỏi nguy cơ xuống hạng Ngoại hạng Anh.",
-      "published": "Sun, 27 Dec 2026 06:00",
-      "url": "https://vnexpress.net/pochettino-man-utd-luc-nay-chi-nghi-den-tru-hang-5160613.html",
-      "translate_url": "https://vnexpress.net/pochettino-man-utd-luc-nay-chi-nghi-den-tru-hang-5160613.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Pochettino: 'Man Utd lúc này chỉ nghĩ đến trụ hạng'",
-      "summary_vi": "Trước trận đấu Nottingham ở vòng 17, HLV Mauricio Pochettino khẳng định chưa nghĩ đến kế hoạch dài hạn, mà ưu tiên giúp Man Utd thoát khỏi nguy cơ xuống hạng Ngoại hạng Anh."
     },
     {
       "outlet": "VnExpress Thể Thao",
@@ -235,24 +235,6 @@
       "summary_vi": "Hơn hai thập kỷ sau thương vụ Cristiano Ronaldo sang Man Utd, cựu trợ lý HLV Carlos Queiroz kể rằng Sir Alex Ferguson muốn đưa tài năng người Bồ Đào Nha thời đó sang Old Trafford ngay lập tức, vì lo chính ông sẽ kéo tài năng trẻ này về Real Madrid."
     },
     {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Man City và bữa trưa Giáng sinh không điện thoại",
-      "summary": "Tiếp nối quy định từ thời Pep Guardiola, HLV Enzo Maresca yêu cầu các cầu thủ Man City cất điện thoại sang một bên trong bữa trưa Giáng sinh để trò chuyện trực tiếp, gắn kết tập thể.",
-      "published": "Fri, 25 Dec 2026 06:16",
-      "url": "https://vnexpress.net/man-city-va-bua-trua-giang-sinh-khong-dien-thoai-5159940.html",
-      "translate_url": "https://vnexpress.net/man-city-va-bua-trua-giang-sinh-khong-dien-thoai-5159940.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Man City"
-      ],
-      "title_vi": "Man City và bữa trưa Giáng sinh không điện thoại",
-      "summary_vi": "Tiếp nối quy định từ thời Pep Guardiola, HLV Enzo Maresca yêu cầu các cầu thủ Man City cất điện thoại sang một bên trong bữa trưa Giáng sinh để trò chuyện trực tiếp, gắn kết tập thể."
-    },
-    {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
@@ -287,7 +269,7 @@
         "Hull City",
         "Liverpool"
       ],
-      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thắng của Hull",
+      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thua của Hull",
       "summary_vi": "Andoni Iraola nói rằng trọng tài Darren England đã mắc \"rất nhiều sai lầm liên tiếp\" dẫn đến bàn gỡ hòa của Hull trước Liverpool."
     },
     {
@@ -1280,7 +1262,7 @@
         "Sunderland"
       ],
       "title_vi": "Người hâm mộ Everton đổ lỗi cho Moyes khi Sadiki đảm bảo chiến thắng cho Sunderland",
-      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào năm"
+      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào ngày 14/11."
     },
     {
       "outlet": "The Guardian Football",
@@ -1299,7 +1281,7 @@
         "Tottenham"
       ],
       "title_vi": "Maddison thưởng cho Spurs ngoan cường và kéo dài chuỗi trận thắng của Bournemouth",
-      "summary_vi": "Sẽ không thoát khỏi sự chú ý của Roberto De Zerbi rằng các đội khác ở phía bắc London không có gì sai khi thỉnh thoảng giành được chiến thắng đáng quên 1-0. Đôi khi, kết quả là tất cả những gì quan trọng và, một phần trong nỗ lực của Tottenham là chơi thứ bóng đá hấp dẫn, nhưng những cổ động viên bị tổn thương bởi một số vấn đề pháp lý."
+      "summary_vi": "Sẽ không thoát khỏi sự chú ý của Roberto De Zerbi rằng các đội khác ở phía bắc London thấy không có gì sai khi thỉnh thoảng giành được chiến thắng đáng quên 1-0. Đôi khi, kết quả là tất cả những gì quan trọng và, một phần trong nỗ lực của Tottenham là chơi thứ bóng đá hấp dẫn, nhưng những cổ động viên bị tổn thương bởi một số vấn đề pháp lý."
     },
     {
       "outlet": "The Guardian Football",
@@ -1553,6 +1535,24 @@
       ],
       "title_vi": "Doku cứu Donnarumma bằng bàn thắng xuất sắc",
       "summary_vi": "Một sai lầm khác của Gianluigi Donnarumma đã giúp Newcastle san bằng tỷ số trước khi Jérémy Doku mang về chiến thắng cho Manchester City bằng một pha lập công ngoạn mục."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Ellery Balcombe keeps clean sheet on Premier League debut, 19 years after joining Brentford",
+      "summary": "Brentford goalkeeper Ellery Balcombe was handed his Premier League debut 19 years after joining the club and kept an impressive clean sheet in a goalless draw with Ipswich on Saturday.",
+      "published": "2026-12-26 23:53",
+      "url": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50884687%2Fbrentford-ellery-balcombe-premier-league-debut-ipswich",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Brentford",
+        "Ipswich Town"
+      ],
+      "title_vi": "Ellery Balcombe giữ sạch lưới trong trận ra mắt Premier League, 19 năm sau khi gia nhập Brentford",
+      "summary_vi": "Thủ môn của Brentford, Ellery Balcombe, đã được ra mắt Premier League sau 19 năm kể từ khi gia nhập câu lạc bộ và giữ sạch lưới ấn tượng trong trận hòa không bàn thắng với Ipswich vào thứ Bảy."
     }
   ]
 }
