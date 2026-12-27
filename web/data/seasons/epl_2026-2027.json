@@ -4,14 +4,14 @@
     "league_name": "English Premier League",
     "season": "2026-2027",
     "file": "epl_2026-2027.json",
-    "updated_at_utc": "2026-12-27T15:26:47Z",
+    "updated_at_utc": "2026-12-27T15:58:46Z",
     "sources": [
       "https://fixturedownload.com/feed/json/epl-2026",
       "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
     ],
     "total_matches": 380,
-    "finished_matches": 167,
-    "scheduled_matches": 213,
+    "finished_matches": 168,
+    "scheduled_matches": 212,
     "teams_count": 20
   },
   "teams": [
@@ -6924,10 +6924,10 @@
       "venue": "Coventry Building Society Arena",
       "home_team": "Coventry",
       "away_team": "Chelsea",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null,
-      "result": null,
+      "status": "FINISHED",
+      "home_goals": 1,
+      "away_goals": 3,
+      "result": "A",
       "ht_home_goals": null,
       "ht_away_goals": null,
       "referee": null,
@@ -6991,9 +6991,9 @@
         "away_red": null
       },
       "market_odds": {
-        "home": 2.05,
-        "draw": 3.65,
-        "away": 3.45,
+        "home": 2.0,
+        "draw": 3.7,
+        "away": 3.65,
         "over25": 1.606,
         "under25": 2.3,
         "open_home": 2.05,
