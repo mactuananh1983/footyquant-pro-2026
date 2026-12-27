@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T14:04:45Z",
-  "updated_at_local": "27/12/2026 14:04:45",
+  "updated_at_utc": "2026-12-27T14:58:22Z",
+  "updated_at_local": "27/12/2026 14:58:22",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -251,7 +251,7 @@
         "Hull City",
         "Liverpool"
       ],
-      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thua của Hull",
+      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thắng của Hull",
       "summary_vi": "Andoni Iraola nói rằng trọng tài Darren England đã mắc \"rất nhiều sai lầm liên tiếp\" dẫn đến bàn gỡ hòa của Hull trước Liverpool."
     },
     {
@@ -270,7 +270,7 @@
         "Leeds United"
       ],
       "title_vi": "'Tai họa tuyệt đối' - Gruev xếp ở đâu trong danh sách phản lưới nhà gây sốc?",
-      "summary_vi": "Ilia Gruev của Leeds United đã đá phản lưới nhà tai hại trong trận thua Aston Villa - nó đứng ở vị trí nào trong danh sách những pha đá phản lưới nhà gây sốc?"
+      "summary_vi": "Ilia Gruev của Leeds United đã đá phản lưới nhà tai họa trong trận thua Aston Villa - nó đứng ở vị trí nào trong danh sách những pha đá phản lưới nhà gây sốc?"
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -892,7 +892,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Coventry vs Chelsea LIVE!",
+      "title": "Joao Pedro scores early for Chelsea at Coventry LIVE!",
       "summary": "",
       "published": "Sun, 27 Dec 2026 12:00",
       "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
@@ -903,8 +903,43 @@
         "Chelsea",
         "Coventry"
       ],
-      "title_vi": "TRỰC TIẾP Coventry vs Chelsea!",
+      "title_vi": "Joao Pedro ghi bàn sớm cho Chelsea tại Coventry LIVE!",
       "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Altena's stunning free-kick earns Hearts derby win over Hibs",
+      "summary": "Jordi Altena's delightful second-half free-kick was enough to see Hearts edge Hibs 1-0 in a tightly contested Edinburgh derby at Tynecastle.",
+      "published": "Sun, 27 Dec 2026 13:50",
+      "url": "https://www.skysports.com/football/hearts-vs-hibernian/report/558450",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fhearts-vs-hibernian%2Freport%2F558450",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Napoli"
+      ],
+      "title_vi": "Cú đá phạt tuyệt đẹp của Altena giúp Hearts giành chiến thắng trong trận derby trước Hibs",
+      "summary_vi": "Cú đá phạt thú vị ở hiệp hai của Jordi Altena là đủ để giúp Hearts vượt qua Hibs với tỷ số 1-0 trong trận derby Edinburgh đầy tranh chấp chặt chẽ tại Tynecastle."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Joao Pedro opens scoring after Chelsea carve through Coventry defence",
+      "summary": "Joao Pedro scores early on to silence the home crowd and give Chelsea a 1-0 lead.",
+      "published": "Sun, 27 Dec 2026 14:12",
+      "url": "https://www.skysports.com/watch/video/13627843/goal-j-pedro-7-coventry-0-1-chelsea",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13627843%2Fgoal-j-pedro-7-coventry-0-1-chelsea",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Coventry"
+      ],
+      "title_vi": "Joao Pedro mở tỉ số sau khi Chelsea chọc thủng hàng phòng ngự Coventry",
+      "summary_vi": "Joao Pedro ghi bàn sớm khiến khán giả nhà im lặng và đưa Chelsea dẫn trước 1-0."
     },
     {
       "outlet": "Sky Sports Football",
@@ -1015,46 +1050,12 @@
       "summary_vi": ""
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Sunderland latest: Le Bris talks up set-play effectiveness",
-      "summary": "",
-      "published": "Fri, 25 Dec 2026 09:28",
-      "url": "https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13375102%2Fsunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Sunderland"
-      ],
-      "title_vi": "Mới nhất của Sunderland: Le Bris nói về hiệu quả của lối chơi cố định",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Perine steals the show as Bengals beat Colts in Indianapolis",
-      "summary": "Cincinnati Bengals’ Samaje Perine stole the show during their 41-23 victory over Indianapolis Colts.",
-      "published": "Sun, 27 Dec 2026 07:34",
-      "url": "https://www.skysports.com/nfl/news/12040/13627781/nfl-samaje-perine-steals-show-with-masterful-performance-as-cincinnati-bengals-beat-indianapolis-colts",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fnfl%2Fnews%2F12040%2F13627781%2Fnfl-samaje-perine-steals-show-with-masterful-performance-as-cincinnati-bengals-beat-indianapolis-colts",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Napoli"
-      ],
-      "title_vi": "Perine đánh cắp chương trình khi Bengals đánh bại Colts ở Indianapolis",
-      "summary_vi": "Samaje Perine của Cincinnati Bengals đã gây ấn tượng mạnh trong chiến thắng 41-23 của họ trước Indianapolis Colts."
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Coventry City v Chelsea: Premier League – live",
       "summary": "⚽️ Premier League updates from 2pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Michael Frank Lampard , Coventry manager, has also spoken pre-match. Rudoni is struggling with a knock to his shoulder, but fit enough for the bench: Rudoni had his shoulder operated on in the summer and he took a big bang on ",
-      "published": "Sun, 27 Dec 2026 13:53",
+      "published": "Sun, 27 Dec 2026 14:38",
       "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F27%2Fcoventry-city-v-chelsea-premier-league-live",
       "sentiment": 0.2,
@@ -1086,7 +1087,7 @@
         "Man City",
         "Newcastle"
       ],
-      "title_vi": "Doku mang về chiến thắng cho Manchester City trước Newcastle sau một trận húc khác của Donnarumma",
+      "title_vi": "Doku mang về chiến thắng cho Manchester City trước Newcastle sau một tiếng hú khác của Donnarumma",
       "summary_vi": "Đối với Gianluigi Donnarumma, điều an ủi là Manchester City đã thắng và lỗi gần đây nhất của anh ấy không phải là yếu tố thay đổi cuộc chơi. Khi câu lạc bộ của anh ấy đang chờ phán quyết kháng cáo đối với nhiều hành vi vi phạm các quy tắc tài chính của Premier League, sự mất phong độ và sự tự tin bất thường của thủ môn người Ý đã trở thành một vấn đề đáng lo ngại."
     },
     {
@@ -1143,7 +1144,7 @@
         "Sunderland"
       ],
       "title_vi": "Người hâm mộ Everton đổ lỗi cho Moyes khi Sadiki đảm bảo chiến thắng cho Sunderland",
-      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào ngày 14/11."
+      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào năm"
     },
     {
       "outlet": "The Guardian Football",
@@ -1388,7 +1389,7 @@
       "lang": "en",
       "title": "Premier League live updates: Chelsea visit Lampard's Coventry",
       "summary": "Chelsea visit a former legend as they look to beat Frank Lampard's Coventry City. Join ESPN for live updates from all Sunday's Premier League action.",
-      "published": "2026-12-27 12:58",
+      "published": "2026-12-27 14:50",
       "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851408%2Fpremier-league-live-updates-man-united-chelsea-arsenal",
       "sentiment": 0.0,
@@ -1424,7 +1425,7 @@
       "lang": "en",
       "title": "Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves",
       "summary": "Real Madrid could turn to Manchester City striker Erling Haaland or Bayern Munich winger Michael Olise if Vinícius Júnior leaves the Bernabeu. Transfer Talk has the latest.",
-      "published": "2026-12-27 11:26",
+      "published": "2026-12-27 14:13",
       "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50890201%2Ftransfer-rumors-news-real-madrid-haaland-olise-vinicius",
       "sentiment": 0.5,
@@ -1525,7 +1526,7 @@
         "Man City",
         "Newcastle"
       ],
-      "title_vi": "Enzo Maresca cho biết ông sẽ cân nhắc việc loại Gianluigi Donnarumma sau sai lầm của Newcastle",
+      "title_vi": "Enzo Maresca cho biết sẽ cân nhắc việc loại Gianluigi Donnarumma sau sai lầm của Newcastle",
       "summary_vi": "Enzo Maresca cho biết anh sẽ cân nhắc loại Gianluigi Donnarumma sau khi thủ môn của Manchester City mắc một lỗi khác để mang về bàn gỡ hòa cho Newcastle United trong chiến thắng 2-1 của Man City trước Tyneside."
     },
     {
