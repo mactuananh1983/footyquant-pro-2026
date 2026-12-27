@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T21:59:20Z",
-  "updated_at_local": "27/12/2026 21:59:20",
+  "updated_at_utc": "2026-12-27T22:31:30Z",
+  "updated_at_local": "27/12/2026 22:31:30",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -358,7 +358,7 @@
         "Hull City",
         "Liverpool"
       ],
-      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thua của Hull",
+      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thắng của Hull",
       "summary_vi": "Andoni Iraola nói rằng trọng tài Darren England đã mắc \"rất nhiều sai lầm liên tiếp\" dẫn đến bàn gỡ hòa của Hull trước Liverpool."
     },
     {
@@ -937,7 +937,7 @@
         "Nott'm Forest"
       ],
       "title_vi": "Rashford được giải cứu khi Man Utd giành chiến thắng để thoát khỏi khu vực rớt hạng",
-      "summary_vi": "Marcus Rashford đã đến hỗ trợ câu lạc bộ thời thơ ấu của anh ấy để ghi bàn trong chiến thắng quý giá 2-0 trước Nottingham Forest khi Manchester United vươn lên từ cuối bảng để thoát khỏi nanh vuốt của khu vực xuống hạng."
+      "summary_vi": "Marcus Rashford đã đến trợ giúp câu lạc bộ thời thơ ấu của anh ấy để ghi bàn trong chiến thắng quý giá 2-0 trước Nottingham Forest khi Manchester United vươn lên từ cuối bảng để thoát khỏi nanh vuốt của khu vực xuống hạng."
     },
     {
       "outlet": "Sky Sports Football",
@@ -956,7 +956,7 @@
         "Bayer Leverkusen"
       ],
       "title_vi": "Joao Pedro nằm trong số những cầu thủ xuất sắc nhất thế giới, Alonso nói... nhưng tiền đạo này lại bị chấn thương?",
-      "summary_vi": "Huấn luyện viên Chelsea Xabi Alonso coi Joao Pedro là một trong những tiền đạo xuất sắc nhất thế giới khi anh đánh dấu trận đá chính đầu tiên sau hai tháng nghỉ thi đấu với cú hat-trick trong chiến thắng 3-1 của họ trước Coventry - nhưng đưa ra lời cảnh báo về một pha va chạm có thể xảy ra."
+      "summary_vi": "Huấn luyện viên Chelsea Xabi Alonso đã coi Joao Pedro là một trong những tiền đạo xuất sắc nhất thế giới khi anh đánh dấu trận đấu đầu tiên sau hai tháng nghỉ thi đấu với một hat-trick trong chiến thắng 3-1 của họ trước Coventry - nhưng đưa ra lời cảnh báo về một pha va chạm có thể xảy ra."
     },
     {
       "outlet": "Sky Sports Football",
@@ -1093,25 +1093,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
-      "summary": "Arsenal not kept clean sheet since November League leaders visit Crystal Palace on Sunday Mikel Arteta has insisted he would prefer to win every match 3-2 rather than 1-0, but acknowledged that Arsenal must improve on their recent defensive performances . Arsenal have not kept a clean sheet since the start of November ",
-      "published": "Sat, 26 Dec 2026 22:30",
-      "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fmikel-arteta-crystal-palace-arsenal-premier-league",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Crystal Palace",
-        "Hull City"
-      ],
-      "title_vi": "Mikel Arteta hướng tới giải trí nhưng Arsenal cần ‘kiểm soát toàn diện’ hàng thủ",
-      "summary_vi": "Arsenal đã không giữ sạch lưới kể từ tháng 11 Các nhà lãnh đạo Liên đoàn đến thăm Crystal Palace vào Chủ nhật Mikel Arteta khẳng định anh muốn thắng mọi trận đấu với tỷ số 3-2 hơn là 1-0, nhưng thừa nhận rằng Arsenal phải cải thiện màn trình diễn phòng ngự gần đây của họ. Arsenal đã không giữ sạch lưới kể từ đầu tháng 11"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "Everton fans pile misery on Moyes as Sadiki ensures Sunderland win",
       "summary": "David Moyes might have expected chants of “sacked in the morning” from unforgiving Sunderland fans, having overseen their club’s relegation from the Premier League in 2017. He would not have expected some Everton supporters to join in, but that was the grim reality as the Scot’s 600th game in charge of the club ended i",
       "published": "Sat, 26 Dec 2026 17:11",
@@ -1124,7 +1105,24 @@
         "Sunderland"
       ],
       "title_vi": "Người hâm mộ Everton đổ lỗi cho Moyes khi Sadiki đảm bảo chiến thắng cho Sunderland",
-      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào ngày 14/11."
+      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào năm"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
+      "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downwa",
+      "published": "Sat, 26 Dec 2026 17:52",
+      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fchampionship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+      "sentiment": -0.6,
+      "injury_alert": true,
+      "teams": [
+        "Wolves"
+      ],
+      "title_vi": "Vòng chung kết: Đội đầu bảng Middlesbrough bị đánh bại; Wolves bị Swansea cầm chân",
+      "summary_vi": "Boro thua 0-1 trước Sheffield United; Wolves 2-2 Swansea Birmingham thắng sân khách; Phim kinh dị ghi 8 bàn tại Portsmouth Kim Hellberg thừa nhận các cầu thủ Middlesbrough của ông “không đủ giỏi” khi đội dẫn đầu thất bại 0-1 trước Sheffield United tại Bramall Lane. Ben Brereton Díaz ghi bàn thắng quyết định ở phút thứ 18 bằng một pha dứt điểm"
     },
     {
       "outlet": "The Guardian Football",
@@ -1162,7 +1160,7 @@
         "Man Utd",
         "Nott'm Forest"
       ],
-      "title_vi": "Tự do và khát vọng: Pochettino khơi dậy niềm tin mới vào hàng công của Manchester United | Sẽ giải quyết",
+      "title_vi": "Tự do và khát vọng: Pochettino khơi dậy niềm tin mới vào hàng công Manchester United | Sẽ giải quyết",
       "summary_vi": "Fernandes và Rashford trong số những người cho thấy họ sẵn sàng cho cuộc chiến trụ hạng trong chiến thắng trước Nottingham Forest Khi phát thanh viên bên lề sân tuyên bố Old Trafford là “Nhà hát của những giấc mơ”, rất nhiều người nhướn mày khi xem xét thứ bóng đá mà những người ủng hộ Manchester United đã phải chịu trong thời gian gần đây. Giữa một"
     },
     {
@@ -1254,7 +1252,7 @@
         "Tottenham"
       ],
       "title_vi": "Maddison thưởng cho Spurs ngoan cường và kéo dài chuỗi trận thắng của Bournemouth",
-      "summary_vi": "Sẽ không thoát khỏi sự chú ý của Roberto De Zerbi rằng các đội khác ở phía bắc London thấy không có gì sai khi thỉnh thoảng giành được chiến thắng đáng quên 1-0. Đôi khi, kết quả là tất cả những gì quan trọng và, một phần trong nỗ lực của Tottenham là chơi thứ bóng đá hấp dẫn, nhưng những cổ động viên bị tổn thương bởi một số vấn đề pháp lý."
+      "summary_vi": "Sẽ không thoát khỏi sự chú ý của Roberto De Zerbi rằng các đội khác ở phía bắc London không có gì sai khi thỉnh thoảng giành được chiến thắng đáng quên 1-0. Đôi khi, kết quả là tất cả những gì quan trọng và, một phần trong nỗ lực của Tottenham là chơi thứ bóng đá hấp dẫn, nhưng những cổ động viên bị tổn thương bởi một số vấn đề pháp lý."
     },
     {
       "outlet": "The Guardian Football",
@@ -1332,23 +1330,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
-      "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downwa",
-      "published": "Sat, 26 Dec 2026 17:52",
-      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fchampionship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
-      "sentiment": -0.6,
-      "injury_alert": true,
-      "teams": [
-        "Wolves"
-      ],
-      "title_vi": "Vòng chung kết: Đội đầu bảng Middlesbrough bị đánh bại; Wolves bị Swansea cầm chân",
-      "summary_vi": "Boro thua 0-1 trước Sheffield United; Wolves 2-2 Swansea Birmingham thắng sân khách; Phim kinh dị ghi 8 bàn tại Portsmouth Kim Hellberg thừa nhận các cầu thủ Middlesbrough của ông “không đủ giỏi” khi đội dẫn đầu thất bại 0-1 trước Sheffield United tại Bramall Lane. Ben Brereton Díaz ghi bàn thắng quyết định ở phút thứ 18 bằng một pha dứt điểm"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "Ipswich pull plug on Anthony Barry move and resume search for new manager",
       "summary": "Club were not convinced Tuchel’s No 2 wanted the job Vítor Pereira and Carlos Corberán back in the running Ipswich have ended their interest in Anthony Barry, who is Thomas Tuchel’s assistant with the England men’s team, after talks stalled. The 40-year-old was expected to be named as the replacement for Gary O’Neil, w",
       "published": "Thu, 24 Dec 2026 11:51",
@@ -1362,6 +1343,25 @@
       ],
       "title_vi": "Ipswich kéo Anthony Barry di chuyển và tiếp tục tìm kiếm HLV mới",
       "summary_vi": "Câu lạc bộ không tin rằng số 2 của Tuchel muốn có công việc Vítor Pereira và Carlos Corberán trở lại Ipswich đang điều hành đã chấm dứt sự quan tâm của họ đối với Anthony Barry, trợ lý của Thomas Tuchel ở đội tuyển nam Anh, sau khi các cuộc đàm phán bị đình trệ. Người đàn ông 40 tuổi này được cho là sẽ được chọn thay thế cho Gary O'Neil."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Mikel Arteta aims to entertain but Arsenal need ‘total control’ in defence",
+      "summary": "Arsenal not kept clean sheet since November League leaders visit Crystal Palace on Sunday Mikel Arteta has insisted he would prefer to win every match 3-2 rather than 1-0, but acknowledged that Arsenal must improve on their recent defensive performances . Arsenal have not kept a clean sheet since the start of November ",
+      "published": "Sat, 26 Dec 2026 22:30",
+      "url": "https://www.theguardian.com/football/2026/dec/26/mikel-arteta-crystal-palace-arsenal-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fmikel-arteta-crystal-palace-arsenal-premier-league",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace",
+        "Hull City"
+      ],
+      "title_vi": "Mikel Arteta hướng tới giải trí nhưng Arsenal cần ‘kiểm soát toàn diện’ hàng thủ",
+      "summary_vi": "Arsenal đã không giữ sạch lưới kể từ tháng 11 Các nhà lãnh đạo Liên đoàn đến thăm Crystal Palace vào Chủ nhật Mikel Arteta khẳng định anh muốn thắng mọi trận đấu với tỷ số 3-2 hơn là 1-0, nhưng thừa nhận rằng Arsenal phải cải thiện màn trình diễn phòng ngự gần đây của họ. Arsenal đã không giữ sạch lưới kể từ đầu tháng 11"
     },
     {
       "outlet": "The Guardian Football",
