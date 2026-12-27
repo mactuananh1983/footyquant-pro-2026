@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T20:59:04Z",
-  "updated_at_local": "27/12/2026 20:59:04",
+  "updated_at_utc": "2026-12-27T21:27:54Z",
+  "updated_at_local": "27/12/2026 21:27:54",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,24 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Man Utd thoát nhóm xuống hạng",
+      "summary": "Marcus Rashford ghi bàn đầu tiên cho Man Utd sau hơn hai năm, ấn định chiến thắng 2-0 trước Nottingham Forest ở vòng 18 Ngoại hạng Anh tối 27/12.",
+      "published": "Mon, 28 Dec 2026 03:58",
+      "url": "https://vnexpress.net/man-utd-thoat-nhom-xuong-hang-5160810.html",
+      "translate_url": "https://vnexpress.net/man-utd-thoat-nhom-xuong-hang-5160810.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Man Utd thoát nhóm xuống hạng",
+      "summary_vi": "Marcus Rashford ghi bàn đầu tiên cho Man Utd sau hơn hai năm, ấn định chiến thắng 2-0 trước Nottingham Forest ở vòng 18 Ngoại hạng Anh tối 27/12."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -220,6 +238,41 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
+      "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+      "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
+      "published": "Sun, 27 Dec 2026 21:11",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcqn44m149vjro%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+      "summary_vi": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+      "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
+      "published": "Sun, 27 Dec 2026 21:09",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcr744enppxeeo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "title_vi": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+      "summary_vi": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
       "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
       "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
       "published": "Sun, 27 Dec 2026 20:11",
@@ -312,6 +365,24 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
+      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "summary": "How Newcastle and Man City players rated following their Premier League match.",
+      "published": "Sat, 26 Dec 2026 22:00",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcmzxxd5jvzkxo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man City",
+        "Newcastle"
+      ],
+      "title_vi": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "summary_vi": "How Newcastle and Man City players rated following their Premier League match."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
       "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
       "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
       "published": "Sat, 26 Dec 2026 16:28",
@@ -343,43 +414,6 @@
       ],
       "title_vi": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
       "summary_vi": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?"
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-      "summary": "How Newcastle and Man City players rated following their Premier League match.",
-      "published": "Sat, 26 Dec 2026 22:00",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcmzxxd5jvzkxo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man City",
-        "Newcastle"
-      ],
-      "title_vi": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-      "summary_vi": "How Newcastle and Man City players rated following their Premier League match."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-      "published": "Sat, 26 Dec 2026 19:34",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcm7886yxy2qpo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Hull City",
-        "Liverpool",
-        "Newcastle"
-      ],
-      "title_vi": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-      "summary_vi": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -585,112 +619,72 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
-      "title": "Brighton dismantle Ipswich to bring O'Neil's reign to an end",
-      "summary": "A Diego Gomez double powers Brighton to a 4-0 win which leaves Fabian Hurzeler's side sitting third in the Premier League table at Christmas, while a tenth game without a win ends Gary O'Neil's time in charge at Ipswich Town.",
-      "published": "Sun, 20 Dec 2026 20:02",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c9rkkm27rn2po?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fc9rkkm27rn2po%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
+      "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+      "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
+      "published": "Sat, 26 Dec 2026 19:34",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcm7886yxy2qpo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": -0.5,
       "injury_alert": false,
       "teams": [
-        "Brighton",
-        "Ipswich Town"
-      ],
-      "title_vi": "Brighton phá hủy Ipswich để chấm dứt triều đại của O'Neil",
-      "summary_vi": "Diego Gomez nhân đôi sức mạnh cho Brighton để giành chiến thắng 4-0, khiến đội bóng của Fabian Hurzeler đứng thứ ba trên bảng xếp hạng Premier League vào Giáng sinh, trong khi trận thứ mười không thắng đã kết thúc thời gian dẫn dắt của Gary O'Neil tại Ipswich Town."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-      "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
-      "published": "Sat, 19 Dec 2026 20:17",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcx8dvllr906vo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Liverpool",
-        "Tottenham",
-        "Napoli"
-      ],
-      "title_vi": "Gakpo lập cú đúp khi Liverpool đánh bại Spurs để giữ áp lực lên top hai",
-      "summary_vi": "Cú đúp của Cody Gakpo giúp Liverpool giành chiến thắng 2-1 trước Tottenham trong một trận đấu đầy cạnh tranh, để đứng thứ ba tại Premier League."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-      "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
-      "published": "Sat, 19 Dec 2026 20:00",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fck868ee7wx5no%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
         "Hull City",
-        "Man City"
-      ],
-      "title_vi": "Haaland lập cú đúp, Man City đánh bại Hull để tiếp tục gây áp lực lên Arsenal",
-      "summary_vi": "Erling Haaland ghi bàn ở hai thời điểm trong hiệp một để giúp Manchester City giành chiến thắng thứ hai tại Premier League sau hai tháng, với chiến thắng 2-1 trước Hull City tại Etihad để bỏ xa nhà vô địch Arsenal với 3 điểm."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
-      "summary": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
-      "published": "Sat, 19 Dec 2026 20:00",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcw7v2vjddpv5o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
+        "Liverpool",
         "Newcastle"
       ],
-      "title_vi": "Barnes lập cú đúp, Newcastle lội ngược dòng đánh bại Brentford",
-      "summary_vi": "Harvey Barnes lập cú đúp khi Newcastle United lội ngược dòng đánh bại Brentford với 10 người với tỷ số 4-1 tại Sân vận động Cộng đồng Gtech ở Premier League."
+      "title_vi": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
+      "summary_vi": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
-      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-      "summary": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
-      "published": "Sat, 19 Dec 2026 20:00",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcmq5v990lle9o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+      "summary": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures.",
+      "published": "Sat, 26 Dec 2026 18:55",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc6800v9kz447o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Pochettino wants Man Utd players to ignore transfer rumours",
+      "summary_vi": "Manchester United head coach Mauricio Pochettino tells his squad not to listen to transfer rumours, saying his \"office is open 24/7\" if players are concerned about their futures."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "The reasons behind Liverpool's curious running stats",
+      "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+      "published": "Sat, 26 Dec 2026 06:25",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcx8ddj6vj82no%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Bournemouth",
+        "Liverpool"
+      ],
+      "title_vi": "The reasons behind Liverpool's curious running stats",
+      "summary_vi": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?"
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Garnacho wants to leave Villa in January - Emery",
+      "summary": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window.",
+      "published": "Sat, 26 Dec 2026 16:51",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fckx22vxv7l0xo%3Fat_medium%3DRSS%26at_campaign%3Drss",
       "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
-        "Fulham",
-        "Leeds United"
+        "Aston Villa"
       ],
-      "title_vi": "Calvert-Lewin lập cú đúp khi Leeds tiễn Fulham 10 người",
-      "summary_vi": "Dominic Calvert-Lewin ghi hai bàn khi Leeds United đánh bại Fulham 10 người với tỷ số 3-0 tại Elland Road, để tiến lên vị trí thứ năm trên bảng xếp hạng Premier League."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Coventry earn late point to extend Bournemouth's winless run",
-      "summary": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
-      "published": "Sat, 19 Dec 2026 20:00",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcmy8611vnp78o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Bournemouth",
-        "Coventry"
-      ],
-      "title_vi": "Coventry kiếm được điểm muộn để kéo dài chuỗi trận không thắng của Bournemouth",
-      "summary_vi": "Bàn gỡ hòa ở phút 89 của cầu thủ vào thay người Tatsuhiro Sakamoto giúp Coventry City có trận hòa 1-1 trên sân khách trước Bournemouth, khi đoàn quân của Marco Rose trải qua 6 trận không thắng trên mọi đấu trường."
+      "title_vi": "Garnacho wants to leave Villa in January - Emery",
+      "summary_vi": "Aston Villa boss Unai Emery says Alejandro Garnacho wants to leave the club in the January transfer window."
     },
     {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
@@ -894,6 +888,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Crystal Palace fight back to frustrate Arsenal in draw",
+      "summary": "Crystal Palace fought back from a goal down to claim a 1-1 draw against leaders Arsenal at Selhurst Park.",
+      "published": "Sun, 27 Dec 2026 21:00",
+      "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fcrystal-palace-vs-arsenal%2Freport%2F559606",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace"
+      ],
+      "title_vi": "Crystal Palace fight back to frustrate Arsenal in draw",
+      "summary_vi": "Crystal Palace fought back from a goal down to claim a 1-1 draw against leaders Arsenal at Selhurst Park."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Rashford to the rescue as Man Utd win to move out of drop zone",
       "summary": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win over Nottingham Forest as Manchester United rose from the foot of the table to escape the clutches of the relegation zone.",
       "published": "Sun, 27 Dec 2026 18:30",
@@ -931,18 +943,18 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Disasi cancels out Havertz goal as Palace level against Arsenal LIVE! & highlights",
+      "title": "Reaction as Palace come from behind to draw against Arsenal LIVE! & highlights",
       "summary": "",
       "published": "Sun, 27 Dec 2026 17:15",
       "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/live/559606",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fcrystal-palace-vs-arsenal%2Flive%2F559606",
-      "sentiment": -0.5,
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
         "Arsenal",
         "Crystal Palace"
       ],
-      "title_vi": "Disasi cancels out Havertz goal as Palace level against Arsenal LIVE! & highlights",
+      "title_vi": "Reaction as Palace come from behind to draw against Arsenal LIVE! & highlights",
       "summary_vi": ""
     },
     {
@@ -985,9 +997,9 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Crystal Palace v Arsenal: Premier League – live",
+      "title": "Crystal Palace 1-1 Arsenal: Premier League – live reaction",
       "summary": "⚽️ Premier League updates from 7pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Scott The teams are out! After a brief pyro party at Selhurst, the players emerge from the tunnel. Palace in their retro Team of the Eighties white shirts with red-and-blue sash, Arsenal in first-choice red with white sleeves.",
-      "published": "Sun, 27 Dec 2026 20:49",
+      "published": "Sun, 27 Dec 2026 21:15",
       "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F27%2Fcrystal-palace-v-arsenal-premier-league-live",
       "sentiment": 0.0,
@@ -997,7 +1009,7 @@
         "Crystal Palace",
         "Man Utd"
       ],
-      "title_vi": "Crystal Palace v Arsenal: Premier League – live",
+      "title_vi": "Crystal Palace 1-1 Arsenal: Premier League – live reaction",
       "summary_vi": "⚽️ Premier League updates from 7pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Scott The teams are out! After a brief pyro party at Selhurst, the players emerge from the tunnel. Palace in their retro Team of the Eighties white shirts with red-and-blue sash, Arsenal in first-choice red with white sleeves."
     },
     {
@@ -1371,6 +1383,64 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Relegation fears remain, but Man United's big win bodes well for survival",
+      "summary": "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still possess.",
+      "published": "2026-12-27 21:09",
+      "url": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50891838%2Fman-united-premier-league-survival-relegation",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Relegation fears remain, but Man United's big win bodes well for survival",
+      "summary_vi": "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still possess."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Premier League recap: Arsenal draw Palace, Man United beat Forest",
+      "summary": "Arsenal failed to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates.",
+      "published": "2026-12-27 21:12",
+      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851408%2Fpremier-league-live-updates-man-united-chelsea-arsenal",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace",
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Premier League recap: Arsenal draw Palace, Man United beat Forest",
+      "summary_vi": "Arsenal failed to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Arsenal drop points as late Palace goal leaves gap to Man City at 4",
+      "summary": "Axel Disasi salvaged a precious point for Crystal Palace in a 1-1 draw at Selhurst Park where Arsenal failed to record a clean sheet for a ninth straight contest across all competitions.",
+      "published": "2026-12-27 21:09",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401878735",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401878735",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace",
+        "Man City",
+        "Napoli"
+      ],
+      "title_vi": "Arsenal drop points as late Palace goal leaves gap to Man City at 4",
+      "summary_vi": "Axel Disasi salvaged a precious point for Crystal Palace in a 1-1 draw at Selhurst Park where Arsenal failed to record a clean sheet for a ninth straight contest across all competitions."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Pochettino: I want Rashford to stay at Manchester United",
       "summary": "Manchester United manager Mauricio Pochettino has revealed that he wants Marcus Rashford to stay at the club.",
       "published": "2026-12-27 20:51",
@@ -1383,26 +1453,6 @@
       ],
       "title_vi": "Pochettino: I want Rashford to stay at Manchester United",
       "summary_vi": "Manchester United manager Mauricio Pochettino has revealed that he wants Marcus Rashford to stay at the club."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Premier League live updates: Arsenal visit Palace, United defeat Forest",
-      "summary": "Arsenal look to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates.",
-      "published": "2026-12-27 20:43",
-      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851408%2Fpremier-league-live-updates-man-united-chelsea-arsenal",
-      "sentiment": 0.2,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Crystal Palace",
-        "Man Utd",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Premier League live updates: Arsenal visit Palace, United defeat Forest",
-      "summary_vi": "Arsenal look to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1512,60 +1562,6 @@
       ],
       "title_vi": "Maresca: Donnarumma may need resting after his mistakes",
       "summary_vi": "Manchester City manager Enzo Maresca believes Gianluigi Donnarumma may need 'resting' after his mistake against Newcastle in the Premier League."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
-      "summary": "Manchester United forward Marcus Rashford is being tracked by Bayern for a January move. Transfer Talk has the latest.",
-      "published": "2026-12-27 15:56",
-      "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50890201%2Ftransfer-rumors-news-real-madrid-haaland-olise-vinicius",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Bayern Munich"
-      ],
-      "title_vi": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
-      "summary_vi": "Manchester United forward Marcus Rashford is being tracked by Bayern for a January move. Transfer Talk has the latest."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Brighton boss Fabian Hurzeler backs Jack Hinshelwood for England call-up",
-      "summary": "Brighton boss Fabian Hurzeler backed Jack Hinshelwood to \"definitely\" earn a senior England call-up following the 21-year-old's two-goal outing against Fulham.",
-      "published": "2026-12-27 12:09",
-      "url": "https://www.espn.com/soccer/story/_/id/50890557/brighton-fabian-hurzeler-jack-hinshelwood",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50890557%2Fbrighton-fabian-hurzeler-jack-hinshelwood",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brighton",
-        "Fulham"
-      ],
-      "title_vi": "Brighton boss Fabian Hurzeler backs Jack Hinshelwood for England call-up",
-      "summary_vi": "Brighton boss Fabian Hurzeler backed Jack Hinshelwood to \"definitely\" earn a senior England call-up following the 21-year-old's two-goal outing against Fulham."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Doku saves Donnarumma with an excellent goal",
-      "summary": "Another Gianluigi Donnarumma mistake draws Newcastle level before Jérémy Doku give Manchester City the win with a spectacular strike.",
-      "published": "2026-12-27 00:55",
-      "url": "https://www.espn.com/video/clip/_/id/50887782/doku-saves-donnarumma-excellent-goal",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50887782%2Fdoku-saves-donnarumma-excellent-goal",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man City",
-        "Newcastle"
-      ],
-      "title_vi": "Doku saves Donnarumma with an excellent goal",
-      "summary_vi": "Another Gianluigi Donnarumma mistake draws Newcastle level before Jérémy Doku give Manchester City the win with a spectacular strike."
     }
   ]
 }
