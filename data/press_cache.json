@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T12:28:31Z",
-  "updated_at_local": "27/12/2026 12:28:31",
+  "updated_at_utc": "2026-12-27T13:22:59Z",
+  "updated_at_local": "27/12/2026 13:22:59",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -892,6 +892,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Coventry vs Chelsea team news as Joao Pedro and Palmer start LIVE!",
+      "summary": "",
+      "published": "Sun, 27 Dec 2026 12:00",
+      "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/live/559605",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fcoventry-city-vs-chelsea%2Flive%2F559605",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Coventry"
+      ],
+      "title_vi": "Tin tức đội Coventry vs Chelsea khi Joao Pedro và Palmer bắt đầu TRỰC TIẾP!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Hull latest: Jakirovic skips press conference due to illness",
       "summary": "",
       "published": "Sat, 26 Dec 2026 21:08",
@@ -1052,21 +1070,19 @@
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Coventry City v Chelsea: Premier League – live",
-      "summary": "⚽️ Premier League updates from 2pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Michael The Frank Lampard Derby. The Coventry manager didn’t quite have the longevity of Ron Harris and probably didn’t hit the highs of Prime Eden Hazard in terms of individual brilliance but he is still (probably) Chelsea’s ",
-      "published": "Sun, 27 Dec 2026 12:00",
+      "summary": "⚽️ Premier League updates from 2pm GMT kick-off ⚽️ Premier League table | Top scorers | Email Michael Coventry (3-4-2-1): Rushworth; Amenda, Thomas, Pinnock; van Ewijk, Torp, Hamer, Mfuni; Gboho, Sakamoto; Cherif. Subs: Bentley, Dasilva, Rudoni, Grimes, Yirenkyi, Mason-Clark, Onyeka, Latibeaudiere, Thomas-Asante. Yiren",
+      "published": "Sun, 27 Dec 2026 13:09",
       "url": "https://www.theguardian.com/football/live/2026/dec/27/coventry-city-v-chelsea-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F27%2Fcoventry-city-v-chelsea-premier-league-live",
-      "sentiment": 0.2,
+      "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
-        "Aston Villa",
-        "Bournemouth",
-        "Brighton",
+        "Arsenal",
         "Chelsea",
         "Coventry"
       ],
       "title_vi": "Coventry City v Chelsea: Premier League – trực tiếp",
-      "summary_vi": "⚽️ Cập nhật Premier League từ 2 giờ chiều GMT bắt đầu ⚽️ Bảng xếp hạng Premier League | Vua phá lưới | Gửi email cho Michael Frank Lampard Derby. Huấn luyện viên của Coventry không có tuổi thọ cao như Ron Harris và có lẽ không đạt được đỉnh cao như Prime Eden Hazard về mặt cá nhân xuất sắc nhưng ông ấy (có lẽ) vẫn là của Chelsea."
+      "summary_vi": "⚽️ Cập nhật Premier League từ 2 giờ chiều GMT bắt đầu ⚽️ Bảng xếp hạng Premier League | Vua phá lưới | Email Michael Coventry (3-4-2-1): Rushworth; Amenda, Thomas, Pinnock; van Ewijk, Torp, Hamer, Mfuni; Gboho, Sakamoto; Cherif. Dự bị: Bentley, Dasilva, Rudoni, Grimes, Yirenkyi, Mason-Clark, Onyeka, Latibeaudiere, Thomas-Asante. Nghi Nhân"
     },
     {
       "outlet": "The Guardian Football",
@@ -1386,7 +1402,7 @@
       "lang": "en",
       "title": "Premier League live updates: Chelsea visit Lampard's Coventry",
       "summary": "Chelsea visit a former legend as they look to beat Frank Lampard's Coventry City. Join ESPN for live updates from all Sunday's Premier League action.",
-      "published": "2026-12-27 12:10",
+      "published": "2026-12-27 12:58",
       "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851408%2Fpremier-league-live-updates-man-united-chelsea-arsenal",
       "sentiment": 0.0,
@@ -1544,24 +1560,6 @@
       ],
       "title_vi": "Không có ý kiến gì với Frank Lampard về chấn thương mắt cá chân năm '05 trong cuộc đụng độ Chelsea - Liverpool - Xabi Alonso",
       "summary_vi": "Xabi Alonso cho biết anh đã chôn vùi mối thù với Frank Lampard sau pha vào bóng của cựu tiền vệ Chelsea năm 2005 khiến anh bị gãy mắt cá chân."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Arsenal's Mikel Arteta wary of 'very dangerous' Crystal Palace clash",
-      "summary": "Mikel Arteta has sounded the alarm bell ahead of Arsenal's \"very dangerous\" clash with Crystal Palace as he demanded his Premier League champions keep their foot on the gas in their quest for back-to-back titles.",
-      "published": "2026-12-26 22:52",
-      "url": "https://www.espn.com/soccer/story/_/id/50886962/arsenal-mikel-arteta-crystal-palace",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50886962%2Farsenal-mikel-arteta-crystal-palace",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Crystal Palace"
-      ],
-      "title_vi": "Mikel Arteta của Arsenal cảnh giác với cuộc đụng độ Crystal Palace 'rất nguy hiểm'",
-      "summary_vi": "Mikel Arteta đã gióng lên hồi chuông cảnh báo trước cuộc đụng độ \"rất nguy hiểm\" của Arsenal với Crystal Palace khi anh yêu cầu nhà vô địch Premier League của mình tiếp tục nỗ lực tìm kiếm các danh hiệu liên tiếp."
     }
   ]
 }
