@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-28T22:01:58Z",
-  "updated_at_local": "28/12/2026 22:01:58",
+  "updated_at_utc": "2026-12-28T23:04:40Z",
+  "updated_at_local": "28/12/2026 23:04:40",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -862,6 +862,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Papers: Cherki considering his Man City future",
+      "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
+      "published": "Mon, 28 Dec 2026 22:15",
+      "url": "https://www.skysports.com/football/news/12040/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628206%2Frayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man City"
+      ],
+      "title_vi": "Báo chí: Cherki cân nhắc tương lai ở Man City",
+      "summary_vi": "Những câu chuyện hàng đầu và tin đồn chuyển nhượng từ các tờ báo hôm thứ Ba..."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Should players be sent off for feigning injury?",
       "summary": "After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?",
       "published": "Mon, 28 Dec 2026 17:48",
@@ -943,23 +960,6 @@
       ],
       "title_vi": "Gilding kết thúc màn ra mắt của Self trước khi Anderson mang đến lớp học nâng cao gấp đôi",
       "summary_vi": "Andrew Gilding đã kết thúc trận ra mắt ấn tượng tại Giải vô địch phi tiêu thế giới đầy ấn tượng của thiếu niên Archie Self, khi Gary Anderson lọt vào vòng thứ tư tại Cung điện Alexandra."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
-      "summary": "In the summer, Geronimo Rulli received a phone call from Manchester City that presented him with a major career decision: remain at Marseille as their first-choice goalkeeper or move to the Etihad Stadium to become Gianluigi Donnarumma's deputy.",
-      "published": "Mon, 28 Dec 2026 08:00",
-      "url": "https://www.skysports.com/football/news/12040/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627816%2Fgeronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man City"
-      ],
-      "title_vi": "Geronimo! Rulli có đủ giỏi để thay Donnarumma cho Man City?",
-      "summary_vi": "Vào mùa hè, Geronimo Rulli nhận được một cuộc điện thoại từ Manchester City đưa ra cho anh một quyết định quan trọng trong sự nghiệp: ở lại Marseille với tư cách là thủ môn lựa chọn đầu tiên của họ hoặc chuyển đến Sân vận động Etihad để trở thành đội phó của Gianluigi Donnarumma."
     },
     {
       "outlet": "The Guardian Football",
@@ -1188,8 +1188,25 @@
         "Man Utd",
         "Nott'm Forest"
       ],
-      "title_vi": "Tự do và khát vọng: Pochettino khơi dậy niềm tin mới vào hàng công của Manchester United | Sẽ giải quyết",
+      "title_vi": "Tự do và khát vọng: Pochettino khơi dậy niềm tin mới vào hàng công Manchester United | Sẽ giải quyết",
       "summary_vi": "Fernandes và Rashford trong số những người cho thấy họ sẵn sàng cho cuộc chiến trụ hạng trong chiến thắng trước Nottingham Forest Khi phát thanh viên bên lề sân tuyên bố Old Trafford là “Nhà hát của những giấc mơ”, rất nhiều người nhướn mày khi xem xét thứ bóng đá mà những người ủng hộ Manchester United đã phải chịu trong thời gian gần đây. Giữa một"
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Could Arsenal return to sign Vinícius Júnior in January?",
+      "summary": "James Olley assesses Arsenal's hopes in the January transfer window.",
+      "published": "2026-12-28 22:50",
+      "url": "https://www.espn.com/video/clip/_/id/50904180/could-arsenal-return-sign-vinicius-junior-january",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50904180%2Fcould-arsenal-return-sign-vinicius-junior-january",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "Arsenal có thể trở lại ký hợp đồng với Vinícius Júnior vào tháng 1 không?",
+      "summary_vi": "James Olley đánh giá hy vọng của Arsenal trong kỳ chuyển nhượng tháng Giêng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1240,7 +1257,7 @@
       "teams": [
         "Sunderland"
       ],
-      "title_vi": "Bobby Kerr, đội trưởng vô địch FA Cup 1973 của Sunderland qua đời ở tuổi 79",
+      "title_vi": "Bobby Kerr, đội trưởng vô địch FA Cup 1973 của Sunderland, qua đời ở tuổi 79",
       "summary_vi": "Đội trưởng Bobby Kerr từng vô địch FA Cup 1973 của Sunderland đã qua đời ở tuổi 79."
     },
     {
@@ -1363,7 +1380,7 @@
         "Arsenal"
       ],
       "title_vi": "Arsenal cần bản hợp đồng tấn công tháng 1 - Ian Wright",
-      "summary_vi": "Ian Wright cho biết Arsenal phải bổ sung lực lượng tấn công trong kỳ chuyển nhượng tháng Giêng."
+      "summary_vi": "Ian Wright cho rằng Arsenal phải bổ sung lực lượng tấn công trong kỳ chuyển nhượng tháng Giêng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1528,24 +1545,6 @@
       ],
       "title_vi": "Hutchison: Pochettino không nên sửa đổi đội hình xuất phát hiện tại trước Sunderland",
       "summary_vi": "Don Hutchison tin rằng Pochettino không nên thay đổi đội hình xuất phát hiện tại của Manchester United, sau chiến thắng 2-0 của họ trước Nottingham Forest ở Premier League."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "'Common sense is just not used in this scenario' - Don on ref sidelining Joe Gomez | ESPN FC",
-      "summary": "Steve Nicol, Shaka Hislop and Don Hutchison join Alexis Nunes on ESPN FC to discuss Hull City equalizer after Joe Gomez was sidelined by referee Darren England during Liverpool's 1-1 draw vs. Hull City.",
-      "published": "2026-12-28 00:05",
-      "url": "https://www.espn.com/video/clip/_/id/50894970/common-sense-just-not-used-scenario-don-ref-sidelining-joe-gomez-espn-fc",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50894970%2Fcommon-sense-just-not-used-scenario-don-ref-sidelining-joe-gomez-espn-fc",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Hull City",
-        "Liverpool"
-      ],
-      "title_vi": "'Ý thức chung không được sử dụng trong kịch bản này' - Don về việc giới thiệu Joe Gomez | FC ESPN",
-      "summary_vi": "Steve Nicol, Shaka Hislop và Don Hutchison tham gia cùng Alexis Nunes trên ESPN FC để thảo luận về bàn gỡ hòa của Hull City sau khi Joe Gomez bị trọng tài Darren England cho ngồi ngoài trong trận hòa 1-1 của Liverpool với Hull City."
     }
   ]
 }
