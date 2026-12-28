@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-28T17:36:30Z",
-  "updated_at_local": "28/12/2026 17:36:30",
+  "updated_at_utc": "2026-12-28T18:34:19Z",
+  "updated_at_local": "28/12/2026 18:34:19",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -265,24 +265,6 @@
       ],
       "title_vi": "Haaland lập kỷ lục ghi bàn ở Man City",
       "summary_vi": "Tiền đạo Erling Haaland ghi bàn trận thứ sáu liên tiếp, giúp Man City hạ chủ nhà Newcastle 2-1 ở vòng 17 Ngoại hạng Anh."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Bayern cân nhắc chiêu mộ Rashford",
-      "summary": "Bayern Munich đang xem xét khả năng chiêu mộ tiền đạo Marcus Rashford từ Man Utd trong kỳ chuyển nhượng tháng 1/2027, nhằm khỏa lấp khoảng trống do Harry Kane chấn thương.",
-      "published": "Sun, 27 Dec 2026 05:47",
-      "url": "https://vnexpress.net/bayern-can-nhac-chieu-mo-rashford-5160612.html",
-      "translate_url": "https://vnexpress.net/bayern-can-nhac-chieu-mo-rashford-5160612.html",
-      "sentiment": -0.5,
-      "injury_alert": true,
-      "teams": [
-        "Man Utd",
-        "Bayern Munich"
-      ],
-      "title_vi": "Bayern cân nhắc chiêu mộ Rashford",
-      "summary_vi": "Bayern Munich đang xem xét khả năng chiêu mộ tiền đạo Marcus Rashford từ Man Utd trong kỳ chuyển nhượng tháng 1/2027, nhằm khỏa lấp khoảng trống do Harry Kane chấn thương."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -899,6 +881,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Should players be sent off for feigning injury?",
+      "summary": "After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?",
+      "published": "Mon, 28 Dec 2026 17:48",
+      "url": "https://www.skysports.com/football/news/12040/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628176%2Fshould-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
+      "sentiment": -1.0,
+      "injury_alert": true,
+      "teams": [
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Should players be sent off for feigning injury?",
+      "summary_vi": "After a spicy encounter between Manchester United and Nottingham Forest, is it time for red cards to be handed out for players trying to feign injury?"
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
       "summary": "Luke Littler and Beau Greaves return to the Alexandra Palace stage on Tuesday evening with the pair just ONE win away from a blockbuster quarter-final showdown.",
       "published": "Mon, 28 Dec 2026 16:25",
@@ -968,7 +968,7 @@
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
       "title": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
-      "summary": "In the summer, Geronimo Rulli received a phone call from Manchester City that presented him with a major career decision: remain at Marseille as their first-choice goalkeeper or move to the Etihad Stadium to become Gianluigi Donnarumma’s deputy.",
+      "summary": "In the summer, Geronimo Rulli received a phone call from Manchester City that presented him with a major career decision: remain at Marseille as their first-choice goalkeeper or move to the Etihad Stadium to become Gianluigi Donnarumma's deputy.",
       "published": "Mon, 28 Dec 2026 08:00",
       "url": "https://www.skysports.com/football/news/12040/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627816%2Fgeronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
@@ -978,7 +978,7 @@
         "Man City"
       ],
       "title_vi": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
-      "summary_vi": "In the summer, Geronimo Rulli received a phone call from Manchester City that presented him with a major career decision: remain at Marseille as their first-choice goalkeeper or move to the Etihad Stadium to become Gianluigi Donnarumma’s deputy."
+      "summary_vi": "In the summer, Geronimo Rulli received a phone call from Manchester City that presented him with a major career decision: remain at Marseille as their first-choice goalkeeper or move to the Etihad Stadium to become Gianluigi Donnarumma's deputy."
     },
     {
       "outlet": "Sky Sports Football",
@@ -997,23 +997,6 @@
       ],
       "title_vi": "Why Gomez is the Premier League's most unusual player",
       "summary_vi": "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he said afterwards. But stopping them is another thing."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Littler continues title charge after Greaves makes Ally Pally history",
-      "summary": "Beau Greaves made more history at the World Darts Championship, as Luke Littler continued his title charge and Martin Schindler produced nine-dart magic at Alexandra Palace.",
-      "published": "Sun, 27 Dec 2026 23:05",
-      "url": "https://www.skysports.com/darts/news/12040/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fdarts%2Fnews%2F12040%2F13627847%2Fworld-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Crystal Palace"
-      ],
-      "title_vi": "Littler continues title charge after Greaves makes Ally Pally history",
-      "summary_vi": "Beau Greaves made more history at the World Darts Championship, as Luke Littler continued his title charge and Martin Schindler produced nine-dart magic at Alexandra Palace."
     },
     {
       "outlet": "The Guardian Football",
@@ -1045,8 +1028,8 @@
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
-      "summary": "Former West Brom manager wanted as O’Neil’s successor Negotiations with Anthony Barry collapsed last week Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to replac",
-      "published": "Mon, 28 Dec 2026 12:53",
+      "summary": "Former West Brom manager wanted as O’Neil’s successor He hopes to bring Martin Drury from Huddersfield as No 2 Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to r",
+      "published": "Mon, 28 Dec 2026 17:54",
       "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F28%2Fipswich-carlos-corberan-advanced-talks-head-coach",
       "sentiment": 0.0,
@@ -1056,7 +1039,7 @@
         "Ipswich Town"
       ],
       "title_vi": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
-      "summary_vi": "Former West Brom manager wanted as O’Neil’s successor Negotiations with Anthony Barry collapsed last week Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to replac"
+      "summary_vi": "Former West Brom manager wanted as O’Neil’s successor He hopes to bring Martin Drury from Huddersfield as No 2 Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to r"
     },
     {
       "outlet": "The Guardian Football",
@@ -1099,23 +1082,6 @@
       ],
       "title_vi": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
       "summary_vi": "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more ­difficult competition. The goalkeep"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "The Hotspot | Community cathedrals: The transformative potential hiding in our towns and cities",
-      "summary": "In today’s newsletter: how our sporting stadiums have the capacity to generate clean energy, provide jobs and boost public health “We are a nation of venues,” according to Paul van Zyl, the social impact entrepreneur who recently brought together leaders across sport, business and local communities at Villa Park. The c",
-      "published": "Mon, 28 Dec 2026 10:29",
-      "url": "https://www.theguardian.com/sport/2026/dec/28/stadiums-clean-renewable-energy-community-green-building-the-hotspot-newsletter",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Fsport%2F2026%2Fdec%2F28%2Fstadiums-clean-renewable-energy-community-green-building-the-hotspot-newsletter",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa"
-      ],
-      "title_vi": "The Hotspot | Community cathedrals: The transformative potential hiding in our towns and cities",
-      "summary_vi": "In today’s newsletter: how our sporting stadiums have the capacity to generate clean energy, provide jobs and boost public health “We are a nation of venues,” according to Paul van Zyl, the social impact entrepreneur who recently brought together leaders across sport, business and local communities at Villa Park. The c"
     },
     {
       "outlet": "The Guardian Football",
@@ -1545,6 +1511,44 @@
       ],
       "title_vi": "Hislop: Arsenal are currently playing predictable football",
       "summary_vi": "Shaka Hislop reacts to Arsenal's 1-1 draw against Crystal Palace, questioning whether the squad are playing 'like the best team in English football' should."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+      "summary": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
+      "published": "2026-12-27 23:02",
+      "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50895035%2Ffrank-miffed-var-arsenal-goal-havertz-advantage",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Arsenal",
+        "Brentford",
+        "Crystal Palace"
+      ],
+      "title_vi": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
+      "summary_vi": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Nicol: Chelsea won't win the Premier League relying on João Pedro",
+      "summary": "Steve Nicol warns Chelsea cannot rely solely on João Pedro if they want to contend for the Premier League title, despite his hat-trick against Coventry.",
+      "published": "2026-12-27 23:36",
+      "url": "https://www.espn.com/video/clip/_/id/50895292/chelsea-win-premier-league-relying-joao-pedro",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50895292%2Fchelsea-win-premier-league-relying-joao-pedro",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Coventry",
+        "Napoli"
+      ],
+      "title_vi": "Nicol: Chelsea won't win the Premier League relying on João Pedro",
+      "summary_vi": "Steve Nicol warns Chelsea cannot rely solely on João Pedro if they want to contend for the Premier League title, despite his hat-trick against Coventry."
     }
   ]
 }
