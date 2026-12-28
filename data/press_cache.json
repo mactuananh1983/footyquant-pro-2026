@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-28T14:43:15Z",
-  "updated_at_local": "28/12/2026 14:43:15",
+  "updated_at_utc": "2026-12-28T15:38:21Z",
+  "updated_at_local": "28/12/2026 15:38:21",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -919,6 +919,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Spurs attack face tough test as pressure ramps up on Moyes at Everton",
+      "summary": "",
+      "published": "Mon, 28 Dec 2026 15:30",
+      "url": "https://www.skysports.com/football/news/12040/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628032%2Fpremier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Tottenham"
+      ],
+      "title_vi": "Hàng công của Spurs phải đối mặt với thử thách khó khăn khi áp lực đè nặng lên Moyes tại Everton",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Littler continues title charge after Greaves makes Ally Pally history",
       "summary": "Beau Greaves made more history at the World Darts Championship, as Luke Littler continued his title charge and Martin Schindler produced nine-dart magic at Alexandra Palace.",
       "published": "Sun, 27 Dec 2026 23:05",
@@ -974,6 +992,24 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+      "summary": "Former West Brom manager wanted as O’Neil’s successor Negotiations with Anthony Barry collapsed last week Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to replac",
+      "published": "Mon, 28 Dec 2026 12:53",
+      "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F28%2Fipswich-carlos-corberan-advanced-talks-head-coach",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Brentford",
+        "Ipswich Town"
+      ],
+      "title_vi": "Ipswich đang đàm phán nâng cao với Carlos Corberán về việc trở thành HLV trưởng",
+      "summary_vi": "Cựu huấn luyện viên West Brom muốn trở thành người kế nhiệm O'Neil Các cuộc đàm phán với Anthony Barry đã sụp đổ vào tuần trước Ipswich đang đàm phán nâng cao với Carlos Corberán khi họ tìm kiếm một HLV trưởng để thúc đẩy sự tồn tại của họ tại Premier League. Cựu huấn luyện viên của Valencia và West Brom đã nổi lên như một ứng cử viên được yêu thích để thay thế"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
       "summary": "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more difficult competition. The goalkeepe",
       "published": "Mon, 28 Dec 2026 13:00",
@@ -990,25 +1026,7 @@
         "Man Utd"
       ],
       "title_vi": "David Raya cảm thấy Premier League khó khăn hơn sau cú đánh mới nhất vào hàng phòng ngự danh hiệu của Arsenal",
-      "summary_vi": "David Raya nói rằng chức vô địch Premier League của Arsenal từ mùa giải trước không có giá trị gì trong sứ mệnh giành lại nó và cảm thấy đội của anh ấy phải thích nghi với một cuộc cạnh tranh ngày càng phát triển, khó khăn hơn. thủ môn"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
-      "summary": "Former West Brom manager wanted as O’Neil’s successor Negotiations with Anthony Barry collapsed last week Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to replac",
-      "published": "Mon, 28 Dec 2026 12:53",
-      "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F28%2Fipswich-carlos-corberan-advanced-talks-head-coach",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Ipswich Town"
-      ],
-      "title_vi": "Ipswich đang đàm phán nâng cao với Carlos Corberán về việc trở thành HLV trưởng",
-      "summary_vi": "Cựu huấn luyện viên West Brom muốn trở thành người kế nhiệm O'Neil Các cuộc đàm phán với Anthony Barry đã sụp đổ vào tuần trước Ipswich đang đàm phán nâng cao với Carlos Corberán khi họ tìm kiếm một HLV trưởng để thúc đẩy sự tồn tại của họ tại Premier League. Cựu huấn luyện viên của Valencia và West Brom đã nổi lên như một ứng cử viên được yêu thích để thay thế"
+      "summary_vi": "David Raya nói rằng chức vô địch Premier League của Arsenal từ mùa giải trước không có giá trị gì trong sứ mệnh giành lại nó và cảm thấy đội của anh ấy phải thích nghi với một cuộc cạnh tranh ngày càng phát triển và khó khăn hơn. thủ môn"
     },
     {
       "outlet": "The Guardian Football",
@@ -1045,26 +1063,6 @@
       ],
       "title_vi": "Dowman có thể chứng minh câu trả lời cho vấn đề của Arteta nhưng cảnh báo về căng tin của Carragher là đúng | Ed Aarons",
       "summary_vi": "Thiếu niên không thể tận dụng cơ hội của mình trước Crystal Palace khi các nhà vô địch cần tìm nguồn cảm hứng Không bao giờ bỏ sót một hòn đá nào sau khi kỷ niệm 7 năm nắm quyền, Mikel Arteta đã dành vài tuần qua để thu thập ý kiến ​​về – theo cách nói của anh ấy – làm thế nào để đưa Arsenal “đến chặng tiếp theo”."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-      "summary": "Fernandes and Rashford among those to show they are up for relegation battle in win against Nottingham Forest When the pitchside announcer declares Old Trafford as “the Theatre of Dreams” there are many raised eyebrows considering the football Manchester United supporters have been subjected to in recent times. Amid a ",
-      "published": "Sun, 27 Dec 2026 19:37",
-      "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F27%2Ffreedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Coventry",
-        "Ipswich Town",
-        "Man Utd",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Tự do và khát vọng: Pochettino khơi dậy niềm tin mới vào hàng công Manchester United | Sẽ giải quyết",
-      "summary_vi": "Fernandes và Rashford trong số những người cho thấy họ sẵn sàng cho cuộc chiến trụ hạng trong chiến thắng trước Nottingham Forest Khi phát thanh viên bên lề sân tuyên bố Old Trafford là “Nhà hát của những giấc mơ”, rất nhiều người nhướn mày khi xem xét thứ bóng đá mà những người ủng hộ Manchester United đã phải chịu trong thời gian gần đây. Giữa một"
     },
     {
       "outlet": "The Guardian Football",
@@ -1189,7 +1187,27 @@
         "Tottenham"
       ],
       "title_vi": "Maddison thưởng cho Spurs ngoan cường và kéo dài chuỗi trận thắng của Bournemouth",
-      "summary_vi": "Sẽ không thoát khỏi sự chú ý của Roberto De Zerbi rằng các đội khác ở phía bắc London không có gì sai khi thỉnh thoảng giành được chiến thắng đáng quên 1-0. Đôi khi, kết quả là tất cả những gì quan trọng và, một phần trong nỗ lực của Tottenham là chơi thứ bóng đá hấp dẫn, nhưng những cổ động viên bị tổn thương bởi một số vấn đề pháp lý."
+      "summary_vi": "Sẽ không thoát khỏi sự chú ý của Roberto De Zerbi rằng các đội khác ở phía bắc London thấy không có gì sai khi thỉnh thoảng giành được chiến thắng đáng quên 1-0. Đôi khi, kết quả là tất cả những gì quan trọng và, một phần trong nỗ lực của Tottenham là chơi thứ bóng đá hấp dẫn, nhưng những cổ động viên bị tổn thương bởi một số vấn đề pháp lý."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
+      "summary": "Fernandes and Rashford among those to show they are up for relegation battle in win against Nottingham Forest When the pitchside announcer declares Old Trafford as “the Theatre of Dreams” there are many raised eyebrows considering the football Manchester United supporters have been subjected to in recent times. Amid a ",
+      "published": "Sun, 27 Dec 2026 19:37",
+      "url": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F27%2Ffreedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Coventry",
+        "Ipswich Town",
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Tự do và khát vọng: Pochettino khơi dậy niềm tin mới vào hàng công của Manchester United | Sẽ giải quyết",
+      "summary_vi": "Fernandes và Rashford trong số những người cho thấy họ sẵn sàng cho cuộc chiến trụ hạng trong chiến thắng trước Nottingham Forest Khi phát thanh viên bên lề sân tuyên bố Old Trafford là “Nhà hát của những giấc mơ”, rất nhiều người nhướn mày khi xem xét thứ bóng đá mà những người ủng hộ Manchester United đã phải chịu trong thời gian gần đây. Giữa một"
     },
     {
       "outlet": "The Guardian Football",
@@ -1209,23 +1227,6 @@
       ],
       "title_vi": "Premier League siết chặt hơn bao giờ hết nhưng cuộc cách mạng không ngừng của Guardiola bị bỏ lỡ | Jonathan Wilson",
       "summary_vi": "Một bộ phận được quyết định bởi tỷ suất lợi nhuận cao có tính cạnh tranh hấp dẫn nhưng chúng tôi vẫn đang chờ đợi ý tưởng tuyệt vời tiếp theo của bóng đá. Ngày càng có nhiều ý kiến ​​cho rằng không có đội nào ở Premier League chơi đặc biệt tốt. Chỉ có Hull đã thắng hai trận trước đó vào cuối tuần; đi vào phần đầu tiên chúng tôi"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Errant shooting, most fouls and supersubs: the alternative Premier League awards for 2026",
-      "summary": "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual awards are handed out. But not everyone can be Alexia Putellas or Harry Kane and top the Guardian’s polls of the 100 best footballers in the world. Some",
-      "published": "Thu, 24 Dec 2026 10:00",
-      "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F24%2Falternative-premier-league-awards-2026-statistics",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Bayern Munich"
-      ],
-      "title_vi": "Sút sai, phạm lỗi nhiều nhất và siêu dự bị: giải thưởng thay thế của Premier League cho năm 2026",
-      "summary_vi": "Không phải ai cũng có thể là Alexia Putellas hay Harry Kane: sau đây là cái nhìn tổng quan về một số xu hướng thống kê kỳ quặc ở các giải đấu hàng đầu Chúng ta đã đến thời điểm trong năm khi các giải thưởng cá nhân được trao. Nhưng không phải ai cũng có thể là Alexia Putellas hay Harry Kane và đứng đầu cuộc bình chọn 100 cầu thủ xuất sắc nhất thế giới của Guardian. Một số"
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1347,7 +1348,7 @@
         "Arsenal"
       ],
       "title_vi": "Arsenal cần bản hợp đồng tấn công tháng 1 - Ian Wright",
-      "summary_vi": "Ian Wright cho rằng Arsenal phải bổ sung lực lượng tấn công trong kỳ chuyển nhượng tháng Giêng."
+      "summary_vi": "Ian Wright cho biết Arsenal phải bổ sung lực lượng tấn công trong kỳ chuyển nhượng tháng Giêng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
