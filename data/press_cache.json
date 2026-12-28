@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-28T13:53:44Z",
-  "updated_at_local": "28/12/2026 13:53:44",
+  "updated_at_utc": "2026-12-28T14:43:15Z",
+  "updated_at_local": "28/12/2026 14:43:15",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -990,7 +990,7 @@
         "Man Utd"
       ],
       "title_vi": "David Raya cảm thấy Premier League khó khăn hơn sau cú đánh mới nhất vào hàng phòng ngự danh hiệu của Arsenal",
-      "summary_vi": "David Raya nói rằng chức vô địch Premier League của Arsenal từ mùa giải trước không có giá trị gì trong sứ mệnh giành lại nó và cảm thấy đội của anh ấy phải thích nghi với một cuộc cạnh tranh ngày càng phát triển và khó khăn hơn. thủ môn"
+      "summary_vi": "David Raya nói rằng chức vô địch Premier League của Arsenal từ mùa giải trước không có giá trị gì trong sứ mệnh giành lại nó và cảm thấy đội của anh ấy phải thích nghi với một cuộc cạnh tranh ngày càng phát triển, khó khăn hơn. thủ môn"
     },
     {
       "outlet": "The Guardian Football",
@@ -1031,25 +1031,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
-      "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no side in the Premier League is playing especially well. Only Hull had won their previous two games going into the weekend; going into the first we",
-      "published": "Sat, 26 Dec 2026 20:00",
-      "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fpremier-league-tighter-than-ever-pep-guardiola-football",
-      "sentiment": -1.0,
-      "injury_alert": true,
-      "teams": [
-        "Hull City",
-        "Man City",
-        "Newcastle"
-      ],
-      "title_vi": "Premier League siết chặt hơn bao giờ hết nhưng cuộc cách mạng không ngừng của Guardiola bị bỏ lỡ | Jonathan Wilson",
-      "summary_vi": "Một bộ phận được quyết định bởi tỷ suất lợi nhuận cao có tính cạnh tranh hấp dẫn nhưng chúng tôi vẫn đang chờ đợi ý tưởng tuyệt vời tiếp theo của bóng đá. Ngày càng có nhiều ý kiến ​​cho rằng không có đội nào ở Premier League chơi đặc biệt tốt. Chỉ có Hull đã thắng hai trận trước đó vào cuối tuần; đi vào phần đầu tiên chúng tôi"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "Dowman may prove answer to Arteta’s problems but Carragher’s canteen warning rings true | Ed Aarons",
       "summary": "Teenager could not take his chance against Crystal Palace with the champions needing to find inspiration Never one to leave a stone unturned after celebrating his seventh anniversary in charge, Mikel Arteta has spent the last couple of weeks canvassing opinions about – in his words – how to take Arsenal “to the next le",
       "published": "Sun, 27 Dec 2026 22:44",
@@ -1082,7 +1063,7 @@
         "Man Utd",
         "Nott'm Forest"
       ],
-      "title_vi": "Tự do và khát vọng: Pochettino khơi dậy niềm tin mới vào hàng công của Manchester United | Sẽ giải quyết",
+      "title_vi": "Tự do và khát vọng: Pochettino khơi dậy niềm tin mới vào hàng công Manchester United | Sẽ giải quyết",
       "summary_vi": "Fernandes và Rashford trong số những người cho thấy họ sẵn sàng cho cuộc chiến trụ hạng trong chiến thắng trước Nottingham Forest Khi phát thanh viên bên lề sân tuyên bố Old Trafford là “Nhà hát của những giấc mơ”, rất nhiều người nhướn mày khi xem xét thứ bóng đá mà những người ủng hộ Manchester United đã phải chịu trong thời gian gần đây. Giữa một"
     },
     {
@@ -1208,7 +1189,26 @@
         "Tottenham"
       ],
       "title_vi": "Maddison thưởng cho Spurs ngoan cường và kéo dài chuỗi trận thắng của Bournemouth",
-      "summary_vi": "Sẽ không thoát khỏi sự chú ý của Roberto De Zerbi rằng các đội khác ở phía bắc London thấy không có gì sai khi thỉnh thoảng giành được chiến thắng đáng quên 1-0. Đôi khi, kết quả là tất cả những gì quan trọng và, một phần trong nỗ lực của Tottenham là chơi thứ bóng đá hấp dẫn, nhưng những cổ động viên bị tổn thương bởi một số vấn đề pháp lý."
+      "summary_vi": "Sẽ không thoát khỏi sự chú ý của Roberto De Zerbi rằng các đội khác ở phía bắc London không có gì sai khi thỉnh thoảng giành được chiến thắng đáng quên 1-0. Đôi khi, kết quả là tất cả những gì quan trọng và, một phần trong nỗ lực của Tottenham là chơi thứ bóng đá hấp dẫn, nhưng những cổ động viên bị tổn thương bởi một số vấn đề pháp lý."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Premier League is tighter than ever but Guardiola’s perpetual revolution is missed | Jonathan Wilson",
+      "summary": "A division decided by fine margins is intriguingly competitive but we are still waiting for football’s next great idea There has been an increasingly persistent gripe that no side in the Premier League is playing especially well. Only Hull had won their previous two games going into the weekend; going into the first we",
+      "published": "Sat, 26 Dec 2026 20:00",
+      "url": "https://www.theguardian.com/football/2026/dec/26/premier-league-tighter-than-ever-pep-guardiola-football",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fpremier-league-tighter-than-ever-pep-guardiola-football",
+      "sentiment": -1.0,
+      "injury_alert": true,
+      "teams": [
+        "Hull City",
+        "Man City",
+        "Newcastle"
+      ],
+      "title_vi": "Premier League siết chặt hơn bao giờ hết nhưng cuộc cách mạng không ngừng của Guardiola bị bỏ lỡ | Jonathan Wilson",
+      "summary_vi": "Một bộ phận được quyết định bởi tỷ suất lợi nhuận cao có tính cạnh tranh hấp dẫn nhưng chúng tôi vẫn đang chờ đợi ý tưởng tuyệt vời tiếp theo của bóng đá. Ngày càng có nhiều ý kiến ​​cho rằng không có đội nào ở Premier League chơi đặc biệt tốt. Chỉ có Hull đã thắng hai trận trước đó vào cuối tuần; đi vào phần đầu tiên chúng tôi"
     },
     {
       "outlet": "The Guardian Football",
@@ -1226,23 +1226,6 @@
       ],
       "title_vi": "Sút sai, phạm lỗi nhiều nhất và siêu dự bị: giải thưởng thay thế của Premier League cho năm 2026",
       "summary_vi": "Không phải ai cũng có thể là Alexia Putellas hay Harry Kane: sau đây là cái nhìn tổng quan về một số xu hướng thống kê kỳ quặc ở các giải đấu hàng đầu Chúng ta đã đến thời điểm trong năm khi các giải thưởng cá nhân được trao. Nhưng không phải ai cũng có thể là Alexia Putellas hay Harry Kane và đứng đầu cuộc bình chọn 100 cầu thủ xuất sắc nhất thế giới của Guardian. Một số"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
-      "summary": "Charlton’s match at Chelsea in 1937 will be remembered for the goalkeeper being left on the pitch in the mist until long after the game was called off On Christmas Eve 1937 the Guardian reassured readers concerned about the holiday weather, predicting that it would be “mild and unsettled” with “a little fog, perhaps”. ",
-      "published": "Fri, 25 Dec 2026 11:00",
-      "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Fsam-bartram-christmas-day-football-fog-charlton-chelsea",
-      "sentiment": -1.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea"
-      ],
-      "title_vi": "Sam Bartram đã lạc lối trong sương mù ngày Giáng sinh ở Stamford Bridge như thế nào",
-      "summary_vi": "Trận đấu của Charlton với Chelsea năm 1937 sẽ được nhớ đến với việc thủ môn này bị bỏ lại trên sân trong sương mù cho đến rất lâu sau khi trận đấu bị hoãn. Vào đêm Giáng sinh năm 1937, tờ Guardian đã trấn an những độc giả đang lo ngại về thời tiết của kỳ nghỉ lễ, dự đoán rằng trời sẽ “êm dịu và bất ổn” với “có lẽ có một chút sương mù”."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1268,7 +1251,7 @@
       "lang": "en",
       "title": "Marcus Rashford has 'massive' Man United role - Youri Tielemans",
       "summary": "Youri Tielemans believes Marcus Rashford has a \"massive\" role to play as Mauricio Pochettino looks to lift Manchester United.",
-      "published": "2026-12-28 12:41",
+      "published": "2026-12-28 14:18",
       "url": "https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50899934%2Fmarcus-rashford-man-united-youri-tielemans",
       "sentiment": 0.0,
@@ -1364,7 +1347,7 @@
         "Arsenal"
       ],
       "title_vi": "Arsenal cần bản hợp đồng tấn công tháng 1 - Ian Wright",
-      "summary_vi": "Ian Wright cho biết Arsenal phải bổ sung lực lượng tấn công trong kỳ chuyển nhượng tháng Giêng."
+      "summary_vi": "Ian Wright cho rằng Arsenal phải bổ sung lực lượng tấn công trong kỳ chuyển nhượng tháng Giêng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1548,6 +1531,24 @@
       ],
       "title_vi": "Hutchison: Pochettino không nên sửa đổi đội hình xuất phát hiện tại trước Sunderland",
       "summary_vi": "Don Hutchison tin rằng Pochettino không nên thay đổi đội hình xuất phát hiện tại của Manchester United, sau chiến thắng 2-0 của họ trước Nottingham Forest ở Premier League."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "'Common sense is just not used in this scenario' - Don on ref sidelining Joe Gomez | ESPN FC",
+      "summary": "Steve Nicol, Shaka Hislop and Don Hutchison join Alexis Nunes on ESPN FC to discuss Hull City equalizer after Joe Gomez was sidelined by referee Darren England during Liverpool's 1-1 draw vs. Hull City.",
+      "published": "2026-12-28 00:05",
+      "url": "https://www.espn.com/video/clip/_/id/50894970/common-sense-just-not-used-scenario-don-ref-sidelining-joe-gomez-espn-fc",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50894970%2Fcommon-sense-just-not-used-scenario-don-ref-sidelining-joe-gomez-espn-fc",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Hull City",
+        "Liverpool"
+      ],
+      "title_vi": "'Ý thức chung không được sử dụng trong kịch bản này' - Don về việc giới thiệu Joe Gomez | FC ESPN",
+      "summary_vi": "Steve Nicol, Shaka Hislop và Don Hutchison tham gia cùng Alexis Nunes trên ESPN FC để thảo luận về bàn gỡ hòa của Hull City sau khi Joe Gomez bị trọng tài Darren England cho ngồi ngoài trong trận hòa 1-1 của Liverpool với Hull City."
     }
   ]
 }
