@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-28T18:34:19Z",
-  "updated_at_local": "28/12/2026 18:34:19",
+  "updated_at_utc": "2026-12-28T19:38:52Z",
+  "updated_at_local": "28/12/2026 19:38:52",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -270,6 +270,23 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
+      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+      "summary": "Everton's absentee owners are at the heart of latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+      "published": "Mon, 28 Dec 2026 19:25",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc6jrr8v1y9e5o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Everton"
+      ],
+      "title_vi": "Everton owners at heart of crisis - but Moyes must also take blame",
+      "summary_vi": "Everton's absentee owners are at the heart of latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
       "title": "Man Utd transfer stance could open door to Amad exit",
       "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
       "published": "Mon, 28 Dec 2026 17:25",
@@ -335,24 +352,6 @@
       ],
       "title_vi": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
       "summary_vi": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
-      "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
-      "published": "Sun, 27 Dec 2026 21:09",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcr744enppxeeo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Crystal Palace"
-      ],
-      "title_vi": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
-      "summary_vi": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
