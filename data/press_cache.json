@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-28T08:23:19Z",
-  "updated_at_local": "28/12/2026 08:23:19",
+  "updated_at_utc": "2026-12-28T09:32:57Z",
+  "updated_at_local": "28/12/2026 09:32:57",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,42 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Roy Keane: 'Arsenal bắt đầu tự mãn'",
+      "summary": "Theo cựu tiền vệ Man Utd Roy Keane, Arsenal có dấu hiệu tự mãn, qua đó gieo hy vọng cho các đối thủ ở Ngoại hạng Anh.",
+      "published": "Mon, 28 Dec 2026 15:31",
+      "url": "https://vnexpress.net/roy-keane-arsenal-bat-dau-tu-man-5161108.html",
+      "translate_url": "https://vnexpress.net/roy-keane-arsenal-bat-dau-tu-man-5161108.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Man Utd"
+      ],
+      "title_vi": "Roy Keane: 'Arsenal bắt đầu tự mãn'",
+      "summary_vi": "Theo cựu tiền vệ Man Utd Roy Keane, Arsenal có dấu hiệu tự mãn, qua đó gieo hy vọng cho các đối thủ ở Ngoại hạng Anh."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Donnarumma và những sai lầm từ phép tính 'Gigio cộng 10'",
+      "summary": "Hai tháng sau khi khẳng định đội hình Man City luôn bắt đầu bằng Gianluigi Donnarumma, HLV Enzo Maresca phải tính đến chuyện cho anh nghỉ, bởi người từng được mua về để cứu những bàn thua nay lại mắc nhiều sai lầm dẫn đến bàn thua nhất ở Ngoại hạng Anh 2026-2027.",
+      "published": "Mon, 28 Dec 2026 14:33",
+      "url": "https://vnexpress.net/donnarumma-va-nhung-sai-lam-tu-phep-tinh-gigio-cong-10-5161030.html",
+      "translate_url": "https://vnexpress.net/donnarumma-va-nhung-sai-lam-tu-phep-tinh-gigio-cong-10-5161030.html",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Man City"
+      ],
+      "title_vi": "Donnarumma và những sai lầm từ phép tính 'Gigio cộng 10'",
+      "summary_vi": "Hai tháng sau khi khẳng định đội hình Man City luôn bắt đầu bằng Gianluigi Donnarumma, HLV Enzo Maresca phải tính đến chuyện cho anh nghỉ, bởi người từng được mua về để cứu những bàn thua nay lại mắc nhiều sai lầm dẫn đến bàn thua nhất ở Ngoại hạng Anh 2026-2027."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -265,80 +301,6 @@
       ],
       "title_vi": "Liverpool mất điểm vì luật mới gây tranh cãi ở Ngoại hạng Anh",
       "summary_vi": "Liverpool thủng lưới trong lúc trung vệ Joe Gomez bị buộc rời sân một phút theo luật mới, ở trận hòa Hull City 1-1 tại vòng 17 Ngoại hạng Anh."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Những ngày khắc nghiệt của bóng đá thành Manchester",
-      "summary": "Man Utd đón Giáng sinh ở đáy Ngoại hạng Anh lần đầu sau 90 năm, còn Man City đứng nhì nhưng phấp phỏng chờ kết quả kháng cáo vụ vi phạm quy định tài chính.",
-      "published": "Sat, 26 Dec 2026 14:01",
-      "url": "https://vnexpress.net/nhung-ngay-khac-nghiet-cua-bong-da-thanh-manchester-5160449.html",
-      "translate_url": "https://vnexpress.net/nhung-ngay-khac-nghiet-cua-bong-da-thanh-manchester-5160449.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man City",
-        "Man Utd"
-      ],
-      "title_vi": "Những ngày khắc nghiệt của bóng đá thành Manchester",
-      "summary_vi": "Man Utd đón Giáng sinh ở đáy Ngoại hạng Anh lần đầu sau 90 năm, còn Man City đứng nhì nhưng phấp phỏng chờ kết quả kháng cáo vụ vi phạm quy định tài chính."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Man Utd - Cỗ máy đã hỏng, sửa thế nào cũng khó",
-      "summary": "Từ biểu tượng thống trị thập niên 1990–2000, Man Utd giờ đây rơi xuống tận hạng 20 Ngoại hạng Anh, và vấn đề không chỉ là mỗi khâu chuyển nhượng.",
-      "published": "Sat, 26 Dec 2026 09:13",
-      "url": "https://vnexpress.net/man-utd-co-may-da-hong-sua-the-nao-cung-kho-5160314.html",
-      "translate_url": "https://vnexpress.net/man-utd-co-may-da-hong-sua-the-nao-cung-kho-5160314.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Man Utd - Cỗ máy đã hỏng, sửa thế nào cũng khó",
-      "summary_vi": "Từ biểu tượng thống trị thập niên 1990–2000, Man Utd giờ đây rơi xuống tận hạng 20 Ngoại hạng Anh, và vấn đề không chỉ là mỗi khâu chuyển nhượng."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Enrique: 'Là fan Barca, tôi khoái chí khi Mourinho viện cớ trọng tài'",
-      "summary": "Trong buổi giới thiệu dự án \"Casa de las Xanas\" mang tên cô con gái quá cố ngày 23/12, HLV Luis Enrique của PSG kể về 6 tháng không thể quên bên Xana, khả năng trở lại Barca và mong muốn đối đầu Real Madrid của Jose Mourinho.",
-      "published": "Sat, 26 Dec 2026 07:02",
-      "url": "https://vnexpress.net/enrique-la-fan-barca-toi-khoai-chi-khi-mourinho-vien-co-trong-tai-5160334.html",
-      "translate_url": "https://vnexpress.net/enrique-la-fan-barca-toi-khoai-chi-khi-mourinho-vien-co-trong-tai-5160334.html",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Real Madrid",
-        "Barcelona",
-        "PSG",
-        "Fenerbahce"
-      ],
-      "title_vi": "Enrique: 'Là fan Barca, tôi khoái chí khi Mourinho viện cớ trọng tài'",
-      "summary_vi": "Trong buổi giới thiệu dự án \"Casa de las Xanas\" mang tên cô con gái quá cố ngày 23/12, HLV Luis Enrique của PSG kể về 6 tháng không thể quên bên Xana, khả năng trở lại Barca và mong muốn đối đầu Real Madrid của Jose Mourinho."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "10 bản hợp đồng tệ nhất Ngoại hạng Anh mùa này",
-      "summary": "Carlos Baleba, Andrey Santos (Man Utd), Bradley Barcola (Liverpool) hay Emiliano Martinez (Chelsea)... nằm trong danh sách 10 tân binh gây thất vọng nhất Ngoại hạng Anh từ đầu mùa, theo bình chọn của báo Anh Daily Mail.",
-      "published": "Sat, 26 Dec 2026 06:59",
-      "url": "https://vnexpress.net/10-ban-hop-dong-te-nhat-ngoai-hang-anh-mua-nay-5160326.html",
-      "translate_url": "https://vnexpress.net/10-ban-hop-dong-te-nhat-ngoai-hang-anh-mua-nay-5160326.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Liverpool",
-        "Man Utd"
-      ],
-      "title_vi": "10 bản hợp đồng tệ nhất Ngoại hạng Anh mùa này",
-      "summary_vi": "Carlos Baleba, Andrey Santos (Man Utd), Bradley Barcola (Liverpool) hay Emiliano Martinez (Chelsea)... nằm trong danh sách 10 tân binh gây thất vọng nhất Ngoại hạng Anh từ đầu mùa, theo bình chọn của báo Anh Daily Mail."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -1026,24 +988,6 @@
       "summary_vi": "Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their lead in a 1-1 draw at Crystal Palace."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
-      "summary": "The top stories and transfer rumours from Monday's newspapers...",
-      "published": "Sun, 27 Dec 2026 22:00",
-      "url": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627979%2Finter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man City",
-        "Inter Milan"
-      ],
-      "title_vi": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
-      "summary_vi": "The top stories and transfer rumours from Monday's newspapers..."
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
@@ -1401,6 +1345,23 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Drop Gianluigi Donnarumma, Wayne Rooney tells Man City",
+      "summary": "Manchester City must drop error-prone goalkeeper Gianluigi Donnarumma, Wayne Rooney has said.",
+      "published": "2026-12-28 09:20",
+      "url": "https://www.espn.com/soccer/story/_/id/50899008/gianluigi-donnarumma-wayne-rooney-man-city",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50899008%2Fgianluigi-donnarumma-wayne-rooney-man-city",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man City"
+      ],
+      "title_vi": "Drop Gianluigi Donnarumma, Wayne Rooney tells Man City",
+      "summary_vi": "Manchester City must drop error-prone goalkeeper Gianluigi Donnarumma, Wayne Rooney has said."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Nigeria's Sone Aluko taken by surprise by Ipswich top job",
       "summary": "Former Nigeria international Sone Aluko made history on Boxing Day, becoming the first Nigerian to manage a Premier League team as he led Ipswich Town to a 0-0 draw against Brentford at Portman Road.",
       "published": "2026-12-28 08:04",
@@ -1561,6 +1522,46 @@
       ],
       "title_vi": "Relegation fears remain, but Man United's big win bodes well for survival",
       "summary_vi": "Manchester United have spent the last few weeks demonstrating why they could get relegated. Against Nottingham Forest, they showed the talent and character they still possess."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Premier League recap: Arsenal draw Palace, Man United beat Forest",
+      "summary": "Arsenal failed to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates.",
+      "published": "2026-12-27 21:12",
+      "url": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50851408%2Fpremier-league-live-updates-man-united-chelsea-arsenal",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace",
+        "Man Utd",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Premier League recap: Arsenal draw Palace, Man United beat Forest",
+      "summary_vi": "Arsenal failed to extend their lead at the top of the table, while Man United moved out of the relegation places with a 2-0 win over Forest. Join ESPN for updates."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Arsenal drop points as late Palace goal leaves gap to Man City at 4",
+      "summary": "Axel Disasi salvaged a precious point for Crystal Palace in a 1-1 draw at Selhurst Park where Arsenal failed to record a clean sheet for a ninth straight contest across all competitions.",
+      "published": "2026-12-27 21:22",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401878735",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401878735",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Crystal Palace",
+        "Man City",
+        "Napoli"
+      ],
+      "title_vi": "Arsenal drop points as late Palace goal leaves gap to Man City at 4",
+      "summary_vi": "Axel Disasi salvaged a precious point for Crystal Palace in a 1-1 draw at Selhurst Park where Arsenal failed to record a clean sheet for a ninth straight contest across all competitions."
     }
   ]
 }
