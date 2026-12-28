@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-28T16:39:35Z",
-  "updated_at_local": "28/12/2026 16:39:35",
+  "updated_at_utc": "2026-12-28T17:36:30Z",
+  "updated_at_local": "28/12/2026 17:36:30",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -283,6 +283,23 @@
       ],
       "title_vi": "Bayern cân nhắc chiêu mộ Rashford",
       "summary_vi": "Bayern Munich đang xem xét khả năng chiêu mộ tiền đạo Marcus Rashford từ Man Utd trong kỳ chuyển nhượng tháng 1/2027, nhằm khỏa lấp khoảng trống do Harry Kane chấn thương."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Man Utd transfer stance could open door to Amad exit",
+      "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
+      "published": "Mon, 28 Dec 2026 17:25",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcqzrrl5lxvlgo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Man Utd transfer stance could open door to Amad exit",
+      "summary_vi": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -681,24 +698,6 @@
       "summary_vi": "Bàn gỡ hòa muộn đầy kịch tính của Kevin Danso giúp Sunderland lội ngược dòng sau khi bị dẫn trước hai bàn để giành một điểm quan trọng trước đối thủ xuống hạng Premier League Crystal Palace tại Sân vận động Ánh sáng."
     },
     {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Forest withstand nervy finish to earn win over Everton",
-      "summary": "Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone.",
-      "published": "Sun, 20 Dec 2026 20:30",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcqn7088ev33eo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Forest chống chọi căng thẳng để giành chiến thắng trước Everton",
-      "summary_vi": "Liam Delap ghi bàn khi Nottingham Forest tiếp tục giành chiến thắng xứng đáng 2-1 trước Everton tại City Ground để bỏ xa khu vực xuống hạng Premier League 5 điểm."
-    },
-    {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
       "tier": "Tier 1 • Châu Âu",
       "lang": "en",
@@ -900,6 +899,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
+      "summary": "Luke Littler and Beau Greaves return to the Alexandra Palace stage on Tuesday evening with the pair just ONE win away from a blockbuster quarter-final showdown.",
+      "published": "Mon, 28 Dec 2026 16:25",
+      "url": "https://www.skysports.com/darts/news/12040/13627181/world-darts-championship-luke-littler-and-beau-greaves-are-a-couple-of-wins-away-from-a-quarter-final-showdown-at-alexandra-palace",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fdarts%2Fnews%2F12040%2F13627181%2Fworld-darts-championship-luke-littler-and-beau-greaves-are-a-couple-of-wins-away-from-a-quarter-final-showdown-at-alexandra-palace",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Crystal Palace"
+      ],
+      "title_vi": "Are Littler and Greaves heading for a quarter-final showdown at Ally Pally?",
+      "summary_vi": "Luke Littler and Beau Greaves return to the Alexandra Palace stage on Tuesday evening with the pair just ONE win away from a blockbuster quarter-final showdown."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Bedingham's monster knock spurs South Africa to big lead over England",
       "summary": "David Bedingham's epic 182 pushed South Africa into the driving seat at stumps on day three of the second Test, as they took a 385-run lead on what was a frustrating day for England's bowlers.",
       "published": "Mon, 28 Dec 2026 15:40",
@@ -934,7 +950,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Gilding ends Self's debut before Anderson beats Hood in doubling masterclass",
+      "title": "Gilding ends Self's debut before Anderson delivers doubling masterclass",
       "summary": "Andrew Gilding ended teenager Archie Self’s impressive World Darts Championship debut, as Gary Anderson breezed into the fourth round at the Alexandra Palace.",
       "published": "Mon, 28 Dec 2026 16:10",
       "url": "https://www.skysports.com/darts/news/12040/13628042/world-darts-championship-archie-self-sees-debut-ended-by-andrew-gilding-as-gary-anderson-eases-into-last-16-at-alexandra-palace",
@@ -944,7 +960,7 @@
       "teams": [
         "Crystal Palace"
       ],
-      "title_vi": "Gilding ends Self's debut before Anderson beats Hood in doubling masterclass",
+      "title_vi": "Gilding ends Self's debut before Anderson delivers doubling masterclass",
       "summary_vi": "Andrew Gilding ended teenager Archie Self’s impressive World Darts Championship debut, as Gary Anderson breezed into the fourth round at the Alexandra Palace."
     },
     {
@@ -1004,7 +1020,7 @@
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
-      "summary": "Compelling storylines seem in short supply at the moment as the top-flight lives in the shadow of the Manchester City case Sign up for our free newsletter here For years, the regret of nostalgists has been that the Premier League is not as balanced as it used to be. Why couldn’t we have, as we used to, a league in whic",
+      "summary": "Compelling storylines seem in short supply at the moment as the top flight lives in the shadow of the Manchester City case Sign up for our free newsletter here For years, the regret of nostalgists has been that the Premier League is not as balanced as it used to be. Why couldn’t we have, as we used to, a league in whic",
       "published": "Mon, 28 Dec 2026 15:32",
       "url": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F28%2Fwhy-does-the-premier-league-season-feel-like-a-mess",
@@ -1022,7 +1038,7 @@
         "Man City"
       ],
       "title_vi": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
-      "summary_vi": "Compelling storylines seem in short supply at the moment as the top-flight lives in the shadow of the Manchester City case Sign up for our free newsletter here For years, the regret of nostalgists has been that the Premier League is not as balanced as it used to be. Why couldn’t we have, as we used to, a league in whic"
+      "summary_vi": "Compelling storylines seem in short supply at the moment as the top flight lives in the shadow of the Manchester City case Sign up for our free newsletter here For years, the regret of nostalgists has been that the Premier League is not as balanced as it used to be. Why couldn’t we have, as we used to, a league in whic"
     },
     {
       "outlet": "The Guardian Football",
@@ -1067,7 +1083,7 @@
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
-      "summary": "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more difficult competition. The goalkeepe",
+      "summary": "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more ­difficult competition. The goalkeep",
       "published": "Mon, 28 Dec 2026 13:00",
       "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F28%2Fdavid-raya-feels-premier-league-harder-arsenal-title-defence",
@@ -1082,7 +1098,7 @@
         "Man Utd"
       ],
       "title_vi": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
-      "summary_vi": "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more difficult competition. The goalkeepe"
+      "summary_vi": "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more ­difficult competition. The goalkeep"
     },
     {
       "outlet": "The Guardian Football",
@@ -1529,25 +1545,6 @@
       ],
       "title_vi": "Hislop: Arsenal are currently playing predictable football",
       "summary_vi": "Shaka Hislop reacts to Arsenal's 1-1 draw against Crystal Palace, questioning whether the squad are playing 'like the best team in English football' should."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
-      "summary": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park.",
-      "published": "2026-12-27 23:02",
-      "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50895035%2Ffrank-miffed-var-arsenal-goal-havertz-advantage",
-      "sentiment": -0.5,
-      "injury_alert": true,
-      "teams": [
-        "Arsenal",
-        "Brentford",
-        "Crystal Palace"
-      ],
-      "title_vi": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
-      "summary_vi": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park."
     }
   ]
 }
