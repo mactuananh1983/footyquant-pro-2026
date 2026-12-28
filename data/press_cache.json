@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T23:56:15Z",
-  "updated_at_local": "27/12/2026 23:56:15",
+  "updated_at_utc": "2026-12-28T00:35:55Z",
+  "updated_at_local": "28/12/2026 00:35:55",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -455,25 +455,6 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
-      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-      "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-      "published": "Sat, 26 Dec 2026 21:16",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcxj00r620qvjo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Bournemouth",
-        "Hull City",
-        "Liverpool"
-      ],
-      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thua của Hull",
-      "summary_vi": "Andoni Iraola nói rằng trọng tài Darren England đã mắc \"rất nhiều sai lầm liên tiếp\" dẫn đến bàn gỡ hòa của Hull trước Liverpool."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
       "title": "Disasi header earns Palace deserved draw against Arsenal",
       "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
       "published": "Sun, 27 Dec 2026 21:32",
@@ -763,19 +744,20 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
-      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-      "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
-      "published": "Sat, 26 Dec 2026 16:28",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcmvggpk43q1vo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+      "published": "Sat, 26 Dec 2026 21:16",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcxj00r620qvjo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Aston Villa",
-        "Leeds United"
+        "Bournemouth",
+        "Hull City",
+        "Liverpool"
       ],
-      "title_vi": "'Tai họa tuyệt đối' - Gruev xếp ở đâu trong danh sách phản lưới nhà gây sốc?",
-      "summary_vi": "Ilia Gruev của Leeds United đã đá phản lưới nhà tai hại trong trận thua Aston Villa - nó đứng ở vị trí nào trong danh sách những pha đá phản lưới nhà gây sốc?"
+      "title_vi": "Trọng tài mắc 'nhiều lỗi liên tiếp' - Liverpool tức giận trước bàn thua của Hull",
+      "summary_vi": "Andoni Iraola nói rằng trọng tài Darren England đã mắc \"rất nhiều sai lầm liên tiếp\" dẫn đến bàn gỡ hòa của Hull trước Liverpool."
     },
     {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
@@ -1084,24 +1066,6 @@
       "summary_vi": "Huấn luyện viên Chelsea Xabi Alonso coi Joao Pedro là một trong những tiền đạo xuất sắc nhất thế giới khi anh đánh dấu trận đá chính đầu tiên sau hai tháng nghỉ thi đấu với cú hat-trick trong chiến thắng 3-1 của họ trước Coventry - nhưng đưa ra lời cảnh báo về một pha va chạm có thể xảy ra."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Pochettino says Rashford Man Utd exit 'not on the table'",
-      "summary": "Manchester United boss Mauricio Pochettino has insisted Marcus Rashford's departure is \"not on the table\" amid reports linking the forward with a January move to Bayern Munich.",
-      "published": "Sun, 27 Dec 2026 19:36",
-      "url": "https://www.skysports.com/football/news/12040/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627931%2Fmarcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Bayern Munich"
-      ],
-      "title_vi": "Pochettino nói rằng việc Rashford rời Man Utd 'không có trên bàn'",
-      "summary_vi": "Huấn luyện viên của Manchester United, Mauricio Pochettino, đã khẳng định sự ra đi của Marcus Rashford là “không được cân nhắc” trong bối cảnh có nhiều báo cáo liên kết tiền đạo này với việc chuyển đến Bayern Munich vào tháng 1."
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
@@ -1212,7 +1176,7 @@
         "Sunderland"
       ],
       "title_vi": "Người hâm mộ Everton đổ lỗi cho Moyes khi Sadiki đảm bảo chiến thắng cho Sunderland",
-      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào ngày 14/11."
+      "summary_vi": "David Moyes có thể đã mong đợi những tiếng hô vang “sa thải vào buổi sáng” từ những người hâm mộ Sunderland không khoan nhượng, sau khi chứng kiến ​​câu lạc bộ của họ xuống hạng khỏi Premier League vào năm 2017. Ông ấy sẽ không mong đợi một số cổ động viên Everton sẽ tham gia, nhưng đó là thực tế nghiệt ngã khi trận đấu thứ 600 của cầu thủ người Scotland dẫn dắt câu lạc bộ đã kết thúc vào năm"
     },
     {
       "outlet": "The Guardian Football",
@@ -1495,7 +1459,7 @@
       "lang": "en",
       "title": "Arsenal's draw with Palace another sign that their defense is starting to falter",
       "summary": "Arsenal's Premier League title was built on an almost impregnable defense. This season, however, there are signs that the champions can be got at.",
-      "published": "2026-12-27 23:21",
+      "published": "2026-12-28 00:19",
       "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50895000%2Farsenal-crystal-palace-premier-league-defence-fallible",
       "sentiment": 0.0,
@@ -1562,6 +1526,43 @@
       ],
       "title_vi": "Nicol: Chelsea sẽ không vô địch Premier League nếu dựa vào João Pedro",
       "summary_vi": "Steve Nicol cảnh báo Chelsea không thể chỉ dựa vào João Pedro nếu muốn cạnh tranh chức vô địch Premier League, bất chấp cú hat-trick của anh vào lưới Coventry."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Hutchison: Pochettino should not amend his current starting XI before Sunderland",
+      "summary": "Don Hutchison believes that Pochettino should not make changes to Manchester United's current starting XI, following their 2-0 victory against Nottingham Forest in the Premier League.",
+      "published": "2026-12-27 23:36",
+      "url": "https://www.espn.com/video/clip/_/id/50895056/pochettino-not-amend-current-starting-xi-sunderland",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50895056%2Fpochettino-not-amend-current-starting-xi-sunderland",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Nott'm Forest",
+        "Sunderland"
+      ],
+      "title_vi": "Hutchison: Pochettino không nên sửa đổi đội hình xuất phát hiện tại trước Sunderland",
+      "summary_vi": "Don Hutchison tin rằng Pochettino không nên thay đổi đội hình xuất phát hiện tại của Manchester United, sau chiến thắng 2-0 của họ trước Nottingham Forest ở Premier League."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "'Common sense is just not used in this scenario' - Don on ref sidelining Joe Gomez | ESPN FC",
+      "summary": "Steve Nicol, Shaka Hislop and Don Hutchison join Alexis Nunes on ESPN FC to discuss Hull City equalizer after Joe Gomez was sidelined by referee Darren England during Liverpool's 1-1 draw vs. Hull City.",
+      "published": "2026-12-28 00:05",
+      "url": "https://www.espn.com/video/clip/_/id/50894970/common-sense-just-not-used-scenario-don-ref-sidelining-joe-gomez-espn-fc",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50894970%2Fcommon-sense-just-not-used-scenario-don-ref-sidelining-joe-gomez-espn-fc",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Hull City",
+        "Liverpool"
+      ],
+      "title_vi": "'Ý thức chung không được sử dụng trong kịch bản này' - Don về việc giới thiệu Joe Gomez | FC ESPN",
+      "summary_vi": "Steve Nicol, Shaka Hislop và Don Hutchison tham gia cùng Alexis Nunes trên ESPN FC để thảo luận về bàn gỡ hòa của Hull City sau khi Joe Gomez bị trọng tài Darren England cho ngồi ngoài trong trận hòa 1-1 của Liverpool với Hull City."
     }
   ]
 }
