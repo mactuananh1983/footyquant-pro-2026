@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-28T23:04:40Z",
-  "updated_at_local": "28/12/2026 23:04:40",
+  "updated_at_utc": "2026-12-28T23:59:36Z",
+  "updated_at_local": "28/12/2026 23:59:36",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -862,6 +862,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Highlights: Gurney produces epic comeback to stun World No 2 Van Veen!",
+      "summary": "Highlights of Daryl Gurney's epic comeback against Gian van Veen in the third round of the World Darts Championship at Alexandra Palace.",
+      "published": "Mon, 28 Dec 2026 23:42",
+      "url": "https://www.skysports.com/watch/video/13628227/highlights-daryl-gurney-stuns-gian-van-veen-with-epic-comeback-at-world-championships",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13628227%2Fhighlights-daryl-gurney-stuns-gian-van-veen-with-epic-comeback-at-world-championships",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Crystal Palace"
+      ],
+      "title_vi": "Điểm nổi bật: Gurney tạo ra màn lội ngược dòng hoành tráng để làm choáng váng tay vợt số 2 thế giới Van Veen!",
+      "summary_vi": "Điểm nổi bật của màn lội ngược dòng hoành tráng của Daryl Gurney trước Gian van Veen ở vòng thứ ba Giải vô địch phi tiêu thế giới tại Cung điện Alexandra."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Papers: Cherki considering his Man City future",
       "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
       "published": "Mon, 28 Dec 2026 22:15",
@@ -945,21 +962,24 @@
       "summary_vi": ""
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Gilding ends Self's debut before Anderson delivers doubling masterclass",
-      "summary": "Andrew Gilding ended teenager Archie Self’s impressive World Darts Championship debut, as Gary Anderson breezed into the fourth round at the Alexandra Palace.",
-      "published": "Mon, 28 Dec 2026 16:10",
-      "url": "https://www.skysports.com/darts/news/12040/13628042/world-darts-championship-archie-self-sees-debut-ended-by-andrew-gilding-as-gary-anderson-eases-into-last-16-at-alexandra-palace",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fdarts%2Fnews%2F12040%2F13628042%2Fworld-darts-championship-archie-self-sees-debut-ended-by-andrew-gilding-as-gary-anderson-eases-into-last-16-at-alexandra-palace",
-      "sentiment": 0.5,
+      "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+      "summary": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble. Arbeloa is clinging on to his job after nine league ga",
+      "published": "Mon, 28 Dec 2026 23:18",
+      "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F28%2Ffulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+      "sentiment": -0.33,
       "injury_alert": false,
       "teams": [
-        "Crystal Palace"
+        "Arsenal",
+        "Fulham",
+        "Nott'm Forest",
+        "Wolves"
       ],
-      "title_vi": "Gilding kết thúc màn ra mắt của Self trước khi Anderson mang đến lớp học nâng cao gấp đôi",
-      "summary_vi": "Andrew Gilding đã kết thúc trận ra mắt ấn tượng tại Giải vô địch phi tiêu thế giới đầy ấn tượng của thiếu niên Archie Self, khi Gary Anderson lọt vào vòng thứ tư tại Cung điện Alexandra."
+      "title_vi": "Fulham để mắt Vítor Pereira thay thế Arbeloa đang bị sa sút",
+      "summary_vi": "Arbeloa bất thắng trong 9 trận khi mối đe dọa xuống hạng ngày càng tăng. Pereira đã giữ chân Wolves và Forest trong các vai trò trước đây. Fulham đã xác định Vítor Pereira là người thay thế tiềm năng cho Álvaro Arbeloa, người đang chịu áp lực rất lớn sau khi đội bóng của anh ấy rơi vào rắc rối xuống hạng. Arbeloa vẫn tiếp tục công việc của mình sau 9 trận đấu"
     },
     {
       "outlet": "The Guardian Football",
@@ -1009,7 +1029,7 @@
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
-      "summary": "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more ­difficult competition. The goalkeep",
+      "summary": "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more difficult competition. The goalkeepe",
       "published": "Mon, 28 Dec 2026 13:00",
       "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F28%2Fdavid-raya-feels-premier-league-harder-arsenal-title-defence",
@@ -1024,27 +1044,7 @@
         "Man Utd"
       ],
       "title_vi": "David Raya cảm thấy Premier League khó khăn hơn sau cú đánh mới nhất vào hàng phòng ngự danh hiệu của Arsenal",
-      "summary_vi": "David Raya nói rằng chức vô địch Premier League của Arsenal từ mùa giải trước không có giá trị gì trong sứ mệnh giành lại nó và cảm thấy đội của anh ấy phải thích nghi với một cuộc cạnh tranh ngày càng phát triển và khó khăn hơn. thủ môn"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Rashford raising United from the depths would be a fine redemption arc",
-      "summary": "Forward is back in favour under Mauricio Pochettino and he could be key to escaping a relegation battle The run was that of a striker and the finish matched as Marcus Rashford latched on to a Amad Diallo pass before beating Everton’s Jordan Pickford. It was a move of quality and an indication of a striker in form but i",
-      "published": "Mon, 28 Dec 2026 12:00",
-      "url": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F28%2Fmarcus-rashford-manchester-united-redemption-arc",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "Everton",
-        "Man Utd",
-        "Barcelona"
-      ],
-      "title_vi": "Rashford nâng đỡ United từ vực sâu sẽ là một bước cứu chuộc tuyệt vời",
-      "summary_vi": "Tiền đạo đã trở lại được ưu ái dưới thời Mauricio Pochettino và anh ấy có thể là chìa khóa để thoát khỏi cuộc chiến trụ hạng. Pha chạy chỗ của một tiền đạo và pha dứt điểm phù hợp khi Marcus Rashford đón đường chuyền của Amad Diallo trước khi đánh bại Jordan Pickford của Everton. Đó là một động thái có chất lượng và là dấu hiệu của một tiền đạo về phong độ nhưng tôi"
+      "summary_vi": "David Raya nói rằng chức vô địch Premier League của Arsenal từ mùa giải trước không có giá trị gì trong sứ mệnh giành lại nó và cảm thấy đội của anh ấy phải thích nghi với một cuộc cạnh tranh ngày càng phát triển, khó khăn hơn. thủ môn"
     },
     {
       "outlet": "The Guardian Football",
@@ -1195,6 +1195,23 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Olley: Don't rule out Rashford leaving Man United in January",
+      "summary": "James Olley debates Marcus Rashford's future at Manchester United ahead of the January transfer window.",
+      "published": "2026-12-28 23:08",
+      "url": "https://www.espn.com/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50904294%2Frule-rashford-leaving-man-united-january",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Olley: Không loại trừ khả năng Rashford sẽ rời Man United vào tháng 1",
+      "summary_vi": "James Olley tranh luận về tương lai của Marcus Rashford tại Manchester United trước kỳ chuyển nhượng tháng Giêng."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Could Arsenal return to sign Vinícius Júnior in January?",
       "summary": "James Olley assesses Arsenal's hopes in the January transfer window.",
       "published": "2026-12-28 22:50",
@@ -1207,6 +1224,25 @@
       ],
       "title_vi": "Arsenal có thể trở lại ký hợp đồng với Vinícius Júnior vào tháng 1 không?",
       "summary_vi": "James Olley đánh giá hy vọng của Arsenal trong kỳ chuyển nhượng tháng Giêng."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Tottenham's Roberto De Zerbi backs former club Brighton as genuine title contenders",
+      "summary": "Tottenham boss and former Brighton manager Roberto De Zerbi believes his old side are genuine title contenders this season.",
+      "published": "2026-12-28 23:10",
+      "url": "https://www.espn.com/soccer/story/_/id/50904134/tottenham-roberto-de-zerbi-brighton-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50904134%2Ftottenham-roberto-de-zerbi-brighton-premier-league",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Brighton",
+        "Tottenham",
+        "Napoli"
+      ],
+      "title_vi": "Roberto De Zerbi của Tottenham ủng hộ câu lạc bộ cũ Brighton là ứng cử viên vô địch thực sự",
+      "summary_vi": "Huấn luyện viên Tottenham và cựu huấn luyện viên Brighton, Roberto De Zerbi tin rằng đội bóng cũ của ông là ứng cử viên vô địch thực sự mùa này."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1507,44 +1543,6 @@
       ],
       "title_vi": "Frank tỏ ra khó chịu sau khi VAR cho phép Arsenal ghi bàn: 'Chắc chắn' Havertz đã có được lợi thế",
       "summary_vi": "Huấn luyện viên của Crystal Palace, Thomas Frank, cho biết Premier League cần có nhiều camera hơn để sử dụng VAR sau khi bàn thắng gây tranh cãi của tiền đạo Kai Havertz của Arsenal được phép đứng trong trận hòa 1-1 hôm Chủ nhật tại Selhurst Park."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Nicol: Chelsea won't win the Premier League relying on João Pedro",
-      "summary": "Steve Nicol warns Chelsea cannot rely solely on João Pedro if they want to contend for the Premier League title, despite his hat-trick against Coventry.",
-      "published": "2026-12-27 23:36",
-      "url": "https://www.espn.com/video/clip/_/id/50895292/chelsea-win-premier-league-relying-joao-pedro",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50895292%2Fchelsea-win-premier-league-relying-joao-pedro",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Coventry",
-        "Napoli"
-      ],
-      "title_vi": "Nicol: Chelsea sẽ không vô địch Premier League nếu dựa vào João Pedro",
-      "summary_vi": "Steve Nicol cảnh báo Chelsea không thể chỉ dựa vào João Pedro nếu muốn cạnh tranh chức vô địch Premier League, bất chấp cú hat-trick của anh vào lưới Coventry."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Hutchison: Pochettino should not amend his current starting XI before Sunderland",
-      "summary": "Don Hutchison believes that Pochettino should not make changes to Manchester United's current starting XI, following their 2-0 victory against Nottingham Forest in the Premier League.",
-      "published": "2026-12-27 23:36",
-      "url": "https://www.espn.com/video/clip/_/id/50895056/pochettino-not-amend-current-starting-xi-sunderland",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50895056%2Fpochettino-not-amend-current-starting-xi-sunderland",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Nott'm Forest",
-        "Sunderland"
-      ],
-      "title_vi": "Hutchison: Pochettino không nên sửa đổi đội hình xuất phát hiện tại trước Sunderland",
-      "summary_vi": "Don Hutchison tin rằng Pochettino không nên thay đổi đội hình xuất phát hiện tại của Manchester United, sau chiến thắng 2-0 của họ trước Nottingham Forest ở Premier League."
     }
   ]
 }
