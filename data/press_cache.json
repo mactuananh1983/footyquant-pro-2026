@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T11:14:44Z",
-  "updated_at_local": "29/12/2026 11:14:44",
+  "updated_at_utc": "2026-12-29T12:06:31Z",
+  "updated_at_local": "29/12/2026 12:06:31",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -137,22 +137,21 @@
       "summary_vi": "HLV Mikel Arteta yêu cầu các cầu thủ Arsenal nâng cao chất lượng thi đấu và cải thiện khả năng bảo vệ lợi thế dẫn bàn, sau trận hòa bét bảng Crystal Palace 1-1 ở vòng 17 Ngoại hạng Anh."
     },
     {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Fernandes, Rashford lập kỷ lục ở Man Utd",
-      "summary": "Bruno Fernandes trở thành cầu thủ Man Utd kiến tạo nhiều bàn nhất cho một đồng đội tại Ngoại hạng Anh, khi giúp Marcus Rashford lập công trước Nottingham Forest.",
-      "published": "Mon, 28 Dec 2026 06:22",
-      "url": "https://vnexpress.net/fernandes-rashford-lap-ky-luc-o-man-utd-5160813.html",
-      "translate_url": "https://vnexpress.net/fernandes-rashford-lap-ky-luc-o-man-utd-5160813.html",
-      "sentiment": 0.5,
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "summary": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
+      "published": "Tue, 29 Dec 2026 11:39",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3lyyd8g4v44o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc3lyyd8g4v44o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Man Utd",
-        "Nott'm Forest"
+        "Man Utd"
       ],
-      "title_vi": "Fernandes, Rashford lập kỷ lục ở Man Utd",
-      "summary_vi": "Bruno Fernandes trở thành cầu thủ Man Utd kiến tạo nhiều bàn nhất cho một đồng đội tại Ngoại hạng Anh, khi giúp Marcus Rashford lập công trước Nottingham Forest."
+      "title_vi": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "summary_vi": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -257,25 +256,6 @@
       ],
       "title_vi": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
       "summary_vi": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-      "summary": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford.",
-      "published": "Sun, 27 Dec 2026 21:30",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcwx225xx1xljo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Crystal Palace",
-        "Man Utd",
-        "Nott'm Forest"
-      ],
-      "title_vi": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-      "summary_vi": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in Sunday's 2-0 defeat at Old Trafford."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -750,6 +730,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Fulham latest: I am right man to turn things around, insists Arbeloa",
+      "summary": "",
+      "published": "Mon, 28 Dec 2026 12:00",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13279313%2Ffulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Fulham"
+      ],
+      "title_vi": "Fulham latest: I am right man to turn things around, insists Arbeloa",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Everton latest: LaLiga striker added to shortlist for January",
       "summary": "",
       "published": "Tue, 29 Dec 2026 10:23",
@@ -833,23 +830,6 @@
       ],
       "title_vi": "World Darts Championship: Littler, Greaves headline Tuesday's R4 action",
       "summary_vi": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace on Sky Sports Darts ."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Highlights: Gurney produces epic comeback to stun World No 2 Van Veen!",
-      "summary": "Highlights of Daryl Gurney's epic comeback against Gian van Veen in the third round of the World Darts Championship at Alexandra Palace.",
-      "published": "Mon, 28 Dec 2026 23:42",
-      "url": "https://www.skysports.com/watch/video/13628227/highlights-daryl-gurney-stuns-gian-van-veen-with-epic-comeback-at-world-championships",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13628227%2Fhighlights-daryl-gurney-stuns-gian-van-veen-with-epic-comeback-at-world-championships",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Crystal Palace"
-      ],
-      "title_vi": "Highlights: Gurney produces epic comeback to stun World No 2 Van Veen!",
-      "summary_vi": "Highlights of Daryl Gurney's epic comeback against Gian van Veen in the third round of the World Darts Championship at Alexandra Palace."
     },
     {
       "outlet": "The Guardian Football",
@@ -1103,7 +1083,7 @@
       "lang": "en",
       "title": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
       "summary": "Jean-Philippe Mateta is not expected to be on Manchester United's shortlist of strikers in January. Transfer Talk has the latest.",
-      "published": "2026-12-29 09:54",
+      "published": "2026-12-29 11:14",
       "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50908013%2Ftransfer-rumors-news-man-united-mateta-crystal-palace",
       "sentiment": 0.0,
@@ -1535,6 +1515,23 @@
       ],
       "title_vi": "David Beckham backs Paris Saint-Germain to win third Champions League in a row",
       "summary_vi": "David Beckham has hailed the impact of Luis Enrique at Paris Saint-Germain and said his former club are capable of winning a third straight Champions League."
+    },
+    {
+      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Kylian Mbappé's goal vs. Arsenal showed why he's the best, even without a Ballon d'Or",
+      "summary": "Kylian Mbappé's goal against Arsenal was a reminder of why we all watch soccer. When great players do things that their peers can't, it shows why they occupy a different stratosphere.",
+      "published": "2026-12-10 11:13",
+      "url": "https://www.espn.com/soccer/story/_/id/50739658/champions-league-real-madrid-kylian-mbappe-arsenal-goal",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50739658%2Fchampions-league-real-madrid-kylian-mbappe-arsenal-goal",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "Kylian Mbappé's goal vs. Arsenal showed why he's the best, even without a Ballon d'Or",
+      "summary_vi": "Kylian Mbappé's goal against Arsenal was a reminder of why we all watch soccer. When great players do things that their peers can't, it shows why they occupy a different stratosphere."
     }
   ]
 }
