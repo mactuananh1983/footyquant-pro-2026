@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T20:12:08Z",
-  "updated_at_local": "29/12/2026 20:12:08",
+  "updated_at_utc": "2026-12-29T21:09:20Z",
+  "updated_at_local": "29/12/2026 21:09:20",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -377,7 +377,7 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Gruev hú lên kết án Leeds thua trận tại Villa",
+      "title_vi": "Gruev hú lên lên án Leeds thua trận tại Villa",
       "summary_vi": "Bàn phản lưới nhà tai hại của Ilia Gruev giúp Aston Villa giành chiến thắng 2-0 trước Leeds United tại Villa Park, khi đội bóng của Unai Emery vượt qua đối thủ để giành vị trí thứ năm trên bảng xếp hạng Premier League."
     },
     {
@@ -691,7 +691,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Southampton vs West Ham LIVE!",
+      "title": "Southampton and West Ham battling to find opener LIVE!",
       "summary": "",
       "published": "Tue, 29 Dec 2026 16:30",
       "url": "https://www.skysports.com/football/southampton-vs-west-ham-united/live/560781",
@@ -701,7 +701,7 @@
       "teams": [
         "West Ham"
       ],
-      "title_vi": "TRỰC TIẾP Southampton vs West Ham!",
+      "title_vi": "Southampton và West Ham chiến đấu để tìm bàn mở tỷ số TRỰC TIẾP!",
       "summary_vi": ""
     },
     {
@@ -742,7 +742,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Everton vs Man City LIVE!",
+      "title": "Everton hit crossbar as they test Rulli in Man City goal LIVE!",
       "summary": "",
       "published": "Tue, 29 Dec 2026 18:00",
       "url": "https://www.skysports.com/football/everton-vs-manchester-city/live/559617",
@@ -753,7 +753,7 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "TRỰC TIẾP Everton vs Man City!",
+      "title_vi": "Everton sút trúng xà ngang khi họ kiểm tra Rulli trong bàn thắng của Man City TRỰC TIẾP!",
       "summary_vi": ""
     },
     {
@@ -777,7 +777,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Leeds double their advantage at Hull LIVE!",
+      "title": "Relentless Leeds taking Hull apart LIVE!",
       "summary": "",
       "published": "Tue, 29 Dec 2026 18:16",
       "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
@@ -788,24 +788,25 @@
         "Hull City",
         "Leeds United"
       ],
-      "title_vi": "Leeds nhân đôi lợi thế tại Hull LIVE!",
+      "title_vi": "Leeds không ngừng hạ gục Hull TRỰC TIẾP!",
       "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Marmoush answers De Zerbi criticism with opener vs Brighton LIVE!",
+      "title": "Spurs pushing for winner vs Brighton LIVE!",
       "summary": "",
       "published": "Tue, 29 Dec 2026 18:00",
       "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Ftottenham-hotspur-vs-brighton-and-hove-albion%2Flive%2F559623",
-      "sentiment": 0.0,
+      "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
-        "Brighton"
+        "Brighton",
+        "Tottenham"
       ],
-      "title_vi": "Marmoush trả lời những lời chỉ trích của De Zerbi bằng bàn mở tỷ số trước Brighton LIVE!",
+      "title_vi": "Spurs đang nỗ lực giành chiến thắng trước Brighton LIVE!",
       "summary_vi": ""
     },
     {
@@ -813,21 +814,24 @@
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Everton v Manchester City: Premier League – live",
-      "summary": "⚽️ Premier League updates from 8.15pm GMT kick-off ⚽️ Goals of the year | Table | Top scorers | Email Scott Pre-match postbag. “Where to begin with the soap opera that is Everton right now? Up until recently David Moyes could at least be counted on to shore up a defence, but Everton have allowed 25 goals in 17 league g",
-      "published": "Tue, 29 Dec 2026 20:03",
+      "summary": "⚽️ Premier League updates from 8.15pm GMT kick-off ⚽️ Goals of the year | Table | Top scorers | Email Scott There are two other games already being played in the Premier League tonight. Leeds are winning 3-0 at Hull, which means they’ve made it into the top four as it stands … and with Brighton drawing 1-1 at Spurs as ",
+      "published": "Tue, 29 Dec 2026 20:54",
       "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F29%2Feverton-v-manchester-city-premier-league-live",
-      "sentiment": 0.33,
+      "sentiment": 0.43,
       "injury_alert": false,
       "teams": [
         "Aston Villa",
+        "Brighton",
         "Everton",
         "Fulham",
+        "Hull City",
         "Leeds United",
-        "Man City"
+        "Man City",
+        "Tottenham"
       ],
       "title_vi": "Everton v Manchester City: Premier League – trực tiếp",
-      "summary_vi": "⚽️ Cập nhật Premier League từ 8h15 tối giờ GMT bắt đầu ⚽️ Bàn thắng của năm | Bảng | Vua phá lưới | Gửi email cho Scott Túi bưu phẩm trước trận đấu. \"Bắt đầu từ đâu với vở kịch nhiều tập về Everton lúc này? Cho đến gần đây, David Moyes ít nhất có thể được tin tưởng để củng cố hàng phòng ngự, nhưng Everton đã để thủng lưới 25 bàn sau 17 trận đấu ở giải VĐQG."
+      "summary_vi": "⚽️ Cập nhật Premier League từ 8h15 tối giờ GMT bắt đầu ⚽️ Bàn thắng của năm | Bảng | Vua phá lưới | Email Scott Có hai trận đấu khác đã được diễn ra ở Premier League tối nay. Leeds đang giành chiến thắng 3-0 trước Hull, điều đó có nghĩa là họ đã lọt vào top 4 như hiện tại… và với việc Brighton hòa 1-1 trước Spurs khi"
     },
     {
       "outlet": "The Guardian Football",
@@ -835,7 +839,7 @@
       "lang": "en",
       "title": "Tottenham v Brighton, Hull v Leeds, Championship and more: clockwatch",
       "summary": "⚽️ Updates on Tuesday’s Premier League and EFL games ⚽️ Everton v Man City | Table | Top scorers | Email Niall There’s one early Championship kick-off, with Wrexham hosting Blackburn in what Robbie Savage would describe as a derby , if nobody else. It’s goalless at half time. Let’s hear from our man at the MKM, Will Un",
-      "published": "Tue, 29 Dec 2026 20:08",
+      "published": "Tue, 29 Dec 2026 20:54",
       "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F29%2Ftottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
       "sentiment": 0.6,
@@ -1064,27 +1068,8 @@
         "Man City",
         "Man Utd"
       ],
-      "title_vi": "Tiếng kêu của Donnarumma khiến Maresca bất đắc dĩ không còn lựa chọn nào khác ngoài hành động | John Brewin",
+      "title_vi": "Tiếng kêu của Donnarumma khiến Maresca miễn cưỡng không còn lựa chọn nào khác ngoài hành động | John Brewin",
       "summary_vi": "Ban đầu đã bảo vệ thủ môn của mình, huấn luyện viên Manchester City không thể cho phép pha chạy chỗ đầy lỗi của anh ấy tiếp tục khiến thủ môn Gianluigi Donnarumma phải đối mặt với một loạt câu hỏi. Đầu tiên, Gerónimo Rulli, thủ môn dự bị của Manchester City sẽ thay thế thủ môn người Ý là ai? Ai hỏi có thể reco"
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Gianluigi Donnarumma dropped by Enzo Maresca for Man City clash vs. Everton",
-      "summary": "Gianluigi Donnarumma has been dropped by Manc City manager Enzo Maresca for their clash with Everton following a series of high-profile mistakes.",
-      "published": "2026-12-29 19:33",
-      "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50911824%2Fgianluigi-donnarumma-dropped-man-city-everton",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Everton",
-        "Man City"
-      ],
-      "title_vi": "Gianluigi Donnarumma bị Enzo Maresca loại trong trận đấu Man City vs Everton",
-      "summary_vi": "Gianluigi Donnarumma đã bị HLV Manc City Enzo Maresca sa thải sau trận đấu với Everton sau một loạt sai lầm nghiêm trọng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1092,7 +1077,7 @@
       "lang": "en",
       "title": "Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI",
       "summary": "The festive Premier League action continues as Manchester City travel to take on Everton at the Hill Dickinson stadium.",
-      "published": "2026-12-29 19:10",
+      "published": "2026-12-29 21:01",
       "url": "https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50911531%2Feverton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
       "sentiment": 0.0,
@@ -1104,6 +1089,25 @@
       ],
       "title_vi": "TRỰC TIẾP Everton vs Manchester City: Cập nhật Premier League khi Enzo Maresca loại Gianluigi Donnarumma khỏi đội hình xuất phát",
       "summary_vi": "Hoạt động lễ hội của Premier League tiếp tục diễn ra khi Manchester City tới gặp Everton tại sân vận động Hill Dickinson."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Gianluigi Donnarumma dropped by Enzo Maresca for Man City clash vs. Everton",
+      "summary": "Gianluigi Donnarumma has been dropped by Manc City manager Enzo Maresca for their clash with Everton following a series of high-profile mistakes.",
+      "published": "2026-12-29 21:05",
+      "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50911824%2Fgianluigi-donnarumma-dropped-man-city-everton",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "Gianluigi Donnarumma bị Enzo Maresca loại trong trận đấu Man City vs Everton",
+      "summary_vi": "Gianluigi Donnarumma đã bị HLV Manc City Enzo Maresca sa thải sau trận đấu với Everton sau một loạt sai lầm nghiêm trọng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1181,7 +1185,7 @@
       "lang": "en",
       "title": "Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
       "summary": "Wesley Fofana has apologised to Chelsea supporters after facing an angry backlash to an unauthorised interview in which he appeared to joke about the club's Carabao Cup exit.",
-      "published": "2026-12-29 13:53",
+      "published": "2026-12-29 20:45",
       "url": "https://www.espn.com/soccer/story/_/id/50909494/wesley-fofana-chelsea-zack-nani",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50909494%2Fwesley-fofana-chelsea-zack-nani",
       "sentiment": -0.5,
@@ -1295,7 +1299,7 @@
         "Napoli"
       ],
       "title_vi": "Roberto De Zerbi của Tottenham ủng hộ câu lạc bộ cũ Brighton là ứng cử viên vô địch thực sự",
-      "summary_vi": "Huấn luyện viên Tottenham và cựu huấn luyện viên Brighton, Roberto De Zerbi tin rằng đội bóng cũ của ông là ứng cử viên vô địch thực sự mùa này."
+      "summary_vi": "Huấn luyện viên Tottenham và cựu huấn luyện viên Brighton, Roberto De Zerbi tin rằng đội bóng cũ của ông là những ứng cử viên vô địch thực sự trong mùa giải này."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1346,7 +1350,7 @@
       "teams": [
         "Sunderland"
       ],
-      "title_vi": "Bobby Kerr, đội trưởng vô địch FA Cup 1973 của Sunderland, qua đời ở tuổi 79",
+      "title_vi": "Bobby Kerr, đội trưởng vô địch FA Cup 1973 của Sunderland qua đời ở tuổi 79",
       "summary_vi": "Đội trưởng Bobby Kerr từng vô địch FA Cup 1973 của Sunderland đã qua đời ở tuổi 79."
     },
     {
@@ -1451,7 +1455,7 @@
         "Real Madrid",
         "Fenerbahce"
       ],
-      "title_vi": "Real Madrid nhìn như thế nào sau sáu tháng dưới triều đại mới của José Mourinho tại gã khổng lồ LaLiga",
+      "title_vi": "Real Madrid nhìn thế nào sau sáu tháng dưới triều đại mới của José Mourinho tại gã khổng lồ LaLiga",
       "summary_vi": "Quyết định mang về José Mourinho của Real Madrid gây nhiều tranh cãi. Vậy cho đến nay nó đã diễn ra như thế nào?"
     },
     {
