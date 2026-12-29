@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-28T23:59:36Z",
-  "updated_at_local": "28/12/2026 23:59:36",
+  "updated_at_utc": "2026-12-29T01:15:44Z",
+  "updated_at_local": "29/12/2026 01:15:44",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,24 +13,6 @@
   ],
   "total_articles": 85,
   "articles": [
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Roy Keane: 'Arsenal bắt đầu tự mãn'",
-      "summary": "Theo cựu tiền vệ Man Utd Roy Keane, Arsenal có dấu hiệu tự mãn, qua đó gieo hy vọng cho các đối thủ ở Ngoại hạng Anh.",
-      "published": "Mon, 28 Dec 2026 15:31",
-      "url": "https://vnexpress.net/roy-keane-arsenal-bat-dau-tu-man-5161108.html",
-      "translate_url": "https://vnexpress.net/roy-keane-arsenal-bat-dau-tu-man-5161108.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Man Utd"
-      ],
-      "title_vi": "Roy Keane: 'Arsenal bắt đầu tự mãn'",
-      "summary_vi": "Theo cựu tiền vệ Man Utd Roy Keane, Arsenal có dấu hiệu tự mãn, qua đó gieo hy vọng cho các đối thủ ở Ngoại hạng Anh."
-    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -100,6 +82,24 @@
       ],
       "title_vi": "Nền móng của Arsenal đang lung lay",
       "summary_vi": "Arsenal không còn duy trì sự chắc chắn trong phòng ngự, trong khi hàng công thiếu sức sáng tạo, như trận hòa Crystal Palace 1-1 ở Ngoại hạng Anh ngày 27/12."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Roy Keane: 'Arsenal bắt đầu tự mãn'",
+      "summary": "Theo cựu tiền vệ Man Utd Roy Keane, Arsenal có dấu hiệu tự mãn, qua đó gieo hy vọng cho các đối thủ ở Ngoại hạng Anh.",
+      "published": "Mon, 28 Dec 2026 15:31",
+      "url": "https://vnexpress.net/roy-keane-arsenal-bat-dau-tu-man-5161108.html",
+      "translate_url": "https://vnexpress.net/roy-keane-arsenal-bat-dau-tu-man-5161108.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Man Utd"
+      ],
+      "title_vi": "Roy Keane: 'Arsenal bắt đầu tự mãn'",
+      "summary_vi": "Theo cựu tiền vệ Man Utd Roy Keane, Arsenal có dấu hiệu tự mãn, qua đó gieo hy vọng cho các đối thủ ở Ngoại hạng Anh."
     },
     {
       "outlet": "VnExpress Thể Thao",
@@ -208,45 +208,6 @@
       ],
       "title_vi": "Man Utd thoát nhóm xuống hạng",
       "summary_vi": "Marcus Rashford ghi bàn đầu tiên cho Man Utd sau hơn hai năm, ấn định chiến thắng 2-0 trước Nottingham Forest ở vòng 18 Ngoại hạng Anh tối 27/12."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Pochettino: 'Man Utd lúc này chỉ nghĩ đến trụ hạng'",
-      "summary": "Trước trận đấu Nottingham ở vòng 17, HLV Mauricio Pochettino khẳng định chưa nghĩ đến kế hoạch dài hạn, mà ưu tiên giúp Man Utd thoát khỏi nguy cơ xuống hạng Ngoại hạng Anh.",
-      "published": "Sun, 27 Dec 2026 06:00",
-      "url": "https://vnexpress.net/pochettino-man-utd-luc-nay-chi-nghi-den-tru-hang-5160613.html",
-      "translate_url": "https://vnexpress.net/pochettino-man-utd-luc-nay-chi-nghi-den-tru-hang-5160613.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Pochettino: 'Man Utd lúc này chỉ nghĩ đến trụ hạng'",
-      "summary_vi": "Trước trận đấu Nottingham ở vòng 17, HLV Mauricio Pochettino khẳng định chưa nghĩ đến kế hoạch dài hạn, mà ưu tiên giúp Man Utd thoát khỏi nguy cơ xuống hạng Ngoại hạng Anh."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Lối thoát hiểm mở ra trước mắt Man Utd",
-      "summary": "Việc Fulham thua Brighton 0-4 và Ipswich bị Brentford cầm hòa 0-0 ở vòng 17 Ngoại hạng Anh mở đường cho Man Utd thoát nhóm xuống hạng nếu thắng Nottingham Forest tối 27/12.",
-      "published": "Sun, 27 Dec 2026 07:26",
-      "url": "https://vnexpress.net/loi-thoat-hiem-mo-ra-truoc-mat-man-utd-5160446.html",
-      "translate_url": "https://vnexpress.net/loi-thoat-hiem-mo-ra-truoc-mat-man-utd-5160446.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Brighton",
-        "Fulham",
-        "Ipswich Town",
-        "Man Utd",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Lối thoát hiểm mở ra trước mắt Man Utd",
-      "summary_vi": "Việc Fulham thua Brighton 0-4 và Ipswich bị Brentford cầm hòa 0-0 ở vòng 17 Ngoại hạng Anh mở đường cho Man Utd thoát nhóm xuống hạng nếu thắng Nottingham Forest tối 27/12."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -1543,6 +1504,43 @@
       ],
       "title_vi": "Frank tỏ ra khó chịu sau khi VAR cho phép Arsenal ghi bàn: 'Chắc chắn' Havertz đã có được lợi thế",
       "summary_vi": "Huấn luyện viên của Crystal Palace, Thomas Frank, cho biết Premier League cần có nhiều camera hơn để sử dụng VAR sau khi bàn thắng gây tranh cãi của tiền đạo Kai Havertz của Arsenal được phép đứng trong trận hòa 1-1 hôm Chủ nhật tại Selhurst Park."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Nicol: Chelsea won't win the Premier League relying on João Pedro",
+      "summary": "Steve Nicol warns Chelsea cannot rely solely on João Pedro if they want to contend for the Premier League title, despite his hat-trick against Coventry.",
+      "published": "2026-12-27 23:36",
+      "url": "https://www.espn.com/video/clip/_/id/50895292/chelsea-win-premier-league-relying-joao-pedro",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50895292%2Fchelsea-win-premier-league-relying-joao-pedro",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Coventry",
+        "Napoli"
+      ],
+      "title_vi": "Nicol: Chelsea sẽ không vô địch Premier League nếu dựa vào João Pedro",
+      "summary_vi": "Steve Nicol cảnh báo Chelsea không thể chỉ dựa vào João Pedro nếu muốn cạnh tranh chức vô địch Premier League, bất chấp cú hat-trick của anh vào lưới Coventry."
+    },
+    {
+      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "How Real Madrid look six months into José Mourinho's new reign at LaLiga giants",
+      "summary": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
+      "published": "2026-12-23 11:30",
+      "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50863477%2Freal-madrid-jose-mourinho-coach-analysis-laliga",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Real Madrid",
+        "Fenerbahce"
+      ],
+      "title_vi": "Real Madrid nhìn như thế nào sau sáu tháng dưới triều đại mới của José Mourinho tại gã khổng lồ LaLiga",
+      "summary_vi": "Quyết định mang về José Mourinho của Real Madrid gây nhiều tranh cãi. Vậy cho đến nay nó đã diễn ra như thế nào?"
     }
   ]
 }
