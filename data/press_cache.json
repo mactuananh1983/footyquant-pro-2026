@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T13:29:52Z",
-  "updated_at_local": "29/12/2026 13:29:52",
+  "updated_at_utc": "2026-12-29T14:19:54Z",
+  "updated_at_local": "29/12/2026 14:19:54",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -121,6 +121,23 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
+      "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+      "summary": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
+      "published": "Tue, 29 Dec 2026 14:17",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc90kkgz05eg3o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea"
+      ],
+      "title_vi": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
+      "summary_vi": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
       "title": "Pogba urges legends to stop 'killing' Man Utd in media",
       "summary": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season.",
       "published": "Tue, 29 Dec 2026 11:39",
@@ -218,25 +235,6 @@
       ],
       "title_vi": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
       "summary_vi": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
-      "published": "Sun, 27 Dec 2026 23:01",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcqrkkej1kjmro%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
-      "injury_alert": true,
-      "teams": [
-        "Arsenal",
-        "Brentford",
-        "Crystal Palace"
-      ],
-      "title_vi": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "summary_vi": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -711,6 +709,40 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Aston Villa latest: Emery 'expects even more' from Manzambi and Jackson",
+      "summary": "",
+      "published": "Mon, 28 Dec 2026 08:00",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13025491%2Faston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa"
+      ],
+      "title_vi": "Aston Villa latest: Emery 'expects even more' from Manzambi and Jackson",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Spurs latest: Tottenham in talks to appoint second sporting director",
+      "summary": "",
+      "published": "Sat, 26 Dec 2026 08:28",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13025489%2Ftottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Tottenham"
+      ],
+      "title_vi": "Spurs latest: Tottenham in talks to appoint second sporting director",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Chelsea latest: Joao Pedro avoids serious knee injury",
       "summary": "",
       "published": "Tue, 29 Dec 2026 12:19",
@@ -757,6 +789,23 @@
       ],
       "title_vi": "Everton latest: LaLiga striker added to shortlist for January",
       "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "'My message was wrong': Fofana apologises to Chelsea fans over interview",
+      "summary": "Wesley Fofana has apologised to Chelsea fans for his controversial interview with a YouTuber.",
+      "published": "Tue, 29 Dec 2026 13:30",
+      "url": "https://www.skysports.com/football/news/12040/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628325%2Fwesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea"
+      ],
+      "title_vi": "'My message was wrong': Fofana apologises to Chelsea fans over interview",
+      "summary_vi": "Wesley Fofana has apologised to Chelsea fans for his controversial interview with a YouTuber."
     },
     {
       "outlet": "Sky Sports Football",
@@ -813,23 +862,6 @@
       "summary_vi": ""
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "World Darts Championship: Littler, Greaves headline Tuesday's R4 action",
-      "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace on Sky Sports Darts .",
-      "published": "Mon, 28 Dec 2026 12:00",
-      "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fdarts%2Fnews%2F12040%2F13622245%2Fworld-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Crystal Palace"
-      ],
-      "title_vi": "World Darts Championship: Littler, Greaves headline Tuesday's R4 action",
-      "summary_vi": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace on Sky Sports Darts ."
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
@@ -845,6 +877,46 @@
       ],
       "title_vi": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
       "summary_vi": "The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debut. Continue reading..."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+      "summary": "Defender acknowledges his comments were ‘a mistake’ ‘I need to say sorry to the fans, sorry to the club’ Wesley Fofana has apologised to Chelsea’s fans for an interview in which he appeared to joke about missing a penalty against Liverpool and revealed he almost quit football before his agents pointed out how much mone",
+      "published": "Tue, 29 Dec 2026 13:30",
+      "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Fwesley-fofana-apologises-to-chelsea-fans-interview",
+      "sentiment": -1.0,
+      "injury_alert": true,
+      "teams": [
+        "Chelsea",
+        "Coventry",
+        "Ipswich Town",
+        "Liverpool",
+        "Bayer Leverkusen"
+      ],
+      "title_vi": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+      "summary_vi": "Defender acknowledges his comments were ‘a mistake’ ‘I need to say sorry to the fans, sorry to the club’ Wesley Fofana has apologised to Chelsea’s fans for an interview in which he appeared to joke about missing a penalty against Liverpool and revealed he almost quit football before his agents pointed out how much mone"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+      "summary": "Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons Continue reading...",
+      "published": "Tue, 29 Dec 2026 14:00",
+      "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Fpremier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Bournemouth",
+        "Liverpool",
+        "Man Utd"
+      ],
+      "title_vi": "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+      "summary_vi": "Manchester United’s manager says there are ‘a lot of things to improve’, and his Liverpool counterpart is planning finishing lessons Continue reading..."
     },
     {
       "outlet": "The Guardian Football",
@@ -1022,23 +1094,38 @@
       "summary_vi": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis"
     },
     {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
-      "summary": "For João Pedro, a hat-trick on his return to the Chelsea starting lineup was somewhat bittersweet. A couple of minutes after scoring his third of the game, the No 9 was grounded by a knee injury and required medical treatment before heading down the tunnel after a brief word with his manager, Xabi Alonso. The Brazilian",
-      "published": "Sun, 27 Dec 2026 16:07",
-      "url": "https://www.theguardian.com/football/2026/dec/27/coventry-chelsea-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F27%2Fcoventry-chelsea-premier-league-match-report",
-      "sentiment": -0.33,
-      "injury_alert": true,
+      "title": "Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
+      "summary": "Mauricio Pochettino has said he will continue to be \"tough\" on his players as he looks to move Manchester United away from the relegation zone.",
+      "published": "2026-12-29 14:01",
+      "url": "https://www.espn.com/soccer/story/_/id/50909060/mauricio-pochettino-manchester-united-training",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50909060%2Fmauricio-pochettino-manchester-united-training",
+      "sentiment": 0.0,
+      "injury_alert": false,
       "teams": [
-        "Chelsea",
-        "Coventry",
-        "Bayer Leverkusen"
+        "Man Utd"
       ],
-      "title_vi": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
-      "summary_vi": "For João Pedro, a hat-trick on his return to the Chelsea starting lineup was somewhat bittersweet. A couple of minutes after scoring his third of the game, the No 9 was grounded by a knee injury and required medical treatment before heading down the tunnel after a brief word with his manager, Xabi Alonso. The Brazilian"
+      "title_vi": "Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
+      "summary_vi": "Mauricio Pochettino has said he will continue to be \"tough\" on his players as he looks to move Manchester United away from the relegation zone."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
+      "summary": "Wesley Fofana has apologised to Chelsea supporters after facing an angry backlash to an unauthorised interview in which he appeared to joke about the club's Carabao Cup exit.",
+      "published": "2026-12-29 13:53",
+      "url": "https://www.espn.com/soccer/story/_/id/50909494/wesley-fofana-chelsea-zack-nani",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50909494%2Fwesley-fofana-chelsea-zack-nani",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea"
+      ],
+      "title_vi": "Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
+      "summary_vi": "Wesley Fofana has apologised to Chelsea supporters after facing an angry backlash to an unauthorised interview in which he appeared to joke about the club's Carabao Cup exit."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1372,42 +1459,6 @@
       "summary_vi": "Manchester City must drop error-prone goalkeeper Gianluigi Donnarumma, Wayne Rooney has said."
     },
     {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Nigeria's Sone Aluko taken by surprise by Ipswich top job",
-      "summary": "Former Nigeria international Sone Aluko made history on Boxing Day, becoming the first Nigerian to manage a Premier League team as he led Ipswich Town to a 0-0 draw against Brentford at Portman Road.",
-      "published": "2026-12-28 08:04",
-      "url": "https://www.espn.com/espn/story/_/id/50898740/nigeria-sone-aluko-taken-surprise-ipswich-top-job",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fespn%2Fstory%2F_%2Fid%2F50898740%2Fnigeria-sone-aluko-taken-surprise-ipswich-top-job",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Ipswich Town"
-      ],
-      "title_vi": "Nigeria's Sone Aluko taken by surprise by Ipswich top job",
-      "summary_vi": "Former Nigeria international Sone Aluko made history on Boxing Day, becoming the first Nigerian to manage a Premier League team as he led Ipswich Town to a 0-0 draw against Brentford at Portman Road."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Man United move out of relegation zone with win over Forest",
-      "summary": "Marcus Rashford's first goal for Manchester United in two years lifts the Red Devils to a much-needed 2-0 win over Nottingham Forest.",
-      "published": "2026-12-27 23:27",
-      "url": "https://www.espn.com/video/clip/_/id/50895524/man-united-move-relegation-zone-win-forest",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50895524%2Fman-united-move-relegation-zone-win-forest",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Man United move out of relegation zone with win over Forest",
-      "summary_vi": "Marcus Rashford's first goal for Manchester United in two years lifts the Red Devils to a much-needed 2-0 win over Nottingham Forest."
-    },
-    {
       "outlet": "ESPN FC (Cúp C1 Châu Âu)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
@@ -1477,59 +1528,6 @@
       ],
       "title_vi": "Harry Kane targets Champions League, Nations League glory after incredible 12 months",
       "summary_vi": "Harry Kane has targeted Champions League and Nations League glory as the freshly-crowned BBC Sports Personality of the Year seeks to surpass the best 12 months of his career."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Soccer's main characters: Arsenal, Bayern Munich have issues that need fixing",
-      "summary": "Arsenal were humbled by Real Madrid, while Slavia Prague stunned a Bayern Munich side that might be facing a much tougher season than we thought. Bill Connelly takes a look at the week that was.",
-      "published": "2026-12-10 19:12",
-      "url": "https://www.espn.com/soccer/story/_/id/50741954/champions-league-arsenal-bayern-munich-main-characters",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50741954%2Fchampions-league-arsenal-bayern-munich-main-characters",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Real Madrid",
-        "Bayern Munich"
-      ],
-      "title_vi": "Soccer's main characters: Arsenal, Bayern Munich have issues that need fixing",
-      "summary_vi": "Arsenal were humbled by Real Madrid, while Slavia Prague stunned a Bayern Munich side that might be facing a much tougher season than we thought. Bill Connelly takes a look at the week that was."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "David Beckham backs Paris Saint-Germain to win third Champions League in a row",
-      "summary": "David Beckham has hailed the impact of Luis Enrique at Paris Saint-Germain and said his former club are capable of winning a third straight Champions League.",
-      "published": "2026-12-10 12:51",
-      "url": "https://www.espn.com/soccer/story/_/id/50740875/david-beckham-psg-luis-enrique-champions-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50740875%2Fdavid-beckham-psg-luis-enrique-champions-league",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "PSG"
-      ],
-      "title_vi": "David Beckham backs Paris Saint-Germain to win third Champions League in a row",
-      "summary_vi": "David Beckham has hailed the impact of Luis Enrique at Paris Saint-Germain and said his former club are capable of winning a third straight Champions League."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Kylian Mbappé's goal vs. Arsenal showed why he's the best, even without a Ballon d'Or",
-      "summary": "Kylian Mbappé's goal against Arsenal was a reminder of why we all watch soccer. When great players do things that their peers can't, it shows why they occupy a different stratosphere.",
-      "published": "2026-12-10 11:13",
-      "url": "https://www.espn.com/soccer/story/_/id/50739658/champions-league-real-madrid-kylian-mbappe-arsenal-goal",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50739658%2Fchampions-league-real-madrid-kylian-mbappe-arsenal-goal",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Kylian Mbappé's goal vs. Arsenal showed why he's the best, even without a Ballon d'Or",
-      "summary_vi": "Kylian Mbappé's goal against Arsenal was a reminder of why we all watch soccer. When great players do things that their peers can't, it shows why they occupy a different stratosphere."
     }
   ]
 }
