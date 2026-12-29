@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T16:13:38Z",
-  "updated_at_local": "29/12/2026 16:13:38",
+  "updated_at_utc": "2026-12-29T17:14:28Z",
+  "updated_at_local": "29/12/2026 17:14:28",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,23 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Pogba: 'Neville, Keane và Rooney đang hủy hoại cầu thủ Man Utd'",
+      "summary": "Tiền vệ Paul Pogba kêu gọi các huyền thoại Man Utd ngừng vùi dập đàn em trên truyền thông, khi CLB đang vật lộn trong cuộc chiến trụ hạng ở Ngoại hạng Anh.",
+      "published": "Wed, 30 Dec 2026 00:00",
+      "url": "https://vnexpress.net/pogba-neville-keane-va-rooney-dang-huy-hoai-cau-thu-man-utd-5161595.html",
+      "translate_url": "https://vnexpress.net/pogba-neville-keane-va-rooney-dang-huy-hoai-cau-thu-man-utd-5161595.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Pogba: 'Neville, Keane và Rooney đang hủy hoại cầu thủ Man Utd'",
+      "summary_vi": "Tiền vệ Paul Pogba kêu gọi các huyền thoại Man Utd ngừng vùi dập đàn em trên truyền thông, khi CLB đang vật lộn trong cuộc chiến trụ hạng ở Ngoại hạng Anh."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -66,40 +83,6 @@
       "summary_vi": "Hai tháng sau khi khẳng định đội hình Man City luôn bắt đầu bằng Gianluigi Donnarumma, HLV Enzo Maresca phải tính đến chuyện cho anh nghỉ, bởi người từng được mua về để cứu những bàn thua nay lại mắc nhiều sai lầm dẫn đến bàn thua nhất ở Ngoại hạng Anh 2026-2027."
     },
     {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Vì sao Ngoại hạng Anh ngày càng khó thắng?",
-      "summary": "Sự trở lại của bóng dài, những cuộc đấu tay đôi và các tình huống cố định phản ánh giai đoạn chuyển giao chiến thuật của Ngoại hạng Anh sau thời Pep Guardiola và Jurgen Klopp.",
-      "published": "Mon, 28 Dec 2026 11:22",
-      "url": "https://vnexpress.net/vi-sao-ngoai-hang-anh-ngay-cang-kho-thang-5160959.html",
-      "translate_url": "https://vnexpress.net/vi-sao-ngoai-hang-anh-ngay-cang-kho-thang-5160959.html",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Man City"
-      ],
-      "title_vi": "Vì sao Ngoại hạng Anh ngày càng khó thắng?",
-      "summary_vi": "Sự trở lại của bóng dài, những cuộc đấu tay đôi và các tình huống cố định phản ánh giai đoạn chuyển giao chiến thuật của Ngoại hạng Anh sau thời Pep Guardiola và Jurgen Klopp."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Triết lý Barca đang thống trị bóng đá châu Âu thế nào?",
-      "summary": "10 năm sau khi Johan Cruyff qua đời, những HLV chịu ảnh hưởng từ triết lý bóng đá ông gây dựng tại Barca đang dẫn đầu 4 trong 5 giải VĐQG hàng đầu châu Âu.",
-      "published": "Mon, 28 Dec 2026 10:59",
-      "url": "https://vnexpress.net/triet-ly-barca-dang-thong-tri-bong-da-chau-au-the-nao-5160954.html",
-      "translate_url": "https://vnexpress.net/triet-ly-barca-dang-thong-tri-bong-da-chau-au-the-nao-5160954.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Barcelona"
-      ],
-      "title_vi": "Triết lý Barca đang thống trị bóng đá châu Âu thế nào?",
-      "summary_vi": "10 năm sau khi Johan Cruyff qua đời, những HLV chịu ảnh hưởng từ triết lý bóng đá ông gây dựng tại Barca đang dẫn đầu 4 trong 5 giải VĐQG hàng đầu châu Âu."
-    },
-    {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
@@ -115,6 +98,23 @@
       ],
       "title_vi": "'Sai lầm khi giữ im lặng' - Fofana xin lỗi fan Chelsea",
       "summary_vi": "Hậu vệ Wesley Fofana của Chelsea xin lỗi người hâm mộ, nói rằng việc giữ im lặng là một \"sai lầm khi giữ im lặng\" sau cuộc phỏng vấn gây tranh cãi với một YouTuber vào tháng trước."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Aluko likely to lead Ipswich in next two games",
+      "summary": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
+      "published": "Tue, 29 Dec 2026 16:42",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc8lyyzkwv29do%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Ipswich Town"
+      ],
+      "title_vi": "Aluko có khả năng dẫn dắt Ipswich trong hai trận tới",
+      "summary_vi": "Sone Aluko có khả năng sẽ tiếp tục dẫn dắt Ipswich Town trong hai trận đấu tiếp theo tại Premier League khi họ tìm kiếm người thay thế Gary O'Neil."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -472,24 +472,6 @@
       "summary_vi": "Đương kim vô địch Arsenal đã giành chiến thắng 3-2 trước Manchester United để khôi phục khoảng cách sáu điểm với ngôi đầu bảng Premier League và bỏ xa đội bóng của Mauricio Pochettino ở vị trí cuối bảng vào Giáng sinh."
     },
     {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
-      "summary": "Kevin Danso's dramatic late equaliser helps Sunderland battle back from two goals down to earn a crucial point against Premier League relegation rivals Crystal Palace at the Stadium of Light.",
-      "published": "Sun, 20 Dec 2026 20:03",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcr4gn88p23xno%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Crystal Palace",
-        "Sunderland"
-      ],
-      "title_vi": "Palace phung phí cách biệt hai bàn khi Sunderland để thua muộn để kiếm điểm",
-      "summary_vi": "Bàn gỡ hòa muộn đầy kịch tính của Kevin Danso giúp Sunderland lội ngược dòng sau khi bị dẫn trước hai bàn để giành một điểm quan trọng trước đối thủ xuống hạng Premier League Crystal Palace tại Sân vận động Ánh sáng."
-    },
-    {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
       "tier": "Tier 1 • Châu Âu",
       "lang": "en",
@@ -826,41 +808,6 @@
       "summary_vi": ""
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Bournemouth latest: Rose calls for 'energy' ahead of Palace",
-      "summary": "",
-      "published": "Tue, 29 Dec 2026 09:10",
-      "url": "https://www.skysports.com/football/live-blog/12040/13279286/bournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13279286%2Fbournemouth-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Bournemouth",
-        "Crystal Palace"
-      ],
-      "title_vi": "Mới nhất của Bournemouth: Rose kêu gọi 'năng lượng' trước Palace",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Sunderland latest: Le Bris confident over Isidor return",
-      "summary": "",
-      "published": "Fri, 25 Dec 2026 09:28",
-      "url": "https://www.skysports.com/football/live-blog/12040/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13375102%2Fsunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Sunderland"
-      ],
-      "title_vi": "Sunderland mới nhất: Le Bris tự tin về sự trở lại của Isidor",
-      "summary_vi": ""
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
@@ -1091,6 +1038,25 @@
       ],
       "title_vi": "United đang gặp khó khăn: làm thế nào Lausanne, một câu lạc bộ Ineos khác, cũng ngồi dưới đáy",
       "summary_vi": "Manchester United không phải là đội duy nhất hướng tới phần còn lại của giải đấu – và người hâm mộ câu lạc bộ Thụy Sĩ không hài lòng. Có một bài hát thường được các cổ động viên đội khách hát tại Stade de la Tuilière, sân nhà của Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça down, c’est Lausanne, c’est Lausanne.” người Thụy Sĩ"
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Andoni Iraola unsure of Liverpool squad availability for Aston Villa clash",
+      "summary": "Liverpool boss Andoni Iraola could continue to be without a number of first-team regulars as the busy festive period continues with a tricky trip to Aston Villa on Wednesday.",
+      "published": "2026-12-29 16:46",
+      "url": "https://www.espn.com/soccer/story/_/id/50910487/liverpool-andoni-iraola-aston-villa",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50910487%2Fliverpool-andoni-iraola-aston-villa",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Bournemouth",
+        "Liverpool"
+      ],
+      "title_vi": "Andoni Iraola không chắc chắn về đội hình Liverpool sẵn sàng cho cuộc đụng độ Aston Villa",
+      "summary_vi": "Huấn luyện viên của Liverpool, Andoni Iraola có thể tiếp tục vắng mặt một số cầu thủ thường xuyên ở đội một khi giai đoạn lễ hội bận rộn tiếp tục với chuyến đi khó khăn tới Aston Villa vào thứ Tư."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1527,6 +1493,42 @@
       ],
       "title_vi": "Harry Kane nhắm tới chức vô địch Champions League, Nations League sau 12 tháng đáng kinh ngạc",
       "summary_vi": "Harry Kane đã nhắm tới vinh quang Champions League và Nations League khi Nhân vật thể thao của năm của BBC mới đăng quang đang tìm cách vượt qua 12 tháng tuyệt vời nhất trong sự nghiệp của anh ấy."
+    },
+    {
+      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Soccer's main characters: Arsenal, Bayern Munich have issues that need fixing",
+      "summary": "Arsenal were humbled by Real Madrid, while Slavia Prague stunned a Bayern Munich side that might be facing a much tougher season than we thought. Bill Connelly takes a look at the week that was.",
+      "published": "2026-12-10 19:12",
+      "url": "https://www.espn.com/soccer/story/_/id/50741954/champions-league-arsenal-bayern-munich-main-characters",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50741954%2Fchampions-league-arsenal-bayern-munich-main-characters",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Real Madrid",
+        "Bayern Munich"
+      ],
+      "title_vi": "Nhân vật chính của bóng đá: Arsenal, Bayern Munich có vấn đề cần khắc phục",
+      "summary_vi": "Arsenal đã bị Real Madrid đánh bại, trong khi Slavia Praha đã khiến Bayern Munich choáng váng khi đội bóng này có thể đang phải đối mặt với một mùa giải khó khăn hơn nhiều so với những gì chúng ta nghĩ. Bill Connelly nhìn lại tuần đó."
+    },
+    {
+      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "David Beckham backs Paris Saint-Germain to win third Champions League in a row",
+      "summary": "David Beckham has hailed the impact of Luis Enrique at Paris Saint-Germain and said his former club are capable of winning a third straight Champions League.",
+      "published": "2026-12-10 12:51",
+      "url": "https://www.espn.com/soccer/story/_/id/50740875/david-beckham-psg-luis-enrique-champions-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50740875%2Fdavid-beckham-psg-luis-enrique-champions-league",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "PSG"
+      ],
+      "title_vi": "David Beckham ủng hộ Paris Saint-Germain vô địch Champions League lần thứ ba liên tiếp",
+      "summary_vi": "David Beckham đã ca ngợi tác động của Luis Enrique tại Paris Saint-Germain và cho biết câu lạc bộ cũ của anh có khả năng giành chức vô địch Champions League thứ ba liên tiếp."
     }
   ]
 }
