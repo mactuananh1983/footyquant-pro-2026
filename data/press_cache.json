@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T17:14:28Z",
-  "updated_at_local": "29/12/2026 17:14:28",
+  "updated_at_utc": "2026-12-29T18:04:45Z",
+  "updated_at_local": "29/12/2026 18:04:45",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -105,7 +105,7 @@
       "lang": "en",
       "title": "Aluko likely to lead Ipswich in next two games",
       "summary": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
-      "published": "Tue, 29 Dec 2026 16:42",
+      "published": "Tue, 29 Dec 2026 17:20",
       "url": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc8lyyzkwv29do%3Fat_medium%3DRSS%26at_campaign%3Drss",
       "sentiment": 0.0,
@@ -377,7 +377,7 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Gruev hú lên kết án Leeds thua trận tại Villa",
+      "title_vi": "Gruev hú lên lên án Leeds thua trận tại Villa",
       "summary_vi": "Bàn phản lưới nhà tai hại của Ilia Gruev giúp Aston Villa giành chiến thắng 2-0 trước Leeds United tại Villa Park, khi đội bóng của Unai Emery vượt qua đối thủ để giành vị trí thứ năm trên bảng xếp hạng Premier League."
     },
     {
@@ -724,6 +724,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Spurs vs Brighton team news LIVE!",
+      "summary": "",
+      "published": "Tue, 29 Dec 2026 18:00",
+      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Ftottenham-hotspur-vs-brighton-and-hove-albion%2Flive%2F559623",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Brighton",
+        "Tottenham"
+      ],
+      "title_vi": "Tin tức đội Spurs vs Brighton TRỰC TIẾP!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Chelsea latest: Joao Pedro avoids serious knee injury",
       "summary": "",
       "published": "Tue, 29 Dec 2026 12:19",
@@ -881,7 +899,7 @@
         "Man City",
         "Man Utd"
       ],
-      "title_vi": "Tiếng kêu của Donnarumma khiến Maresca bất đắc dĩ không còn lựa chọn nào khác ngoài hành động | John Brewin",
+      "title_vi": "Tiếng kêu của Donnarumma khiến Maresca miễn cưỡng không còn lựa chọn nào khác ngoài hành động | John Brewin",
       "summary_vi": "Ban đầu đã bảo vệ thủ môn của mình, huấn luyện viên Manchester City không thể cho phép pha chạy chỗ đầy lỗi của anh ấy tiếp tục khiến thủ môn Gianluigi Donnarumma phải đối mặt với một loạt câu hỏi. Đầu tiên, Gerónimo Rulli, thủ môn dự bị của Manchester City sẽ thay thế thủ môn người Ý là ai? Ai hỏi có thể reco"
     },
     {
@@ -1043,11 +1061,11 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "Andoni Iraola unsure of Liverpool squad availability for Aston Villa clash",
+      "title": "Andoni Iraola still unsure of availability of key players for Aston Villa clash",
       "summary": "Liverpool boss Andoni Iraola could continue to be without a number of first-team regulars as the busy festive period continues with a tricky trip to Aston Villa on Wednesday.",
-      "published": "2026-12-29 16:46",
-      "url": "https://www.espn.com/soccer/story/_/id/50910487/liverpool-andoni-iraola-aston-villa",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50910487%2Fliverpool-andoni-iraola-aston-villa",
+      "published": "2026-12-29 17:34",
+      "url": "https://www.espn.com/soccer/story/_/id/50910487/liverpool-andoni-iraola-aston-villa-team-news-injuries",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50910487%2Fliverpool-andoni-iraola-aston-villa-team-news-injuries",
       "sentiment": -0.5,
       "injury_alert": false,
       "teams": [
@@ -1055,7 +1073,7 @@
         "Bournemouth",
         "Liverpool"
       ],
-      "title_vi": "Andoni Iraola không chắc chắn về đội hình Liverpool sẵn sàng cho cuộc đụng độ Aston Villa",
+      "title_vi": "Andoni Iraola vẫn chưa chắc chắn về sự sẵn sàng của những cầu thủ chủ chốt cho cuộc đụng độ Aston Villa",
       "summary_vi": "Huấn luyện viên của Liverpool, Andoni Iraola có thể tiếp tục vắng mặt một số cầu thủ thường xuyên ở đội một khi giai đoạn lễ hội bận rộn tiếp tục với chuyến đi khó khăn tới Aston Villa vào thứ Tư."
     },
     {
@@ -1212,7 +1230,7 @@
         "Napoli"
       ],
       "title_vi": "Roberto De Zerbi của Tottenham ủng hộ câu lạc bộ cũ Brighton là ứng cử viên vô địch thực sự",
-      "summary_vi": "Huấn luyện viên Tottenham và cựu huấn luyện viên Brighton, Roberto De Zerbi tin rằng đội bóng cũ của ông là ứng cử viên vô địch thực sự mùa này."
+      "summary_vi": "Huấn luyện viên Tottenham và cựu huấn luyện viên Brighton, Roberto De Zerbi tin rằng đội bóng cũ của ông là những ứng cử viên vô địch thực sự trong mùa giải này."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1263,7 +1281,7 @@
       "teams": [
         "Sunderland"
       ],
-      "title_vi": "Bobby Kerr, đội trưởng vô địch FA Cup 1973 của Sunderland, qua đời ở tuổi 79",
+      "title_vi": "Bobby Kerr, đội trưởng vô địch FA Cup 1973 của Sunderland qua đời ở tuổi 79",
       "summary_vi": "Đội trưởng Bobby Kerr từng vô địch FA Cup 1973 của Sunderland đã qua đời ở tuổi 79."
     },
     {
@@ -1386,7 +1404,7 @@
         "Arsenal"
       ],
       "title_vi": "Arsenal cần bản hợp đồng tấn công tháng 1 - Ian Wright",
-      "summary_vi": "Ian Wright cho rằng Arsenal phải bổ sung lực lượng tấn công trong kỳ chuyển nhượng tháng Giêng."
+      "summary_vi": "Ian Wright cho biết Arsenal phải bổ sung lực lượng tấn công trong kỳ chuyển nhượng tháng Giêng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1438,7 +1456,7 @@
         "Real Madrid",
         "Fenerbahce"
       ],
-      "title_vi": "Real Madrid nhìn như thế nào sau sáu tháng dưới triều đại mới của José Mourinho tại gã khổng lồ LaLiga",
+      "title_vi": "Real Madrid nhìn thế nào sau sáu tháng dưới triều đại mới của José Mourinho tại gã khổng lồ LaLiga",
       "summary_vi": "Quyết định mang về José Mourinho của Real Madrid gây nhiều tranh cãi. Vậy cho đến nay nó đã diễn ra như thế nào?"
     },
     {
@@ -1512,23 +1530,6 @@
       ],
       "title_vi": "Nhân vật chính của bóng đá: Arsenal, Bayern Munich có vấn đề cần khắc phục",
       "summary_vi": "Arsenal đã bị Real Madrid đánh bại, trong khi Slavia Praha đã khiến Bayern Munich choáng váng khi đội bóng này có thể đang phải đối mặt với một mùa giải khó khăn hơn nhiều so với những gì chúng ta nghĩ. Bill Connelly nhìn lại tuần đó."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "David Beckham backs Paris Saint-Germain to win third Champions League in a row",
-      "summary": "David Beckham has hailed the impact of Luis Enrique at Paris Saint-Germain and said his former club are capable of winning a third straight Champions League.",
-      "published": "2026-12-10 12:51",
-      "url": "https://www.espn.com/soccer/story/_/id/50740875/david-beckham-psg-luis-enrique-champions-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50740875%2Fdavid-beckham-psg-luis-enrique-champions-league",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "PSG"
-      ],
-      "title_vi": "David Beckham ủng hộ Paris Saint-Germain vô địch Champions League lần thứ ba liên tiếp",
-      "summary_vi": "David Beckham đã ca ngợi tác động của Luis Enrique tại Paris Saint-Germain và cho biết câu lạc bộ cũ của anh có khả năng giành chức vô địch Champions League thứ ba liên tiếp."
     }
   ]
 }
