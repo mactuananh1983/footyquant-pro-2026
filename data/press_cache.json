@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T01:15:44Z",
-  "updated_at_local": "29/12/2026 01:15:44",
+  "updated_at_utc": "2026-12-29T03:15:08Z",
+  "updated_at_local": "29/12/2026 03:15:08",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,23 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Barca bảo vệ những 'Messi mới' trước mạng xã hội như thế nào",
+      "summary": "Lò đào tạo La Masia hạn chế đăng bài riêng về từng cầu thủ nhí và tránh so sánh các em với đàn anh ở đội một, bởi sự nổi tiếng trên mạng không phải lúc nào cũng song hành với bước tiến trên sân cỏ.",
+      "published": "Tue, 29 Dec 2026 07:22",
+      "url": "https://vnexpress.net/barca-bao-ve-nhung-messi-moi-truoc-mang-xa-hoi-nhu-the-nao-5161132.html",
+      "translate_url": "https://vnexpress.net/barca-bao-ve-nhung-messi-moi-truoc-mang-xa-hoi-nhu-the-nao-5161132.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Barcelona"
+      ],
+      "title_vi": "Barca bảo vệ những 'Messi mới' trước mạng xã hội như thế nào",
+      "summary_vi": "Lò đào tạo La Masia hạn chế đăng bài riêng về từng cầu thủ nhí và tránh so sánh các em với đàn anh ở đội một, bởi sự nổi tiếng trên mạng không phải lúc nào cũng song hành với bước tiến trên sân cỏ."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -1523,24 +1540,6 @@
       ],
       "title_vi": "Nicol: Chelsea sẽ không vô địch Premier League nếu dựa vào João Pedro",
       "summary_vi": "Steve Nicol cảnh báo Chelsea không thể chỉ dựa vào João Pedro nếu muốn cạnh tranh chức vô địch Premier League, bất chấp cú hat-trick của anh vào lưới Coventry."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "How Real Madrid look six months into José Mourinho's new reign at LaLiga giants",
-      "summary": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
-      "published": "2026-12-23 11:30",
-      "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50863477%2Freal-madrid-jose-mourinho-coach-analysis-laliga",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Real Madrid",
-        "Fenerbahce"
-      ],
-      "title_vi": "Real Madrid nhìn như thế nào sau sáu tháng dưới triều đại mới của José Mourinho tại gã khổng lồ LaLiga",
-      "summary_vi": "Quyết định mang về José Mourinho của Real Madrid gây nhiều tranh cãi. Vậy cho đến nay nó đã diễn ra như thế nào?"
     }
   ]
 }
