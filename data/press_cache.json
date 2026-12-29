@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T22:02:03Z",
-  "updated_at_local": "29/12/2026 22:02:03",
+  "updated_at_utc": "2026-12-29T22:58:19Z",
+  "updated_at_local": "29/12/2026 22:58:19",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,25 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Man City hụt hơi ở Ngoại hạng Anh sau khi loại Donnarumma",
+      "summary": "HLV Enzo Maresca gạt thủ môn Gianluigi Donnarumma khỏi đội hình xuất phát, khi Man City hòa Everton 0-0 ở Ngoại hạng Anh tối 29/12.",
+      "published": "Wed, 30 Dec 2026 05:44",
+      "url": "https://vnexpress.net/man-city-hut-hoi-o-ngoai-hang-anh-sau-khi-loai-donnarumma-5161621.html",
+      "translate_url": "https://vnexpress.net/man-city-hut-hoi-o-ngoai-hang-anh-sau-khi-loai-donnarumma-5161621.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "Man City hụt hơi ở Ngoại hạng Anh sau khi loại Donnarumma",
+      "summary_vi": "HLV Enzo Maresca gạt thủ môn Gianluigi Donnarumma khỏi đội hình xuất phát, khi Man City hòa Everton 0-0 ở Ngoại hạng Anh tối 29/12."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -65,22 +84,39 @@
       "summary_vi": "Lò đào tạo La Masia hạn chế đăng bài riêng về từng cầu thủ nhí và tránh so sánh các em với đàn anh ở đội một, bởi sự nổi tiếng trên mạng không phải lúc nào cũng song hành với bước tiến trên sân cỏ."
     },
     {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Donnarumma và những sai lầm từ phép tính 'Gigio cộng 10'",
-      "summary": "Hai tháng sau khi khẳng định đội hình Man City luôn bắt đầu bằng Gianluigi Donnarumma, HLV Enzo Maresca phải tính đến chuyện cho anh nghỉ, bởi người từng được mua về để cứu những bàn thua nay lại mắc nhiều sai lầm dẫn đến bàn thua nhất ở Ngoại hạng Anh 2026-2027.",
-      "published": "Mon, 28 Dec 2026 14:33",
-      "url": "https://vnexpress.net/donnarumma-va-nhung-sai-lam-tu-phep-tinh-gigio-cong-10-5161030.html",
-      "translate_url": "https://vnexpress.net/donnarumma-va-nhung-sai-lam-tu-phep-tinh-gigio-cong-10-5161030.html",
-      "sentiment": -0.5,
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
+      "summary": "How Everton and Man City players rated following their Premier League match.",
+      "published": "Tue, 29 Dec 2026 22:12",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq55zy47x8do?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcrq55zy47x8do%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Chelsea",
+        "Everton",
         "Man City"
       ],
-      "title_vi": "Donnarumma và những sai lầm từ phép tính 'Gigio cộng 10'",
-      "summary_vi": "Hai tháng sau khi khẳng định đội hình Man City luôn bắt đầu bằng Gianluigi Donnarumma, HLV Enzo Maresca phải tính đến chuyện cho anh nghỉ, bởi người từng được mua về để cứu những bàn thua nay lại mắc nhiều sai lầm dẫn đến bàn thua nhất ở Ngoại hạng Anh 2026-2027."
+      "title_vi": "'Hành động đẳng cấp' Garner, Cherki đấu tranh - xếp hạng cầu thủ cho Everton v Man City",
+      "summary_vi": "Cầu thủ Everton và Man City đánh giá thế nào sau trận đấu ở Premier League."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Arsenal must use 'special talent' Dowman - Arteta",
+      "summary": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League.",
+      "published": "Tue, 29 Dec 2026 22:31",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvwn7z75wo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcm3vvwn7z75wo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "Arsenal phải sử dụng 'tài năng đặc biệt' Dowman - Arteta",
+      "summary_vi": "HLV Mikel Arteta của Arsenal cho biết cầu thủ tuổi teen Max Dowman là một \"tài năng đặc biệt\" mà Pháo thủ \"cần sử dụng\" trong nỗ lực bảo vệ chức vô địch Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -154,52 +190,37 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
-      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
-      "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
-      "published": "Mon, 28 Dec 2026 19:25",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc6jrr8v1y9e5o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
+      "title": "Five star Leeds thrash Hull to move into top four",
+      "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
+      "published": "Tue, 29 Dec 2026 22:29",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fck879wwwl4gpo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 1.0,
       "injury_alert": false,
       "teams": [
-        "Everton"
+        "Hull City",
+        "Leeds United"
       ],
-      "title_vi": "Chủ sở hữu Everton đang gặp khủng hoảng - nhưng Moyes cũng phải chịu trách nhiệm",
-      "summary_vi": "Ông chủ vắng mặt của Everton là trung tâm của cuộc khủng hoảng mới nhất của câu lạc bộ - nhưng huấn luyện viên David Moyes không thể trốn tránh trách nhiệm, nhà báo trưởng bóng đá Phil McNulty cho biết."
+      "title_vi": "Năm sao Leeds đánh bại Hull để vào top 4",
+      "summary_vi": "Leeds United chấm dứt kỷ lục bất bại trên sân nhà của Hull City mùa này một cách ấn tượng khi đội khách giành chiến thắng 5-0 để lọt vào top 4 Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
-      "title": "Man Utd transfer stance could open door to Amad exit",
-      "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
-      "published": "Mon, 28 Dec 2026 17:25",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcqzrrl5lxvlgo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "title": "Marmoush scores but Tottenham held at home by Brighton",
+      "summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
+      "published": "Tue, 29 Dec 2026 22:29",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcr0jx666v1yjo%3Fat_medium%3DRSS%26at_campaign%3Drss",
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Man Utd"
+        "Brighton",
+        "Tottenham"
       ],
-      "title_vi": "Lập trường chuyển nhượng của Man Utd có thể mở ra cánh cửa cho lối ra của Amad",
-      "summary_vi": "Manchester United sẵn sàng bán Amad Diallo vào tháng tới nếu nó tạo ra tiền để củng cố đội hình của Mauricio Pochettino."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
-      "published": "Sun, 27 Dec 2026 23:21",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fck86634eg437o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Hai chiến thắng và không giữ sạch lưới trong chín trận - Arsenal tiếp tục mang lại hy vọng cho các câu lạc bộ khác",
-      "summary_vi": "Arsenal đang đứng đầu Premier League, nhưng 9 trận không giữ sạch lưới đã mang lại hy vọng cho đối thủ vô địch của họ."
+      "title_vi": "Marmoush ghi bàn nhưng Tottenham bị Brighton cầm hòa trên sân nhà",
+      "summary_vi": "Omar Marmoush đáp lại những lời chỉ trích gần đây từ huấn luyện viên Roberto De Zerbi bằng cách ghi bàn cho Tottenham, nhưng điều đó là không đủ để giành chiến thắng khi đội chủ nhà bị cầm hòa 1-1 với Brighton ở Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -360,7 +381,7 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Gruev hú lên lên án Leeds thua trận tại Villa",
+      "title_vi": "Gruev hú lên kết án Leeds thua trận tại Villa",
       "summary_vi": "Bàn phản lưới nhà tai hại của Ilia Gruev giúp Aston Villa giành chiến thắng 2-0 trước Leeds United tại Villa Park, khi đội bóng của Unai Emery vượt qua đối thủ để giành vị trí thứ năm trên bảng xếp hạng Premier League."
     },
     {
@@ -471,24 +492,6 @@
       ],
       "title_vi": "Palace phung phí cách biệt hai bàn khi Sunderland để thua muộn để kiếm điểm",
       "summary_vi": "Bàn gỡ hòa muộn đầy kịch tính của Kevin Danso giúp Sunderland lội ngược dòng sau khi bị dẫn trước hai bàn để giành một điểm quan trọng trước đối thủ xuống hạng Premier League Crystal Palace tại Sân vận động Ánh sáng."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Forest withstand nervy finish to earn win over Everton",
-      "summary": "Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone.",
-      "published": "Sun, 20 Dec 2026 20:30",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcqn7088ev33eo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Forest chống chọi căng thẳng để giành chiến thắng trước Everton",
-      "summary_vi": "Liam Delap ghi bàn khi Nottingham Forest tiếp tục giành chiến thắng xứng đáng 2-1 trước Everton tại City Ground để bỏ xa khu vực xuống hạng Premier League 5 điểm."
     },
     {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
@@ -692,6 +695,111 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Everton earn deserved point as Rulli saves Man City",
+      "summary": "FREE TO WATCH: Highlights from Everton’s match against Manchester City in the Premier League.",
+      "published": "Tue, 29 Dec 2026 22:23",
+      "url": "https://www.skysports.com/watch/video/13628520/everton-0-0-man-city-premier-league-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13628520%2Feverton-0-0-man-city-premier-league-highlights",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "Everton kiếm được điểm xứng đáng khi Rulli cứu Man City",
+      "summary_vi": "XEM MIỄN PHÍ: Điểm nổi bật từ trận đấu của Everton với Manchester City tại Premier League."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Soucek fires West Ham to win at Southampton",
+      "summary": "Tomas Soucek marked his 300th West Ham appearance in style by scoring twice in a 3-0 victory over fellow promotion hopefuls Southampton.",
+      "published": "Tue, 29 Dec 2026 22:00",
+      "url": "https://www.skysports.com/football/southampton-vs-west-ham-united/report/560781",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fsouthampton-vs-west-ham-united%2Freport%2F560781",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "West Ham"
+      ],
+      "title_vi": "Soucek sa thải West Ham để giành chiến thắng trước Southampton",
+      "summary_vi": "Tomas Soucek đánh dấu trận đấu thứ 300 đầy phong độ của mình ở West Ham bằng cách ghi hai bàn trong chiến thắng 3-0 trước đối thủ cùng hy vọng thăng hạng Southampton."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Cross and Greaves play out Ally Pally thriller!",
+      "summary": "Highlights from the fourth round of the World Darts Championship match between Beau Greaves and Rob Cross at Alexandra Palace.",
+      "published": "Tue, 29 Dec 2026 21:53",
+      "url": "https://www.skysports.com/watch/video/13628478/beau-greaves-vs-rob-cross-world-darts-championship-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13628478%2Fbeau-greaves-vs-rob-cross-world-darts-championship-highlights",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Crystal Palace"
+      ],
+      "title_vi": "Cross và Greaves diễn bộ phim kinh dị Ally Pally!",
+      "summary_vi": "Điểm nổi bật của vòng 4 trận đấu Giải vô địch phi tiêu thế giới giữa Beau Greaves và Rob Cross tại Cung điện Alexandra."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Millwall hit back to beat Portsmouth in thriller",
+      "summary": "Two late goals from Tairyk Arconte completed a dramatic comeback as Millwall stunned Portsmouth 4-2 in a thrilling Championship clash at The Den.",
+      "published": "Tue, 29 Dec 2026 21:45",
+      "url": "https://www.skysports.com/football/millwall-vs-portsmouth/report/560779",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fmillwall-vs-portsmouth%2Freport%2F560779",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Napoli"
+      ],
+      "title_vi": "Millwall phản công đánh bại Portsmouth trong phim kinh dị",
+      "summary_vi": "Hai bàn thắng muộn của Tairyk Arconte đã hoàn thành màn lội ngược dòng đầy kịch tính khi Millwall đánh bại Portsmouth với tỷ số 4-2 trong trận đấu gay cấn tại Championship tại The Den."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Rulli earns Man City draw with Everton after replacing Donnarumma",
+      "summary": "Everton were the better team as they drew 0-0 with a lacklustre Manchester City side who had Geronimo Rulli to thank for the point having replaced Gianluigi Donnarumma.",
+      "published": "Tue, 29 Dec 2026 22:15",
+      "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Feverton-vs-manchester-city%2Freport%2F559617",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "Rulli kiếm được trận hòa Man City với Everton sau khi thay thế Donnarumma",
+      "summary_vi": "Everton là đội chơi tốt hơn khi họ hòa 0-0 với Manchester City mờ nhạt, đội đã phải cảm ơn Geronimo Rulli vì đã ghi điểm khi thay thế Gianluigi Donnarumma."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Marmoush scores but wasteful Spurs draw with Brighton",
+      "summary": "Omar Marmoush scored on his return to the Spurs side but then missed a sitter in an entertaining 1-1 draw with high-flying Brighton in north London, which also saw Pedro Porro strike a post when clean through on goal in the final minutes.",
+      "published": "Tue, 29 Dec 2026 21:30",
+      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Ftottenham-hotspur-vs-brighton-and-hove-albion%2Freport%2F559623",
+      "sentiment": 0.0,
+      "injury_alert": true,
+      "teams": [
+        "Brighton",
+        "Tottenham"
+      ],
+      "title_vi": "Marmoush ghi bàn nhưng Spurs hòa lãng phí với Brighton",
+      "summary_vi": "Omar Marmoush đã ghi bàn trong lần trở lại đội Spurs nhưng sau đó bỏ lỡ cơ hội trong trận hòa 1-1 thú vị với Brighton đang bay cao ở phía bắc London, trận đấu cũng chứng kiến ​​​​Pedro Porro sút trúng cột dọc khi chọc thủng lưới khung thành ở những phút cuối cùng."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "World Darts Championship schedule: Humphries headlines Wednesday's action",
       "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace on Sky Sports Darts .",
       "published": "Tue, 22 Dec 2026 20:28",
@@ -704,6 +812,24 @@
       ],
       "title_vi": "Lịch thi đấu Giải vô địch phi tiêu thế giới: Humphries dẫn đầu hành động vào thứ Tư",
       "summary_vi": "Lịch thi đấu, kết quả và lịch thi đấu hàng ngày mới nhất tại Giải vô địch phi tiêu thế giới 2026/27, trực tiếp từ Cung điện Alexandra trên Sky Sports Darts."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Leeds score five at Hull in derby demolition to go fourth",
+      "summary": "Leeds United ended Hull City's unbeaten Premier League home record by thrashing their rivals 5-0 in the Yorkshire derby to move up to fourth in the table.",
+      "published": "Tue, 29 Dec 2026 21:30",
+      "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/559619",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fhull-city-vs-leeds-united%2Freport%2F559619",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Hull City",
+        "Leeds United"
+      ],
+      "title_vi": "Leeds ghi năm bàn trước Hull trong trận hủy diệt trận derby để đứng thứ tư",
+      "summary_vi": "Leeds United đã chấm dứt kỷ lục bất bại trên sân nhà tại Premier League của Hull City bằng cách đánh bại đối thủ 5-0 trong trận derby Yorkshire để tiến lên vị trí thứ 4 trên bảng xếp hạng."
     },
     {
       "outlet": "Sky Sports Football",
@@ -742,133 +868,23 @@
       "summary_vi": "XEM MIỄN PHÍ: Điểm nổi bật trong trận đấu của Tottenham với Brighton ở Premier League."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Marmoush scores but wasteful Spurs draw with Brighton",
-      "summary": "Omar Marmoush scored on his return to the Spurs side but then missed a sitter in an entertaining 1-1 draw with high-flying Brighton in north London, which also saw Pedro Porro strike a post when clean through on goal in the final minutes.",
-      "published": "Tue, 29 Dec 2026 21:30",
-      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Ftottenham-hotspur-vs-brighton-and-hove-albion%2Freport%2F559623",
-      "sentiment": 0.0,
-      "injury_alert": true,
-      "teams": [
-        "Brighton",
-        "Tottenham"
-      ],
-      "title_vi": "Marmoush ghi bàn nhưng Spurs hòa lãng phí với Brighton",
-      "summary_vi": "Omar Marmoush đã ghi bàn trong lần trở lại đội Spurs nhưng sau đó bỏ lỡ cơ hội trong trận hòa 1-1 đầy thú vị với Brighton đang bay cao ở phía bắc London, trận đấu cũng chứng kiến ​​​​Pedro Porro sút trúng cột dọc khi chọc thủng lưới khung thành ở những phút cuối cùng."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Leeds thrash Hull to go fourth",
-      "summary": "Leeds United ended Hull City's unbeaten Premier League home record by thrashing their rivals 5-0 in the Yorkshire derby to move up to fourth.",
-      "published": "Tue, 29 Dec 2026 21:30",
-      "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/559619",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fhull-city-vs-leeds-united%2Freport%2F559619",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Hull City",
-        "Leeds United"
-      ],
-      "title_vi": "Leeds đánh bại Hull để về thứ tư",
-      "summary_vi": "Leeds United đã chấm dứt kỷ lục bất bại trên sân nhà tại Premier League của Hull City bằng cách đánh bại đối thủ với tỷ số 5-0 trong trận derby Yorkshire để tiến lên vị trí thứ tư."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "West Ham strike again at Southampton LIVE!",
-      "summary": "",
-      "published": "Tue, 29 Dec 2026 16:30",
-      "url": "https://www.skysports.com/football/southampton-vs-west-ham-united/live/560781",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fsouthampton-vs-west-ham-united%2Flive%2F560781",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "West Ham"
-      ],
-      "title_vi": "West Ham lại tấn công Southampton LIVE!",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Coventry latest: Lampard aiming to address squad balance in January",
-      "summary": "",
-      "published": "Wed, 23 Dec 2026 15:00",
-      "url": "https://www.skysports.com/football/live-blog/12040/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13541482%2Fcoventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Coventry"
-      ],
-      "title_vi": "Coventry mới nhất: Lampard đặt mục tiêu giải quyết vấn đề cân bằng đội hình vào tháng 1",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Aston Villa latest: Emery 'expects even more' from Manzambi and Jackson",
-      "summary": "",
-      "published": "Mon, 28 Dec 2026 08:00",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13025491%2Faston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa"
-      ],
-      "title_vi": "Mới nhất của Aston Villa: Emery 'mong đợi nhiều hơn nữa' từ Manzambi và Jackson",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Everton vs Man City still level late on LIVE!",
-      "summary": "",
-      "published": "Tue, 29 Dec 2026 18:00",
-      "url": "https://www.skysports.com/football/everton-vs-manchester-city/live/559617",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Feverton-vs-manchester-city%2Flive%2F559617",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Man City"
-      ],
-      "title_vi": "Everton vs Man City vẫn đẳng cấp muộn trên TRỰC TIẾP!",
-      "summary_vi": ""
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Everton v Manchester City: Premier League – live",
-      "summary": "⚽️ Premier League updates from 8.15pm GMT kick-off ⚽️ Goals of the year | Table | Top scorers | Email Scott There are two other games already being played in the Premier League tonight. Leeds are winning 3-0 at Hull, which means they’ve made it into the top four as it stands … and with Brighton drawing 1-1 at Spurs as ",
-      "published": "Tue, 29 Dec 2026 21:52",
-      "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F29%2Feverton-v-manchester-city-premier-league-live",
-      "sentiment": 0.43,
+      "title": "Manchester City drop Donnarumma then two points at improved Everton",
+      "summary": "A stalemate suited neither Manchester City’s nor Everton’s immediate aims at opposite ends of the Premier League but, amid the most testing time of his second spell in charge, there was some respite for David Moyes. An overdue show of fight, resilience and creativity against Enzo Maresca’s team eased some of the mounti",
+      "published": "Tue, 29 Dec 2026 22:22",
+      "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Feverton-manchester-city-premire-league-match-report",
+      "sentiment": 0.33,
       "injury_alert": false,
       "teams": [
-        "Aston Villa",
-        "Brighton",
+        "Chelsea",
         "Everton",
-        "Fulham",
-        "Hull City",
-        "Leeds United",
-        "Man City",
-        "Tottenham"
+        "Man City"
       ],
-      "title_vi": "Everton v Manchester City: Premier League – trực tiếp",
-      "summary_vi": "⚽️ Cập nhật Premier League từ 8h15 tối giờ GMT bắt đầu ⚽️ Bàn thắng của năm | Bảng | Vua phá lưới | Email Scott Có hai trận đấu khác đã được diễn ra ở Premier League tối nay. Leeds đang giành chiến thắng 3-0 trước Hull, điều đó có nghĩa là họ đã lọt vào top 4 như hiện tại… và với việc Brighton hòa 1-1 trước Spurs khi"
+      "title_vi": "Manchester City đánh rơi Donnarumma rồi hai điểm trước Everton đã tiến bộ hơn",
+      "summary_vi": "Sự bế tắc không phù hợp với mục tiêu trước mắt của Manchester City và Everton ở hai đầu đối diện của Premier League, nhưng, trong khoảng thời gian thử thách nhất trong nhiệm kỳ thứ hai của ông, David Moyes đã có một chút thời gian nghỉ ngơi. Một màn trình diễn chiến đấu, kiên cường và sáng tạo quá hạn trước đội của Enzo Maresca đã giúp giảm bớt căng thẳng cho một số người."
     },
     {
       "outlet": "The Guardian Football",
@@ -1093,16 +1109,125 @@
         "Man City",
         "Man Utd"
       ],
-      "title_vi": "Tiếng kêu của Donnarumma khiến Maresca miễn cưỡng không còn lựa chọn nào khác ngoài hành động | John Brewin",
+      "title_vi": "Tiếng kêu của Donnarumma khiến Maresca bất đắc dĩ không còn lựa chọn nào khác ngoài hành động | John Brewin",
       "summary_vi": "Ban đầu đã bảo vệ thủ môn của mình, huấn luyện viên Manchester City không thể cho phép pha chạy chỗ đầy lỗi của anh ấy tiếp tục khiến thủ môn Gianluigi Donnarumma phải đối mặt với một loạt câu hỏi. Đầu tiên, Gerónimo Rulli, thủ môn dự bị của Manchester City sẽ thay thế thủ môn người Ý là ai? Ai hỏi có thể reco"
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Anton Stach nets excellent brace against Hull",
+      "summary": "Anton Stach scores a brace to help Leeds defeat Hull 5-0, bringing an end to the Tigers' unbeaten run at home in the Premier League.",
+      "published": "2026-12-29 22:57",
+      "url": "https://www.espn.com/video/clip/_/id/50913919/anton-stach-nets-excellent-brace-hull",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50913919%2Fanton-stach-nets-excellent-brace-hull",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Hull City",
+        "Leeds United"
+      ],
+      "title_vi": "Anton Stach lập cú đúp xuất sắc vào lưới Hull",
+      "summary_vi": "Anton Stach lập cú đúp giúp Leeds đánh bại Hull 5-0, chấm dứt chuỗi trận bất bại của Những chú hổ trên sân nhà tại Premier League."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Onuoha: Man City 'missed an opportunity' against Everton",
+      "summary": "Nedum Onuoha reacts to the Everton vs. Manchester City 0-0 draw, saying that Manchester City missed an opportunity against an out of form Everton.",
+      "published": "2026-12-29 22:50",
+      "url": "https://www.espn.com/video/clip/_/id/50913830/man-city-missed-opportunity-everton",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50913830%2Fman-city-missed-opportunity-everton",
+      "sentiment": -1.0,
+      "injury_alert": true,
+      "teams": [
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "Onuoha: Man City 'bỏ lỡ cơ hội' trước Everton",
+      "summary_vi": "Nedum Onuoha phản ứng về trận hòa 0-0 giữa Everton và Manchester City, nói rằng Manchester City đã bỏ lỡ cơ hội trước một Everton đang sa sút phong độ."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Roberto De Zerbi: I 'loved' Omar Marmoush's reaction to public dressing down",
+      "summary": "Roberto De Zerbi loved the reaction of Tottenham forward Omar Marmoush after his public dressing down, but was critical of referee Jared Gillett following Tuesday's 1-1 draw at home to Brighton.",
+      "published": "2026-12-29 22:54",
+      "url": "https://www.espn.com/soccer/story/_/id/50913810/tottenham-omar-marmoush-roberto-de-zerbi",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50913810%2Ftottenham-omar-marmoush-roberto-de-zerbi",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Brighton",
+        "Tottenham"
+      ],
+      "title_vi": "Roberto De Zerbi: Tôi 'yêu' phản ứng của Omar Marmoush trước việc ăn mặc xuề xòa nơi công cộng",
+      "summary_vi": "Roberto De Zerbi thích phản ứng của tiền đạo Omar Marmoush của Tottenham sau khi anh ấy mặc quần áo công khai, nhưng lại chỉ trích trọng tài Jared Gillett sau trận hòa 1-1 trên sân nhà trước Brighton hôm thứ Ba."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Mikel Arteta hints at increased Arsenal role for Max Dowman",
+      "summary": "Arsenal boss Mikel Arteta has hinted Max Dowman is set to play a more prominent role in the second half of the season after suggesting he \"needs to feel important\" in the squad.",
+      "published": "2026-12-29 22:33",
+      "url": "https://www.espn.com/soccer/story/_/id/50910249/mikel-arteta-max-dowman-arsenal",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50910249%2Fmikel-arteta-max-dowman-arsenal",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "Mikel Arteta gợi ý về việc tăng cường vai trò của Arsenal cho Max Dowman",
+      "summary_vi": "Huấn luyện viên của Arsenal, Mikel Arteta đã ám chỉ Max Dowman sẽ đóng vai trò nổi bật hơn trong nửa sau của mùa giải sau khi gợi ý rằng anh ấy “cần cảm thấy quan trọng” trong đội."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Haaland's scoring streak ends as Man City held to draw by Everton",
+      "summary": "A lackluster Manchester City missed the chance to put pressure on Premier League leaders Arsenal after a 0-0 draw at Everton.",
+      "published": "2026-12-29 22:23",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879192",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401879192",
+      "sentiment": -0.33,
+      "injury_alert": true,
+      "teams": [
+        "Arsenal",
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "Chuỗi ghi bàn của Haaland chấm dứt khi Man City bị Everton cầm hòa",
+      "summary_vi": "Manchester City mờ nhạt đã bỏ lỡ cơ hội gây áp lực lên đội đầu bảng Premier League Arsenal sau trận hòa 0-0 trước Everton."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Gianluigi Donnarumma benched after series of errors as Man City draw at Everton",
+      "summary": "Gianluigi Donnarumma was dropped by Manchester City manager Enzo Maresca for their clash with Everton following a series of high-profile mistakes.",
+      "published": "2026-12-29 22:45",
+      "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50911824%2Fgianluigi-donnarumma-dropped-man-city-everton",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "Gianluigi Donnarumma ngồi dự bị sau hàng loạt sai sót trong trận hòa Man City trước Everton",
+      "summary_vi": "Gianluigi Donnarumma đã bị HLV Enzo Maresca của Manchester City loại khỏi trận đấu với Everton sau một loạt sai lầm nghiêm trọng."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI",
-      "summary": "The festive Premier League action continues as Manchester City travel to take on Everton at the Hill Dickinson stadium.",
-      "published": "2026-12-29 21:58",
+      "summary": "The festive Premier League action continued as Manchester City were frustrated by Everton on Merseyside.",
+      "published": "2026-12-29 22:29",
       "url": "https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50911531%2Feverton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
       "sentiment": 0.0,
@@ -1113,7 +1238,7 @@
         "Man City"
       ],
       "title_vi": "TRỰC TIẾP Everton vs Manchester City: Cập nhật Premier League khi Enzo Maresca loại Gianluigi Donnarumma khỏi đội hình xuất phát",
-      "summary_vi": "Hoạt động lễ hội của Premier League tiếp tục diễn ra khi Manchester City tới gặp Everton tại sân vận động Hill Dickinson."
+      "summary_vi": "Hành động lễ hội ở Premier League tiếp tục diễn ra khi Manchester City thất vọng trước Everton trên Merseyside."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1121,7 +1246,7 @@
       "lang": "en",
       "title": "Transfer rumors, news: Could Rayan Cherki leave Manchester City?",
       "summary": "Rayan Cherki is reportedly linked with a move away from Manchester City. Transfer Talk has the latest.",
-      "published": "2026-12-29 21:47",
+      "published": "2026-12-29 22:06",
       "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50908013%2Ftransfer-rumors-news-man-united-mateta-crystal-palace",
       "sentiment": 0.0,
@@ -1167,25 +1292,6 @@
       ],
       "title_vi": "Marmoush đáp lại những lời chỉ trích của De Zerbi bằng bàn thắng khi Spurs hòa Brighton",
       "summary_vi": "Omar Marmoush đáp trả lời chỉ trích của Roberto De Zerbi bằng bàn thắng thứ hai cho Tottenham, nhưng việc phung phí cơ hội trong hiệp hai khiến họ buộc phải giải quyết trận hòa 1-1 trên sân nhà trước Brighton."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Gianluigi Donnarumma dropped by Enzo Maresca for Man City clash vs. Everton",
-      "summary": "Gianluigi Donnarumma has been dropped by Manc City manager Enzo Maresca for their clash with Everton following a series of high-profile mistakes.",
-      "published": "2026-12-29 21:05",
-      "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50911824%2Fgianluigi-donnarumma-dropped-man-city-everton",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Everton",
-        "Man City"
-      ],
-      "title_vi": "Gianluigi Donnarumma bị Enzo Maresca loại trong trận đấu Man City vs Everton",
-      "summary_vi": "Gianluigi Donnarumma đã bị HLV Manc City Enzo Maresca sa thải sau trận đấu với Everton sau một loạt sai lầm nghiêm trọng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1360,7 +1466,7 @@
         "Napoli"
       ],
       "title_vi": "Roberto De Zerbi của Tottenham ủng hộ câu lạc bộ cũ Brighton là ứng cử viên vô địch thực sự",
-      "summary_vi": "Huấn luyện viên Tottenham và cựu huấn luyện viên Brighton, Roberto De Zerbi tin rằng đội bóng cũ của ông là những ứng cử viên vô địch thực sự trong mùa giải này."
+      "summary_vi": "Huấn luyện viên Tottenham và cựu huấn luyện viên Brighton, Roberto De Zerbi tin rằng đội bóng cũ của ông là ứng cử viên vô địch thực sự mùa này."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1381,92 +1487,6 @@
       "summary_vi": "Tottenham Hotspur được cho là đang muốn ký hợp đồng với Cody Gakpo từ Liverpool. Transfer Talk có bản mới nhất."
     },
     {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Ipswich in advance talks with Carlos Corberan over head coach role - reports",
-      "summary": "Talks between Ipswich Town and Carlos Corberan over the vacant head coach position have entered an advanced stage, the Press Association understands.",
-      "published": "2026-12-28 20:48",
-      "url": "https://www.espn.com/soccer/story/_/id/50902995/carlos-corberan-ipswich-town",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50902995%2Fcarlos-corberan-ipswich-town",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Ipswich Town"
-      ],
-      "title_vi": "Ipswich đàm phán trước với Carlos Corberan về vai trò HLV trưởng - báo cáo",
-      "summary_vi": "Hiệp hội Báo chí cho biết các cuộc đàm phán giữa Ipswich Town và Carlos Corberan về vị trí HLV trưởng còn trống đã bước vào giai đoạn nâng cao."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Bobby Kerr, Sunderland's 1973 FA Cup-winning captain, dies aged 79",
-      "summary": "Sunderland's 1973 FA Cup-winning captain Bobby Kerr has died at the age of 79.",
-      "published": "2026-12-28 16:23",
-      "url": "https://www.espn.com/soccer/story/_/id/50901393/bobby-kerr-sunderland-1973-fa-cup-win-dies-79",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50901393%2Fbobby-kerr-sunderland-1973-fa-cup-win-dies-79",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Sunderland"
-      ],
-      "title_vi": "Bobby Kerr, đội trưởng vô địch FA Cup 1973 của Sunderland qua đời ở tuổi 79",
-      "summary_vi": "Đội trưởng Bobby Kerr từng vô địch FA Cup 1973 của Sunderland đã qua đời ở tuổi 79."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "VAR review: Why Havertz goal vs. Palace was hard to rule out",
-      "summary": "Kai Havertz' opening goal in Arsenal's 1-1 draw with Crystal Palace was controversial, but it was hard for VAR to intervene.",
-      "published": "2026-12-28 12:56",
-      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F49703019%2Fpremier-league-var-review-red-card-penalty-handball-goal-line-technology",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Crystal Palace"
-      ],
-      "title_vi": "Đánh giá VAR: Tại sao khó loại trừ bàn thắng của Havertz vào lưới Palace",
-      "summary_vi": "Bàn mở tỷ số của Kai Havertz trong trận hòa 1-1 của Arsenal với Crystal Palace gây tranh cãi nhưng VAR khó có thể can thiệp."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Marcus Rashford has 'massive' Man United role - Youri Tielemans",
-      "summary": "Youri Tielemans believes Marcus Rashford has a \"massive\" role to play as Mauricio Pochettino looks to lift Manchester United.",
-      "published": "2026-12-28 14:18",
-      "url": "https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50899934%2Fmarcus-rashford-man-united-youri-tielemans",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Marcus Rashford có vai trò 'khổng lồ' ở Man United - Youri Tielemans",
-      "summary_vi": "Youri Tielemans tin rằng Marcus Rashford có vai trò \"to lớn\" khi Mauricio Pochettino tìm cách nâng tầm Manchester United."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Pochettino wants Rashford to stay at Man United",
-      "summary": "Mauricio Pochettino discusses the January transfer window and Marcus Rashford's future, with the striker having been linked with a move away from Old Trafford.",
-      "published": "2026-12-28 12:04",
-      "url": "https://www.espn.com/video/clip/_/id/50899698/pochettino-wants-rashford-stay-man-united",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50899698%2Fpochettino-wants-rashford-stay-man-united",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Pochettino muốn Rashford ở lại Man United",
-      "summary_vi": "Mauricio Pochettino thảo luận về kỳ chuyển nhượng tháng 1 và tương lai của Marcus Rashford, khi tiền đạo này được cho là sẽ rời Old Trafford."
-    },
-    {
       "outlet": "ESPN FC (Cúp C1 Châu Âu)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
@@ -1481,7 +1501,7 @@
         "Real Madrid",
         "Fenerbahce"
       ],
-      "title_vi": "Real Madrid nhìn thế nào sau sáu tháng dưới triều đại mới của José Mourinho tại gã khổng lồ LaLiga",
+      "title_vi": "Real Madrid nhìn như thế nào sau sáu tháng dưới triều đại mới của José Mourinho tại gã khổng lồ LaLiga",
       "summary_vi": "Quyết định mang về José Mourinho của Real Madrid gây nhiều tranh cãi. Vậy cho đến nay nó đã diễn ra như thế nào?"
     },
     {
@@ -1519,23 +1539,6 @@
       ],
       "title_vi": "Maresca tự tin lời kêu gọi của Man City sẽ không ảnh hưởng đến bản hợp đồng tháng Giêng",
       "summary_vi": "Enzo Maresca nói về tác động của sự hấp dẫn của Man City đối với kỳ chuyển nhượng tháng Giêng"
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Harry Kane targets Champions League, Nations League glory after incredible 12 months",
-      "summary": "Harry Kane has targeted Champions League and Nations League glory as the freshly-crowned BBC Sports Personality of the Year seeks to surpass the best 12 months of his career.",
-      "published": "2026-12-14 13:41",
-      "url": "https://www.espn.com/soccer/story/_/id/50779589/harry-kane-champions-league-nations-league-glory",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50779589%2Fharry-kane-champions-league-nations-league-glory",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Bayern Munich"
-      ],
-      "title_vi": "Harry Kane nhắm tới chức vô địch Champions League, Nations League sau 12 tháng đáng kinh ngạc",
-      "summary_vi": "Harry Kane đã nhắm tới vinh quang Champions League và Nations League khi Nhân vật thể thao của năm của BBC mới đăng quang đang tìm cách vượt qua 12 tháng tuyệt vời nhất trong sự nghiệp của anh ấy."
     }
   ]
 }
