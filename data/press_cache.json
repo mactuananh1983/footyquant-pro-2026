@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T19:25:35Z",
-  "updated_at_local": "29/12/2026 19:25:35",
+  "updated_at_utc": "2026-12-29T20:12:08Z",
+  "updated_at_local": "29/12/2026 20:12:08",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -377,7 +377,7 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Gruev hú lên lên án Leeds thua trận tại Villa",
+      "title_vi": "Gruev hú lên kết án Leeds thua trận tại Villa",
       "summary_vi": "Bàn phản lưới nhà tai hại của Ilia Gruev giúp Aston Villa giành chiến thắng 2-0 trước Leeds United tại Villa Park, khi đội bóng của Unai Emery vượt qua đối thủ để giành vị trí thứ năm trên bảng xếp hạng Premier League."
     },
     {
@@ -673,7 +673,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Man Utd latest: Juve defender on January transfer shortlist",
+      "title": "Man Utd latest: Juventus defender on January transfer shortlist",
       "summary": "",
       "published": "Tue, 29 Dec 2026 18:42",
       "url": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -684,7 +684,24 @@
         "Man Utd",
         "Juventus"
       ],
-      "title_vi": "Mới nhất Man Utd: Hậu vệ Juve vào danh sách rút gọn chuyển nhượng tháng 1",
+      "title_vi": "Mới nhất Man Utd: Hậu vệ Juventus vào danh sách rút gọn chuyển nhượng tháng 1",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Southampton vs West Ham LIVE!",
+      "summary": "",
+      "published": "Tue, 29 Dec 2026 16:30",
+      "url": "https://www.skysports.com/football/southampton-vs-west-ham-united/live/560781",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fsouthampton-vs-west-ham-united%2Flive%2F560781",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "West Ham"
+      ],
+      "title_vi": "TRỰC TIẾP Southampton vs West Ham!",
       "summary_vi": ""
     },
     {
@@ -725,7 +742,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Donnarumma benched for Man City at Everton LIVE!",
+      "title": "Everton vs Man City LIVE!",
       "summary": "",
       "published": "Tue, 29 Dec 2026 18:00",
       "url": "https://www.skysports.com/football/everton-vs-manchester-city/live/559617",
@@ -736,7 +753,7 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Donnarumma ngồi dự bị cho Man City tại Everton LIVE!",
+      "title_vi": "TRỰC TIẾP Everton vs Man City!",
       "summary_vi": ""
     },
     {
@@ -760,7 +777,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Okafor and Rodon start for Leeds at Hull LIVE!",
+      "title": "Leeds double their advantage at Hull LIVE!",
       "summary": "",
       "published": "Tue, 29 Dec 2026 18:16",
       "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
@@ -771,14 +788,14 @@
         "Hull City",
         "Leeds United"
       ],
-      "title_vi": "Okafor và Rodon bắt đầu trận đấu với Leeds tại Hull LIVE!",
+      "title_vi": "Leeds nhân đôi lợi thế tại Hull LIVE!",
       "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Maddison benched, Marmoush starts for Spurs vs Brighton LIVE!",
+      "title": "Marmoush answers De Zerbi criticism with opener vs Brighton LIVE!",
       "summary": "",
       "published": "Tue, 29 Dec 2026 18:00",
       "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623",
@@ -786,45 +803,31 @@
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Brighton",
-        "Tottenham"
+        "Brighton"
       ],
-      "title_vi": "Maddison ngồi dự bị, Marmoush đá chính trận Spurs vs Brighton TRỰC TIẾP!",
+      "title_vi": "Marmoush trả lời những lời chỉ trích của De Zerbi bằng bàn mở tỷ số trước Brighton LIVE!",
       "summary_vi": ""
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Chelsea latest: Joao Pedro avoids serious knee injury",
-      "summary": "",
-      "published": "Tue, 29 Dec 2026 12:19",
-      "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13025497%2Fchelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "sentiment": -0.5,
-      "injury_alert": true,
-      "teams": [
-        "Chelsea"
-      ],
-      "title_vi": "Mới nhất Chelsea: Joao Pedro tránh chấn thương đầu gối nghiêm trọng",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Fulham latest: I am right man to turn things around, insists Arbeloa",
-      "summary": "",
-      "published": "Mon, 28 Dec 2026 12:00",
-      "url": "https://www.skysports.com/football/live-blog/12040/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13279313%2Ffulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "sentiment": 0.0,
+      "title": "Everton v Manchester City: Premier League – live",
+      "summary": "⚽️ Premier League updates from 8.15pm GMT kick-off ⚽️ Goals of the year | Table | Top scorers | Email Scott Pre-match postbag. “Where to begin with the soap opera that is Everton right now? Up until recently David Moyes could at least be counted on to shore up a defence, but Everton have allowed 25 goals in 17 league g",
+      "published": "Tue, 29 Dec 2026 20:03",
+      "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F29%2Feverton-v-manchester-city-premier-league-live",
+      "sentiment": 0.33,
       "injury_alert": false,
       "teams": [
-        "Fulham"
+        "Aston Villa",
+        "Everton",
+        "Fulham",
+        "Leeds United",
+        "Man City"
       ],
-      "title_vi": "Mới nhất của Fulham: Tôi là người phù hợp để xoay chuyển tình thế, Arbeloa khẳng định",
-      "summary_vi": ""
+      "title_vi": "Everton v Manchester City: Premier League – trực tiếp",
+      "summary_vi": "⚽️ Cập nhật Premier League từ 8h15 tối giờ GMT bắt đầu ⚽️ Bàn thắng của năm | Bảng | Vua phá lưới | Gửi email cho Scott Túi bưu phẩm trước trận đấu. \"Bắt đầu từ đâu với vở kịch nhiều tập về Everton lúc này? Cho đến gần đây, David Moyes ít nhất có thể được tin tưởng để củng cố hàng phòng ngự, nhưng Everton đã để thủng lưới 25 bàn sau 17 trận đấu ở giải VĐQG."
     },
     {
       "outlet": "The Guardian Football",
@@ -832,7 +835,7 @@
       "lang": "en",
       "title": "Tottenham v Brighton, Hull v Leeds, Championship and more: clockwatch",
       "summary": "⚽️ Updates on Tuesday’s Premier League and EFL games ⚽️ Everton v Man City | Table | Top scorers | Email Niall There’s one early Championship kick-off, with Wrexham hosting Blackburn in what Robbie Savage would describe as a derby , if nobody else. It’s goalless at half time. Let’s hear from our man at the MKM, Will Un",
-      "published": "Tue, 29 Dec 2026 19:20",
+      "published": "Tue, 29 Dec 2026 20:08",
       "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F29%2Ftottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
       "sentiment": 0.6,
@@ -848,26 +851,6 @@
       ],
       "title_vi": "Tottenham v Brighton, Hull v Leeds, Giải vô địch và hơn thế nữa: đồng hồ",
       "summary_vi": "⚽️ Cập nhật về các trận đấu Premier League và EFL vào thứ Ba ⚽️ Everton v Man City | Bảng | Vua phá lưới | Gửi email cho Niall Có một trận đấu sớm của Giải vô địch, với việc Wrexham tiếp đón Blackburn trong trận đấu mà Robbie Savage sẽ mô tả là một trận derby, nếu không có ai khác. Trận đấu diễn ra không bàn thắng trong hiệp một. Hãy nghe ý kiến ​​từ người đàn ông của chúng tôi tại MKM, Will Un"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Everton v Manchester City: Premier League – live",
-      "summary": "⚽️ Premier League updates from 8.15pm GMT kick-off ⚽️ Goals of the year | Table | Top scorers | Email Scott Gianluigi Donnarumma has been dropped in the wake of his latest high-profile error, at Newcastle United on Boxing Day. He’s replaced in the Manchester City goal by Geronimo Rulli, who will make his Premier League",
-      "published": "Tue, 29 Dec 2026 19:14",
-      "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F29%2Feverton-v-manchester-city-premier-league-live",
-      "sentiment": -0.2,
-      "injury_alert": true,
-      "teams": [
-        "Everton",
-        "Man City",
-        "Newcastle",
-        "Sunderland"
-      ],
-      "title_vi": "Everton v Manchester City: Premier League – trực tiếp",
-      "summary_vi": "⚽️ Cập nhật Premier League từ 8h15 tối giờ GMT bắt đầu ⚽️ Bàn thắng của năm | Bảng | Vua phá lưới | Email Scott Gianluigi Donnarumma đã bị xóa sau lỗi nghiêm trọng mới nhất của anh ấy trước Newcastle United vào Ngày tặng quà. Anh ấy được thay thế trong khung thành của Manchester City bởi Geronimo Rulli, người sẽ góp mặt ở Premier League"
     },
     {
       "outlet": "The Guardian Football",
@@ -1081,8 +1064,27 @@
         "Man City",
         "Man Utd"
       ],
-      "title_vi": "Tiếng kêu của Donnarumma khiến Maresca miễn cưỡng không còn lựa chọn nào khác ngoài hành động | John Brewin",
+      "title_vi": "Tiếng kêu của Donnarumma khiến Maresca bất đắc dĩ không còn lựa chọn nào khác ngoài hành động | John Brewin",
       "summary_vi": "Ban đầu đã bảo vệ thủ môn của mình, huấn luyện viên Manchester City không thể cho phép pha chạy chỗ đầy lỗi của anh ấy tiếp tục khiến thủ môn Gianluigi Donnarumma phải đối mặt với một loạt câu hỏi. Đầu tiên, Gerónimo Rulli, thủ môn dự bị của Manchester City sẽ thay thế thủ môn người Ý là ai? Ai hỏi có thể reco"
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Gianluigi Donnarumma dropped by Enzo Maresca for Man City clash vs. Everton",
+      "summary": "Gianluigi Donnarumma has been dropped by Manc City manager Enzo Maresca for their clash with Everton following a series of high-profile mistakes.",
+      "published": "2026-12-29 19:33",
+      "url": "https://www.espn.com/soccer/story/_/id/50911824/gianluigi-donnarumma-dropped-man-city-everton",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50911824%2Fgianluigi-donnarumma-dropped-man-city-everton",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "Gianluigi Donnarumma bị Enzo Maresca loại trong trận đấu Man City vs Everton",
+      "summary_vi": "Gianluigi Donnarumma đã bị HLV Manc City Enzo Maresca sa thải sau trận đấu với Everton sau một loạt sai lầm nghiêm trọng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1162,7 +1164,7 @@
       "lang": "en",
       "title": "Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
       "summary": "Mauricio Pochettino has said he will continue to be \"tough\" on his players as he looks to move Manchester United away from the relegation zone.",
-      "published": "2026-12-29 14:01",
+      "published": "2026-12-29 20:05",
       "url": "https://www.espn.com/soccer/story/_/id/50909060/mauricio-pochettino-manchester-united-training",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50909060%2Fmauricio-pochettino-manchester-united-training",
       "sentiment": 0.0,
@@ -1196,7 +1198,7 @@
       "lang": "en",
       "title": "Declan Rice must join Real Madrid - Marko Arnautovic",
       "summary": "Declan Rice \"needs to go to\" Real Madrid or Barcelona, according to his former teammate Marko Arnautovic.",
-      "published": "2026-12-29 11:09",
+      "published": "2026-12-29 20:08",
       "url": "https://www.espn.com/soccer/story/_/id/50908676/declan-rice-real-madrid-marko-arnautovic",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50908676%2Fdeclan-rice-real-madrid-marko-arnautovic",
       "sentiment": 0.0,
@@ -1293,7 +1295,7 @@
         "Napoli"
       ],
       "title_vi": "Roberto De Zerbi của Tottenham ủng hộ câu lạc bộ cũ Brighton là ứng cử viên vô địch thực sự",
-      "summary_vi": "Huấn luyện viên Tottenham và cựu huấn luyện viên Brighton, Roberto De Zerbi tin rằng đội bóng cũ của ông là những ứng cử viên vô địch thực sự trong mùa giải này."
+      "summary_vi": "Huấn luyện viên Tottenham và cựu huấn luyện viên Brighton, Roberto De Zerbi tin rằng đội bóng cũ của ông là ứng cử viên vô địch thực sự mùa này."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1344,7 +1346,7 @@
       "teams": [
         "Sunderland"
       ],
-      "title_vi": "Bobby Kerr, đội trưởng vô địch FA Cup 1973 của Sunderland qua đời ở tuổi 79",
+      "title_vi": "Bobby Kerr, đội trưởng vô địch FA Cup 1973 của Sunderland, qua đời ở tuổi 79",
       "summary_vi": "Đội trưởng Bobby Kerr từng vô địch FA Cup 1973 của Sunderland đã qua đời ở tuổi 79."
     },
     {
@@ -1435,24 +1437,6 @@
       "summary_vi": "Mikel Arteta không giấu được sự thất vọng sau khi Crystal Palace lội ngược dòng cầm hòa Arsenal với tỷ số 1-1."
     },
     {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Mikel Merino: Arsenal need to move on from Crystal Palace disappointment quickly",
-      "summary": "Mikel Merino cautioned Arsenal against dwelling on their disappointing 1-1 draw at Crystal Palace with festive fixtures coming thick and fast for the Premier League leaders.",
-      "published": "2026-12-28 11:25",
-      "url": "https://www.espn.com/soccer/story/_/id/50899599/mikel-merino-arsenal-crystal-palace",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50899599%2Fmikel-merino-arsenal-crystal-palace",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Crystal Palace"
-      ],
-      "title_vi": "Mikel Merino: Arsenal cần nhanh chóng vượt qua nỗi thất vọng của Crystal Palace",
-      "summary_vi": "Mikel Merino cảnh báo Arsenal không nên chìm đắm trong trận hòa 1-1 đáng thất vọng trước Crystal Palace khi lịch thi đấu mùa lễ hội sắp diễn ra dày đặc và nhanh chóng đối với đội đầu bảng Premier League."
-    },
-    {
       "outlet": "ESPN FC (Cúp C1 Châu Âu)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
@@ -1467,7 +1451,7 @@
         "Real Madrid",
         "Fenerbahce"
       ],
-      "title_vi": "Real Madrid nhìn thế nào sau sáu tháng dưới triều đại mới của José Mourinho tại gã khổng lồ LaLiga",
+      "title_vi": "Real Madrid nhìn như thế nào sau sáu tháng dưới triều đại mới của José Mourinho tại gã khổng lồ LaLiga",
       "summary_vi": "Quyết định mang về José Mourinho của Real Madrid gây nhiều tranh cãi. Vậy cho đến nay nó đã diễn ra như thế nào?"
     },
     {
@@ -1541,6 +1525,23 @@
       ],
       "title_vi": "Nhân vật chính của bóng đá: Arsenal, Bayern Munich có vấn đề cần khắc phục",
       "summary_vi": "Arsenal đã bị Real Madrid đánh bại, trong khi Slavia Praha đã khiến Bayern Munich choáng váng khi đội bóng này có thể đang phải đối mặt với một mùa giải khó khăn hơn nhiều so với những gì chúng ta nghĩ. Bill Connelly nhìn lại tuần đó."
+    },
+    {
+      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "David Beckham backs Paris Saint-Germain to win third Champions League in a row",
+      "summary": "David Beckham has hailed the impact of Luis Enrique at Paris Saint-Germain and said his former club are capable of winning a third straight Champions League.",
+      "published": "2026-12-10 12:51",
+      "url": "https://www.espn.com/soccer/story/_/id/50740875/david-beckham-psg-luis-enrique-champions-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50740875%2Fdavid-beckham-psg-luis-enrique-champions-league",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "PSG"
+      ],
+      "title_vi": "David Beckham ủng hộ Paris Saint-Germain vô địch Champions League lần thứ ba liên tiếp",
+      "summary_vi": "David Beckham đã ca ngợi tác động của Luis Enrique tại Paris Saint-Germain và cho biết câu lạc bộ cũ của anh có khả năng giành chức vô địch Champions League thứ ba liên tiếp."
     }
   ]
 }
