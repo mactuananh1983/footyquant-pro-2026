@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T14:19:54Z",
-  "updated_at_local": "29/12/2026 14:19:54",
+  "updated_at_utc": "2026-12-29T15:14:25Z",
+  "updated_at_local": "29/12/2026 15:14:25",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -98,24 +98,6 @@
       ],
       "title_vi": "Triết lý Barca đang thống trị bóng đá châu Âu thế nào?",
       "summary_vi": "10 năm sau khi Johan Cruyff qua đời, những HLV chịu ảnh hưởng từ triết lý bóng đá ông gây dựng tại Barca đang dẫn đầu 4 trong 5 giải VĐQG hàng đầu châu Âu."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Nền móng của Arsenal đang lung lay",
-      "summary": "Arsenal không còn duy trì sự chắc chắn trong phòng ngự, trong khi hàng công thiếu sức sáng tạo, như trận hòa Crystal Palace 1-1 ở Ngoại hạng Anh ngày 27/12.",
-      "published": "Mon, 28 Dec 2026 10:57",
-      "url": "https://vnexpress.net/nen-mong-cua-arsenal-dang-lung-lay-5160700.html",
-      "translate_url": "https://vnexpress.net/nen-mong-cua-arsenal-dang-lung-lay-5160700.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Crystal Palace"
-      ],
-      "title_vi": "Nền móng của Arsenal đang lung lay",
-      "summary_vi": "Arsenal không còn duy trì sự chắc chắn trong phòng ngự, trong khi hàng công thiếu sức sáng tạo, như trận hòa Crystal Palace 1-1 ở Ngoại hạng Anh ngày 27/12."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -709,6 +691,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Coventry latest: Lampard aiming to address squad balance in January",
+      "summary": "",
+      "published": "Wed, 23 Dec 2026 15:00",
+      "url": "https://www.skysports.com/football/live-blog/12040/13541482/coventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13541482%2Fcoventry-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Coventry"
+      ],
+      "title_vi": "Coventry latest: Lampard aiming to address squad balance in January",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Aston Villa latest: Emery 'expects even more' from Manzambi and Jackson",
       "summary": "",
       "published": "Mon, 28 Dec 2026 08:00",
@@ -1097,6 +1096,23 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+      "summary": "Jean-Philippe Mateta is not expected to be on Manchester United's shortlist of strikers in January. Transfer Talk has the latest.",
+      "published": "2026-12-29 14:57",
+      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50908013%2Ftransfer-rumors-news-man-united-mateta-crystal-palace",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
+      "summary_vi": "Jean-Philippe Mateta is not expected to be on Manchester United's shortlist of strikers in January. Transfer Talk has the latest."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
       "summary": "Mauricio Pochettino has said he will continue to be \"tough\" on his players as he looks to move Manchester United away from the relegation zone.",
       "published": "2026-12-29 14:01",
@@ -1151,7 +1167,7 @@
       "lang": "en",
       "title": "Man United's January transfer window: Budget, needs and potential exits",
       "summary": "Man United need to address a lot of issues in January's transfer window and with limited funds. Which signings are Pochettino & Co. targeting, and which players are set to move on?",
-      "published": "2026-12-29 10:54",
+      "published": "2026-12-29 14:28",
       "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50901619%2Fman-united-january-transfers-signings-exits",
       "sentiment": 0.5,
@@ -1161,23 +1177,6 @@
       ],
       "title_vi": "Man United's January transfer window: Budget, needs and potential exits",
       "summary_vi": "Man United need to address a lot of issues in January's transfer window and with limited funds. Which signings are Pochettino & Co. targeting, and which players are set to move on?"
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
-      "summary": "Jean-Philippe Mateta is not expected to be on Manchester United's shortlist of strikers in January. Transfer Talk has the latest.",
-      "published": "2026-12-29 11:14",
-      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50908013%2Ftransfer-rumors-news-man-united-mateta-crystal-palace",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Transfer rumors, news: Man United unlikely to sign striker Mateta",
-      "summary_vi": "Jean-Philippe Mateta is not expected to be on Manchester United's shortlist of strikers in January. Transfer Talk has the latest."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
