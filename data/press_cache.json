@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T18:04:45Z",
-  "updated_at_local": "29/12/2026 18:04:45",
+  "updated_at_utc": "2026-12-29T19:25:35Z",
+  "updated_at_local": "29/12/2026 19:25:35",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -673,6 +673,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Man Utd latest: Juve defender on January transfer shortlist",
+      "summary": "",
+      "published": "Tue, 29 Dec 2026 18:42",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13025492%2Fman-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Juventus"
+      ],
+      "title_vi": "Mới nhất Man Utd: Hậu vệ Juve vào danh sách rút gọn chuyển nhượng tháng 1",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Coventry latest: Lampard aiming to address squad balance in January",
       "summary": "",
       "published": "Wed, 23 Dec 2026 15:00",
@@ -707,6 +725,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Donnarumma benched for Man City at Everton LIVE!",
+      "summary": "",
+      "published": "Tue, 29 Dec 2026 18:00",
+      "url": "https://www.skysports.com/football/everton-vs-manchester-city/live/559617",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Feverton-vs-manchester-city%2Flive%2F559617",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "Donnarumma ngồi dự bị cho Man City tại Everton LIVE!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Spurs latest: Tottenham in talks to appoint second sporting director",
       "summary": "",
       "published": "Sat, 26 Dec 2026 08:28",
@@ -724,7 +760,25 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Spurs vs Brighton team news LIVE!",
+      "title": "Okafor and Rodon start for Leeds at Hull LIVE!",
+      "summary": "",
+      "published": "Tue, 29 Dec 2026 18:16",
+      "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/live/559619",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fhull-city-vs-leeds-united%2Flive%2F559619",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Hull City",
+        "Leeds United"
+      ],
+      "title_vi": "Okafor và Rodon bắt đầu trận đấu với Leeds tại Hull LIVE!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Maddison benched, Marmoush starts for Spurs vs Brighton LIVE!",
       "summary": "",
       "published": "Tue, 29 Dec 2026 18:00",
       "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/live/559623",
@@ -735,7 +789,7 @@
         "Brighton",
         "Tottenham"
       ],
-      "title_vi": "Tin tức đội Spurs vs Brighton TRỰC TIẾP!",
+      "title_vi": "Maddison ngồi dự bị, Marmoush đá chính trận Spurs vs Brighton TRỰC TIẾP!",
       "summary_vi": ""
     },
     {
@@ -773,57 +827,47 @@
       "summary_vi": ""
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Everton latest: LaLiga striker added to shortlist for January",
-      "summary": "",
-      "published": "Tue, 29 Dec 2026 10:23",
-      "url": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13279303%2Feverton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "sentiment": 0.0,
-      "injury_alert": false,
+      "title": "Tottenham v Brighton, Hull v Leeds, Championship and more: clockwatch",
+      "summary": "⚽️ Updates on Tuesday’s Premier League and EFL games ⚽️ Everton v Man City | Table | Top scorers | Email Niall There’s one early Championship kick-off, with Wrexham hosting Blackburn in what Robbie Savage would describe as a derby , if nobody else. It’s goalless at half time. Let’s hear from our man at the MKM, Will Un",
+      "published": "Tue, 29 Dec 2026 19:20",
+      "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F29%2Ftottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+      "sentiment": 0.6,
+      "injury_alert": true,
       "teams": [
-        "Everton"
+        "Aston Villa",
+        "Brighton",
+        "Everton",
+        "Hull City",
+        "Leeds United",
+        "Man City",
+        "Tottenham"
       ],
-      "title_vi": "Mới nhất của Everton: Tiền đạo LaLiga được thêm vào danh sách rút gọn cho tháng 1",
-      "summary_vi": ""
+      "title_vi": "Tottenham v Brighton, Hull v Leeds, Giải vô địch và hơn thế nữa: đồng hồ",
+      "summary_vi": "⚽️ Cập nhật về các trận đấu Premier League và EFL vào thứ Ba ⚽️ Everton v Man City | Bảng | Vua phá lưới | Gửi email cho Niall Có một trận đấu sớm của Giải vô địch, với việc Wrexham tiếp đón Blackburn trong trận đấu mà Robbie Savage sẽ mô tả là một trận derby, nếu không có ai khác. Trận đấu diễn ra không bàn thắng trong hiệp một. Hãy nghe ý kiến ​​từ người đàn ông của chúng tôi tại MKM, Will Un"
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "'My message was wrong' - Fofana apologises to Chelsea fans over interview",
-      "summary": "Wesley Fofana has apologised to Chelsea fans for his controversial interview with a YouTuber.",
-      "published": "Tue, 29 Dec 2026 13:30",
-      "url": "https://www.skysports.com/football/news/12040/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628325%2Fwesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview",
-      "sentiment": -0.5,
-      "injury_alert": false,
+      "title": "Everton v Manchester City: Premier League – live",
+      "summary": "⚽️ Premier League updates from 8.15pm GMT kick-off ⚽️ Goals of the year | Table | Top scorers | Email Scott Gianluigi Donnarumma has been dropped in the wake of his latest high-profile error, at Newcastle United on Boxing Day. He’s replaced in the Manchester City goal by Geronimo Rulli, who will make his Premier League",
+      "published": "Tue, 29 Dec 2026 19:14",
+      "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F29%2Feverton-v-manchester-city-premier-league-live",
+      "sentiment": -0.2,
+      "injury_alert": true,
       "teams": [
-        "Chelsea"
+        "Everton",
+        "Man City",
+        "Newcastle",
+        "Sunderland"
       ],
-      "title_vi": "'Tin nhắn của tôi sai' - Fofana xin lỗi người hâm mộ Chelsea sau cuộc phỏng vấn",
-      "summary_vi": "Wesley Fofana đã xin lỗi người hâm mộ Chelsea vì cuộc phỏng vấn gây tranh cãi với một YouTuber."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Forest latest: Glasner warns Forest after Man Utd performance",
-      "summary": "",
-      "published": "Mon, 28 Dec 2026 17:45",
-      "url": "https://www.skysports.com/football/live-blog/12040/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13279316%2Fnottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Crystal Palace",
-        "Man Utd",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Forest mới nhất: Glasner cảnh báo Forest sau màn trình diễn của Man Utd",
-      "summary_vi": ""
+      "title_vi": "Everton v Manchester City: Premier League – trực tiếp",
+      "summary_vi": "⚽️ Cập nhật Premier League từ 8h15 tối giờ GMT bắt đầu ⚽️ Bàn thắng của năm | Bảng | Vua phá lưới | Email Scott Gianluigi Donnarumma đã bị xóa sau lỗi nghiêm trọng mới nhất của anh ấy trước Newcastle United vào Ngày tặng quà. Anh ấy được thay thế trong khung thành của Manchester City bởi Geronimo Rulli, người sẽ góp mặt ở Premier League"
     },
     {
       "outlet": "The Guardian Football",
@@ -881,46 +925,6 @@
       ],
       "title_vi": "Di chuyển các cột khung thành | Chukwu đến Yohannes: những cầu thủ trẻ xuất sắc nhất sắp ra mắt World Cup nữ",
       "summary_vi": "Đội chủ nhà năm 2027, Brazil, đã có được một cầu thủ 18 tuổi tên là Kaylane trong khi Felicia Schröder đóng vai chính cho Real Madrid và Thụy Điển. World Cup ở Brazil vào mùa hè tới hứa hẹn sẽ giới thiệu một số tài năng trẻ mới nổi xuất sắc nhất. Dưới đây là những cầu thủ trẻ có vẻ đã sẵn sàng ra mắt giải đấu. Tiếp tục đọc..."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
-      "summary": "Having initially defended his goalkeeper, Manchester City manager cannot allow his error-strewn run to continue Gianluigi Donnarumma’s dose of the goalkeeping yips throws up a series of questions. First, just who is Gerónimo Rulli, the backup Manchester City keeper in line to replace the Italian? Anyone asking may reco",
-      "published": "Tue, 29 Dec 2026 08:00",
-      "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Fgianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
-      "sentiment": -0.33,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "Chelsea",
-        "Man City",
-        "Man Utd"
-      ],
-      "title_vi": "Tiếng kêu của Donnarumma khiến Maresca miễn cưỡng không còn lựa chọn nào khác ngoài hành động | John Brewin",
-      "summary_vi": "Ban đầu đã bảo vệ thủ môn của mình, huấn luyện viên Manchester City không thể cho phép pha chạy chỗ đầy lỗi của anh ấy tiếp tục khiến thủ môn Gianluigi Donnarumma phải đối mặt với một loạt câu hỏi. Đầu tiên, Gerónimo Rulli, thủ môn dự bị của Manchester City sẽ thay thế thủ môn người Ý là ai? Ai hỏi có thể reco"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
-      "summary": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble. Arbeloa is clinging on to his job after nine league ga",
-      "published": "Mon, 28 Dec 2026 23:18",
-      "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F28%2Ffulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
-      "sentiment": -0.33,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Fulham",
-        "Nott'm Forest",
-        "Wolves"
-      ],
-      "title_vi": "Fulham để mắt Vítor Pereira thay thế Arbeloa đang bị sa sút",
-      "summary_vi": "Arbeloa bất thắng trong 9 trận khi mối đe dọa xuống hạng ngày càng tăng. Pereira đã giữ chân Wolves và Forest trong các vai trò trước đây. Fulham đã xác định Vítor Pereira là người thay thế tiềm năng cho Álvaro Arbeloa, người đang chịu áp lực rất lớn sau khi đội bóng của anh ấy rơi vào rắc rối xuống hạng. Arbeloa vẫn tiếp tục công việc của mình sau 9 trận đấu"
     },
     {
       "outlet": "The Guardian Football",
@@ -1004,6 +1008,26 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+      "summary": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble. Arbeloa is clinging on to his job after nine league ga",
+      "published": "Mon, 28 Dec 2026 23:18",
+      "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F28%2Ffulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+      "sentiment": -0.33,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Fulham",
+        "Nott'm Forest",
+        "Wolves"
+      ],
+      "title_vi": "Fulham để mắt Vítor Pereira thay thế Arbeloa đang bị sa sút",
+      "summary_vi": "Arbeloa bất thắng trong 9 trận khi mối đe dọa xuống hạng ngày càng tăng. Pereira đã giữ chân Wolves và Forest trong các vai trò trước đây. Fulham đã xác định Vítor Pereira là người thay thế tiềm năng cho Álvaro Arbeloa, người đang chịu áp lực rất lớn sau khi đội bóng của anh ấy rơi vào rắc rối xuống hạng. Arbeloa vẫn tiếp tục công việc của mình sau 9 trận đấu"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
       "summary": "Former West Brom manager wanted as O’Neil’s successor He hopes to bring Martin Drury from Huddersfield as No 2 Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to r",
       "published": "Mon, 28 Dec 2026 17:54",
@@ -1044,18 +1068,57 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "summary": "Manchester United are not the only team in the stable looking up at the rest of their division – and Swiss club’s fans are unhappy There is a song often sung by away supporters at the Stade de la Tuilière, home of Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça descend, c’est Lausanne, c’est Lausanne.” The Swis",
-      "published": "Fri, 25 Dec 2026 22:30",
-      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Funited-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+      "summary": "Having initially defended his goalkeeper, Manchester City manager cannot allow his error-strewn run to continue Gianluigi Donnarumma’s dose of the goalkeeping yips throws up a series of questions. First, just who is Gerónimo Rulli, the backup Manchester City keeper in line to replace the Italian? Anyone asking may reco",
+      "published": "Tue, 29 Dec 2026 08:00",
+      "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Fgianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+      "sentiment": -0.33,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Chelsea",
+        "Man City",
+        "Man Utd"
+      ],
+      "title_vi": "Tiếng kêu của Donnarumma khiến Maresca miễn cưỡng không còn lựa chọn nào khác ngoài hành động | John Brewin",
+      "summary_vi": "Ban đầu đã bảo vệ thủ môn của mình, huấn luyện viên Manchester City không thể cho phép pha chạy chỗ đầy lỗi của anh ấy tiếp tục khiến thủ môn Gianluigi Donnarumma phải đối mặt với một loạt câu hỏi. Đầu tiên, Gerónimo Rulli, thủ môn dự bị của Manchester City sẽ thay thế thủ môn người Ý là ai? Ai hỏi có thể reco"
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI",
+      "summary": "The festive Premier League action continues as Manchester City travel to take on Everton at the Hill Dickinson stadium.",
+      "published": "2026-12-29 19:10",
+      "url": "https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50911531%2Feverton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
       "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "TRỰC TIẾP Everton vs Manchester City: Cập nhật Premier League khi Enzo Maresca loại Gianluigi Donnarumma khỏi đội hình xuất phát",
+      "summary_vi": "Hoạt động lễ hội của Premier League tiếp tục diễn ra khi Manchester City tới gặp Everton tại sân vận động Hill Dickinson."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Updated Man United relegation tracker: How close are they?",
+      "summary": "Man United were bottom of the Premier League at Christmas, which has been a harbinger of doom for teams in the past. We're tracking their results, week by week, as they try to plot their way out of the bottom three.",
+      "published": "2026-12-29 18:28",
+      "url": "https://www.espn.com/soccer/story/_/id/50858414/man-united-relegation-tracker-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50858414%2Fman-united-relegation-tracker-premier-league",
+      "sentiment": -1.0,
       "injury_alert": false,
       "teams": [
         "Man Utd"
       ],
-      "title_vi": "United đang gặp khó khăn: làm thế nào Lausanne, một câu lạc bộ Ineos khác, cũng ngồi dưới đáy",
-      "summary_vi": "Manchester United không phải là đội duy nhất hướng tới phần còn lại của giải đấu – và người hâm mộ câu lạc bộ Thụy Sĩ không hài lòng. Có một bài hát thường được các cổ động viên đội khách hát tại Stade de la Tuilière, sân nhà của Lausanne-Sport: “C’est bleu, c’est blanc, ça mont et ça down, c’est Lausanne, c’est Lausanne.” người Thụy Sĩ"
+      "title_vi": "Cập nhật theo dõi xuống hạng của Man United: Họ gần nhau đến mức nào?",
+      "summary_vi": "Man United đứng cuối bảng xếp hạng Premier League vào dịp Giáng sinh, điều này từng là điềm báo về sự diệt vong của các đội bóng trong quá khứ. Chúng tôi đang theo dõi kết quả của họ hàng tuần khi họ cố gắng tìm cách thoát khỏi ba vị trí cuối bảng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1388,58 +1451,6 @@
       ],
       "title_vi": "Mikel Merino: Arsenal cần nhanh chóng vượt qua nỗi thất vọng của Crystal Palace",
       "summary_vi": "Mikel Merino cảnh báo Arsenal không nên chìm đắm trong trận hòa 1-1 đáng thất vọng trước Crystal Palace khi lịch thi đấu mùa lễ hội sắp diễn ra dày đặc và nhanh chóng đối với đội đầu bảng Premier League."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Arsenal need January attacking signings - Ian Wright",
-      "summary": "Arsenal must add attacking reinforcements in the January transfer window, Ian Wright has said.",
-      "published": "2026-12-28 10:31",
-      "url": "https://www.espn.com/soccer/story/_/id/50899291/arsenal-january-transfers-ian-wright",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50899291%2Farsenal-january-transfers-ian-wright",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Arsenal cần bản hợp đồng tấn công tháng 1 - Ian Wright",
-      "summary_vi": "Ian Wright cho biết Arsenal phải bổ sung lực lượng tấn công trong kỳ chuyển nhượng tháng Giêng."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Mauricio Pochettino: Man United must 'stay calm' after win over Nottingham Forest",
-      "summary": "Manchester United head coach Mauricio Pochettino has urged his players to \"stay calm\" after a much-needed 2-0 win over Nottingham Forest on Sunday.",
-      "published": "2026-12-28 09:56",
-      "url": "https://www.espn.com/soccer/story/_/id/50899140/man-united-nottingham-forest-win-mauricio-pochettino",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50899140%2Fman-united-nottingham-forest-win-mauricio-pochettino",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Mauricio Pochettino: Man United phải 'giữ bình tĩnh' sau chiến thắng trước Nottingham Forest",
-      "summary_vi": "Huấn luyện viên trưởng của Manchester United, Mauricio Pochettino, đã kêu gọi các cầu thủ của mình “giữ bình tĩnh” sau chiến thắng 2-0 rất cần thiết trước Nottingham Forest vào Chủ nhật."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Drop Gianluigi Donnarumma, Wayne Rooney tells Man City",
-      "summary": "Manchester City must drop error-prone goalkeeper Gianluigi Donnarumma, Wayne Rooney has said.",
-      "published": "2026-12-28 09:20",
-      "url": "https://www.espn.com/soccer/story/_/id/50899008/gianluigi-donnarumma-wayne-rooney-man-city",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50899008%2Fgianluigi-donnarumma-wayne-rooney-man-city",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man City"
-      ],
-      "title_vi": "Bỏ Gianluigi Donnarumma, Wayne Rooney nói với Man City",
-      "summary_vi": "Manchester City phải loại bỏ thủ môn dễ mắc lỗi Gianluigi Donnarumma, Wayne Rooney đã nói."
     },
     {
       "outlet": "ESPN FC (Cúp C1 Châu Âu)",
