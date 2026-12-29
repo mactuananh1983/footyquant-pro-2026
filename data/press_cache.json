@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T12:06:31Z",
-  "updated_at_local": "29/12/2026 12:06:31",
+  "updated_at_utc": "2026-12-29T13:29:52Z",
+  "updated_at_local": "29/12/2026 13:29:52",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,23 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Siêu cò Mendes: 'Yamal sẽ kết thúc sự nghiệp ở Barca'",
+      "summary": "Người đại diện Jorge Mendes tin rằng tiền đạo 19 tuổi Lamine Yamal sẽ gắn bó trọn sự nghiệp với Barca, bất chấp sức hút từ những CLB giàu có nhất thế giới.",
+      "published": "Tue, 29 Dec 2026 19:10",
+      "url": "https://vnexpress.net/sieu-co-mendes-yamal-se-ket-thuc-su-nghiep-o-barca-5161528.html",
+      "translate_url": "https://vnexpress.net/sieu-co-mendes-yamal-se-ket-thuc-su-nghiep-o-barca-5161528.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Barcelona"
+      ],
+      "title_vi": "Siêu cò Mendes: 'Yamal sẽ kết thúc sự nghiệp ở Barca'",
+      "summary_vi": "Người đại diện Jorge Mendes tin rằng tiền đạo 19 tuổi Lamine Yamal sẽ gắn bó trọn sự nghiệp với Barca, bất chấp sức hút từ những CLB giàu có nhất thế giới."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -99,42 +116,6 @@
       ],
       "title_vi": "Nền móng của Arsenal đang lung lay",
       "summary_vi": "Arsenal không còn duy trì sự chắc chắn trong phòng ngự, trong khi hàng công thiếu sức sáng tạo, như trận hòa Crystal Palace 1-1 ở Ngoại hạng Anh ngày 27/12."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Roy Keane: 'Arsenal bắt đầu tự mãn'",
-      "summary": "Theo cựu tiền vệ Man Utd Roy Keane, Arsenal có dấu hiệu tự mãn, qua đó gieo hy vọng cho các đối thủ ở Ngoại hạng Anh.",
-      "published": "Mon, 28 Dec 2026 15:31",
-      "url": "https://vnexpress.net/roy-keane-arsenal-bat-dau-tu-man-5161108.html",
-      "translate_url": "https://vnexpress.net/roy-keane-arsenal-bat-dau-tu-man-5161108.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Man Utd"
-      ],
-      "title_vi": "Roy Keane: 'Arsenal bắt đầu tự mãn'",
-      "summary_vi": "Theo cựu tiền vệ Man Utd Roy Keane, Arsenal có dấu hiệu tự mãn, qua đó gieo hy vọng cho các đối thủ ở Ngoại hạng Anh."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Arteta bực tức sau trận hòa của Arsenal",
-      "summary": "HLV Mikel Arteta yêu cầu các cầu thủ Arsenal nâng cao chất lượng thi đấu và cải thiện khả năng bảo vệ lợi thế dẫn bàn, sau trận hòa bét bảng Crystal Palace 1-1 ở vòng 17 Ngoại hạng Anh.",
-      "published": "Mon, 28 Dec 2026 06:29",
-      "url": "https://vnexpress.net/arteta-buc-tuc-sau-tran-hoa-cua-arsenal-5160815.html",
-      "translate_url": "https://vnexpress.net/arteta-buc-tuc-sau-tran-hoa-cua-arsenal-5160815.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Crystal Palace"
-      ],
-      "title_vi": "Arteta bực tức sau trận hòa của Arsenal",
-      "summary_vi": "HLV Mikel Arteta yêu cầu các cầu thủ Arsenal nâng cao chất lượng thi đấu và cải thiện khả năng bảo vệ lợi thế dẫn bàn, sau trận hòa bét bảng Crystal Palace 1-1 ở vòng 17 Ngoại hạng Anh."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -730,6 +711,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Chelsea latest: Joao Pedro avoids serious knee injury",
+      "summary": "",
+      "published": "Tue, 29 Dec 2026 12:19",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13025497%2Fchelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Chelsea"
+      ],
+      "title_vi": "Chelsea latest: Joao Pedro avoids serious knee injury",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Fulham latest: I am right man to turn things around, insists Arbeloa",
       "summary": "",
       "published": "Mon, 28 Dec 2026 12:00",
@@ -835,6 +833,23 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+      "summary": "The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debut. Continue reading...",
+      "published": "Tue, 29 Dec 2026 10:00",
+      "url": "https://www.theguardian.com/football/2026/dec/29/chukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Fchukwu-yohannes-best-young-players-2027-womens-world-cup-football",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Real Madrid"
+      ],
+      "title_vi": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+      "summary_vi": "The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debut. Continue reading..."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
       "summary": "Having initially defended his goalkeeper, Manchester City manager cannot allow his error-strewn run to continue Gianluigi Donnarumma’s dose of the goalkeeping yips throws up a series of questions. First, just who is Gerónimo Rulli, the backup Manchester City keeper in line to replace the Italian? Anyone asking may reco",
       "published": "Tue, 29 Dec 2026 08:00",
@@ -870,24 +885,6 @@
       ],
       "title_vi": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
       "summary_vi": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble. Arbeloa is clinging on to his job after nine league ga"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
-      "summary": "Former West Brom manager wanted as O’Neil’s successor He hopes to bring Martin Drury from Huddersfield as No 2 Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to r",
-      "published": "Mon, 28 Dec 2026 17:54",
-      "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F28%2Fipswich-carlos-corberan-advanced-talks-head-coach",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Ipswich Town"
-      ],
-      "title_vi": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
-      "summary_vi": "Former West Brom manager wanted as O’Neil’s successor He hopes to bring Martin Drury from Huddersfield as No 2 Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to r"
     },
     {
       "outlet": "The Guardian Football",
@@ -971,6 +968,24 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+      "summary": "Former West Brom manager wanted as O’Neil’s successor He hopes to bring Martin Drury from Huddersfield as No 2 Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to r",
+      "published": "Mon, 28 Dec 2026 17:54",
+      "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F28%2Fipswich-carlos-corberan-advanced-talks-head-coach",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Brentford",
+        "Ipswich Town"
+      ],
+      "title_vi": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+      "summary_vi": "Former West Brom manager wanted as O’Neil’s successor He hopes to bring Martin Drury from Huddersfield as No 2 Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to r"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
       "summary": "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more difficult competition. The goalkeepe",
       "published": "Mon, 28 Dec 2026 13:00",
@@ -1024,23 +1039,6 @@
       ],
       "title_vi": "João Pedro hits hat-trick but succumbs to injury again as Chelsea beat Coventry",
       "summary_vi": "For João Pedro, a hat-trick on his return to the Chelsea starting lineup was somewhat bittersweet. A couple of minutes after scoring his third of the game, the No 9 was grounded by a knee injury and required medical treatment before heading down the tunnel after a brief word with his manager, Xabi Alonso. The Brazilian"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
-      "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downwa",
-      "published": "Sat, 26 Dec 2026 17:52",
-      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F26%2Fchampionship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
-      "sentiment": -0.6,
-      "injury_alert": true,
-      "teams": [
-        "Wolves"
-      ],
-      "title_vi": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
-      "summary_vi": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downwa"
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
