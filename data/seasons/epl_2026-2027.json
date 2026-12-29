@@ -4,7 +4,7 @@
     "league_name": "English Premier League",
     "season": "2026-2027",
     "file": "epl_2026-2027.json",
-    "updated_at_utc": "2026-12-29T03:15:03Z",
+    "updated_at_utc": "2026-12-29T05:23:41Z",
     "sources": [
       "https://fixturedownload.com/feed/json/epl-2026",
       "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
@@ -7041,9 +7041,9 @@
         "away_red": null
       },
       "market_odds": {
-        "home": 4.4,
+        "home": 4.5,
         "draw": 3.55,
-        "away": 1.87,
+        "away": 1.833,
         "over25": 2.05,
         "under25": 1.769,
         "open_home": 4.7,
@@ -7086,9 +7086,9 @@
         "away_red": null
       },
       "market_odds": {
-        "home": 2.9,
+        "home": 3.15,
         "draw": 3.4,
-        "away": 2.45,
+        "away": 2.3,
         "over25": 1.833,
         "under25": 2.0,
         "open_home": 2.5,
@@ -7131,11 +7131,11 @@
         "away_red": null
       },
       "market_odds": {
-        "home": 5.0,
+        "home": 5.25,
         "draw": 4.3,
-        "away": 1.625,
+        "away": 1.606,
         "over25": 1.588,
-        "under25": 2.35,
+        "under25": 2.4,
         "open_home": 4.5,
         "open_draw": 4.0,
         "open_away": 1.667,
