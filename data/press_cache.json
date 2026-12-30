@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T14:41:20Z",
-  "updated_at_local": "30/12/2026 14:41:20",
+  "updated_at_utc": "2026-12-30T15:38:52Z",
+  "updated_at_local": "30/12/2026 15:38:52",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -890,6 +890,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Santos goalkeeper dies after boating accident",
+      "summary": "Brazilian club Santos have announced the death of goalkeeper Diogenes Vinicius da Silva following a boating accident.",
+      "published": "Wed, 30 Dec 2026 14:03",
+      "url": "https://www.skysports.com/football/news/12040/13628638/santos-goalkeeper-diogenes-vinicius-da-silva-dies-following-boating-accident-in-brazil",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628638%2Fsantos-goalkeeper-diogenes-vinicius-da-silva-dies-following-boating-accident-in-brazil",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Real Madrid"
+      ],
+      "title_vi": "Thủ môn của Santos qua đời sau tai nạn chèo thuyền",
+      "summary_vi": "Câu lạc bộ Santos của Brazil đã thông báo về cái chết của thủ môn Diogenes Vinicius da Silva sau một tai nạn chèo thuyền."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Papers: Everton and Man Utd keen on Stones",
       "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
       "published": "Tue, 29 Dec 2026 23:39",
@@ -957,23 +974,6 @@
       "summary_vi": "Tomas Soucek đánh dấu lần ra sân thứ 300 đầy phong độ cho West Ham bằng cách ghi hai bàn trong chiến thắng 3-0 trước đối thủ cùng hy vọng thăng hạng Southampton."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Cross and Greaves play out Ally Pally thriller!",
-      "summary": "Highlights from the fourth round of the World Darts Championship match between Beau Greaves and Rob Cross at Alexandra Palace.",
-      "published": "Tue, 29 Dec 2026 21:53",
-      "url": "https://www.skysports.com/watch/video/13628478/beau-greaves-vs-rob-cross-world-darts-championship-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13628478%2Fbeau-greaves-vs-rob-cross-world-darts-championship-highlights",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Crystal Palace"
-      ],
-      "title_vi": "Cross và Greaves diễn bộ phim kinh dị Ally Pally!",
-      "summary_vi": "Điểm nổi bật của vòng 4 trận đấu Giải vô địch phi tiêu thế giới giữa Beau Greaves và Rob Cross tại Cung điện Alexandra."
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
@@ -1014,7 +1014,7 @@
       "lang": "en",
       "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
       "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake p",
-      "published": "Wed, 30 Dec 2026 12:13",
+      "published": "Wed, 30 Dec 2026 14:36",
       "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Fworld%2F2026%2Fdec%2F30%2Fisrael-beitar-jerusalem-chants-fifa-complaint",
       "sentiment": 0.0,
