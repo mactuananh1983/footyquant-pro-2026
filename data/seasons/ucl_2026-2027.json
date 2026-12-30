@@ -4,7 +4,7 @@
     "league_name": "UEFA Champions League",
     "season": "2026-2027",
     "file": "ucl_2026-2027.json",
-    "updated_at_utc": "2026-12-30T04:44:27Z",
+    "updated_at_utc": "2026-12-30T05:42:35Z",
     "sources": [
       "https://fixturedownload.com/feed/json/champions-league-2026"
     ],
@@ -4514,11 +4514,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
+        "home": 3.8,
+        "draw": 4.0,
+        "away": 1.8,
         "over25": null,
-        "under25": null
+        "under25": null,
+        "open_home": 3.45,
+        "open_draw": 3.95,
+        "open_away": 1.909,
+        "provider": "DraftKings"
       }
     },
     {
@@ -4555,11 +4559,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
+        "home": 1.667,
+        "draw": 4.3,
+        "away": 4.3,
         "over25": null,
-        "under25": null
+        "under25": null,
+        "open_home": 1.645,
+        "open_draw": 4.4,
+        "open_away": 4.3,
+        "provider": "DraftKings"
       }
     },
     {
@@ -4596,11 +4604,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
+        "home": 1.111,
+        "draw": 10.0,
+        "away": 14.0,
         "over25": null,
-        "under25": null
+        "under25": null,
+        "open_home": 1.091,
+        "open_draw": 11.0,
+        "open_away": 16.0,
+        "provider": "DraftKings"
       }
     },
     {
@@ -4637,11 +4649,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
+        "home": 2.3,
+        "draw": 3.8,
+        "away": 2.7,
         "over25": null,
-        "under25": null
+        "under25": null,
+        "open_home": 2.2,
+        "open_draw": 3.85,
+        "open_away": 2.85,
+        "provider": "DraftKings"
       }
     },
     {
@@ -4678,11 +4694,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "over25": null,
-        "under25": null
+        "home": 2.0,
+        "draw": 3.7,
+        "away": 3.35,
+        "over25": 1.556,
+        "under25": 2.3,
+        "open_home": 1.952,
+        "open_draw": 3.75,
+        "open_away": 3.45,
+        "provider": "DraftKings"
       }
     },
     {
@@ -4719,11 +4739,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "over25": null,
-        "under25": null
+        "home": 1.541,
+        "draw": 4.4,
+        "away": 5.25,
+        "over25": 1.541,
+        "under25": 2.35,
+        "open_home": 1.571,
+        "open_draw": 4.4,
+        "open_away": 4.9,
+        "provider": "DraftKings"
       }
     },
     {
@@ -4760,11 +4784,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
+        "home": 1.125,
+        "draw": 8.5,
+        "away": 16.0,
         "over25": null,
-        "under25": null
+        "under25": null,
+        "open_home": 1.174,
+        "open_draw": 7.0,
+        "open_away": 13.0,
+        "provider": "DraftKings"
       }
     },
     {
@@ -4801,11 +4829,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
+        "home": 1.909,
+        "draw": 4.1,
+        "away": 3.25,
         "over25": null,
-        "under25": null
+        "under25": null,
+        "open_home": 1.909,
+        "open_draw": 4.1,
+        "open_away": 3.3,
+        "provider": "DraftKings"
       }
     },
     {
@@ -4842,11 +4874,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
+        "home": 4.0,
+        "draw": 4.1,
+        "away": 1.741,
         "over25": null,
-        "under25": null
+        "under25": null,
+        "open_home": 3.75,
+        "open_draw": 4.0,
+        "open_away": 1.8,
+        "provider": "DraftKings"
       }
     },
     {

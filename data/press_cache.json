@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T04:44:32Z",
-  "updated_at_local": "30/12/2026 04:44:32",
+  "updated_at_utc": "2026-12-30T05:42:40Z",
+  "updated_at_local": "30/12/2026 05:42:40",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,23 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Man Utd - 'Con tàu chở dầu' trong tay Pochettino",
+      "summary": "Đứng cuối bảng vào dịp Giáng sinh rồi thắng Nottingham 2-0 để thoát nhóm cầm đèn đỏ, Man Utd đang được Mauricio Pochettino chèo lái bằng những gì ông học ở lần trụ hạng đầu sự nghiệp HLV.",
+      "published": "Wed, 30 Dec 2026 11:53",
+      "url": "https://vnexpress.net/man-utd-con-tau-cho-dau-trong-tay-pochettino-5161552.html",
+      "translate_url": "https://vnexpress.net/man-utd-con-tau-cho-dau-trong-tay-pochettino-5161552.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Man Utd - 'Con tàu chở dầu' trong tay Pochettino",
+      "summary_vi": "Đứng cuối bảng vào dịp Giáng sinh rồi thắng Nottingham 2-0 để thoát nhóm cầm đèn đỏ, Man Utd đang được Mauricio Pochettino chèo lái bằng những gì ông học ở lần trụ hạng đầu sự nghiệp HLV."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -88,6 +105,23 @@
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
       "lang": "vi",
+      "title": "Pogba: 'Neville, Keane và Rooney đang hủy hoại cầu thủ Man Utd'",
+      "summary": "Tiền vệ Paul Pogba kêu gọi các huyền thoại Man Utd ngừng vùi dập đàn em trên truyền thông, khi CLB đang vật lộn trong cuộc chiến trụ hạng ở Ngoại hạng Anh.",
+      "published": "Wed, 30 Dec 2026 00:00",
+      "url": "https://vnexpress.net/pogba-neville-keane-va-rooney-dang-huy-hoai-cau-thu-man-utd-5161595.html",
+      "translate_url": "https://vnexpress.net/pogba-neville-keane-va-rooney-dang-huy-hoai-cau-thu-man-utd-5161595.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Pogba: 'Neville, Keane và Rooney đang hủy hoại cầu thủ Man Utd'",
+      "summary_vi": "Tiền vệ Paul Pogba kêu gọi các huyền thoại Man Utd ngừng vùi dập đàn em trên truyền thông, khi CLB đang vật lộn trong cuộc chiến trụ hạng ở Ngoại hạng Anh."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
       "title": "Man City lỡ cơ hội áp sát Arsenal ở Ngoại hạng Anh",
       "summary": "Man City hòa Everton 0-0 trong trận đấu sớm vòng 18 Ngoại hạng Anh tối 29/12, trong trận đấu thủ môn Gianluigi Donnarumma bị gạt khỏi đội hình xuất phát.",
       "published": "Wed, 30 Dec 2026 05:44",
@@ -102,23 +136,6 @@
       ],
       "title_vi": "Man City lỡ cơ hội áp sát Arsenal ở Ngoại hạng Anh",
       "summary_vi": "Man City hòa Everton 0-0 trong trận đấu sớm vòng 18 Ngoại hạng Anh tối 29/12, trong trận đấu thủ môn Gianluigi Donnarumma bị gạt khỏi đội hình xuất phát."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Pogba: 'Neville, Keane và Rooney đang hủy hoại cầu thủ Man Utd'",
-      "summary": "Tiền vệ Paul Pogba kêu gọi các huyền thoại Man Utd ngừng vùi dập đàn em trên truyền thông, khi CLB đang vật lộn trong cuộc chiến trụ hạng ở Ngoại hạng Anh.",
-      "published": "Wed, 30 Dec 2026 00:00",
-      "url": "https://vnexpress.net/pogba-neville-keane-va-rooney-dang-huy-hoai-cau-thu-man-utd-5161595.html",
-      "translate_url": "https://vnexpress.net/pogba-neville-keane-va-rooney-dang-huy-hoai-cau-thu-man-utd-5161595.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Pogba: 'Neville, Keane và Rooney đang hủy hoại cầu thủ Man Utd'",
-      "summary_vi": "Tiền vệ Paul Pogba kêu gọi các huyền thoại Man Utd ngừng vùi dập đàn em trên truyền thông, khi CLB đang vật lộn trong cuộc chiến trụ hạng ở Ngoại hạng Anh."
     },
     {
       "outlet": "VnExpress Thể Thao",
@@ -188,7 +205,7 @@
       "teams": [
         "Tottenham"
       ],
-      "title_vi": "Spurs đang tiến lên nhưng De Zerbi phải sửa chữa lỗ hổng rõ ràng của tiền đạo",
+      "title_vi": "Spurs đang tiến lên nhưng De Zerbi phải sửa chữa lỗ hổng tiền đạo rõ ràng",
       "summary_vi": "Phil McNulty, cây bút bóng đá trưởng cho biết, sự cải thiện rõ ràng của Tottenham Hotspur dưới thời Roberto de Zerbi có nguy cơ bị đình trệ trừ khi họ ký hợp đồng với một tiền đạo có năng lực vào tháng Giêng."
     },
     {
@@ -309,7 +326,7 @@
         "Hull City",
         "Leeds United"
       ],
-      "title_vi": "Ngôi sao năm sao Leeds đánh bại Hull để lọt vào top 4",
+      "title_vi": "Năm sao Leeds đánh bại Hull để vào top 4",
       "summary_vi": "Leeds United chấm dứt kỷ lục bất bại trên sân nhà của Hull City mùa này một cách ấn tượng khi đội khách giành chiến thắng 5-0 để lọt vào top 4 Premier League."
     },
     {
@@ -507,7 +524,7 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Gruev hú lên kết án Leeds thua trận tại Villa",
+      "title_vi": "Gruev hú lên lên án Leeds thua trận tại Villa",
       "summary_vi": "Bàn phản lưới nhà tai hại của Ilia Gruev giúp Aston Villa giành chiến thắng 2-0 trước Leeds United tại Villa Park, khi đội bóng của Unai Emery vượt qua đối thủ để giành vị trí thứ năm trên bảng xếp hạng Premier League."
     },
     {
@@ -867,7 +884,7 @@
         "West Ham"
       ],
       "title_vi": "Soucek sa thải West Ham để giành chiến thắng trước Southampton",
-      "summary_vi": "Tomas Soucek đánh dấu lần ra sân thứ 300 đầy phong độ cho West Ham bằng cách ghi hai bàn trong chiến thắng 3-0 trước đối thủ cùng hy vọng thăng hạng Southampton."
+      "summary_vi": "Tomas Soucek đánh dấu trận đấu thứ 300 đầy phong độ của mình ở West Ham bằng cách ghi hai bàn trong chiến thắng 3-0 trước đối thủ cùng hy vọng thăng hạng Southampton."
     },
     {
       "outlet": "Sky Sports Football",
@@ -937,7 +954,7 @@
         "Tottenham"
       ],
       "title_vi": "Marmoush ghi bàn nhưng Spurs hòa lãng phí với Brighton",
-      "summary_vi": "Omar Marmoush đã ghi bàn trong lần trở lại đội Spurs nhưng sau đó bỏ lỡ cơ hội trong trận hòa 1-1 thú vị với Brighton đang bay cao ở phía bắc London, trận đấu cũng chứng kiến ​​​​Pedro Porro sút trúng cột dọc khi chọc thủng lưới khung thành ở những phút cuối cùng."
+      "summary_vi": "Omar Marmoush đã ghi bàn trong lần trở lại đội Spurs nhưng sau đó bỏ lỡ cơ hội trong trận hòa 1-1 đầy thú vị với Brighton đang bay cao ở phía bắc London, trận đấu cũng chứng kiến ​​​​Pedro Porro sút trúng cột dọc khi chọc thủng lưới khung thành ở những phút cuối cùng."
     },
     {
       "outlet": "The Guardian Football",
@@ -994,7 +1011,7 @@
         "Tottenham"
       ],
       "title_vi": "Kostoulas kiếm điểm cho Brighton trước Tottenham sau khởi đầu nhanh chóng của Marmoush",
-      "summary_vi": "Dù đã tiến bộ dưới thời Roberto De Zerbi, Tottenham vẫn đang thiếu thứ gì đó. Bây giờ đã có bảy trận bất bại tại một sân vận động mà họ dường như bị nguyền rủa cho đến khi anh ấy đến vào cuối mùa giải trước và Spurs vẫn đang ở trong khoảng cách đáng kinh ngạc với top sáu. Tuy nhiên, sau khi sớm dẫn trước đối thủ cũ của mình"
+      "summary_vi": "Đối với tất cả những tiến bộ của họ dưới thời Roberto De Zerbi, Tottenham vẫn đang thiếu một thứ gì đó. Bây giờ đã có bảy trận bất bại tại một sân vận động mà họ dường như bị nguyền rủa cho đến khi anh ấy đến vào cuối mùa giải trước và Spurs vẫn đang ở trong khoảng cách đáng kinh ngạc với top sáu. Tuy nhiên, sau khi sớm dẫn trước đối thủ cũ của mình"
     },
     {
       "outlet": "The Guardian Football",
@@ -1011,7 +1028,7 @@
         "Man City"
       ],
       "title_vi": "Vòng chung kết: 10 người Burnley kết thúc 437 ngày chờ đợi chiến thắng trên sân nhà",
-      "summary_vi": "Chiến thắng của Clarets trên sân nhà vào năm 2026 ở thời điểm cuối cùng gặp Preston vẫn xếp cuối bảng dù đánh bại West Brom 6-0 Max Alleyne đã chấm dứt 437 ngày chờ đợi của Burnley cho một chiến thắng trên sân nhà khi họ vượt qua việc đội trưởng Josh Cullen bị đuổi khỏi sân để đánh bại Lincoln 1-0. Hậu vệ cho mượn của Manchester City, 21 tuổi, đã có chiếc xe đầu tiên"
+      "summary_vi": "Chiến thắng của Clarets trên sân nhà vào năm 2026 ở thời điểm cuối cùng gặp Preston vẫn xếp cuối bảng dù đánh bại West Brom 6-0 Max Alleyne đã chấm dứt 437 ngày chờ đợi của Burnley cho một chiến thắng trên sân nhà khi họ vượt qua việc đội trưởng Josh Cullen bị đuổi khỏi sân để đánh bại Lincoln 1-0. Hậu vệ cho mượn của Manchester City, 21 tuổi, đã có chiếc ô tô đầu tiên"
     },
     {
       "outlet": "The Guardian Football",
@@ -1050,7 +1067,7 @@
         "Bayer Leverkusen"
       ],
       "title_vi": "Wesley Fofana xin lỗi người hâm mộ Chelsea sau khi bị la ó trong cuộc phỏng vấn",
-      "summary_vi": "Hậu vệ thừa nhận bình luận của anh ấy là 'một sai lầm' 'Tôi cần phải nói lời xin lỗi với người hâm mộ, xin lỗi câu lạc bộ' Wesley Fofana đã xin lỗi người hâm mộ Chelsea trong một cuộc phỏng vấn, trong đó anh ấy dường như nói đùa về việc bỏ lỡ một quả phạt đền trong trận gặp Liverpool và tiết lộ rằng anh ấy gần như đã bỏ bóng đá trước khi người đại diện của anh ấy chỉ ra số tiền kiếm được là bao nhiêu."
+      "summary_vi": "Hậu vệ thừa nhận bình luận của anh ấy là 'một sai lầm' 'Tôi cần phải nói lời xin lỗi với người hâm mộ, xin lỗi câu lạc bộ' Wesley Fofana đã xin lỗi người hâm mộ Chelsea trong một cuộc phỏng vấn, trong đó anh ấy dường như nói đùa về việc đá hỏng quả phạt đền trong trận gặp Liverpool và tiết lộ rằng anh ấy gần như đã bỏ bóng đá trước khi người đại diện của anh ấy chỉ ra số tiền kiếm được là bao nhiêu."
     },
     {
       "outlet": "The Guardian Football",
@@ -1180,7 +1197,7 @@
         "Man Utd"
       ],
       "title_vi": "David Raya cảm thấy Premier League khó khăn hơn sau cú đánh mới nhất vào hàng phòng ngự danh hiệu của Arsenal",
-      "summary_vi": "David Raya nói rằng chức vô địch Premier League của Arsenal từ mùa giải trước không có giá trị gì trong sứ mệnh giành lại nó và cảm thấy đội của anh ấy phải thích nghi với một cuộc cạnh tranh ngày càng phát triển và khó khăn hơn. thủ môn"
+      "summary_vi": "David Raya nói rằng chức vô địch Premier League của Arsenal từ mùa giải trước không có giá trị gì trong sứ mệnh giành lại nó và cảm thấy đội của anh ấy phải thích nghi với một cuộc cạnh tranh ngày càng phát triển, khó khăn hơn. thủ môn"
     },
     {
       "outlet": "The Guardian Football",
@@ -1524,23 +1541,6 @@
       ],
       "title_vi": "Declan Rice phải gia nhập Real Madrid - Marko Arnautovic",
       "summary_vi": "Theo đồng đội cũ Marko Arnautovic, Declan Rice “cần tới” Real Madrid hoặc Barcelona."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Man United's January transfer window: Budget, needs and potential exits",
-      "summary": "Man United need to address a lot of issues in January's transfer window and with limited funds. Which signings are Pochettino & Co. targeting, and which players are set to move on?",
-      "published": "2026-12-29 14:28",
-      "url": "https://www.espn.com/soccer/story/_/id/50901619/man-united-january-transfers-signings-exits",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50901619%2Fman-united-january-transfers-signings-exits",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Kỳ chuyển nhượng tháng 1 của Man United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
-      "summary_vi": "Man United cần giải quyết rất nhiều vấn đề trong kỳ chuyển nhượng tháng Giêng và với nguồn kinh phí hạn hẹp. Pochettino & Co. đang nhắm đến những bản hợp đồng nào và cầu thủ nào sẽ tiếp tục?"
     }
   ]
 }
