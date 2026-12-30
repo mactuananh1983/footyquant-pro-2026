@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T03:42:20Z",
-  "updated_at_local": "30/12/2026 03:42:20",
+  "updated_at_utc": "2026-12-30T04:44:32Z",
+  "updated_at_local": "30/12/2026 04:44:32",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,41 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Cuộc trò chuyện giữa Ronaldo và Mbappe",
+      "summary": "Cậu bé từng dán kín ảnh Cristiano Ronaldo trên tường phòng ngủ nay ngồi cạnh thần tượng trên sân khấu Globe Soccer Awards ở Dubai, nghe anh kể về nỗi sợ trước một trận chung kết ở tuổi 41, về bàn thắng thứ 1.000 và về thứ anh muốn lấy nhất từ Kylian Mbappe.",
+      "published": "Wed, 30 Dec 2026 10:38",
+      "url": "https://vnexpress.net/cuoc-tro-chuyen-giua-ronaldo-va-mbappe-5161583.html",
+      "translate_url": "https://vnexpress.net/cuoc-tro-chuyen-giua-ronaldo-va-mbappe-5161583.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Real Madrid"
+      ],
+      "title_vi": "Cuộc trò chuyện giữa Ronaldo và Mbappe",
+      "summary_vi": "Cậu bé từng dán kín ảnh Cristiano Ronaldo trên tường phòng ngủ nay ngồi cạnh thần tượng trên sân khấu Globe Soccer Awards ở Dubai, nghe anh kể về nỗi sợ trước một trận chung kết ở tuổi 41, về bàn thắng thứ 1.000 và về thứ anh muốn lấy nhất từ Kylian Mbappe."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Hậu vệ Tottenham: 'Lần đầu thấy trọng tài tham gia đá phạt với đối thủ'",
+      "summary": "Hậu vệ Andy Robertson mỉa mai trọng tài Jarred Gillett tham gia phối hợp đá phạt cùng Brighton, trong trận Tottenham hòa 1-1 ở vòng 18 Ngoại hạng Anh tối 29/12.",
+      "published": "Wed, 30 Dec 2026 08:41",
+      "url": "https://vnexpress.net/hau-ve-tottenham-lan-dau-thay-trong-tai-tham-gia-da-phat-voi-doi-thu-5161671.html",
+      "translate_url": "https://vnexpress.net/hau-ve-tottenham-lan-dau-thay-trong-tai-tham-gia-da-phat-voi-doi-thu-5161671.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Brighton",
+        "Tottenham"
+      ],
+      "title_vi": "Hậu vệ Tottenham: 'Lần đầu thấy trọng tài tham gia đá phạt với đối thủ'",
+      "summary_vi": "Hậu vệ Andy Robertson mỉa mai trọng tài Jarred Gillett tham gia phối hợp đá phạt cùng Brighton, trong trận Tottenham hòa 1-1 ở vòng 18 Ngoại hạng Anh tối 29/12."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -53,20 +88,20 @@
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
       "lang": "vi",
-      "title": "Man City hụt hơi ở Ngoại hạng Anh sau khi loại Donnarumma",
-      "summary": "HLV Enzo Maresca gạt thủ môn Gianluigi Donnarumma khỏi đội hình xuất phát, khi Man City hòa Everton 0-0 ở Ngoại hạng Anh tối 29/12.",
+      "title": "Man City lỡ cơ hội áp sát Arsenal ở Ngoại hạng Anh",
+      "summary": "Man City hòa Everton 0-0 trong trận đấu sớm vòng 18 Ngoại hạng Anh tối 29/12, trong trận đấu thủ môn Gianluigi Donnarumma bị gạt khỏi đội hình xuất phát.",
       "published": "Wed, 30 Dec 2026 05:44",
-      "url": "https://vnexpress.net/man-city-hut-hoi-o-ngoai-hang-anh-sau-khi-loai-donnarumma-5161621.html",
-      "translate_url": "https://vnexpress.net/man-city-hut-hoi-o-ngoai-hang-anh-sau-khi-loai-donnarumma-5161621.html",
+      "url": "https://vnexpress.net/man-city-lo-co-hoi-ap-sat-arsenal-o-ngoai-hang-anh-5161621.html",
+      "translate_url": "https://vnexpress.net/man-city-lo-co-hoi-ap-sat-arsenal-o-ngoai-hang-anh-5161621.html",
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Chelsea",
+        "Arsenal",
         "Everton",
         "Man City"
       ],
-      "title_vi": "Man City hụt hơi ở Ngoại hạng Anh sau khi loại Donnarumma",
-      "summary_vi": "HLV Enzo Maresca gạt thủ môn Gianluigi Donnarumma khỏi đội hình xuất phát, khi Man City hòa Everton 0-0 ở Ngoại hạng Anh tối 29/12."
+      "title_vi": "Man City lỡ cơ hội áp sát Arsenal ở Ngoại hạng Anh",
+      "summary_vi": "Man City hòa Everton 0-0 trong trận đấu sớm vòng 18 Ngoại hạng Anh tối 29/12, trong trận đấu thủ môn Gianluigi Donnarumma bị gạt khỏi đội hình xuất phát."
     },
     {
       "outlet": "VnExpress Thể Thao",
@@ -84,24 +119,6 @@
       ],
       "title_vi": "Pogba: 'Neville, Keane và Rooney đang hủy hoại cầu thủ Man Utd'",
       "summary_vi": "Tiền vệ Paul Pogba kêu gọi các huyền thoại Man Utd ngừng vùi dập đàn em trên truyền thông, khi CLB đang vật lộn trong cuộc chiến trụ hạng ở Ngoại hạng Anh."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Hậu vệ Tottenham: 'Lần đầu thấy trọng tài tham gia đá phạt với đối thủ'",
-      "summary": "Hậu vệ Andy Robertson mỉa mai trọng tài Jarred Gillett tham gia phối hợp đá phạt cùng Brighton, trong trận Tottenham hòa 1-1 ở vòng 18 Ngoại hạng Anh tối 29/12.",
-      "published": "Wed, 30 Dec 2026 08:41",
-      "url": "https://vnexpress.net/hau-ve-tottenham-lan-dau-thay-trong-tai-tham-gia-da-phat-voi-doi-thu-5161671.html",
-      "translate_url": "https://vnexpress.net/hau-ve-tottenham-lan-dau-thay-trong-tai-tham-gia-da-phat-voi-doi-thu-5161671.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brighton",
-        "Tottenham"
-      ],
-      "title_vi": "Hậu vệ Tottenham: 'Lần đầu thấy trọng tài tham gia đá phạt với đối thủ'",
-      "summary_vi": "Hậu vệ Andy Robertson mỉa mai trọng tài Jarred Gillett tham gia phối hợp đá phạt cùng Brighton, trong trận Tottenham hòa 1-1 ở vòng 18 Ngoại hạng Anh tối 29/12."
     },
     {
       "outlet": "VnExpress Thể Thao",
@@ -154,7 +171,7 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Rulli biện minh cho cuộc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
+      "title_vi": "Rulli biện minh cho việc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
       "summary_vi": "Geronimo Rulli biện minh cho quyết định của huấn luyện viên Manchester City Enzo Maresca khi loại Gianluigi Donnarumma số một bằng cách giữ sạch lưới trong trận hòa không bàn thắng hôm thứ Ba với Everton."
     },
     {
@@ -292,7 +309,7 @@
         "Hull City",
         "Leeds United"
       ],
-      "title_vi": "Năm sao Leeds đánh bại Hull để vào top 4",
+      "title_vi": "Ngôi sao năm sao Leeds đánh bại Hull để lọt vào top 4",
       "summary_vi": "Leeds United chấm dứt kỷ lục bất bại trên sân nhà của Hull City mùa này một cách ấn tượng khi đội khách giành chiến thắng 5-0 để lọt vào top 4 Premier League."
     },
     {
@@ -850,7 +867,7 @@
         "West Ham"
       ],
       "title_vi": "Soucek sa thải West Ham để giành chiến thắng trước Southampton",
-      "summary_vi": "Tomas Soucek đánh dấu trận đấu thứ 300 đầy phong độ của mình ở West Ham bằng cách ghi hai bàn trong chiến thắng 3-0 trước đối thủ cùng hy vọng thăng hạng Southampton."
+      "summary_vi": "Tomas Soucek đánh dấu lần ra sân thứ 300 đầy phong độ cho West Ham bằng cách ghi hai bàn trong chiến thắng 3-0 trước đối thủ cùng hy vọng thăng hạng Southampton."
     },
     {
       "outlet": "Sky Sports Football",
@@ -977,7 +994,7 @@
         "Tottenham"
       ],
       "title_vi": "Kostoulas kiếm điểm cho Brighton trước Tottenham sau khởi đầu nhanh chóng của Marmoush",
-      "summary_vi": "Đối với tất cả những tiến bộ của họ dưới thời Roberto De Zerbi, Tottenham vẫn đang thiếu một thứ gì đó. Bây giờ đã có bảy trận bất bại tại một sân vận động mà họ dường như bị nguyền rủa cho đến khi anh ấy đến vào cuối mùa giải trước và Spurs vẫn đang ở trong khoảng cách đáng kinh ngạc với top sáu. Tuy nhiên, sau khi sớm dẫn trước đối thủ cũ của mình"
+      "summary_vi": "Dù đã tiến bộ dưới thời Roberto De Zerbi, Tottenham vẫn đang thiếu thứ gì đó. Bây giờ đã có bảy trận bất bại tại một sân vận động mà họ dường như bị nguyền rủa cho đến khi anh ấy đến vào cuối mùa giải trước và Spurs vẫn đang ở trong khoảng cách đáng kinh ngạc với top sáu. Tuy nhiên, sau khi sớm dẫn trước đối thủ cũ của mình"
     },
     {
       "outlet": "The Guardian Football",
@@ -994,7 +1011,7 @@
         "Man City"
       ],
       "title_vi": "Vòng chung kết: 10 người Burnley kết thúc 437 ngày chờ đợi chiến thắng trên sân nhà",
-      "summary_vi": "Chiến thắng của Clarets trên sân nhà vào năm 2026 ở thời điểm cuối cùng gặp Preston vẫn xếp cuối bảng dù đánh bại West Brom 6-0 Max Alleyne đã chấm dứt 437 ngày chờ đợi của Burnley cho một chiến thắng trên sân nhà khi họ vượt qua việc đội trưởng Josh Cullen bị đuổi khỏi sân để đánh bại Lincoln 1-0. Hậu vệ cho mượn của Manchester City, 21 tuổi, đã có chiếc ô tô đầu tiên"
+      "summary_vi": "Chiến thắng của Clarets trên sân nhà vào năm 2026 ở thời điểm cuối cùng gặp Preston vẫn xếp cuối bảng dù đánh bại West Brom 6-0 Max Alleyne đã chấm dứt 437 ngày chờ đợi của Burnley cho một chiến thắng trên sân nhà khi họ vượt qua việc đội trưởng Josh Cullen bị đuổi khỏi sân để đánh bại Lincoln 1-0. Hậu vệ cho mượn của Manchester City, 21 tuổi, đã có chiếc xe đầu tiên"
     },
     {
       "outlet": "The Guardian Football",
@@ -1033,7 +1050,7 @@
         "Bayer Leverkusen"
       ],
       "title_vi": "Wesley Fofana xin lỗi người hâm mộ Chelsea sau khi bị la ó trong cuộc phỏng vấn",
-      "summary_vi": "Hậu vệ thừa nhận bình luận của anh ấy là 'một sai lầm' 'Tôi cần phải nói lời xin lỗi với người hâm mộ, xin lỗi câu lạc bộ' Wesley Fofana đã xin lỗi người hâm mộ Chelsea trong một cuộc phỏng vấn, trong đó anh ấy dường như nói đùa về việc đá hỏng quả phạt đền trong trận gặp Liverpool và tiết lộ rằng anh ấy gần như đã bỏ bóng đá trước khi người đại diện của anh ấy chỉ ra số tiền kiếm được là bao nhiêu."
+      "summary_vi": "Hậu vệ thừa nhận bình luận của anh ấy là 'một sai lầm' 'Tôi cần phải nói lời xin lỗi với người hâm mộ, xin lỗi câu lạc bộ' Wesley Fofana đã xin lỗi người hâm mộ Chelsea trong một cuộc phỏng vấn, trong đó anh ấy dường như nói đùa về việc bỏ lỡ một quả phạt đền trong trận gặp Liverpool và tiết lộ rằng anh ấy gần như đã bỏ bóng đá trước khi người đại diện của anh ấy chỉ ra số tiền kiếm được là bao nhiêu."
     },
     {
       "outlet": "The Guardian Football",
@@ -1163,7 +1180,7 @@
         "Man Utd"
       ],
       "title_vi": "David Raya cảm thấy Premier League khó khăn hơn sau cú đánh mới nhất vào hàng phòng ngự danh hiệu của Arsenal",
-      "summary_vi": "David Raya nói rằng chức vô địch Premier League của Arsenal từ mùa giải trước không có giá trị gì trong sứ mệnh giành lại nó và cảm thấy đội của anh ấy phải thích nghi với một cuộc cạnh tranh ngày càng phát triển, khó khăn hơn. thủ môn"
+      "summary_vi": "David Raya nói rằng chức vô địch Premier League của Arsenal từ mùa giải trước không có giá trị gì trong sứ mệnh giành lại nó và cảm thấy đội của anh ấy phải thích nghi với một cuộc cạnh tranh ngày càng phát triển và khó khăn hơn. thủ môn"
     },
     {
       "outlet": "The Guardian Football",
@@ -1182,7 +1199,7 @@
         "Man City",
         "Man Utd"
       ],
-      "title_vi": "Tiếng kêu của Donnarumma khiến Maresca bất đắc dĩ không còn lựa chọn nào khác ngoài hành động | John Brewin",
+      "title_vi": "Tiếng kêu của Donnarumma khiến Maresca miễn cưỡng không còn lựa chọn nào khác ngoài hành động | John Brewin",
       "summary_vi": "Ban đầu đã bảo vệ thủ môn của mình, huấn luyện viên Manchester City không thể cho phép pha chạy chỗ đầy lỗi của anh ấy tiếp tục khiến thủ môn Gianluigi Donnarumma phải đối mặt với một loạt câu hỏi. Đầu tiên, Gerónimo Rulli, thủ môn dự bị của Manchester City sẽ thay thế thủ môn người Ý là ai? Ai hỏi có thể reco"
     },
     {
@@ -1237,7 +1254,7 @@
         "Tottenham"
       ],
       "title_vi": "Hislop: Lẽ ra Spurs phải chuẩn bị sẵn sàng cho quả đá phạt nhanh của Brighton",
-      "summary_vi": "Shaka Hislop cho rằng Tottenham lẽ ra nên chuẩn bị cho quả đá phạt của Brighton, cho rằng đội đáng lẽ phải xử lý tình huống này tốt hơn."
+      "summary_vi": "Shaka Hislop cho rằng Tottenham đáng lẽ phải chuẩn bị cho quả đá phạt của Brighton, cho rằng đội đáng lẽ phải xử lý tình huống này tốt hơn."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1256,7 +1273,7 @@
         "Man City"
       ],
       "title_vi": "Donnarumma ngồi dự bị khi người thay thế Rulli tỏa sáng trong trận hòa Man City trước Everton",
-      "summary_vi": "Huấn luyện viên của Manchester City, Enzo Maresca cho biết Gerónimo Rulli đã khiến ông gặp khó khăn trong việc lựa chọn sau khi gây ấn tượng thay cho Gianluigi Donnarumma trong trận hòa hôm thứ Ba với Everton."
+      "summary_vi": "Huấn luyện viên của Manchester City, Enzo Maresca cho biết Gerónimo Rulli đã khiến ông gặp khó khăn trong việc lựa chọn sau khi gây ấn tượng khi thay Gianluigi Donnarumma trong trận hòa hôm thứ Ba với Everton."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1523,24 +1540,7 @@
         "Man Utd"
       ],
       "title_vi": "Kỳ chuyển nhượng tháng 1 của Man United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
-      "summary_vi": "Man United cần giải quyết rất nhiều vấn đề trong kỳ chuyển nhượng tháng Giêng và với nguồn kinh phí hạn chế. Pochettino & Co. đang nhắm đến những bản hợp đồng nào và cầu thủ nào sẽ tiếp tục?"
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Arsenal's Mikel Arteta: Premier League 'more difficult now for creative players'",
-      "summary": "Arsenal boss Mikel Arteta has said the Premier League is more unforgiving for attacking players than in the past.",
-      "published": "2026-12-29 07:00",
-      "url": "https://www.espn.com/soccer/story/_/id/50899944/arsenal-mikel-arteta-premier-league-latest",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50899944%2Farsenal-mikel-arteta-premier-league-latest",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Mikel Arteta của Arsenal: Premier League 'bây giờ khó khăn hơn đối với những cầu thủ sáng tạo'",
-      "summary_vi": "Huấn luyện viên của Arsenal, Mikel Arteta cho biết Premier League không tha thứ cho các cầu thủ tấn công hơn trước."
+      "summary_vi": "Man United cần giải quyết rất nhiều vấn đề trong kỳ chuyển nhượng tháng Giêng và với nguồn kinh phí hạn hẹp. Pochettino & Co. đang nhắm đến những bản hợp đồng nào và cầu thủ nào sẽ tiếp tục?"
     }
   ]
 }
