@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T20:32:01Z",
-  "updated_at_local": "30/12/2026 20:32:01",
+  "updated_at_utc": "2026-12-30T21:29:01Z",
+  "updated_at_local": "30/12/2026 21:29:01",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -277,7 +277,7 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Rulli biện minh cho cuộc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
+      "title_vi": "Rulli biện minh cho việc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
       "summary_vi": "Geronimo Rulli biện minh cho quyết định của huấn luyện viên Manchester City Enzo Maresca khi loại Gianluigi Donnarumma số một bằng cách giữ sạch lưới trong trận hòa không bàn thắng hôm thứ Ba với Everton."
     },
     {
@@ -332,23 +332,6 @@
       ],
       "title_vi": "Arsenal phải sử dụng 'tài năng đặc biệt' Dowman - Arteta",
       "summary_vi": "HLV Mikel Arteta của Arsenal cho biết cầu thủ tuổi teen Max Dowman là một \"tài năng đặc biệt\" mà Pháo thủ \"cần sử dụng\" trong nỗ lực bảo vệ chức vô địch Premier League."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
-      "summary": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month.",
-      "published": "Tue, 29 Dec 2026 14:17",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc90kkgz05eg3o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea"
-      ],
-      "title_vi": "'Sai lầm khi giữ im lặng' - Fofana xin lỗi fan Chelsea",
-      "summary_vi": "Hậu vệ Wesley Fofana của Chelsea xin lỗi người hâm mộ, nói rằng việc giữ im lặng là một \"sai lầm khi giữ im lặng\" sau cuộc phỏng vấn gây tranh cãi với một YouTuber vào tháng trước."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -676,6 +659,24 @@
       "summary_vi": "Bàn gỡ hòa muộn đầy kịch tính của Kevin Danso giúp Sunderland lội ngược dòng sau khi bị dẫn trước hai bàn để giành một điểm quan trọng trước đối thủ xuống hạng Premier League Crystal Palace tại Sân vận động Ánh sáng."
     },
     {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Forest withstand nervy finish to earn win over Everton",
+      "summary": "Liam Delap gets on the scoresheet as Nottingham Forest hang on to claim a deserved 2-1 win over Everton at the City Ground to move five points clear of the Premier League relegation zone.",
+      "published": "Sun, 20 Dec 2026 20:30",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqn7088ev33eo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcqn7088ev33eo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Forest chống chọi căng thẳng để giành chiến thắng trước Everton",
+      "summary_vi": "Liam Delap ghi bàn khi Nottingham Forest tiếp tục giành chiến thắng xứng đáng 2-1 trước Everton tại City Ground để bỏ xa khu vực xuống hạng Premier League 5 điểm."
+    },
+    {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
       "tier": "Tier 1 • Châu Âu",
       "lang": "en",
@@ -877,7 +878,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Tzolis gives Arsenal lead at Fulham LIVE!",
+      "title": "Arsenal hold on for slender win at Fulham as pressure builds on Arbeloa LIVE!",
       "summary": "",
       "published": "Wed, 30 Dec 2026 17:30",
       "url": "https://www.skysports.com/football/fulham-vs-arsenal/live/559618",
@@ -888,7 +889,7 @@
         "Arsenal",
         "Fulham"
       ],
-      "title_vi": "Tzolis giúp Arsenal dẫn trước Fulham LIVE!",
+      "title_vi": "Arsenal giữ vững chiến thắng nhẹ nhàng trước Fulham khi áp lực đè nặng lên Arbeloa LIVE!",
       "summary_vi": ""
     },
     {
@@ -912,25 +913,25 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Palmer misses big early chance for Chelsea at Ipswich LIVE!",
+      "title": "Another set piece, another Caicedo goal as Blues double lead at Ipswich LIVE!",
       "summary": "",
       "published": "Wed, 30 Dec 2026 18:00",
       "url": "https://www.skysports.com/football/ipswich-town-vs-chelsea/live/559620",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fipswich-town-vs-chelsea%2Flive%2F559620",
-      "sentiment": -1.0,
-      "injury_alert": true,
+      "sentiment": 0.0,
+      "injury_alert": false,
       "teams": [
         "Chelsea",
         "Ipswich Town"
       ],
-      "title_vi": "Palmer bỏ lỡ cơ hội sớm cho Chelsea tại Ipswich LIVE!",
+      "title_vi": "Một tình huống cố định khác, một bàn thắng khác của Caicedo khi The Blues dẫn trước kép tại Ipswich LIVE!",
       "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Aston Villa vs Liverpool LIVE!",
+      "title": "Nyoni halves Liverpool's deficit against 10-man Villa LIVE!",
       "summary": "",
       "published": "Wed, 30 Dec 2026 18:45",
       "url": "https://www.skysports.com/football/aston-villa-vs-liverpool/live/559614",
@@ -941,7 +942,7 @@
         "Aston Villa",
         "Liverpool"
       ],
-      "title_vi": "TRỰC TIẾP Aston Villa vs Liverpool!",
+      "title_vi": "Nyoni giảm một nửa mức thâm hụt của Liverpool trước Villa 10 người TRỰC TIẾP!",
       "summary_vi": ""
     },
     {
@@ -965,25 +966,25 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Barnes at double for dominant Newcastle against Forest LIVE!",
+      "title": "Burn sent off for Newcastle after Forest comeback to level up LIVE!",
       "summary": "",
       "published": "Wed, 30 Dec 2026 18:16",
       "url": "https://www.skysports.com/football/newcastle-united-vs-nottingham-forest/live/559622",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnewcastle-united-vs-nottingham-forest%2Flive%2F559622",
-      "sentiment": 0.5,
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
         "Newcastle",
         "Nott'm Forest"
       ],
-      "title_vi": "Barnes lập cú đúp giúp Newcastle thống trị trước Forest LIVE!",
+      "title_vi": "Burn bị đuổi khỏi sân đến Newcastle sau khi Forest lội ngược dòng để thăng hạng TRỰC TIẾP!",
       "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Thiago penalty restores Brentford's lead at Coventry LIVE!",
+      "title": "Brentford beat 10-man Coventry LIVE!",
       "summary": "",
       "published": "Wed, 30 Dec 2026 18:00",
       "url": "https://www.skysports.com/football/coventry-city-vs-brentford/live/559615",
@@ -994,32 +995,32 @@
         "Brentford",
         "Coventry"
       ],
-      "title_vi": "Quả phạt đền của Thiago khôi phục lại vị trí dẫn đầu cho Brentford tại Coventry LIVE!",
+      "title_vi": "Brentford đánh bại Coventry 10 người TRỰC TIẾP!",
       "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Man Utd lead Sunderland but Fernandes misses penalty LIVE!",
+      "title": "Man Utd beat Sunderland to move further clear of relegation zone LIVE!",
       "summary": "",
       "published": "Wed, 30 Dec 2026 18:00",
       "url": "https://www.skysports.com/football/manchester-united-vs-sunderland/live/559621",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fmanchester-united-vs-sunderland%2Flive%2F559621",
-      "sentiment": -1.0,
-      "injury_alert": true,
+      "sentiment": 0.0,
+      "injury_alert": false,
       "teams": [
         "Man Utd",
         "Sunderland"
       ],
-      "title_vi": "Man Utd dẫn trước Sunderland nhưng Fernandes đá hỏng quả phạt đền TRỰC TIẾP!",
+      "title_vi": "Man Utd đánh bại Sunderland để tiến xa hơn khỏi khu vực xuống hạng TRỰC TIẾP!",
       "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Henderson denies Rayan twice to keep Palace vs Bournemouth goalless LIVE!",
+      "title": "Kluivert doubles Bournemouth's lead at Palace with penalty LIVE!",
       "summary": "",
       "published": "Wed, 30 Dec 2026 17:59",
       "url": "https://www.skysports.com/football/crystal-palace-vs-bournemouth/live/559616",
@@ -1030,7 +1031,7 @@
         "Bournemouth",
         "Crystal Palace"
       ],
-      "title_vi": "Henderson từ chối Rayan hai lần để giữ cho Palace vs Bournemouth TRỰC TIẾP không bàn thắng!",
+      "title_vi": "Kluivert nhân đôi cách biệt cho Bournemouth tại Palace bằng quả phạt đền TRỰC TIẾP!",
       "summary_vi": ""
     },
     {
@@ -1039,7 +1040,7 @@
       "lang": "en",
       "title": "Manchester United v Sunderland, Fulham v Arsenal, and more: Premier League – live",
       "summary": "⚽️ Premier League match updates | Aston Villa v Liverpool ⚽️ Live scores | Latest table | Top scorers | And mail Barry Thomas Frank believes Crystal Palace’s fighting spirit will be crucial to their chances of avoiding relegation and is delighted that some of his “big players” such as Adam Wharton have raised their gam",
-      "published": "Wed, 30 Dec 2026 20:23",
+      "published": "Wed, 30 Dec 2026 21:14",
       "url": "https://www.theguardian.com/football/live/2026/dec/30/manchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F30%2Fmanchester-united-v-sunderland-fulham-v-arsenal-and-more-premier-league-live",
       "sentiment": 0.5,
@@ -1063,7 +1064,7 @@
       "lang": "en",
       "title": "Aston Villa v Liverpool: Premier League – live",
       "summary": "⚽️ Premier League updates from Villa Park | Clockwatch ⚽️ Live scores | Latest table | Top scorers | And email Scott Today’s pre-match postbag is bursting at the seams with an email. “The 7-2 was a dark time. Almost hard to remember that Villa followed it up with a 5-0. Disgusting behaviour. As exciting as these games ",
-      "published": "Wed, 30 Dec 2026 20:25",
+      "published": "Wed, 30 Dec 2026 21:13",
       "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2026%2Fdec%2F30%2Faston-villa-v-liverpool-premier-league-live-score-updates",
       "sentiment": 0.5,
@@ -1092,7 +1093,7 @@
         "Everton",
         "Man Utd"
       ],
-      "title_vi": "Những cầu thủ bị truy nã của châu Âu: 10 mục tiêu chuyển nhượng cần để mắt tới trong kỳ chuyển nhượng tháng 1",
+      "title_vi": "Những cầu thủ bị truy nã của châu Âu: 10 mục tiêu chuyển nhượng cần để mắt trong kỳ chuyển nhượng tháng 1",
       "summary_vi": "Một cầu thủ chạy cánh đã ghi 20 bàn mùa này và là đội trưởng trẻ nhất của Feyenoord trong danh sách của chúng tôi Kỳ chuyển nhượng nam: tất cả các thương vụ từ 5 giải đấu hàng đầu châu Âu Tiền đạo 24 tuổi không giấu giếm ý định chuyển đến Anh trước Giáng sinh khi anh mô tả Premier League là “một mùa giải ngoạn mục”."
     },
     {
@@ -1111,7 +1112,7 @@
         "West Ham"
       ],
       "title_vi": "Aaron Ramsey xác nhận là HLV trưởng của Bristol City cùng câu lạc bộ trong cuộc chiến trụ hạng",
-      "summary_vi": "Cựu tiền vệ Arsenal gia nhập câu lạc bộ Oxford United Championship mà không có chiến thắng nào kể từ ngày 31 tháng 10, Aaron Ramsey được giao nhiệm vụ duy trì vị thế vô địch của Bristol City sau khi được bổ nhiệm làm HLV trưởng của họ theo hợp đồng ba năm rưỡi. Trận đấu đầu tiên của anh ấy sẽ diễn ra trên sân nhà trước West Ham vào thứ Sáu. lông mày"
+      "summary_vi": "Cựu tiền vệ Arsenal gia nhập câu lạc bộ Oxford United Championship mà không giành được chiến thắng nào kể từ ngày 31 tháng 10, Aaron Ramsey được giao nhiệm vụ duy trì vị thế vô địch của Bristol City sau khi được bổ nhiệm làm HLV trưởng của họ theo hợp đồng 3 năm rưỡi. Trận đấu đầu tiên của anh ấy sẽ diễn ra trên sân nhà trước West Ham vào thứ Sáu. lông mày"
     },
     {
       "outlet": "The Guardian Football",
@@ -1306,7 +1307,7 @@
         "Tottenham"
       ],
       "title_vi": "Kostoulas kiếm điểm cho Brighton trước Tottenham sau khởi đầu nhanh chóng của Marmoush",
-      "summary_vi": "Đối với tất cả những tiến bộ của họ dưới thời Roberto De Zerbi, Tottenham vẫn đang thiếu một thứ gì đó. Bây giờ đã có bảy trận bất bại tại một sân vận động mà họ dường như bị nguyền rủa cho đến khi anh ấy đến vào cuối mùa giải trước và Spurs vẫn đang ở trong khoảng cách đáng kinh ngạc với top sáu. Tuy nhiên, sau khi sớm dẫn trước đối thủ cũ của mình"
+      "summary_vi": "Dù đã tiến bộ dưới thời Roberto De Zerbi, Tottenham vẫn đang thiếu thứ gì đó. Bây giờ đã có bảy trận bất bại tại một sân vận động mà họ dường như bị nguyền rủa cho đến khi anh ấy đến vào cuối mùa giải trước và Spurs vẫn đang ở trong khoảng cách đáng kinh ngạc với top sáu. Tuy nhiên, sau khi sớm dẫn trước đối thủ cũ của mình"
     },
     {
       "outlet": "The Guardian Football",
@@ -1323,7 +1324,7 @@
         "Man City"
       ],
       "title_vi": "Vòng chung kết: 10 người Burnley kết thúc 437 ngày chờ đợi chiến thắng trên sân nhà",
-      "summary_vi": "Chiến thắng của Clarets trên sân nhà vào năm 2026 ở thời điểm cuối cùng gặp Preston vẫn xếp cuối bảng dù đánh bại West Brom 6-0 Max Alleyne đã chấm dứt 437 ngày chờ đợi của Burnley cho một chiến thắng trên sân nhà khi họ vượt qua việc đội trưởng Josh Cullen bị đuổi khỏi sân để đánh bại Lincoln 1-0. Hậu vệ cho mượn của Manchester City, 21 tuổi, đã có chiếc ô tô đầu tiên"
+      "summary_vi": "Chiến thắng của Clarets trên sân nhà vào năm 2026 ở thời điểm cuối cùng gặp Preston vẫn xếp cuối bảng dù đánh bại West Brom 6-0 Max Alleyne đã chấm dứt 437 ngày chờ đợi của Burnley cho một chiến thắng trên sân nhà khi họ vượt qua việc đội trưởng Josh Cullen bị đuổi khỏi sân để đánh bại Lincoln 1-0. Hậu vệ cho mượn của Manchester City, 21 tuổi, đã có chiếc xe đầu tiên"
     },
     {
       "outlet": "The Guardian Football",
@@ -1346,9 +1347,9 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "Premier League live updates: Manchester United, Arsenal both lead",
+      "title": "Premier League live updates: Man United lead, Villa strike twice vs. Liverpool",
       "summary": "Manchester United host Sunderland, Arsenal visit Fulham, and Liverpool travel to Aston Villa on the final day of Premier League action in 2026.",
-      "published": "2026-12-30 20:29",
+      "published": "2026-12-30 21:03",
       "url": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50902353%2Fpremier-league-live-updates-manchester-united-arsenal",
       "sentiment": 0.0,
@@ -1361,7 +1362,7 @@
         "Man Utd",
         "Sunderland"
       ],
-      "title_vi": "Cập nhật trực tiếp Ngoại hạng Anh: Manchester United, Arsenal đều dẫn đầu",
+      "title_vi": "Cập nhật trực tiếp Ngoại hạng Anh: Man United dẫn trước, Villa lập cú đúp trước Liverpool",
       "summary_vi": "Manchester United tiếp đón Sunderland, Arsenal tới thăm Fulham và Liverpool tới Aston Villa vào ngày cuối cùng của Ngoại Hạng Anh năm 2026."
     },
     {
@@ -1465,7 +1466,7 @@
         "Man Utd"
       ],
       "title_vi": "Wayne Rooney: Marcus Rashford không muốn ở Man United, ký hợp đồng với Ivan Toney",
-      "summary_vi": "Wayne Rooney cho biết anh không tin Marcus Rashford “muốn ở” Manchester United và xác định Ivan Toney là bản hợp đồng lý tưởng vào tháng Giêng."
+      "summary_vi": "Wayne Rooney cho biết anh không tin Marcus Rashford \"muốn ở\" Manchester United và xác định Ivan Toney là bản hợp đồng lý tưởng vào tháng Giêng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1519,7 +1520,7 @@
         "Tottenham"
       ],
       "title_vi": "Hislop: Lẽ ra Spurs phải chuẩn bị sẵn sàng cho quả đá phạt nhanh của Brighton",
-      "summary_vi": "Shaka Hislop cho rằng Tottenham lẽ ra nên chuẩn bị cho quả đá phạt của Brighton, cho rằng đội đáng lẽ phải xử lý tình huống này tốt hơn."
+      "summary_vi": "Shaka Hislop cho rằng Tottenham đáng lẽ phải chuẩn bị cho quả đá phạt của Brighton, cho rằng đội đáng lẽ phải xử lý tình huống này tốt hơn."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1538,7 +1539,7 @@
         "Man City"
       ],
       "title_vi": "Donnarumma ngồi dự bị khi người thay thế Rulli tỏa sáng trong trận hòa Man City trước Everton",
-      "summary_vi": "Huấn luyện viên của Manchester City, Enzo Maresca cho biết Gerónimo Rulli đã khiến ông gặp khó khăn trong việc lựa chọn sau khi gây ấn tượng thay cho Gianluigi Donnarumma trong trận hòa hôm thứ Ba với Everton."
+      "summary_vi": "Huấn luyện viên của Manchester City, Enzo Maresca cho biết Gerónimo Rulli đã khiến ông gặp khó khăn trong việc lựa chọn sau khi gây ấn tượng khi thay Gianluigi Donnarumma trong trận hòa hôm thứ Ba với Everton."
     }
   ]
 }
