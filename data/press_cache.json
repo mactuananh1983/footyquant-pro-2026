@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T08:46:07Z",
-  "updated_at_local": "30/12/2026 08:46:07",
+  "updated_at_utc": "2026-12-30T09:39:52Z",
+  "updated_at_local": "30/12/2026 09:39:52",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,23 +13,6 @@
   ],
   "total_articles": 85,
   "articles": [
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Man Utd không giữ nguyên bộ tứ vệ suốt 21 trận",
-      "summary": "Là đội giữ sạch lưới trễ nhất trong bốn hạng đấu cao nhất nước Anh, Man Utd cần Mauricio Pochettino sớm chốt được hàng thủ tối ưu.",
-      "published": "Wed, 30 Dec 2026 14:22",
-      "url": "https://vnexpress.net/man-utd-khong-giu-nguyen-bo-tu-ve-suot-21-tran-5161620.html",
-      "translate_url": "https://vnexpress.net/man-utd-khong-giu-nguyen-bo-tu-ve-suot-21-tran-5161620.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Man Utd không giữ nguyên bộ tứ vệ suốt 21 trận",
-      "summary_vi": "Là đội giữ sạch lưới trễ nhất trong bốn hạng đấu cao nhất nước Anh, Man Utd cần Mauricio Pochettino sớm chốt được hàng thủ tối ưu."
-    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -98,6 +81,23 @@
       ],
       "title_vi": "Sự thật đằng sau tin đồn Vinicius tới Barca",
       "summary_vi": "Từ những bất ổn có thật của Vinicius tại Real, báo Mundo Deportivo dựng nên một thương vụ chuyển nhượng khó tin nhân ngày \"Cá tháng Tư\" của Tây Ban Nha."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Man Utd không giữ nguyên bộ tứ vệ suốt 21 trận",
+      "summary": "Là đội giữ sạch lưới trễ nhất trong bốn hạng đấu cao nhất nước Anh, Man Utd cần Mauricio Pochettino sớm chốt được hàng thủ tối ưu.",
+      "published": "Wed, 30 Dec 2026 14:22",
+      "url": "https://vnexpress.net/man-utd-khong-giu-nguyen-bo-tu-ve-suot-21-tran-5161620.html",
+      "translate_url": "https://vnexpress.net/man-utd-khong-giu-nguyen-bo-tu-ve-suot-21-tran-5161620.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Man Utd không giữ nguyên bộ tứ vệ suốt 21 trận",
+      "summary_vi": "Là đội giữ sạch lưới trễ nhất trong bốn hạng đấu cao nhất nước Anh, Man Utd cần Mauricio Pochettino sớm chốt được hàng thủ tối ưu."
     },
     {
       "outlet": "VnExpress Thể Thao",
@@ -223,7 +223,7 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Rulli biện minh cho cuộc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
+      "title_vi": "Rulli biện minh cho việc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
       "summary_vi": "Geronimo Rulli biện minh cho quyết định của huấn luyện viên Manchester City Enzo Maresca khi loại Gianluigi Donnarumma số một bằng cách giữ sạch lưới trong trận hòa không bàn thắng hôm thứ Ba với Everton."
     },
     {
@@ -240,7 +240,7 @@
       "teams": [
         "Tottenham"
       ],
-      "title_vi": "Spurs đang tiến lên nhưng De Zerbi phải sửa chữa lỗ hổng rõ ràng của tiền đạo",
+      "title_vi": "Spurs đang tiến lên nhưng De Zerbi phải sửa chữa lỗ hổng tiền đạo rõ ràng",
       "summary_vi": "Phil McNulty, cây bút bóng đá trưởng cho biết, sự cải thiện rõ ràng của Tottenham Hotspur dưới thời Roberto de Zerbi có nguy cơ bị đình trệ trừ khi họ ký hợp đồng với một tiền đạo có năng lực vào tháng Giêng."
     },
     {
@@ -362,7 +362,7 @@
         "Hull City",
         "Leeds United"
       ],
-      "title_vi": "Năm sao Leeds đánh bại Hull để vào top 4",
+      "title_vi": "Năm sao Leeds đánh bại Hull để lọt vào top 4",
       "summary_vi": "Leeds United chấm dứt kỷ lục bất bại trên sân nhà của Hull City mùa này một cách ấn tượng khi đội khách giành chiến thắng 5-0 để lọt vào top 4 Premier League."
     },
     {
@@ -560,7 +560,7 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Gruev hú lên kết án Leeds thua trận tại Villa",
+      "title_vi": "Gruev hú lên lên án Leeds thua trận tại Villa",
       "summary_vi": "Bàn phản lưới nhà tai hại của Ilia Gruev giúp Aston Villa giành chiến thắng 2-0 trước Leeds United tại Villa Park, khi đội bóng của Unai Emery vượt qua đối thủ để giành vị trí thứ năm trên bảng xếp hạng Premier League."
     },
     {
@@ -1315,7 +1315,7 @@
         "Tottenham"
       ],
       "title_vi": "Hislop: Lẽ ra Spurs phải chuẩn bị sẵn sàng cho quả đá phạt nhanh của Brighton",
-      "summary_vi": "Shaka Hislop cho rằng Tottenham lẽ ra nên chuẩn bị cho quả đá phạt của Brighton, cho rằng đội đáng lẽ phải xử lý tình huống này tốt hơn."
+      "summary_vi": "Shaka Hislop cho rằng Tottenham đáng lẽ phải chuẩn bị cho quả đá phạt của Brighton, cho rằng đội đáng lẽ phải xử lý tình huống này tốt hơn."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1334,7 +1334,7 @@
         "Man City"
       ],
       "title_vi": "Donnarumma ngồi dự bị khi người thay thế Rulli tỏa sáng trong trận hòa Man City trước Everton",
-      "summary_vi": "Huấn luyện viên của Manchester City, Enzo Maresca cho biết Gerónimo Rulli đã khiến ông gặp khó khăn trong việc lựa chọn sau khi gây ấn tượng thay cho Gianluigi Donnarumma trong trận hòa hôm thứ Ba với Everton."
+      "summary_vi": "Huấn luyện viên của Manchester City, Enzo Maresca cho biết Gerónimo Rulli đã khiến ông gặp khó khăn trong việc lựa chọn sau khi gây ấn tượng khi thay Gianluigi Donnarumma trong trận hòa hôm thứ Ba với Everton."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
