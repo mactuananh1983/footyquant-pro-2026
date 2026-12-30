@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T00:00:54Z",
-  "updated_at_local": "30/12/2026 00:00:54",
+  "updated_at_utc": "2026-12-30T01:34:28Z",
+  "updated_at_local": "30/12/2026 01:34:28",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -136,7 +136,7 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Rulli biện minh cho việc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
+      "title_vi": "Rulli biện minh cho cuộc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
       "summary_vi": "Geronimo Rulli biện minh cho quyết định của huấn luyện viên Manchester City Enzo Maresca khi loại Gianluigi Donnarumma số một bằng cách giữ sạch lưới trong trận hòa không bàn thắng hôm thứ Ba với Everton."
     },
     {
@@ -274,7 +274,7 @@
         "Hull City",
         "Leeds United"
       ],
-      "title_vi": "Ngôi sao năm sao Leeds đánh bại Hull để lọt vào top 4",
+      "title_vi": "Năm sao Leeds đánh bại Hull để vào top 4",
       "summary_vi": "Leeds United chấm dứt kỷ lục bất bại trên sân nhà của Hull City mùa này một cách ấn tượng khi đội khách giành chiến thắng 5-0 để lọt vào top 4 Premier League."
     },
     {
@@ -832,7 +832,7 @@
         "West Ham"
       ],
       "title_vi": "Soucek sa thải West Ham để giành chiến thắng trước Southampton",
-      "summary_vi": "Tomas Soucek đánh dấu lần ra sân thứ 300 đầy phong độ cho West Ham bằng cách ghi hai bàn trong chiến thắng 3-0 trước đối thủ cùng hy vọng thăng hạng Southampton."
+      "summary_vi": "Tomas Soucek đánh dấu trận đấu thứ 300 đầy phong độ của mình ở West Ham bằng cách ghi hai bàn trong chiến thắng 3-0 trước đối thủ cùng hy vọng thăng hạng Southampton."
     },
     {
       "outlet": "Sky Sports Football",
@@ -905,23 +905,6 @@
       "summary_vi": "Omar Marmoush đã ghi bàn trong lần trở lại đội Spurs nhưng sau đó bỏ lỡ cơ hội trong trận hòa 1-1 thú vị với Brighton đang bay cao ở phía bắc London, trận đấu cũng chứng kiến ​​​​Pedro Porro sút trúng cột dọc khi chọc thủng lưới khung thành ở những phút cuối cùng."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "World Darts Championship schedule: Humphries headlines Wednesday's action",
-      "summary": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the Alexandra Palace on Sky Sports Darts .",
-      "published": "Tue, 29 Dec 2026 23:14",
-      "url": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fdarts%2Fnews%2F12040%2F13622245%2Fworld-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Crystal Palace"
-      ],
-      "title_vi": "Lịch thi đấu Giải vô địch phi tiêu thế giới: Humphries dẫn đầu hành động vào thứ Tư",
-      "summary_vi": "Lịch thi đấu, kết quả và lịch thi đấu hàng ngày mới nhất tại Giải vô địch phi tiêu thế giới 2026/27, trực tiếp từ Cung điện Alexandra trên Sky Sports Darts."
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
@@ -976,7 +959,7 @@
         "Tottenham"
       ],
       "title_vi": "Kostoulas kiếm điểm cho Brighton trước Tottenham sau khởi đầu nhanh chóng của Marmoush",
-      "summary_vi": "Dù đã tiến bộ dưới thời Roberto De Zerbi, Tottenham vẫn đang thiếu thứ gì đó. Bây giờ đã có bảy trận bất bại tại một sân vận động mà họ dường như bị nguyền rủa cho đến khi anh ấy đến vào cuối mùa giải trước và Spurs vẫn đang ở trong khoảng cách đáng kinh ngạc với top sáu. Tuy nhiên, sau khi sớm dẫn trước đối thủ cũ của mình"
+      "summary_vi": "Đối với tất cả những tiến bộ của họ dưới thời Roberto De Zerbi, Tottenham vẫn đang thiếu một thứ gì đó. Bây giờ đã có bảy trận bất bại tại một sân vận động mà họ dường như bị nguyền rủa cho đến khi anh ấy đến vào cuối mùa giải trước và Spurs vẫn đang ở trong khoảng cách đáng kinh ngạc với top sáu. Tuy nhiên, sau khi sớm dẫn trước đối thủ cũ của mình"
     },
     {
       "outlet": "The Guardian Football",
@@ -993,7 +976,7 @@
         "Man City"
       ],
       "title_vi": "Vòng chung kết: 10 người Burnley kết thúc 437 ngày chờ đợi chiến thắng trên sân nhà",
-      "summary_vi": "Chiến thắng của Clarets trên sân nhà vào năm 2026 ở thời điểm cuối cùng gặp Preston vẫn xếp cuối bảng dù đánh bại West Brom 6-0 Max Alleyne đã chấm dứt 437 ngày chờ đợi của Burnley cho một chiến thắng trên sân nhà khi họ vượt qua việc đội trưởng Josh Cullen bị đuổi khỏi sân để đánh bại Lincoln 1-0. Hậu vệ cho mượn của Manchester City, 21 tuổi, đã có chiếc xe đầu tiên"
+      "summary_vi": "Chiến thắng của Clarets trên sân nhà vào năm 2026 ở thời điểm cuối cùng gặp Preston vẫn xếp cuối bảng dù đánh bại West Brom 6-0 Max Alleyne đã chấm dứt 437 ngày chờ đợi của Burnley cho một chiến thắng trên sân nhà khi họ vượt qua việc đội trưởng Josh Cullen bị đuổi khỏi sân để đánh bại Lincoln 1-0. Hậu vệ cho mượn của Manchester City, 21 tuổi, đã có chiếc ô tô đầu tiên"
     },
     {
       "outlet": "The Guardian Football",
@@ -1032,7 +1015,7 @@
         "Bayer Leverkusen"
       ],
       "title_vi": "Wesley Fofana xin lỗi người hâm mộ Chelsea sau khi bị la ó trong cuộc phỏng vấn",
-      "summary_vi": "Hậu vệ thừa nhận bình luận của anh ấy là 'một sai lầm' 'Tôi cần phải nói lời xin lỗi với người hâm mộ, xin lỗi câu lạc bộ' Wesley Fofana đã xin lỗi người hâm mộ Chelsea trong một cuộc phỏng vấn, trong đó anh ấy dường như nói đùa về việc bỏ lỡ một quả phạt đền trong trận gặp Liverpool và tiết lộ rằng anh ấy gần như đã bỏ bóng đá trước khi người đại diện của anh ấy chỉ ra số tiền kiếm được là bao nhiêu."
+      "summary_vi": "Hậu vệ thừa nhận bình luận của anh ấy là 'một sai lầm' 'Tôi cần phải nói lời xin lỗi với người hâm mộ, xin lỗi câu lạc bộ' Wesley Fofana đã xin lỗi người hâm mộ Chelsea trong một cuộc phỏng vấn, trong đó anh ấy dường như nói đùa về việc đá hỏng quả phạt đền trong trận gặp Liverpool và tiết lộ rằng anh ấy gần như đã bỏ bóng đá trước khi người đại diện của anh ấy chỉ ra số tiền kiếm được là bao nhiêu."
     },
     {
       "outlet": "The Guardian Football",
@@ -1162,7 +1145,7 @@
         "Man Utd"
       ],
       "title_vi": "David Raya cảm thấy Premier League khó khăn hơn sau cú đánh mới nhất vào hàng phòng ngự danh hiệu của Arsenal",
-      "summary_vi": "David Raya nói rằng chức vô địch Premier League của Arsenal từ mùa giải trước không có giá trị gì trong sứ mệnh giành lại nó và cảm thấy đội của anh ấy phải thích nghi với một cuộc cạnh tranh ngày càng phát triển và khó khăn hơn. thủ môn"
+      "summary_vi": "David Raya nói rằng chức vô địch Premier League của Arsenal từ mùa giải trước không có giá trị gì trong sứ mệnh giành lại nó và cảm thấy đội của anh ấy phải thích nghi với một cuộc cạnh tranh ngày càng phát triển, khó khăn hơn. thủ môn"
     },
     {
       "outlet": "The Guardian Football",
@@ -1181,7 +1164,7 @@
         "Man City",
         "Man Utd"
       ],
-      "title_vi": "Tiếng kêu của Donnarumma khiến Maresca miễn cưỡng không còn lựa chọn nào khác ngoài hành động | John Brewin",
+      "title_vi": "Tiếng kêu của Donnarumma khiến Maresca bất đắc dĩ không còn lựa chọn nào khác ngoài hành động | John Brewin",
       "summary_vi": "Ban đầu đã bảo vệ thủ môn của mình, huấn luyện viên Manchester City không thể cho phép pha chạy chỗ đầy lỗi của anh ấy tiếp tục khiến thủ môn Gianluigi Donnarumma phải đối mặt với một loạt câu hỏi. Đầu tiên, Gerónimo Rulli, thủ môn dự bị của Manchester City sẽ thay thế thủ môn người Ý là ai? Ai hỏi có thể reco"
     },
     {
@@ -1190,7 +1173,7 @@
       "lang": "en",
       "title": "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
       "summary": "With Manchester City's future uncertain, Enzo Maresca may have to get more from his squad to sustain a title challenge without January signings.",
-      "published": "2026-12-29 23:39",
+      "published": "2026-12-30 01:12",
       "url": "https://www.espn.com/soccer/story/_/id/50913390/manchester-city-enzo-maresca-transfers",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50913390%2Fmanchester-city-enzo-maresca-transfers",
       "sentiment": -1.0,
@@ -1236,7 +1219,7 @@
         "Tottenham"
       ],
       "title_vi": "Hislop: Lẽ ra Spurs phải chuẩn bị sẵn sàng cho quả đá phạt nhanh của Brighton",
-      "summary_vi": "Shaka Hislop cho rằng Tottenham đáng lẽ phải chuẩn bị cho quả đá phạt của Brighton, cho rằng đội đáng lẽ phải xử lý tình huống này tốt hơn."
+      "summary_vi": "Shaka Hislop cho rằng Tottenham lẽ ra nên chuẩn bị cho quả đá phạt của Brighton, cho rằng đội đáng lẽ phải xử lý tình huống này tốt hơn."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1255,7 +1238,7 @@
         "Man City"
       ],
       "title_vi": "Donnarumma ngồi dự bị khi người thay thế Rulli tỏa sáng trong trận hòa Man City trước Everton",
-      "summary_vi": "Huấn luyện viên của Manchester City, Enzo Maresca cho biết Gerónimo Rulli đã khiến ông gặp khó khăn trong việc lựa chọn sau khi gây ấn tượng khi thay Gianluigi Donnarumma trong trận hòa hôm thứ Ba với Everton."
+      "summary_vi": "Huấn luyện viên của Manchester City, Enzo Maresca cho biết Gerónimo Rulli đã khiến ông gặp khó khăn trong việc lựa chọn sau khi gây ấn tượng thay cho Gianluigi Donnarumma trong trận hòa hôm thứ Ba với Everton."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1299,7 +1282,7 @@
       "lang": "en",
       "title": "Roberto De Zerbi: I 'love' Omar Marmoush's reaction to public dressing down",
       "summary": "Roberto De Zerbi loved the reaction of Tottenham forward Omar Marmoush after his public dressing down, but was critical of referee Jared Gillett following Tuesday's 1-1 draw at home to Brighton.",
-      "published": "2026-12-29 23:15",
+      "published": "2026-12-30 00:06",
       "url": "https://www.espn.com/soccer/story/_/id/50913810/tottenham-omar-marmoush-roberto-de-zerbi",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50913810%2Ftottenham-omar-marmoush-roberto-de-zerbi",
       "sentiment": 0.5,
@@ -1522,7 +1505,7 @@
         "Man Utd"
       ],
       "title_vi": "Kỳ chuyển nhượng tháng 1 của Man United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
-      "summary_vi": "Man United cần giải quyết rất nhiều vấn đề trong kỳ chuyển nhượng tháng Giêng và với nguồn kinh phí hạn hẹp. Pochettino & Co. đang nhắm đến những bản hợp đồng nào và cầu thủ nào sẽ tiếp tục?"
+      "summary_vi": "Man United cần giải quyết rất nhiều vấn đề trong kỳ chuyển nhượng tháng Giêng và với nguồn kinh phí hạn chế. Pochettino & Co. đang nhắm đến những bản hợp đồng nào và cầu thủ nào sẽ tiếp tục?"
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1540,6 +1523,23 @@
       ],
       "title_vi": "Mikel Arteta của Arsenal: Premier League 'bây giờ khó khăn hơn đối với những cầu thủ sáng tạo'",
       "summary_vi": "Huấn luyện viên của Arsenal, Mikel Arteta cho biết Premier League không tha thứ cho các cầu thủ tấn công hơn trước."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Olley: Don't rule out Rashford leaving Man United in January",
+      "summary": "James Olley debates Marcus Rashford's future at Manchester United ahead of the January transfer window.",
+      "published": "2026-12-28 23:08",
+      "url": "https://www.espn.com/video/clip/_/id/50904294/rule-rashford-leaving-man-united-january",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50904294%2Frule-rashford-leaving-man-united-january",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Olley: Không loại trừ khả năng Rashford sẽ rời Man United vào tháng 1",
+      "summary_vi": "James Olley tranh luận về tương lai của Marcus Rashford tại Manchester United trước kỳ chuyển nhượng tháng Giêng."
     }
   ]
 }
