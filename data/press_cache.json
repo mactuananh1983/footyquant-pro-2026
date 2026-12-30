@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T06:47:01Z",
-  "updated_at_local": "30/12/2026 06:47:01",
+  "updated_at_utc": "2026-12-30T07:56:30Z",
+  "updated_at_local": "30/12/2026 07:56:30",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,40 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Man Utd không giữ nguyên bộ tứ vệ suốt 21 trận",
+      "summary": "Là đội giữ sạch lưới trễ nhất trong bốn hạng đấu cao nhất nước Anh, Man Utd cần Mauricio Pochettino sớm chốt được hàng thủ tối ưu.",
+      "published": "Wed, 30 Dec 2026 14:22",
+      "url": "https://vnexpress.net/man-utd-khong-giu-nguyen-bo-tu-ve-suot-21-tran-5161620.html",
+      "translate_url": "https://vnexpress.net/man-utd-khong-giu-nguyen-bo-tu-ve-suot-21-tran-5161620.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Man Utd không giữ nguyên bộ tứ vệ suốt 21 trận",
+      "summary_vi": "Là đội giữ sạch lưới trễ nhất trong bốn hạng đấu cao nhất nước Anh, Man Utd cần Mauricio Pochettino sớm chốt được hàng thủ tối ưu."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Pochettino né xem bảng điểm Ngoại hạng Anh",
+      "summary": "HHLV Mauricio Pochettino tiết lộ ông tránh nhìn bảng điểm Ngoại hạng Anh trong nhiều tuần qua để tập trung giúp Man Utd cải thiện phong độ.",
+      "published": "Wed, 30 Dec 2026 14:01",
+      "url": "https://vnexpress.net/pochettino-ne-xem-bang-diem-ngoai-hang-anh-5161622.html",
+      "translate_url": "https://vnexpress.net/pochettino-ne-xem-bang-diem-ngoai-hang-anh-5161622.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Pochettino né xem bảng điểm Ngoại hạng Anh",
+      "summary_vi": "HHLV Mauricio Pochettino tiết lộ ông tránh nhìn bảng điểm Ngoại hạng Anh trong nhiều tuần qua để tập trung giúp Man Utd cải thiện phong độ."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -212,17 +246,18 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
-      "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+      "title": "Leeds fans dreaming of Europe after hammering Hull to reach top four",
       "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
       "published": "Tue, 29 Dec 2026 23:12",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcqrkkn8jzlgpo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
+      "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
+        "Hull City",
         "Leeds United"
       ],
-      "title_vi": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+      "title_vi": "Leeds fans dreaming of Europe after hammering Hull to reach top four",
       "summary_vi": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002."
     },
     {
@@ -315,7 +350,7 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
-      "title": "Five star Leeds thrash Hull to move into top four",
+      "title": "Five-star Leeds thrash Hull to move into top four",
       "summary": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four.",
       "published": "Tue, 29 Dec 2026 22:29",
       "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
@@ -326,7 +361,7 @@
         "Hull City",
         "Leeds United"
       ],
-      "title_vi": "Five star Leeds thrash Hull to move into top four",
+      "title_vi": "Five-star Leeds thrash Hull to move into top four",
       "summary_vi": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four."
     },
     {
@@ -919,42 +954,6 @@
       ],
       "title_vi": "Millwall hit back to beat Portsmouth in thriller",
       "summary_vi": "Two late goals from Tairyk Arconte completed a dramatic comeback as Millwall stunned Portsmouth 4-2 in a thrilling Championship clash at The Den."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Rulli earns Man City draw with Everton after replacing Donnarumma",
-      "summary": "Everton were the better team as they drew 0-0 with a lacklustre Manchester City side who had Geronimo Rulli to thank for the point having replaced Gianluigi Donnarumma.",
-      "published": "Tue, 29 Dec 2026 22:15",
-      "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Feverton-vs-manchester-city%2Freport%2F559617",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Man City"
-      ],
-      "title_vi": "Rulli earns Man City draw with Everton after replacing Donnarumma",
-      "summary_vi": "Everton were the better team as they drew 0-0 with a lacklustre Manchester City side who had Geronimo Rulli to thank for the point having replaced Gianluigi Donnarumma."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Marmoush scores but wasteful Spurs draw with Brighton",
-      "summary": "Omar Marmoush scored on his return to the Spurs side but then missed a sitter in an entertaining 1-1 draw with high-flying Brighton in north London, which also saw Pedro Porro strike a post when clean through on goal in the final minutes.",
-      "published": "Tue, 29 Dec 2026 21:30",
-      "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Ftottenham-hotspur-vs-brighton-and-hove-albion%2Freport%2F559623",
-      "sentiment": 0.0,
-      "injury_alert": true,
-      "teams": [
-        "Brighton",
-        "Tottenham"
-      ],
-      "title_vi": "Marmoush scores but wasteful Spurs draw with Brighton",
-      "summary_vi": "Omar Marmoush scored on his return to the Spurs side but then missed a sitter in an entertaining 1-1 draw with high-flying Brighton in north London, which also saw Pedro Porro strike a post when clean through on goal in the final minutes."
     },
     {
       "outlet": "The Guardian Football",
