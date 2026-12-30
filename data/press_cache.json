@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T12:35:35Z",
-  "updated_at_local": "30/12/2026 12:35:35",
+  "updated_at_utc": "2026-12-30T13:48:39Z",
+  "updated_at_local": "30/12/2026 13:48:39",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -51,23 +51,6 @@
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
       "lang": "vi",
-      "title": "Cuộc trò chuyện giữa Ronaldo và Mbappe",
-      "summary": "Cậu bé từng dán kín ảnh Cristiano Ronaldo trên tường phòng ngủ nay ngồi cạnh thần tượng trên sân khấu Globe Soccer Awards ở Dubai, nghe anh kể về nỗi sợ trước một trận chung kết ở tuổi 41, về bàn thắng thứ 1.000 và về thứ anh muốn lấy nhất từ Kylian Mbappe.",
-      "published": "Wed, 30 Dec 2026 10:38",
-      "url": "https://vnexpress.net/cuoc-tro-chuyen-giua-ronaldo-va-mbappe-5161583.html",
-      "translate_url": "https://vnexpress.net/cuoc-tro-chuyen-giua-ronaldo-va-mbappe-5161583.html",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Real Madrid"
-      ],
-      "title_vi": "Cuộc trò chuyện giữa Ronaldo và Mbappe",
-      "summary_vi": "Cậu bé từng dán kín ảnh Cristiano Ronaldo trên tường phòng ngủ nay ngồi cạnh thần tượng trên sân khấu Globe Soccer Awards ở Dubai, nghe anh kể về nỗi sợ trước một trận chung kết ở tuổi 41, về bàn thắng thứ 1.000 và về thứ anh muốn lấy nhất từ Kylian Mbappe."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
       "title": "Sự thật đằng sau tin đồn Vinicius tới Barca",
       "summary": "Từ những bất ổn có thật của Vinicius tại Real, báo Mundo Deportivo dựng nên một thương vụ chuyển nhượng khó tin nhân ngày \"Cá tháng Tư\" của Tây Ban Nha.",
       "published": "Wed, 30 Dec 2026 14:42",
@@ -98,6 +81,23 @@
       ],
       "title_vi": "Man Utd không giữ nguyên bộ tứ vệ suốt 21 trận",
       "summary_vi": "Là đội giữ sạch lưới trễ nhất trong bốn hạng đấu cao nhất nước Anh, Man Utd cần Mauricio Pochettino sớm chốt được hàng thủ tối ưu."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Cuộc trò chuyện giữa Ronaldo và Mbappe",
+      "summary": "Cậu bé từng dán kín ảnh Cristiano Ronaldo trên tường phòng ngủ nay ngồi cạnh thần tượng trên sân khấu Globe Soccer Awards ở Dubai, nghe anh kể về nỗi sợ trước một trận chung kết ở tuổi 41, về bàn thắng thứ 1.000 và về thứ anh muốn lấy nhất từ Kylian Mbappe.",
+      "published": "Wed, 30 Dec 2026 10:38",
+      "url": "https://vnexpress.net/cuoc-tro-chuyen-giua-ronaldo-va-mbappe-5161583.html",
+      "translate_url": "https://vnexpress.net/cuoc-tro-chuyen-giua-ronaldo-va-mbappe-5161583.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Real Madrid"
+      ],
+      "title_vi": "Cuộc trò chuyện giữa Ronaldo và Mbappe",
+      "summary_vi": "Cậu bé từng dán kín ảnh Cristiano Ronaldo trên tường phòng ngủ nay ngồi cạnh thần tượng trên sân khấu Globe Soccer Awards ở Dubai, nghe anh kể về nỗi sợ trước một trận chung kết ở tuổi 41, về bàn thắng thứ 1.000 và về thứ anh muốn lấy nhất từ Kylian Mbappe."
     },
     {
       "outlet": "VnExpress Thể Thao",
@@ -856,6 +856,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Hull latest: Jakirovic hoping returning trio can boost Tigers",
+      "summary": "",
+      "published": "Wed, 30 Dec 2026 13:00",
+      "url": "https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13548674%2Fhull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Hull City"
+      ],
+      "title_vi": "Hull mới nhất: Jakirovic hy vọng bộ ba trở lại có thể thúc đẩy Tigers",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Brighton latest: Hurzeler happy with 'incredible' set-piece prowess",
       "summary": "",
       "published": "Wed, 30 Dec 2026 12:00",
@@ -960,18 +977,53 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "The birth of Match of the Day: how the BBC’s gamechanger bred an audience of armchair fans",
-      "summary": "A new book explores how a TV show broadened football’s appeal single-handed, just in time for England to win the World Cup In 1964, the BBC launched a new channel. BBC2 was created with a remit to offer greater experimentation, supported by a better-quality picture with cameras using the European 625-line UHF format. T",
-      "published": "Wed, 30 Dec 2026 10:00",
-      "url": "https://www.theguardian.com/football/2026/dec/30/match-of-the-day-extract-football-look-away-now",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fmatch-of-the-day-extract-football-look-away-now",
+      "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
+      "summary": "A forward who has hit 30 goals this season and Feyenoord’s youngest captain feature on our list Men’s transfer window: all the deals from Europe’s top five leagues The 24-year-old forward made no secret of his interest in moving to England before Christmas when he described the Premier League as “a spectacular league –",
+      "published": "Wed, 30 Dec 2026 13:04",
+      "url": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Ftransfer-targets-january-window-europe",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Man Utd"
+      ],
+      "title_vi": "Những cầu thủ bị truy nã của châu Âu: 10 mục tiêu chuyển nhượng cần để mắt trong kỳ chuyển nhượng tháng 1",
+      "summary_vi": "Một tiền đạo đã ghi 30 bàn mùa này và là đội trưởng trẻ nhất của Feyenoord trong danh sách của chúng tôi Kỳ chuyển nhượng nam: tất cả các thương vụ từ 5 giải đấu hàng đầu châu Âu Tiền đạo 24 tuổi không giấu giếm ý định chuyển đến Anh trước Giáng sinh khi anh mô tả Premier League là “một giải đấu ngoạn mục –"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
+      "summary": "25-year-old dies with young son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state, ‌local authorities and the ​club said on ⁠Wednesday. He ​was 25. The accident near ⁠",
+      "published": "Wed, 30 Dec 2026 12:51",
+      "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fsantos-goalkeeper-diogenes-boat-accident-brazil",
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Napoli"
+        "Real Madrid"
       ],
-      "title_vi": "Sự ra đời của Trận đấu trong ngày: cách người thay đổi cuộc chơi của BBC thu hút khán giả là những người hâm mộ ghế bành",
-      "summary_vi": "Một cuốn sách mới khám phá cách một chương trình truyền hình tự mình mở rộng sức hấp dẫn của bóng đá, đúng lúc đội tuyển Anh vô địch World Cup. Năm 1964, BBC ra mắt một kênh mới. BBC2 được tạo ra với mục đích cung cấp nhiều thử nghiệm hơn, được hỗ trợ bởi hình ảnh chất lượng tốt hơn với các máy ảnh sử dụng định dạng UHF 625 dòng của Châu Âu. T"
+      "title_vi": "Thủ môn của Santos Diógenes được tìm thấy đã chết sau thảm kịch thuyền gia đình ở Brazil",
+      "summary_vi": "Thủ môn của Santos ⁠Diógenes được phát hiện đã chết sau một tai nạn chèo thuyền ngoài khơi bờ biển bang Rio de Janeiro của Brazil, chính quyền địa phương và câu lạc bộ cho biết vào thứ Tư. Anh ấy 25 tuổi. Vụ tai nạn gần ⁠"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+      "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake p",
+      "published": "Wed, 30 Dec 2026 12:13",
+      "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Fworld%2F2026%2Fdec%2F30%2Fisrael-beitar-jerusalem-chants-fifa-complaint",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa"
+      ],
+      "title_vi": "Các nhà lập pháp Ả Rập Israel phàn nàn với FIFA về những lời ca tụng phân biệt chủng tộc tại trận đấu Beitar Jerusalem",
+      "summary_vi": "Danh sách chung kêu gọi điều tra các sự kiện trong trận đấu với Bnei Sakhnin và việc Liên đoàn bóng đá Israel không hành động chống lại sự kích động chống người Ả Rập Các nhà lập pháp người Ả Rập Israel đã chính thức khiếu nại lên cơ quan quản lý bóng đá quốc tế, Fifa, sau khi một trận đấu ở Jerusalem bị hủy hoại bởi những lời tụng kinh phân biệt chủng tộc và việc trưng bày một tấm bảng giả."
     },
     {
       "outlet": "The Guardian Football",
@@ -1011,6 +1063,23 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "The birth of Match of the Day: how the BBC’s gamechanger bred an audience of armchair fans",
+      "summary": "A new book explores how a TV show broadened football’s appeal single-handed, just in time for England to win the World Cup In 1964, the BBC launched a new channel. BBC2 was created with a remit to offer greater experimentation, supported by a better-quality picture with cameras using the European 625-line UHF format. T",
+      "published": "Wed, 30 Dec 2026 10:00",
+      "url": "https://www.theguardian.com/football/2026/dec/30/match-of-the-day-extract-football-look-away-now",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fmatch-of-the-day-extract-football-look-away-now",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Napoli"
+      ],
+      "title_vi": "Sự ra đời của Trận đấu trong ngày: cách người thay đổi cuộc chơi của BBC thu hút khán giả là những người hâm mộ ghế bành",
+      "summary_vi": "Một cuốn sách mới khám phá cách một chương trình truyền hình tự mình mở rộng sức hấp dẫn của bóng đá, đúng lúc đội tuyển Anh vô địch World Cup. Năm 1964, BBC ra mắt một kênh mới. BBC2 được tạo ra với mục đích cung cấp nhiều thử nghiệm hơn, được hỗ trợ bởi hình ảnh chất lượng tốt hơn với các máy ảnh sử dụng định dạng UHF 625 dòng của Châu Âu. T"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Manchester City drop Donnarumma then two points at improved Everton",
       "summary": "Enzo Maresca lamented Manchester City’s toils against an Everton team that “were great defensively” and their inability to close the gap on Arsenal, but there was solace in his biggest call of a demanding night at Hill Dickinson Stadium. Gianluigi Donnarumma looked on from the bench as his replacement, Gerónimo Rulli, ",
       "published": "Tue, 29 Dec 2026 22:22",
@@ -1026,42 +1095,6 @@
       ],
       "title_vi": "Manchester City đánh rơi Donnarumma rồi hai điểm trước Everton đã tiến bộ hơn",
       "summary_vi": "Enzo Maresca than thở về nỗ lực của Manchester City trước một đội Everton “phòng ngự rất tốt” và việc họ không thể thu hẹp khoảng cách với Arsenal, nhưng có một niềm an ủi trong cuộc gọi lớn nhất của anh ấy trong một đêm đầy khó khăn tại Sân vận động Hill Dickinson. Gianluigi Donnarumma vào sân thay anh, Gerónimo Rulli, từ băng ghế dự bị."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
-      "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake p",
-      "published": "Wed, 30 Dec 2026 12:13",
-      "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Fworld%2F2026%2Fdec%2F30%2Fisrael-beitar-jerusalem-chants-fifa-complaint",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa"
-      ],
-      "title_vi": "Các nhà lập pháp Ả Rập Israel phàn nàn với FIFA về những lời ca tụng phân biệt chủng tộc tại trận đấu Beitar Jerusalem",
-      "summary_vi": "Danh sách chung kêu gọi điều tra các sự kiện trong trận đấu với Bnei Sakhnin và việc Liên đoàn bóng đá Israel không hành động chống lại sự kích động chống người Ả Rập Các nhà lập pháp người Ả Rập Israel đã chính thức khiếu nại lên cơ quan quản lý bóng đá quốc tế, Fifa, sau khi một trận đấu ở Jerusalem bị hủy hoại bởi những lời tụng kinh phân biệt chủng tộc và việc trưng bày một tấm bảng giả."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
-      "summary": "Dominic Calvert-Lewin sprinted over to the away fans to celebrate instigating his side’s march to fourth in what could turn out to be a memorable few months for Leeds. It was all too easy against a Hull team unable to compete on any level as their unbeaten home record was ended in style. Leeds are sitting in the Champi",
-      "published": "Tue, 29 Dec 2026 21:37",
-      "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Fhull-leeds-premier-league-match-report",
-      "sentiment": -0.33,
-      "injury_alert": true,
-      "teams": [
-        "Aston Villa",
-        "Hull City",
-        "Leeds United"
-      ],
-      "title_vi": "Leeds tiến lên vị trí thứ tư với chiến thắng áp đảo để chấm dứt chuỗi trận bất bại trên sân nhà của Hull",
-      "summary_vi": "Dominic Calvert-Lewin chạy nhanh đến chỗ các cổ động viên đội khách để ăn mừng việc xúi giục đội bóng của anh ấy tiến lên vị trí thứ tư trong một vài tháng có thể trở thành một vài tháng đáng nhớ đối với Leeds. Mọi chuyện quá dễ dàng trước một đội Hull không thể cạnh tranh ở bất kỳ cấp độ nào khi thành tích bất bại trên sân nhà của họ đã kết thúc tốt đẹp. Leeds đang ngồi ở Champi"
     },
     {
       "outlet": "The Guardian Football",
@@ -1120,6 +1153,25 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+      "summary": "Dominic Calvert-Lewin sprinted over to the away fans to celebrate instigating his side’s march to fourth in what could turn out to be a memorable few months for Leeds. It was all too easy against a Hull team unable to compete on any level as their unbeaten home record was ended in style. Leeds are sitting in the Champi",
+      "published": "Tue, 29 Dec 2026 21:37",
+      "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Fhull-leeds-premier-league-match-report",
+      "sentiment": -0.33,
+      "injury_alert": true,
+      "teams": [
+        "Aston Villa",
+        "Hull City",
+        "Leeds United"
+      ],
+      "title_vi": "Leeds tiến lên vị trí thứ tư với chiến thắng áp đảo để chấm dứt chuỗi trận bất bại trên sân nhà của Hull",
+      "summary_vi": "Dominic Calvert-Lewin chạy nhanh đến chỗ các cổ động viên đội khách để ăn mừng việc xúi giục đội bóng của anh ấy tiến lên vị trí thứ tư trong một vài tháng có thể trở thành một vài tháng đáng nhớ đối với Leeds. Mọi chuyện quá dễ dàng trước một đội Hull không thể cạnh tranh ở bất kỳ cấp độ nào khi thành tích bất bại trên sân nhà của họ đã kết thúc tốt đẹp. Leeds đang ngồi ở Champi"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
       "summary": "For all their progress under Roberto De Zerbi, Tottenham are still missing something. It’s now seven matches unbeaten at a stadium where they seemed cursed until his arrival at the end of last season and Spurs still find themselves within striking distance of the top six. Yet after taking an early lead against his old ",
       "published": "Tue, 29 Dec 2026 21:42",
@@ -1155,24 +1207,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-      "summary": "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission Continue reading...",
-      "published": "Tue, 29 Dec 2026 22:44",
-      "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Fpremier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-      "sentiment": -0.5,
-      "injury_alert": true,
-      "teams": [
-        "Arsenal",
-        "Man Utd"
-      ],
-      "title_vi": "Tin Ngoại hạng Anh: Arteta gợi ý chơi Dowman nhiều hơn, Pochettino tránh bàn",
-      "summary_vi": "Huấn luyện viên Arsenal nói rằng cậu thiếu niên 'cần cảm thấy mình quan trọng' khi người đồng cấp ở Manchester United thừa nhận thẳng thắn Tiếp tục đọc..."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
       "summary": "Defender acknowledges his comments were ‘a mistake’ ‘I need to say sorry to the fans, sorry to the club’ Wesley Fofana has apologised to Chelsea’s fans for an interview in which he appeared to joke about missing a penalty against Liverpool and revealed he almost quit football before his agents pointed out how much mone",
       "published": "Tue, 29 Dec 2026 13:30",
@@ -1194,21 +1228,19 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
-      "summary": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble. Arbeloa is clinging on to his job after nine league ga",
-      "published": "Mon, 28 Dec 2026 23:18",
-      "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F28%2Ffulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
-      "sentiment": -0.33,
-      "injury_alert": false,
+      "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+      "summary": "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission Continue reading...",
+      "published": "Tue, 29 Dec 2026 22:44",
+      "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Fpremier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+      "sentiment": -0.5,
+      "injury_alert": true,
       "teams": [
         "Arsenal",
-        "Fulham",
-        "Nott'm Forest",
-        "Wolves"
+        "Man Utd"
       ],
-      "title_vi": "Fulham để mắt Vítor Pereira thay thế Arbeloa đang bị sa sút",
-      "summary_vi": "Arbeloa bất thắng trong 9 trận khi mối đe dọa xuống hạng ngày càng tăng. Pereira đã giữ chân Wolves và Forest trong các vai trò trước đây. Fulham đã xác định Vítor Pereira là người thay thế tiềm năng cho Álvaro Arbeloa, người đang chịu áp lực rất lớn sau khi đội bóng của anh ấy rơi vào rắc rối xuống hạng. Arbeloa vẫn tiếp tục công việc của mình sau 9 trận đấu"
+      "title_vi": "Tin Ngoại hạng Anh: Arteta gợi ý chơi Dowman nhiều hơn, Pochettino tránh bàn",
+      "summary_vi": "Huấn luyện viên Arsenal nói rằng cậu thiếu niên 'cần cảm thấy mình quan trọng' khi người đồng cấp ở Manchester United thừa nhận thẳng thắn Tiếp tục đọc..."
     },
     {
       "outlet": "The Guardian Football",
@@ -1226,6 +1258,40 @@
       ],
       "title_vi": "Di chuyển các cột khung thành | Chukwu đến Yohannes: những cầu thủ trẻ xuất sắc nhất sắp ra mắt World Cup nữ",
       "summary_vi": "Đội chủ nhà năm 2027, Brazil, đã có được một cầu thủ 18 tuổi tên là Kaylane trong khi Felicia Schröder đóng vai chính cho Real Madrid và Thụy Điển. World Cup ở Brazil vào mùa hè tới hứa hẹn sẽ giới thiệu một số tài năng trẻ mới nổi xuất sắc nhất. Dưới đây là những cầu thủ trẻ có vẻ đã sẵn sàng ra mắt giải đấu. Tiếp tục đọc..."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Chelsea ban players and staff from Fantasy Premier League - sources",
+      "summary": "Chelsea have banned players and staff from playing Fantasy Premier League (FPL) amid concerns over team news leaks, sources have told ESPN.",
+      "published": "2026-12-30 13:04",
+      "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50919438%2Fchelsea-ban-players-fpl-joao-pedro-morgan-rogers",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Chelsea"
+      ],
+      "title_vi": "Chelsea cấm cầu thủ và nhân viên tham dự Fantasy Premier League - nguồn",
+      "summary_vi": "Chelsea đã cấm các cầu thủ và nhân viên thi đấu tại Fantasy Premier League (FPL) trong bối cảnh lo ngại về việc rò rỉ tin tức về đội bóng, các nguồn tin nói với ESPN."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
+      "summary": "After Enzo Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?",
+      "published": "2026-12-30 13:03",
+      "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50859056%2Fscoutcenter-chelsea-midfield-january-transfer-window",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea"
+      ],
+      "title_vi": "ESPN ScoutCenter: Hàng tiền vệ Chelsea nhắm tới kỳ chuyển nhượng tháng 1",
+      "summary_vi": "Sau sự ra đi vào mùa hè của Enzo Fernández, Chelsea đang tìm kiếm một tiền vệ mới vào tháng Giêng. Có những lựa chọn nào và câu lạc bộ nên nhắm tới ai?"
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1295,23 +1361,6 @@
       ],
       "title_vi": "Wayne Rooney: Marcus Rashford không muốn ở Man United, ký hợp đồng với Ivan Toney",
       "summary_vi": "Wayne Rooney cho biết anh không tin Marcus Rashford \"muốn ở\" Manchester United và xác định Ivan Toney là bản hợp đồng lý tưởng vào tháng Giêng."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
-      "summary": "After Enzo Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?",
-      "published": "2026-12-30 07:58",
-      "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50859056%2Fscoutcenter-chelsea-midfield-january-transfer-window",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea"
-      ],
-      "title_vi": "ESPN ScoutCenter: Hàng tiền vệ Chelsea nhắm tới kỳ chuyển nhượng tháng 1",
-      "summary_vi": "Sau sự ra đi vào mùa hè của Enzo Fernández, Chelsea đang tìm kiếm một tiền vệ mới vào tháng Giêng. Có những lựa chọn nào và câu lạc bộ nên nhắm tới ai?"
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1475,60 +1524,6 @@
       ],
       "title_vi": "Chuỗi ghi bàn của Haaland chấm dứt khi Man City bị Everton cầm hòa",
       "summary_vi": "Manchester City mờ nhạt đã bỏ lỡ cơ hội gây áp lực lên đội đầu bảng Premier League Arsenal sau trận hòa 0-0 trước Everton."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI",
-      "summary": "The festive Premier League action continued as Manchester City were frustrated by Everton on Merseyside.",
-      "published": "2026-12-29 22:29",
-      "url": "https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50911531%2Feverton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Everton",
-        "Man City"
-      ],
-      "title_vi": "TRỰC TIẾP Everton vs Manchester City: Cập nhật Premier League khi Enzo Maresca loại Gianluigi Donnarumma khỏi đội hình xuất phát",
-      "summary_vi": "Hành động lễ hội ở Premier League tiếp tục diễn ra khi Manchester City thất vọng trước Everton trên Merseyside."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Transfer rumors, news: Could Rayan Cherki leave Manchester City?",
-      "summary": "Rayan Cherki is reportedly linked with a move away from Manchester City. Transfer Talk has the latest.",
-      "published": "2026-12-29 22:06",
-      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50908013%2Ftransfer-rumors-news-man-united-mateta-crystal-palace",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man City"
-      ],
-      "title_vi": "Tin đồn chuyển nhượng, tin tức: Rayan Cherki có thể rời Manchester City?",
-      "summary_vi": "Rayan Cherki được cho là có liên hệ với việc rời Manchester City. Transfer Talk có bản mới nhất."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Leeds thrash Hull to go fourth as Dominic Calvert-Lewin scores again",
-      "summary": "Leeds United ran riot at the MKM Stadium, totally overwhelming Hull to record a stunning 5-0 victory in the Yorkshire derby to go fourth in the Premier League.",
-      "published": "2026-12-29 21:40",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879190",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401879190",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Hull City",
-        "Leeds United"
-      ],
-      "title_vi": "Leeds đánh bại Hull để đứng thứ tư khi Dominic Calvert-Lewin ghi bàn một lần nữa",
-      "summary_vi": "Leeds United náo loạn trên sân MKM, áp đảo hoàn toàn Hull để ghi chiến thắng ngoạn mục 5-0 trong trận derby Yorkshire để lên vị trí thứ 4 tại Premier League."
     }
   ]
 }
