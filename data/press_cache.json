@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T16:34:35Z",
-  "updated_at_local": "30/12/2026 16:34:35",
+  "updated_at_utc": "2026-12-30T17:31:54Z",
+  "updated_at_local": "30/12/2026 17:31:54",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -856,6 +856,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Fulham vs Arsenal build-up LIVE!",
+      "summary": "",
+      "published": "Wed, 30 Dec 2026 17:30",
+      "url": "https://www.skysports.com/football/fulham-vs-arsenal/live/559618",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Ffulham-vs-arsenal%2Flive%2F559618",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Fulham"
+      ],
+      "title_vi": "Fulham vs Arsenal build-up LIVE!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Hull latest: Jakirovic hoping returning trio can boost Tigers",
       "summary": "",
       "published": "Wed, 30 Dec 2026 13:00",
@@ -904,76 +922,6 @@
       "summary_vi": "Brazilian club Santos have announced the death of goalkeeper Diogenes Vinicius da Silva following a boating accident."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Papers: Everton and Man Utd keen on Stones",
-      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
-      "published": "Tue, 29 Dec 2026 23:39",
-      "url": "https://www.skysports.com/football/news/12040/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628549%2Fman-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Man Utd"
-      ],
-      "title_vi": "Papers: Everton and Man Utd keen on Stones",
-      "summary_vi": "The top stories and transfer rumours from Wednesday's newspapers..."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Littler eases past Dekker to set up quarter-final with Cross",
-      "summary": "Highlights from the fourth round of the World Darts Championship match between Luke Littler and Cor Dekker at Alexandra Palace.",
-      "published": "Tue, 29 Dec 2026 23:19",
-      "url": "https://www.skysports.com/watch/video/13628554/luke-littler-vs-cor-dekker-world-darts-championship-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13628554%2Fluke-littler-vs-cor-dekker-world-darts-championship-highlights",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Crystal Palace"
-      ],
-      "title_vi": "Littler eases past Dekker to set up quarter-final with Cross",
-      "summary_vi": "Highlights from the fourth round of the World Darts Championship match between Luke Littler and Cor Dekker at Alexandra Palace."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Everton earn deserved point as Rulli saves Man City",
-      "summary": "FREE TO WATCH: Highlights from Everton’s match against Manchester City in the Premier League.",
-      "published": "Tue, 29 Dec 2026 22:23",
-      "url": "https://www.skysports.com/watch/video/13628520/everton-0-0-man-city-premier-league-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13628520%2Feverton-0-0-man-city-premier-league-highlights",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Man City"
-      ],
-      "title_vi": "Everton earn deserved point as Rulli saves Man City",
-      "summary_vi": "FREE TO WATCH: Highlights from Everton’s match against Manchester City in the Premier League."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Soucek fires West Ham to win at Southampton",
-      "summary": "Tomas Soucek marked his 300th West Ham appearance in style by scoring twice in a 3-0 victory over fellow promotion hopefuls Southampton.",
-      "published": "Tue, 29 Dec 2026 22:00",
-      "url": "https://www.skysports.com/football/southampton-vs-west-ham-united/report/560781",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fsouthampton-vs-west-ham-united%2Freport%2F560781",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "West Ham"
-      ],
-      "title_vi": "Soucek fires West Ham to win at Southampton",
-      "summary_vi": "Tomas Soucek marked his 300th West Ham appearance in style by scoring twice in a 3-0 victory over fellow promotion hopefuls Southampton."
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
@@ -995,18 +943,19 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
-      "summary": "25-year-old dies with infant son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The accident near ⁠the coastal resort town of Búzios on Tuesday also cl",
-      "published": "Wed, 30 Dec 2026 15:43",
-      "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fsantos-goalkeeper-diogenes-boat-accident-brazil",
-      "sentiment": 0.0,
+      "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+      "summary": "Former Arsenal midfielder joins from Oxford United He wants ‘courage’ from squad 11 games without a win Aaron Ramsey has been tasked with preserving Bristol City’s Championship status after being appointed their head coach on a three-and-a-half-year contract. Ramsey’s first game will be at home against West Ham on Frid",
+      "published": "Wed, 30 Dec 2026 17:00",
+      "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Faaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+      "sentiment": -0.33,
       "injury_alert": false,
       "teams": [
-        "Real Madrid"
+        "Arsenal",
+        "West Ham"
       ],
-      "title_vi": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
-      "summary_vi": "25-year-old dies with infant son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The accident near ⁠the coastal resort town of Búzios on Tuesday also cl"
+      "title_vi": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+      "summary_vi": "Former Arsenal midfielder joins from Oxford United He wants ‘courage’ from squad 11 games without a win Aaron Ramsey has been tasked with preserving Bristol City’s Championship status after being appointed their head coach on a three-and-a-half-year contract. Ramsey’s first game will be at home against West Ham on Frid"
     },
     {
       "outlet": "The Guardian Football",
@@ -1080,21 +1029,18 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Manchester City drop Donnarumma then two points at improved Everton",
-      "summary": "Enzo Maresca lamented Manchester City’s toils against an Everton team that “were great defensively” and their inability to close the gap on Arsenal, but there was solace in his biggest call of a demanding night at Hill Dickinson Stadium. Gianluigi Donnarumma looked on from the bench as his replacement, Gerónimo Rulli, ",
-      "published": "Tue, 29 Dec 2026 22:22",
-      "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Feverton-manchester-city-premire-league-match-report",
-      "sentiment": -0.5,
+      "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
+      "summary": "25-year-old dies with infant son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The accident near ⁠the coastal resort town of Búzios on Tuesday also cl",
+      "published": "Wed, 30 Dec 2026 15:43",
+      "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fsantos-goalkeeper-diogenes-boat-accident-brazil",
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Arsenal",
-        "Chelsea",
-        "Everton",
-        "Man City"
+        "Real Madrid"
       ],
-      "title_vi": "Manchester City drop Donnarumma then two points at improved Everton",
-      "summary_vi": "Enzo Maresca lamented Manchester City’s toils against an Everton team that “were great defensively” and their inability to close the gap on Arsenal, but there was solace in his biggest call of a demanding night at Hill Dickinson Stadium. Gianluigi Donnarumma looked on from the bench as his replacement, Gerónimo Rulli,"
+      "title_vi": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
+      "summary_vi": "25-year-old dies with infant son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The accident near ⁠the coastal resort town of Búzios on Tuesday also cl"
     },
     {
       "outlet": "The Guardian Football",
@@ -1165,6 +1111,26 @@
       ],
       "title_vi": "'Đó là một vinh dự lớn': Alexia Putellas đứng đầu danh sách 100 cầu thủ bóng đá nữ xuất sắc nhất năm 2026 của Guardian",
       "summary_vi": "Tiền vệ của London City Lionesses trong một năm đầy thành công khi được Guardian bầu chọn là cầu thủ nữ xuất sắc nhất thế giới lần thứ ba Alexia Putellas đã được Guardian bầu chọn là cầu thủ nữ xuất sắc nhất thế giới năm 2026 sau một năm cô vô địch Liga F và Champions League trước khi chuyển đi"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Manchester City drop Donnarumma then two points at improved Everton",
+      "summary": "Enzo Maresca lamented Manchester City’s toils against an Everton team that “were great defensively” and their inability to close the gap on Arsenal, but there was solace in his biggest call of a demanding night at Hill Dickinson Stadium. Gianluigi Donnarumma looked on from the bench as his replacement, Gerónimo Rulli, ",
+      "published": "Tue, 29 Dec 2026 22:22",
+      "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Feverton-manchester-city-premire-league-match-report",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Chelsea",
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "Manchester City drop Donnarumma then two points at improved Everton",
+      "summary_vi": "Enzo Maresca lamented Manchester City’s toils against an Everton team that “were great defensively” and their inability to close the gap on Arsenal, but there was solace in his biggest call of a demanding night at Hill Dickinson Stadium. Gianluigi Donnarumma looked on from the bench as his replacement, Gerónimo Rulli,"
     },
     {
       "outlet": "The Guardian Football",
@@ -1245,24 +1211,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-      "summary": "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission Continue reading...",
-      "published": "Tue, 29 Dec 2026 22:44",
-      "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Fpremier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-      "sentiment": -0.5,
-      "injury_alert": true,
-      "teams": [
-        "Arsenal",
-        "Man Utd"
-      ],
-      "title_vi": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-      "summary_vi": "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission Continue reading..."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
       "summary": "The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debut. Continue reading...",
       "published": "Tue, 29 Dec 2026 10:00",
@@ -1300,7 +1248,7 @@
       "lang": "en",
       "title": "Chelsea ban players and staff from Fantasy Premier League - sources",
       "summary": "Chelsea have banned players and staff from playing Fantasy Premier League (FPL) amid concerns over team news leaks, sources have told ESPN.",
-      "published": "2026-12-30 13:04",
+      "published": "2026-12-30 17:25",
       "url": "https://www.espn.com/soccer/story/_/id/50919438/chelsea-ban-players-fpl-joao-pedro-morgan-rogers",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50919438%2Fchelsea-ban-players-fpl-joao-pedro-morgan-rogers",
       "sentiment": -0.5,
@@ -1522,6 +1470,61 @@
       ],
       "title_vi": "Mikel Arteta hints at increased Arsenal role for Max Dowman",
       "summary_vi": "Arsenal boss Mikel Arteta has hinted Max Dowman is set to play a more prominent role in the second half of the season after suggesting he \"needs to feel important\" in the squad."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Haaland's scoring streak ends as Man City held to draw by Everton",
+      "summary": "A lackluster Manchester City missed the chance to put pressure on Premier League leaders Arsenal after a 0-0 draw at Everton.",
+      "published": "2026-12-29 22:23",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879192",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401879192",
+      "sentiment": -0.33,
+      "injury_alert": true,
+      "teams": [
+        "Arsenal",
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "Haaland's scoring streak ends as Man City held to draw by Everton",
+      "summary_vi": "A lackluster Manchester City missed the chance to put pressure on Premier League leaders Arsenal after a 0-0 draw at Everton."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI",
+      "summary": "The festive Premier League action continued as Manchester City were frustrated by Everton on Merseyside.",
+      "published": "2026-12-29 22:29",
+      "url": "https://www.espn.com/soccer/story/_/id/50911531/everton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50911531%2Feverton-vs-manchester-city-live-updates-team-news-goals-premier-league-donnarumma",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI",
+      "summary_vi": "The festive Premier League action continued as Manchester City were frustrated by Everton on Merseyside."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Transfer rumors, news: Could Rayan Cherki leave Manchester City?",
+      "summary": "Rayan Cherki is reportedly linked with a move away from Manchester City. Transfer Talk has the latest.",
+      "published": "2026-12-29 22:06",
+      "url": "https://www.espn.com/soccer/story/_/id/50908013/transfer-rumors-news-man-united-mateta-crystal-palace",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50908013%2Ftransfer-rumors-news-man-united-mateta-crystal-palace",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man City"
+      ],
+      "title_vi": "Transfer rumors, news: Could Rayan Cherki leave Manchester City?",
+      "summary_vi": "Rayan Cherki is reportedly linked with a move away from Manchester City. Transfer Talk has the latest."
     }
   ]
 }
