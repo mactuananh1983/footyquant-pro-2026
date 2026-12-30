@@ -4,7 +4,7 @@
     "league_name": "UEFA Champions League",
     "season": "2026-2027",
     "file": "ucl_2026-2027.json",
-    "updated_at_utc": "2026-12-30T17:31:49Z",
+    "updated_at_utc": "2026-12-30T18:33:12Z",
     "sources": [
       "https://fixturedownload.com/feed/json/champions-league-2026"
     ],
@@ -4604,9 +4604,9 @@
         "away_red": null
       },
       "market_odds": {
-        "home": 1.111,
-        "draw": 10.0,
-        "away": 14.0,
+        "home": 1.1,
+        "draw": 10.5,
+        "away": 15.0,
         "over25": null,
         "under25": null,
         "open_home": 1.091,
