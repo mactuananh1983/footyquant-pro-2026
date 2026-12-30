@@ -4,14 +4,14 @@
     "league_name": "English Premier League",
     "season": "2026-2027",
     "file": "epl_2026-2027.json",
-    "updated_at_utc": "2026-12-30T07:56:25Z",
+    "updated_at_utc": "2026-12-30T08:46:02Z",
     "sources": [
       "https://fixturedownload.com/feed/json/epl-2026",
       "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
     ],
     "total_matches": 380,
-    "finished_matches": 173,
-    "scheduled_matches": 207,
+    "finished_matches": 170,
+    "scheduled_matches": 210,
     "teams_count": 20
   },
   "teams": [
@@ -7019,10 +7019,10 @@
       "venue": "MKM Stadium",
       "home_team": "Hull City",
       "away_team": "Leeds United",
-      "status": "FINISHED",
-      "home_goals": 0,
-      "away_goals": 5,
-      "result": "A",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null,
+      "result": null,
       "ht_home_goals": null,
       "ht_away_goals": null,
       "referee": null,
@@ -7064,10 +7064,10 @@
       "venue": "Tottenham Hotspur Stadium",
       "home_team": "Tottenham",
       "away_team": "Brighton",
-      "status": "FINISHED",
-      "home_goals": 1,
-      "away_goals": 1,
-      "result": "D",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null,
+      "result": null,
       "ht_home_goals": null,
       "ht_away_goals": null,
       "referee": null,
@@ -7109,10 +7109,10 @@
       "venue": "Hill Dickinson Stadium",
       "home_team": "Everton",
       "away_team": "Man City",
-      "status": "FINISHED",
-      "home_goals": 0,
-      "away_goals": 0,
-      "result": "D",
+      "status": "SCHEDULED",
+      "home_goals": null,
+      "away_goals": null,
+      "result": null,
       "ht_home_goals": null,
       "ht_away_goals": null,
       "referee": null,
@@ -7176,11 +7176,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "over25": null,
-        "under25": null
+        "home": 4.4,
+        "draw": 4.1,
+        "away": 1.741,
+        "over25": 1.606,
+        "under25": 2.3,
+        "open_home": 3.75,
+        "open_draw": 4.0,
+        "open_away": 1.8,
+        "provider": "DraftKings"
       }
     },
     {
@@ -7217,11 +7221,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "over25": null,
-        "under25": null
+        "home": 3.6,
+        "draw": 3.65,
+        "away": 2.0,
+        "over25": 1.741,
+        "under25": 2.1,
+        "open_home": 3.15,
+        "open_draw": 3.75,
+        "open_away": 2.05,
+        "provider": "DraftKings"
       }
     },
     {
@@ -7258,11 +7266,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "over25": null,
-        "under25": null
+        "home": 6.0,
+        "draw": 4.2,
+        "away": 1.541,
+        "over25": 1.909,
+        "under25": 1.87,
+        "open_home": 5.0,
+        "open_draw": 4.0,
+        "open_away": 1.588,
+        "provider": "DraftKings"
       }
     },
     {
@@ -7299,11 +7311,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "over25": null,
-        "under25": null
+        "home": 1.588,
+        "draw": 4.3,
+        "away": 5.25,
+        "over25": 1.69,
+        "under25": 2.15,
+        "open_home": 1.667,
+        "open_draw": 3.9,
+        "open_away": 4.6,
+        "provider": "DraftKings"
       }
     },
     {
@@ -7340,11 +7356,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "over25": null,
-        "under25": null
+        "home": 2.05,
+        "draw": 3.5,
+        "away": 3.55,
+        "over25": 1.87,
+        "under25": 1.952,
+        "open_home": 2.1,
+        "open_draw": 3.55,
+        "open_away": 3.25,
+        "provider": "DraftKings"
       }
     },
     {
@@ -7381,11 +7401,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
+        "home": 2.5,
+        "draw": 3.8,
+        "away": 2.6,
         "over25": null,
-        "under25": null
+        "under25": null,
+        "open_home": 2.7,
+        "open_draw": 3.9,
+        "open_away": 2.25,
+        "provider": "DraftKings"
       }
     },
     {
@@ -7422,11 +7446,15 @@
         "away_red": null
       },
       "market_odds": {
-        "home": null,
-        "draw": null,
-        "away": null,
-        "over25": null,
-        "under25": null
+        "home": 5.0,
+        "draw": 4.0,
+        "away": 1.667,
+        "over25": 1.8,
+        "under25": 2.0,
+        "open_home": 4.3,
+        "open_draw": 4.2,
+        "open_away": 1.667,
+        "provider": "DraftKings"
       }
     },
     {

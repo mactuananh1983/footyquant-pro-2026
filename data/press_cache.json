@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T07:56:30Z",
-  "updated_at_local": "30/12/2026 07:56:30",
+  "updated_at_utc": "2026-12-30T08:46:07Z",
+  "updated_at_local": "30/12/2026 08:46:07",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -80,6 +80,24 @@
       ],
       "title_vi": "Cuộc trò chuyện giữa Ronaldo và Mbappe",
       "summary_vi": "Cậu bé từng dán kín ảnh Cristiano Ronaldo trên tường phòng ngủ nay ngồi cạnh thần tượng trên sân khấu Globe Soccer Awards ở Dubai, nghe anh kể về nỗi sợ trước một trận chung kết ở tuổi 41, về bàn thắng thứ 1.000 và về thứ anh muốn lấy nhất từ Kylian Mbappe."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Sự thật đằng sau tin đồn Vinicius tới Barca",
+      "summary": "Từ những bất ổn có thật của Vinicius tại Real, báo Mundo Deportivo dựng nên một thương vụ chuyển nhượng khó tin nhân ngày \"Cá tháng Tư\" của Tây Ban Nha.",
+      "published": "Wed, 30 Dec 2026 14:42",
+      "url": "https://vnexpress.net/su-that-dang-sau-tin-don-vinicius-toi-barca-5161477.html",
+      "translate_url": "https://vnexpress.net/su-that-dang-sau-tin-don-vinicius-toi-barca-5161477.html",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Real Madrid",
+        "Barcelona"
+      ],
+      "title_vi": "Sự thật đằng sau tin đồn Vinicius tới Barca",
+      "summary_vi": "Từ những bất ổn có thật của Vinicius tại Real, báo Mundo Deportivo dựng nên một thương vụ chuyển nhượng khó tin nhân ngày \"Cá tháng Tư\" của Tây Ban Nha."
     },
     {
       "outlet": "VnExpress Thể Thao",
@@ -189,23 +207,6 @@
       "summary_vi": "Người đại diện Jorge Mendes tin rằng tiền đạo 19 tuổi Lamine Yamal sẽ gắn bó trọn sự nghiệp với Barca, bất chấp sức hút từ những CLB giàu có nhất thế giới."
     },
     {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Barca bảo vệ những 'Messi mới' trước mạng xã hội như thế nào",
-      "summary": "Lò đào tạo La Masia hạn chế đăng bài riêng về từng cầu thủ nhí và tránh so sánh các em với đàn anh ở đội một, bởi sự nổi tiếng trên mạng không phải lúc nào cũng song hành với bước tiến trên sân cỏ.",
-      "published": "Tue, 29 Dec 2026 07:22",
-      "url": "https://vnexpress.net/barca-bao-ve-nhung-messi-moi-truoc-mang-xa-hoi-nhu-the-nao-5161132.html",
-      "translate_url": "https://vnexpress.net/barca-bao-ve-nhung-messi-moi-truoc-mang-xa-hoi-nhu-the-nao-5161132.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Barcelona"
-      ],
-      "title_vi": "Barca bảo vệ những 'Messi mới' trước mạng xã hội như thế nào",
-      "summary_vi": "Lò đào tạo La Masia hạn chế đăng bài riêng về từng cầu thủ nhí và tránh so sánh các em với đàn anh ở đội một, bởi sự nổi tiếng trên mạng không phải lúc nào cũng song hành với bước tiến trên sân cỏ."
-    },
-    {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
@@ -222,8 +223,8 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
-      "summary_vi": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton."
+      "title_vi": "Rulli biện minh cho cuộc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
+      "summary_vi": "Geronimo Rulli biện minh cho quyết định của huấn luyện viên Manchester City Enzo Maresca khi loại Gianluigi Donnarumma số một bằng cách giữ sạch lưới trong trận hòa không bàn thắng hôm thứ Ba với Everton."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -239,8 +240,8 @@
       "teams": [
         "Tottenham"
       ],
-      "title_vi": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-      "summary_vi": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty."
+      "title_vi": "Spurs đang tiến lên nhưng De Zerbi phải sửa chữa lỗ hổng rõ ràng của tiền đạo",
+      "summary_vi": "Phil McNulty, cây bút bóng đá trưởng cho biết, sự cải thiện rõ ràng của Tottenham Hotspur dưới thời Roberto de Zerbi có nguy cơ bị đình trệ trừ khi họ ký hợp đồng với một tiền đạo có năng lực vào tháng Giêng."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -257,8 +258,8 @@
         "Hull City",
         "Leeds United"
       ],
-      "title_vi": "Leeds fans dreaming of Europe after hammering Hull to reach top four",
-      "summary_vi": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002."
+      "title_vi": "Người hâm mộ Leeds mơ về châu Âu sau khi hạ gục Hull để lọt vào top 4",
+      "summary_vi": "Leeds United đang đứng thứ 4 tại Premier League, vị trí tốt nhất của họ ở giai đoạn này của mùa giải kể từ năm 2002."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -275,8 +276,8 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "'Class act' Garner, Cherki struggles - player ratings for Everton v Man City",
-      "summary_vi": "How Everton and Man City players rated in their Premier League match."
+      "title_vi": "'Hành động đẳng cấp' Garner, Cherki đấu tranh - xếp hạng cầu thủ cho Everton v Man City",
+      "summary_vi": "Cầu thủ Everton và Man City đánh giá thế nào ở trận đấu Ngoại hạng Anh."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -292,8 +293,8 @@
       "teams": [
         "Arsenal"
       ],
-      "title_vi": "Arsenal must use 'special talent' Dowman - Arteta",
-      "summary_vi": "Arsenal manager Mikel Arteta says teenager Max Dowman is a \"special talent\" which the Gunners \"need to use\" in their bid to retain the Premier League."
+      "title_vi": "Arsenal phải sử dụng 'tài năng đặc biệt' Dowman - Arteta",
+      "summary_vi": "HLV Mikel Arteta của Arsenal cho biết cầu thủ tuổi teen Max Dowman là một \"tài năng đặc biệt\" mà Pháo thủ \"cần sử dụng\" trong nỗ lực bảo vệ chức vô địch Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -309,8 +310,8 @@
       "teams": [
         "Chelsea"
       ],
-      "title_vi": "'Mistake to stay quiet' - Fofana apologises to Chelsea fans",
-      "summary_vi": "Chelsea defender Wesley Fofana apologises to fans, saying it was a \"mistake to stay quiet\" following a controversial interview with a YouTuber last month."
+      "title_vi": "'Sai lầm khi giữ im lặng' - Fofana xin lỗi fan Chelsea",
+      "summary_vi": "Hậu vệ Wesley Fofana của Chelsea xin lỗi người hâm mộ, nói rằng việc giữ im lặng là một \"sai lầm khi giữ im lặng\" sau cuộc phỏng vấn gây tranh cãi với một YouTuber vào tháng trước."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -326,8 +327,8 @@
       "teams": [
         "Ipswich Town"
       ],
-      "title_vi": "Aluko likely to lead Ipswich in next two games",
-      "summary_vi": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil."
+      "title_vi": "Aluko có khả năng dẫn dắt Ipswich trong hai trận tới",
+      "summary_vi": "Sone Aluko có khả năng sẽ tiếp tục dẫn dắt Ipswich Town trong hai trận đấu tiếp theo tại Premier League khi họ tìm kiếm người thay thế Gary O'Neil."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -343,8 +344,8 @@
       "teams": [
         "Man Utd"
       ],
-      "title_vi": "Pogba urges legends to stop 'killing' Man Utd in media",
-      "summary_vi": "Former Manchester United midfielder Paul Pogba urges ex-players to stop \"killing\" the current squad in the media amid the club's struggles this season."
+      "title_vi": "Pogba kêu gọi các huyền thoại ngừng 'giết chết' Man Utd trên truyền thông",
+      "summary_vi": "Cựu tiền vệ Manchester United, Paul Pogba kêu gọi các cựu cầu thủ ngừng \"giết chết\" đội hình hiện tại trên các phương tiện truyền thông trong bối cảnh CLB đang gặp khó khăn ở mùa giải này."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -361,8 +362,8 @@
         "Hull City",
         "Leeds United"
       ],
-      "title_vi": "Five-star Leeds thrash Hull to move into top four",
-      "summary_vi": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four."
+      "title_vi": "Năm sao Leeds đánh bại Hull để vào top 4",
+      "summary_vi": "Leeds United chấm dứt kỷ lục bất bại trên sân nhà của Hull City mùa này một cách ấn tượng khi đội khách giành chiến thắng 5-0 để lọt vào top 4 Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -379,8 +380,8 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Everton left to rue missed chances in goalless draw against Man City",
-      "summary_vi": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless."
+      "title_vi": "Everton ra đi tiếc nuối vì bỏ lỡ cơ hội trong trận hòa không bàn thắng với Man City",
+      "summary_vi": "Geronimo Rulli giữ sạch lưới trong trận ra mắt Premier League khi thủ môn của Manchester City khiến Everton thất vọng tại sân vận động Hill Dickinson, khi trận đấu ở Premier League giữa hai bên kết thúc không bàn thắng."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -397,8 +398,8 @@
         "Brighton",
         "Tottenham"
       ],
-      "title_vi": "Marmoush scores but Tottenham held at home by Brighton",
-      "summary_vi": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League."
+      "title_vi": "Marmoush ghi bàn nhưng Tottenham bị Brighton cầm hòa trên sân nhà",
+      "summary_vi": "Omar Marmoush đáp lại những lời chỉ trích gần đây từ huấn luyện viên Roberto De Zerbi bằng cách ghi bàn cho Tottenham, nhưng điều đó là không đủ để giành chiến thắng khi đội chủ nhà bị cầm hòa 1-1 với Brighton ở Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -415,8 +416,8 @@
         "Arsenal",
         "Crystal Palace"
       ],
-      "title_vi": "Disasi header earns Palace deserved draw against Arsenal",
-      "summary_vi": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points."
+      "title_vi": "Cú đánh đầu của Disasi giúp Palace có trận hòa xứng đáng trước Arsenal",
+      "summary_vi": "Arsenal vừa bị Crystal Palace chật vật cầm hòa trên sân Selhurst Park, đồng nghĩa với việc lợi thế dẫn đầu Premier League của họ bị giảm xuống còn 4 điểm."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -433,8 +434,8 @@
         "Man Utd",
         "Nott'm Forest"
       ],
-      "title_vi": "Rashford scores stunner as Man Utd beat Forest",
-      "summary_vi": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford."
+      "title_vi": "Rashford ghi bàn ấn tượng, Man Utd đánh bại Forest",
+      "summary_vi": "Manchester United đã thoát khỏi khu vực xuống hạng sau khi chỉ giành được chiến thắng thứ ba trong mùa giải trước Nottingham Forest tại Old Trafford."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -451,8 +452,8 @@
         "Chelsea",
         "Coventry"
       ],
-      "title_vi": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
-      "summary_vi": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four."
+      "title_vi": "Joao Pedro lập hat-trick, Chelsea thắng Coventry",
+      "summary_vi": "Cú hat-trick của Joao Pedro giúp Chelsea giành chiến thắng xứng đáng trước Coventry để thu hẹp khoảng cách với top 4 Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -469,8 +470,8 @@
         "Arsenal",
         "Crystal Palace"
       ],
-      "title_vi": "Should Arsenal's goal have been ruled out for handball?",
-      "summary_vi": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kai Havertz's goal for Arsenal at Crystal Palace."
+      "title_vi": "Bàn thắng của Arsenal có nên bị loại vì dùng tay chơi bóng?",
+      "summary_vi": "Các chuyên gia về trận đấu trong ngày Dion Dublin và Martin Keown mổ xẻ những tranh cãi liên quan đến bàn thắng của Kai Havertz cho Arsenal tại Crystal Palace."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -486,8 +487,8 @@
       "teams": [
         "Man Utd"
       ],
-      "title_vi": "How Rashford gave Man Utd something different in number nine role",
-      "summary_vi": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day."
+      "title_vi": "Rashford đã mang đến cho Man Utd điều gì đó khác biệt ở vai trò số chín như thế nào",
+      "summary_vi": "Dion Dublin nói về Marcus Rashford ấn tượng như thế nào khi anh ghi bàn thắng đầu tiên cho Manchester United trong trận đấu trong ngày."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -504,8 +505,8 @@
         "Man City",
         "Newcastle"
       ],
-      "title_vi": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-      "summary_vi": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October."
+      "title_vi": "Doku tha cho Donnarumma đỏ mặt khi Man City đánh bại Newcastle",
+      "summary_vi": "Nỗ lực cứa lòng xuất sắc của Jeremy Doku đã loại bỏ một cú cứa lòng khác của Gianluigi Donnarumma, khi Manchester City đánh bại Newcastle United 2-1 để giành chiến thắng trong các trận đối đầu ở Premier League lần đầu tiên kể từ tháng 10."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -523,8 +524,8 @@
         "Liverpool",
         "Napoli"
       ],
-      "title_vi": "Contentious Hull equaliser earns draw with Liverpool",
-      "summary_vi": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez."
+      "title_vi": "Bàn gỡ hòa của Hull gây tranh cãi giành được trận hòa với Liverpool",
+      "summary_vi": "Hull City lội ngược dòng để cầm hòa 1-1 với Liverpool, với bàn gỡ hòa đến khi đội khách tạm thời buộc phải phòng ngự với 10 người do trận đấu bị dừng vì phạm lỗi với Joe Gomez."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -541,8 +542,8 @@
         "Brighton",
         "Fulham"
       ],
-      "title_vi": "Hinshelwood stars as Brighton dominate struggling Fulham",
-      "summary_vi": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League."
+      "title_vi": "Hinshelwood tỏa sáng khi Brighton thống trị Fulham đang gặp khó khăn",
+      "summary_vi": "Jack Hinshelwood lập cú đúp giúp Brighton hạ Fulham 4-0 tại Craven Cottage để tiến lên vị trí thứ hai tại Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -559,8 +560,8 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Gruev howler condemns Leeds to defeat at Villa",
-      "summary_vi": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table."
+      "title_vi": "Gruev hú lên kết án Leeds thua trận tại Villa",
+      "summary_vi": "Bàn phản lưới nhà tai hại của Ilia Gruev giúp Aston Villa giành chiến thắng 2-0 trước Leeds United tại Villa Park, khi đội bóng của Unai Emery vượt qua đối thủ để giành vị trí thứ năm trên bảng xếp hạng Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -577,8 +578,8 @@
         "Bournemouth",
         "Tottenham"
       ],
-      "title_vi": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-      "summary_vi": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions."
+      "title_vi": "Bàn thắng sớm của Maddison giúp Spurs giành chiến thắng sít sao trước Bournemouth",
+      "summary_vi": "James Maddison ghi bàn trong các trận đấu đối đầu khi Tottenham vượt qua Bournemouth để đứng thứ 11 tại Premier League, khi đội bóng của Marco Rose kéo dài chuỗi trận không thắng của họ lên bảy trận trên mọi đấu trường."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -595,8 +596,8 @@
         "Everton",
         "Sunderland"
       ],
-      "title_vi": "Sunderland win at Everton as pressure mounts on Moyes",
-      "summary_vi": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League."
+      "title_vi": "Sunderland thắng Everton, áp lực đè nặng lên Moyes",
+      "summary_vi": "Sunderland giành chiến thắng 2-0 trên sân khách trước Everton để bỏ xa khu vực xuống hạng 4 điểm, khi đội bóng của David Moyes phải chịu thất bại thứ ba liên tiếp tại Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -613,8 +614,8 @@
         "Brentford",
         "Ipswich Town"
       ],
-      "title_vi": "Ipswich end four-match losing streak with goalless draw against Brentford",
-      "summary_vi": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm."
+      "title_vi": "Ipswich chấm dứt chuỗi 4 trận thua bằng trận hòa không bàn thắng trước Brentford",
+      "summary_vi": "Ipswich Town bắt đầu cuộc sống sau Gary O'Neil bằng cách kết thúc chuỗi 4 trận thua liên tiếp ở Premier League, với trận hòa 0-0 trước Brentford trên sân nhà trong trận đấu đầu tiên của HLV trưởng chăm sóc Sone Aluko trên cương vị cầm quân."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -866,8 +867,8 @@
         "Everton",
         "Man Utd"
       ],
-      "title_vi": "Papers: Everton and Man Utd keen on Stones",
-      "summary_vi": "The top stories and transfer rumours from Wednesday's newspapers..."
+      "title_vi": "Báo chí: Everton và Man Utd quan tâm tới Stones",
+      "summary_vi": "Những câu chuyện hàng đầu và tin đồn chuyển nhượng từ các tờ báo ngày thứ Tư..."
     },
     {
       "outlet": "Sky Sports Football",
@@ -883,8 +884,8 @@
       "teams": [
         "Crystal Palace"
       ],
-      "title_vi": "Littler eases past Dekker to set up quarter-final with Cross",
-      "summary_vi": "Highlights from the fourth round of the World Darts Championship match between Luke Littler and Cor Dekker at Alexandra Palace."
+      "title_vi": "Littler vượt qua Dekker để vào tứ kết với Cross",
+      "summary_vi": "Điểm nổi bật của vòng 4 trận đấu Giải vô địch phi tiêu thế giới giữa Luke Littler và Cor Dekker tại Cung điện Alexandra."
     },
     {
       "outlet": "Sky Sports Football",
@@ -901,8 +902,8 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Everton earn deserved point as Rulli saves Man City",
-      "summary_vi": "FREE TO WATCH: Highlights from Everton’s match against Manchester City in the Premier League."
+      "title_vi": "Everton kiếm được điểm xứng đáng khi Rulli cứu Man City",
+      "summary_vi": "XEM MIỄN PHÍ: Điểm nổi bật từ trận đấu của Everton với Manchester City tại Premier League."
     },
     {
       "outlet": "Sky Sports Football",
@@ -918,8 +919,8 @@
       "teams": [
         "West Ham"
       ],
-      "title_vi": "Soucek fires West Ham to win at Southampton",
-      "summary_vi": "Tomas Soucek marked his 300th West Ham appearance in style by scoring twice in a 3-0 victory over fellow promotion hopefuls Southampton."
+      "title_vi": "Soucek sa thải West Ham để giành chiến thắng trước Southampton",
+      "summary_vi": "Tomas Soucek đánh dấu trận đấu thứ 300 đầy phong độ của mình ở West Ham bằng cách ghi hai bàn trong chiến thắng 3-0 trước đối thủ cùng hy vọng thăng hạng Southampton."
     },
     {
       "outlet": "Sky Sports Football",
@@ -935,8 +936,8 @@
       "teams": [
         "Crystal Palace"
       ],
-      "title_vi": "Cross and Greaves play out Ally Pally thriller!",
-      "summary_vi": "Highlights from the fourth round of the World Darts Championship match between Beau Greaves and Rob Cross at Alexandra Palace."
+      "title_vi": "Cross và Greaves diễn bộ phim kinh dị Ally Pally!",
+      "summary_vi": "Điểm nổi bật của vòng 4 trận đấu Giải vô địch phi tiêu thế giới giữa Beau Greaves và Rob Cross tại Cung điện Alexandra."
     },
     {
       "outlet": "Sky Sports Football",
@@ -952,8 +953,25 @@
       "teams": [
         "Napoli"
       ],
-      "title_vi": "Millwall hit back to beat Portsmouth in thriller",
-      "summary_vi": "Two late goals from Tairyk Arconte completed a dramatic comeback as Millwall stunned Portsmouth 4-2 in a thrilling Championship clash at The Den."
+      "title_vi": "Millwall phản công đánh bại Portsmouth trong phim kinh dị",
+      "summary_vi": "Hai bàn thắng muộn của Tairyk Arconte đã hoàn thành màn lội ngược dòng đầy kịch tính khi Millwall đánh bại Portsmouth với tỷ số 4-2 trong trận đấu gay cấn tại Championship tại The Den."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "The best sports photos of 2026 and the stories behind them",
+      "summary": "From Erling Haaland smacking an opponent in the face to a boxer’s missing toupee, here’s our annual wrap of the best images – with commentary from the photographers Over the past 12 months we’ve received approximately 6 million sports photographs from around the world and we’ve published more than 20,000 across our web",
+      "published": "Wed, 30 Dec 2026 08:00",
+      "url": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Fsport%2F2026%2Fdec%2F30%2Fthe-best-sports-photos-of-2026-and-the-stories-behind-them",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Man City"
+      ],
+      "title_vi": "Những bức ảnh thể thao đẹp nhất năm 2026 và những câu chuyện đằng sau chúng",
+      "summary_vi": "Từ việc Erling Haaland đánh vào mặt đối thủ cho đến bộ tóc giả bị mất tích của một võ sĩ quyền anh, đây là tổng hợp những hình ảnh đẹp nhất hàng năm của chúng tôi – với lời bình luận của các nhiếp ảnh gia. Trong 12 tháng qua, chúng tôi đã nhận được khoảng 6 triệu bức ảnh thể thao từ khắp nơi trên thế giới và chúng tôi đã xuất bản hơn 20.000 bức ảnh trên trang web của mình"
     },
     {
       "outlet": "The Guardian Football",
@@ -969,8 +987,8 @@
       "teams": [
         "Man City"
       ],
-      "title_vi": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
-      "summary_vi": "The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president “Tuesday will be Power Plant Day, and Bridge Day … There will be nothing like it!!! Open the Fuckin’ Strait, you crazy bastards, or you’ll be living in Hell – JUST WATCH! Praise be to Allah” – Fifa peace prize"
+      "title_vi": "Giải thưởng thể thao thay thế năm 2026: trích dẫn, hớ hênh và động vật khách mời",
+      "summary_vi": "Điều tốt nhất và tệ nhất năm 2026 – kể về ngân sách của Manchester City, 53 thẻ đỏ và một con vịt gặp tổng thống \"Thứ Ba sẽ là Ngày Nhà máy Điện và Ngày Cầu ... Sẽ không có gì giống như vậy!!! Hãy mở eo biển chết tiệt ra, lũ khốn điên khùng, nếu không các người sẽ sống trong Địa ngục - CHỈ XEM! Hãy khen ngợi Allah\" - giải thưởng hòa bình của Fifa"
     },
     {
       "outlet": "The Guardian Football",
@@ -989,8 +1007,8 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Manchester City drop Donnarumma then two points at improved Everton",
-      "summary_vi": "Enzo Maresca lamented Manchester City’s toils against an Everton team that “were great defensively” and their inability to close the gap on Arsenal, but there was solace in his biggest call of a demanding night at Hill Dickinson Stadium. Gianluigi Donnarumma looked on from the bench as his replacement, Gerónimo Rulli,"
+      "title_vi": "Manchester City đánh rơi Donnarumma rồi hai điểm trước Everton đã tiến bộ hơn",
+      "summary_vi": "Enzo Maresca than thở về nỗ lực của Manchester City trước một đội Everton “phòng ngự rất tốt” và việc họ không thể thu hẹp khoảng cách với Arsenal, nhưng có một niềm an ủi trong cuộc gọi lớn nhất của anh ấy trong một đêm đầy khó khăn tại Sân vận động Hill Dickinson. Gianluigi Donnarumma vào sân thay anh, Gerónimo Rulli, từ băng ghế dự bị."
     },
     {
       "outlet": "The Guardian Football",
@@ -1008,8 +1026,8 @@
         "Hull City",
         "Leeds United"
       ],
-      "title_vi": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
-      "summary_vi": "Dominic Calvert-Lewin sprinted over to the away fans to celebrate instigating his side’s march to fourth in what could turn out to be a memorable few months for Leeds. It was all too easy against a Hull team unable to compete on any level as their unbeaten home record was ended in style. Leeds are sitting in the Champi"
+      "title_vi": "Leeds tiến lên vị trí thứ tư với chiến thắng áp đảo để chấm dứt chuỗi trận bất bại trên sân nhà của Hull",
+      "summary_vi": "Dominic Calvert-Lewin chạy nhanh đến chỗ các cổ động viên đội khách để ăn mừng việc xúi giục đội bóng của anh ấy tiến lên vị trí thứ tư trong một vài tháng có thể trở thành một vài tháng đáng nhớ đối với Leeds. Mọi chuyện quá dễ dàng trước một đội Hull không thể cạnh tranh ở bất kỳ cấp độ nào khi thành tích bất bại trên sân nhà của họ đã kết thúc tốt đẹp. Leeds đang ngồi ở Champi"
     },
     {
       "outlet": "The Guardian Football",
@@ -1026,8 +1044,8 @@
         "Brighton",
         "Tottenham"
       ],
-      "title_vi": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
-      "summary_vi": "For all their progress under Roberto De Zerbi, Tottenham are still missing something. It’s now seven matches unbeaten at a stadium where they seemed cursed until his arrival at the end of last season and Spurs still find themselves within striking distance of the top six. Yet after taking an early lead against his old"
+      "title_vi": "Kostoulas kiếm điểm cho Brighton trước Tottenham sau khởi đầu nhanh chóng của Marmoush",
+      "summary_vi": "Đối với tất cả những tiến bộ của họ dưới thời Roberto De Zerbi, Tottenham vẫn đang thiếu một thứ gì đó. Bây giờ đã có bảy trận bất bại tại một sân vận động mà họ dường như bị nguyền rủa cho đến khi anh ấy đến vào cuối mùa giải trước và Spurs vẫn đang ở trong khoảng cách đáng kinh ngạc với top sáu. Tuy nhiên, sau khi sớm dẫn trước đối thủ cũ của mình"
     },
     {
       "outlet": "The Guardian Football",
@@ -1043,47 +1061,8 @@
       "teams": [
         "Man City"
       ],
-      "title_vi": "Championship roundup: 10-man Burnley end 437-day wait for home league win",
-      "summary_vi": "Clarets win at home in 2026 at final time of asking Preston still bottom despite thrashing West Brom 6-0 Max Alleyne ended Burnley ’s 437-day wait for a home league victory as they overcame the sending-off of their captain, Josh Cullen, to beat Lincoln 1-0. The on-loan Manchester City defender, 21, scored his first car"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-      "summary": "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission Continue reading...",
-      "published": "Tue, 29 Dec 2026 22:44",
-      "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Fpremier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
-      "sentiment": -0.5,
-      "injury_alert": true,
-      "teams": [
-        "Arsenal",
-        "Man Utd"
-      ],
-      "title_vi": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-      "summary_vi": "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission Continue reading..."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
-      "summary": "Defender acknowledges his comments were ‘a mistake’ ‘I need to say sorry to the fans, sorry to the club’ Wesley Fofana has apologised to Chelsea’s fans for an interview in which he appeared to joke about missing a penalty against Liverpool and revealed he almost quit football before his agents pointed out how much mone",
-      "published": "Tue, 29 Dec 2026 13:30",
-      "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Fwesley-fofana-apologises-to-chelsea-fans-interview",
-      "sentiment": -1.0,
-      "injury_alert": true,
-      "teams": [
-        "Chelsea",
-        "Coventry",
-        "Ipswich Town",
-        "Liverpool",
-        "Bayer Leverkusen"
-      ],
-      "title_vi": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
-      "summary_vi": "Defender acknowledges his comments were ‘a mistake’ ‘I need to say sorry to the fans, sorry to the club’ Wesley Fofana has apologised to Chelsea’s fans for an interview in which he appeared to joke about missing a penalty against Liverpool and revealed he almost quit football before his agents pointed out how much mone"
+      "title_vi": "Vòng chung kết: 10 người Burnley kết thúc 437 ngày chờ đợi chiến thắng trên sân nhà",
+      "summary_vi": "Chiến thắng của Clarets trên sân nhà vào năm 2026 ở thời điểm cuối cùng gặp Preston vẫn xếp cuối bảng dù đánh bại West Brom 6-0 Max Alleyne đã chấm dứt 437 ngày chờ đợi của Burnley cho một chiến thắng trên sân nhà khi họ vượt qua việc đội trưởng Josh Cullen bị đuổi khỏi sân để đánh bại Lincoln 1-0. Hậu vệ cho mượn của Manchester City, 21 tuổi, đã có chiếc ô tô đầu tiên"
     },
     {
       "outlet": "The Guardian Football",
@@ -1099,8 +1078,8 @@
       "teams": [
         "Real Madrid"
       ],
-      "title_vi": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
-      "summary_vi": "The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debut. Continue reading..."
+      "title_vi": "Di chuyển các cột khung thành | Chukwu đến Yohannes: những cầu thủ trẻ xuất sắc nhất sắp ra mắt World Cup nữ",
+      "summary_vi": "Đội chủ nhà năm 2027, Brazil, đã có được một cầu thủ 18 tuổi tên là Kaylane trong khi Felicia Schröder đóng vai chính cho Real Madrid và Thụy Điển. World Cup ở Brazil vào mùa hè tới hứa hẹn sẽ giới thiệu một số tài năng trẻ mới nổi xuất sắc nhất. Dưới đây là những cầu thủ trẻ có vẻ đã sẵn sàng ra mắt giải đấu. Tiếp tục đọc..."
     },
     {
       "outlet": "The Guardian Football",
@@ -1159,6 +1138,45 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
+      "summary": "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission Continue reading...",
+      "published": "Tue, 29 Dec 2026 22:44",
+      "url": "https://www.theguardian.com/football/2026/dec/29/premier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Fpremier-league-news-mauricio-pochettino-premier-league-table-anoni-iraola-liverpool-finishing",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Arsenal",
+        "Man Utd"
+      ],
+      "title_vi": "Tin Ngoại hạng Anh: Arteta gợi ý chơi Dowman nhiều hơn, Pochettino tránh bàn",
+      "summary_vi": "Huấn luyện viên Arsenal nói rằng cậu thiếu niên 'cần cảm thấy mình quan trọng' khi người đồng cấp ở Manchester United thừa nhận thẳng thắn Tiếp tục đọc..."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+      "summary": "Defender acknowledges his comments were ‘a mistake’ ‘I need to say sorry to the fans, sorry to the club’ Wesley Fofana has apologised to Chelsea’s fans for an interview in which he appeared to joke about missing a penalty against Liverpool and revealed he almost quit football before his agents pointed out how much mone",
+      "published": "Tue, 29 Dec 2026 13:30",
+      "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Fwesley-fofana-apologises-to-chelsea-fans-interview",
+      "sentiment": -1.0,
+      "injury_alert": true,
+      "teams": [
+        "Chelsea",
+        "Coventry",
+        "Ipswich Town",
+        "Liverpool",
+        "Bayer Leverkusen"
+      ],
+      "title_vi": "Wesley Fofana xin lỗi người hâm mộ Chelsea sau khi bị la ó trong cuộc phỏng vấn",
+      "summary_vi": "Hậu vệ thừa nhận bình luận của anh ấy là 'một sai lầm' 'Tôi cần phải nói lời xin lỗi với người hâm mộ, xin lỗi câu lạc bộ' Wesley Fofana đã xin lỗi người hâm mộ Chelsea trong một cuộc phỏng vấn, trong đó anh ấy dường như nói đùa về việc đá hỏng quả phạt đền trong trận gặp Liverpool và tiết lộ rằng anh ấy gần như đã bỏ bóng đá trước khi người đại diện của anh ấy chỉ ra số tiền kiếm được là bao nhiêu."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
       "summary": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble. Arbeloa is clinging on to his job after nine league ga",
       "published": "Mon, 28 Dec 2026 23:18",
@@ -1172,8 +1190,8 @@
         "Nott'm Forest",
         "Wolves"
       ],
-      "title_vi": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
-      "summary_vi": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble. Arbeloa is clinging on to his job after nine league ga"
+      "title_vi": "Fulham để mắt Vítor Pereira thay thế Arbeloa đang bị sa sút",
+      "summary_vi": "Arbeloa bất thắng trong 9 trận khi mối đe dọa xuống hạng ngày càng tăng. Pereira đã giữ chân Wolves và Forest trong các vai trò trước đây. Fulham đã xác định Vítor Pereira là người thay thế tiềm năng cho Álvaro Arbeloa, người đang chịu áp lực rất lớn sau khi đội bóng của anh ấy rơi vào rắc rối xuống hạng. Arbeloa vẫn tiếp tục công việc của mình sau 9 trận đấu"
     },
     {
       "outlet": "The Guardian Football",
@@ -1190,30 +1208,60 @@
         "Brentford",
         "Ipswich Town"
       ],
-      "title_vi": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
-      "summary_vi": "Former West Brom manager wanted as O’Neil’s successor He hopes to bring Martin Drury from Huddersfield as No 2 Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to r"
+      "title_vi": "Ipswich đang đàm phán nâng cao với Carlos Corberán về việc trở thành HLV trưởng",
+      "summary_vi": "Cựu huấn luyện viên West Brom muốn trở thành người kế nhiệm O'Neil. Anh ấy hy vọng sẽ đưa Martin Drury từ Huddersfield vì số 2 Ipswich đang đàm phán nâng cao với Carlos Corberán khi họ tìm kiếm một HLV trưởng để thúc đẩy sự tồn tại của họ tại Premier League. Cựu huấn luyện viên của Valencia và West Brom đã nổi lên như một ứng cử viên được yêu thích."
     },
     {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
-      "summary": "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more difficult competition. The goalkeepe",
-      "published": "Mon, 28 Dec 2026 13:00",
-      "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F28%2Fdavid-raya-feels-premier-league-harder-arsenal-title-defence",
-      "sentiment": 0.0,
-      "injury_alert": true,
+      "title": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+      "summary": "Manchester United winger Amad Diallo will be allowed to leave in January and could move to Paris Saint-Germain. Transfer Talk has the latest.",
+      "published": "2026-12-30 08:43",
+      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50918388%2Ftransfer-rumors-news-psg-manchester-united-amad-diallo",
+      "sentiment": 0.5,
+      "injury_alert": false,
       "teams": [
-        "Arsenal",
-        "Crystal Palace",
-        "Fulham",
-        "Ipswich Town",
-        "Man City",
+        "Man Utd",
+        "PSG"
+      ],
+      "title_vi": "Tin đồn chuyển nhượng, tin tức: PSG tăng cường quan tâm đến cầu thủ chạy cánh Amad Diallo của Man United",
+      "summary_vi": "Cầu thủ chạy cánh của Manchester United, Amad Diallo sẽ được phép ra đi vào tháng 1 và có thể chuyển đến Paris Saint-Germain. Transfer Talk có bản mới nhất."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
+      "summary": "Wayne Rooney has said he does not believe Marcus Rashford \"wants to be\" at Manchester United and has identified Ivan Toney as the ideal January signing.",
+      "published": "2026-12-30 08:01",
+      "url": "https://www.espn.com/soccer/story/_/id/50918216/wayne-rooney-marcus-rashford-man-united",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50918216%2Fwayne-rooney-marcus-rashford-man-united",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
         "Man Utd"
       ],
-      "title_vi": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
-      "summary_vi": "‘What was good enough is not good enough this year’ Gunners dropped points at struggling Palace on Sunday David Raya says Arsenal’s Premier League title triumph from last season counts for nothing on the mission to win it again and feels his team must adapt to an ever-evolving, more difficult competition. The goalkeepe"
+      "title_vi": "Wayne Rooney: Marcus Rashford không muốn ở Man United, ký hợp đồng với Ivan Toney",
+      "summary_vi": "Wayne Rooney cho biết anh không tin Marcus Rashford “muốn ở” Manchester United và xác định Ivan Toney là bản hợp đồng lý tưởng vào tháng Giêng."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
+      "summary": "After Enzo Fernández's summer departure, Chelsea are looking for a new midfielder in January. What options are available, and who should the club target?",
+      "published": "2026-12-30 07:58",
+      "url": "https://www.espn.com/soccer/story/_/id/50859056/scoutcenter-chelsea-midfield-january-transfer-window",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50859056%2Fscoutcenter-chelsea-midfield-january-transfer-window",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea"
+      ],
+      "title_vi": "ESPN ScoutCenter: Hàng tiền vệ Chelsea nhắm tới kỳ chuyển nhượng tháng 1",
+      "summary_vi": "Sau sự ra đi vào mùa hè của Enzo Fernández, Chelsea đang tìm kiếm một tiền vệ mới vào tháng Giêng. Có những lựa chọn nào và câu lạc bộ nên nhắm tới ai?"
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1230,8 +1278,8 @@
         "Chelsea",
         "Man City"
       ],
-      "title_vi": "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
-      "summary_vi": "With Manchester City's future uncertain, Enzo Maresca may have to get more from his squad to sustain a title challenge without January signings."
+      "title_vi": "Sự không chắc chắn về tài chính của Man City gây áp lực buộc Enzo Maresca phải giao hàng",
+      "summary_vi": "Với tương lai không chắc chắn của Manchester City, Enzo Maresca có thể phải khai thác nhiều hơn từ đội hình của mình để duy trì thách thức danh hiệu mà không cần ký hợp đồng vào tháng Giêng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1248,8 +1296,8 @@
         "Arsenal",
         "Fulham"
       ],
-      "title_vi": "Arteta: Max Dowman has a 'special talent' worth using",
-      "summary_vi": "Mikel Arteta praised Max Dowman ahead of Arsenal's Premier League fixture vs. Fulham, saying the player has a special talent worth using."
+      "title_vi": "Arteta: Max Dowman có 'tài năng đặc biệt' đáng để sử dụng",
+      "summary_vi": "Mikel Arteta ca ngợi Max Dowman trước trận đấu ở Premier League giữa Arsenal với Fulham, nói rằng cầu thủ này có một tài năng đặc biệt đáng để sử dụng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1266,8 +1314,8 @@
         "Brighton",
         "Tottenham"
       ],
-      "title_vi": "Hislop: Spurs should have been prepared for quick Brighton free-kick",
-      "summary_vi": "Shaka Hislop believes that Tottenham should have prepared for Brighton's free-kick, arguing that the team should have dealt with the situation better."
+      "title_vi": "Hislop: Lẽ ra Spurs phải chuẩn bị sẵn sàng cho quả đá phạt nhanh của Brighton",
+      "summary_vi": "Shaka Hislop cho rằng Tottenham lẽ ra nên chuẩn bị cho quả đá phạt của Brighton, cho rằng đội đáng lẽ phải xử lý tình huống này tốt hơn."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1285,8 +1333,8 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Donnarumma benched as replacement Rulli shines in Man City draw at Everton",
-      "summary_vi": "Manchester City boss Enzo Maresca said Gerónimo Rulli has given him a selection dilemma after impressing in place of Gianluigi Donnarumma during Tuesday's draw with Everton."
+      "title_vi": "Donnarumma ngồi dự bị khi người thay thế Rulli tỏa sáng trong trận hòa Man City trước Everton",
+      "summary_vi": "Huấn luyện viên của Manchester City, Enzo Maresca cho biết Gerónimo Rulli đã khiến ông gặp khó khăn trong việc lựa chọn sau khi gây ấn tượng thay cho Gianluigi Donnarumma trong trận hòa hôm thứ Ba với Everton."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1303,8 +1351,8 @@
         "Hull City",
         "Leeds United"
       ],
-      "title_vi": "Anton Stach nets excellent brace against Hull",
-      "summary_vi": "Anton Stach scores a brace to help Leeds defeat Hull 5-0, bringing an end to the Tigers' unbeaten run at home in the Premier League."
+      "title_vi": "Anton Stach lập cú đúp xuất sắc vào lưới Hull",
+      "summary_vi": "Anton Stach lập cú đúp giúp Leeds đánh bại Hull 5-0, chấm dứt chuỗi trận bất bại của Những chú hổ trên sân nhà tại Premier League."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1321,8 +1369,8 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Onuoha: Man City 'missed an opportunity' against Everton",
-      "summary_vi": "Nedum Onuoha reacts to the Everton vs. Manchester City 0-0 draw, saying that Manchester City missed an opportunity against an out of form Everton."
+      "title_vi": "Onuoha: Man City 'bỏ lỡ cơ hội' trước Everton",
+      "summary_vi": "Nedum Onuoha phản ứng về trận hòa 0-0 giữa Everton và Manchester City, nói rằng Manchester City đã bỏ lỡ cơ hội trước một Everton đang sa sút phong độ."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1339,8 +1387,8 @@
         "Brighton",
         "Tottenham"
       ],
-      "title_vi": "Roberto De Zerbi: I 'love' Omar Marmoush's reaction to public dressing down",
-      "summary_vi": "Roberto De Zerbi loved the reaction of Tottenham forward Omar Marmoush after his public dressing down, but was critical of referee Jared Gillett following Tuesday's 1-1 draw at home to Brighton."
+      "title_vi": "Roberto De Zerbi: Tôi 'yêu' phản ứng của Omar Marmoush trước việc ăn mặc xuề xòa nơi công cộng",
+      "summary_vi": "Roberto De Zerbi thích phản ứng của tiền đạo Omar Marmoush của Tottenham sau khi anh ấy mặc quần áo công khai, nhưng lại chỉ trích trọng tài Jared Gillett sau trận hòa 1-1 trên sân nhà trước Brighton hôm thứ Ba."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1356,8 +1404,8 @@
       "teams": [
         "Arsenal"
       ],
-      "title_vi": "Mikel Arteta hints at increased Arsenal role for Max Dowman",
-      "summary_vi": "Arsenal boss Mikel Arteta has hinted Max Dowman is set to play a more prominent role in the second half of the season after suggesting he \"needs to feel important\" in the squad."
+      "title_vi": "Mikel Arteta gợi ý về việc tăng cường vai trò của Arsenal cho Max Dowman",
+      "summary_vi": "Huấn luyện viên của Arsenal, Mikel Arteta đã ám chỉ Max Dowman sẽ đóng vai trò nổi bật hơn trong nửa sau của mùa giải sau khi gợi ý rằng anh ấy “cần cảm thấy quan trọng” trong đội."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1375,8 +1423,8 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Haaland's scoring streak ends as Man City held to draw by Everton",
-      "summary_vi": "A lackluster Manchester City missed the chance to put pressure on Premier League leaders Arsenal after a 0-0 draw at Everton."
+      "title_vi": "Chuỗi ghi bàn của Haaland chấm dứt khi Man City bị Everton cầm hòa",
+      "summary_vi": "Manchester City mờ nhạt đã bỏ lỡ cơ hội gây áp lực lên đội đầu bảng Premier League Arsenal sau trận hòa 0-0 trước Everton."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1394,8 +1442,8 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Everton vs Manchester City LIVE: Premier League updates as Enzo Maresca drops Gianluigi Donnarumma from starting XI",
-      "summary_vi": "The festive Premier League action continued as Manchester City were frustrated by Everton on Merseyside."
+      "title_vi": "TRỰC TIẾP Everton vs Manchester City: Cập nhật Premier League khi Enzo Maresca loại Gianluigi Donnarumma khỏi đội hình xuất phát",
+      "summary_vi": "Hành động lễ hội ở Premier League tiếp tục diễn ra khi Manchester City thất vọng trước Everton trên Merseyside."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1411,8 +1459,8 @@
       "teams": [
         "Man City"
       ],
-      "title_vi": "Transfer rumors, news: Could Rayan Cherki leave Manchester City?",
-      "summary_vi": "Rayan Cherki is reportedly linked with a move away from Manchester City. Transfer Talk has the latest."
+      "title_vi": "Tin đồn chuyển nhượng, tin tức: Rayan Cherki có thể rời Manchester City?",
+      "summary_vi": "Rayan Cherki được cho là có liên hệ với việc rời Manchester City. Transfer Talk có bản mới nhất."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1429,8 +1477,8 @@
         "Hull City",
         "Leeds United"
       ],
-      "title_vi": "Leeds thrash Hull to go fourth as Dominic Calvert-Lewin scores again",
-      "summary_vi": "Leeds United ran riot at the MKM Stadium, totally overwhelming Hull to record a stunning 5-0 victory in the Yorkshire derby to go fourth in the Premier League."
+      "title_vi": "Leeds đánh bại Hull để đứng thứ tư khi Dominic Calvert-Lewin ghi bàn một lần nữa",
+      "summary_vi": "Leeds United náo loạn trên sân MKM, áp đảo hoàn toàn Hull để ghi chiến thắng ngoạn mục 5-0 trong trận derby Yorkshire để lên vị trí thứ 4 tại Premier League."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1447,8 +1495,8 @@
         "Brighton",
         "Tottenham"
       ],
-      "title_vi": "Marmoush responds to De Zerbi criticism with goal as Spurs draw with Brighton",
-      "summary_vi": "Omar Marmoush responded to Roberto De Zerbi's criticism with only a second Tottenham goal, but squandered second-half chances meant they were forced to settle for a 1-1 draw at home to Brighton."
+      "title_vi": "Marmoush đáp lại những lời chỉ trích của De Zerbi bằng bàn thắng khi Spurs hòa Brighton",
+      "summary_vi": "Omar Marmoush đáp trả lời chỉ trích của Roberto De Zerbi bằng bàn thắng thứ hai cho Tottenham, nhưng việc phung phí cơ hội trong hiệp hai khiến họ buộc phải giải quyết trận hòa 1-1 trên sân nhà trước Brighton."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1464,8 +1512,8 @@
       "teams": [
         "Man Utd"
       ],
-      "title_vi": "Updated Man United relegation tracker: How close are they?",
-      "summary_vi": "Man United were bottom of the Premier League at Christmas, which has been a harbinger of doom for teams in the past. We're tracking their results, week by week, as they try to plot their way out of the bottom three."
+      "title_vi": "Cập nhật theo dõi xuống hạng của Man United: Họ gần nhau đến mức nào?",
+      "summary_vi": "Man United đứng cuối bảng xếp hạng Premier League vào dịp Giáng sinh, điều này từng là điềm báo về sự diệt vong của các đội bóng trong quá khứ. Chúng tôi đang theo dõi kết quả của họ hàng tuần khi họ cố gắng tìm cách thoát khỏi ba vị trí cuối bảng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1483,60 +1531,8 @@
         "Bournemouth",
         "Liverpool"
       ],
-      "title_vi": "Andoni Iraola still unsure of availability of key players for Aston Villa clash",
-      "summary_vi": "Liverpool boss Andoni Iraola could continue to be without a number of first-team regulars as the busy festive period continues with a tricky trip to Aston Villa on Wednesday."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
-      "summary": "Mauricio Pochettino has said he will continue to be \"tough\" on his players as he looks to move Manchester United away from the relegation zone.",
-      "published": "2026-12-29 20:05",
-      "url": "https://www.espn.com/soccer/story/_/id/50909060/mauricio-pochettino-manchester-united-training",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50909060%2Fmauricio-pochettino-manchester-united-training",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Mauricio Pochettino vows to be 'demanding' with Man United players amid relegation fight",
-      "summary_vi": "Mauricio Pochettino has said he will continue to be \"tough\" on his players as he looks to move Manchester United away from the relegation zone."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
-      "summary": "Wesley Fofana has apologised to Chelsea supporters after facing an angry backlash to an unauthorised interview in which he appeared to joke about the club's Carabao Cup exit.",
-      "published": "2026-12-29 20:45",
-      "url": "https://www.espn.com/soccer/story/_/id/50909494/wesley-fofana-chelsea-zack-nani",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50909494%2Fwesley-fofana-chelsea-zack-nani",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea"
-      ],
-      "title_vi": "Wesley Fofana apologies to Chelsea fans: 'I never tried to disrespect the club'",
-      "summary_vi": "Wesley Fofana has apologised to Chelsea supporters after facing an angry backlash to an unauthorised interview in which he appeared to joke about the club's Carabao Cup exit."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Declan Rice must join Real Madrid - Marko Arnautovic",
-      "summary": "Declan Rice \"needs to go to\" Real Madrid or Barcelona, according to his former teammate Marko Arnautovic.",
-      "published": "2026-12-29 20:08",
-      "url": "https://www.espn.com/soccer/story/_/id/50908676/declan-rice-real-madrid-marko-arnautovic",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50908676%2Fdeclan-rice-real-madrid-marko-arnautovic",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Real Madrid",
-        "Barcelona"
-      ],
-      "title_vi": "Declan Rice must join Real Madrid - Marko Arnautovic",
-      "summary_vi": "Declan Rice \"needs to go to\" Real Madrid or Barcelona, according to his former teammate Marko Arnautovic."
+      "title_vi": "Andoni Iraola vẫn chưa chắc chắn về sự sẵn sàng của những cầu thủ chủ chốt cho cuộc đụng độ Aston Villa",
+      "summary_vi": "Huấn luyện viên của Liverpool, Andoni Iraola có thể tiếp tục vắng mặt một số cầu thủ thường xuyên ở đội một khi giai đoạn lễ hội bận rộn tiếp tục với chuyến đi khó khăn tới Aston Villa vào thứ Tư."
     }
   ]
 }
