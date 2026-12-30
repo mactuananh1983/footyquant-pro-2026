@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T11:31:51Z",
-  "updated_at_local": "30/12/2026 11:31:51",
+  "updated_at_utc": "2026-12-30T12:35:35Z",
+  "updated_at_local": "30/12/2026 12:35:35",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -223,7 +223,7 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Rulli biện minh cho cuộc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
+      "title_vi": "Rulli biện minh cho việc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
       "summary_vi": "Geronimo Rulli biện minh cho quyết định của huấn luyện viên Manchester City Enzo Maresca khi loại Gianluigi Donnarumma số một bằng cách giữ sạch lưới trong trận hòa không bàn thắng hôm thứ Ba với Everton."
     },
     {
@@ -856,6 +856,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Brighton latest: Hurzeler happy with 'incredible' set-piece prowess",
+      "summary": "",
+      "published": "Wed, 30 Dec 2026 12:00",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13279295%2Fbrighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Brighton"
+      ],
+      "title_vi": "Mới nhất của Brighton: Hurzeler hài lòng với khả năng cố định 'đáng kinh ngạc'",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Papers: Everton and Man Utd keen on Stones",
       "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
       "published": "Tue, 29 Dec 2026 23:39",
@@ -920,7 +937,7 @@
         "West Ham"
       ],
       "title_vi": "Soucek sa thải West Ham để giành chiến thắng trước Southampton",
-      "summary_vi": "Tomas Soucek đánh dấu trận đấu thứ 300 đầy phong độ của mình ở West Ham bằng cách ghi hai bàn trong chiến thắng 3-0 trước đối thủ cùng hy vọng thăng hạng Southampton."
+      "summary_vi": "Tomas Soucek đánh dấu lần ra sân thứ 300 đầy phong độ cho West Ham bằng cách ghi hai bàn trong chiến thắng 3-0 trước đối thủ cùng hy vọng thăng hạng Southampton."
     },
     {
       "outlet": "Sky Sports Football",
@@ -938,23 +955,6 @@
       ],
       "title_vi": "Cross và Greaves diễn bộ phim kinh dị Ally Pally!",
       "summary_vi": "Điểm nổi bật của vòng 4 trận đấu Giải vô địch phi tiêu thế giới giữa Beau Greaves và Rob Cross tại Cung điện Alexandra."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Millwall hit back to beat Portsmouth in thriller",
-      "summary": "Two late goals from Tairyk Arconte completed a dramatic comeback as Millwall stunned Portsmouth 4-2 in a thrilling Championship clash at The Den.",
-      "published": "Tue, 29 Dec 2026 21:45",
-      "url": "https://www.skysports.com/football/millwall-vs-portsmouth/report/560779",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fmillwall-vs-portsmouth%2Freport%2F560779",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Napoli"
-      ],
-      "title_vi": "Millwall phản công đánh bại Portsmouth trong phim kinh dị",
-      "summary_vi": "Hai bàn thắng muộn của Tairyk Arconte đã hoàn thành màn lội ngược dòng đầy kịch tính khi Millwall đánh bại Portsmouth với tỷ số 4-2 trong trận đấu gay cấn tại Championship tại The Den."
     },
     {
       "outlet": "The Guardian Football",
@@ -988,7 +988,7 @@
         "Man City"
       ],
       "title_vi": "Những bức ảnh thể thao đẹp nhất năm 2026 và những câu chuyện đằng sau chúng",
-      "summary_vi": "Từ việc Erling Haaland đánh vào mặt đối thủ cho đến bộ tóc giả bị mất tích của một võ sĩ quyền anh, đây là tổng hợp những hình ảnh đẹp nhất hàng năm của chúng tôi – với lời bình luận của các nhiếp ảnh gia. Trong 12 tháng qua, chúng tôi đã nhận được khoảng 6 triệu bức ảnh thể thao từ khắp nơi trên thế giới và chúng tôi đã xuất bản hơn 20.000 bức ảnh trên trang web của mình"
+      "summary_vi": "Từ việc Erling Haaland đánh vào mặt đối thủ cho đến bộ tóc giả bị mất tích của một võ sĩ quyền anh, đây là tổng hợp những hình ảnh đẹp nhất hàng năm của chúng tôi – với lời bình luận từ các nhiếp ảnh gia. Trong 12 tháng qua, chúng tôi đã nhận được khoảng 6 triệu bức ảnh thể thao từ khắp nơi trên thế giới và chúng tôi đã xuất bản hơn 20.000 bức ảnh trên trang web của mình"
     },
     {
       "outlet": "The Guardian Football",
@@ -1004,7 +1004,7 @@
       "teams": [
         "Man City"
       ],
-      "title_vi": "Giải thưởng thể thao thay thế năm 2026: trích dẫn, hớ hênh và động vật khách mời",
+      "title_vi": "Các giải thưởng thể thao thay thế năm 2026: trích dẫn, hớ hênh và động vật khách mời",
       "summary_vi": "Điều tốt nhất và tệ nhất năm 2026 – kể về ngân sách của Manchester City, 53 thẻ đỏ và một con vịt gặp tổng thống \"Thứ Ba sẽ là Ngày Nhà máy Điện và Ngày Cầu ... Sẽ không có gì giống như vậy!!! Hãy mở eo biển chết tiệt ra, lũ khốn điên khùng, nếu không các người sẽ sống trong Địa ngục - CHỈ XEM! Hãy khen ngợi Allah\" - giải thưởng hòa bình của Fifa"
     },
     {
@@ -1031,6 +1031,23 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
+      "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake p",
+      "published": "Wed, 30 Dec 2026 12:13",
+      "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Fworld%2F2026%2Fdec%2F30%2Fisrael-beitar-jerusalem-chants-fifa-complaint",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa"
+      ],
+      "title_vi": "Các nhà lập pháp Ả Rập Israel phàn nàn với FIFA về những lời ca tụng phân biệt chủng tộc tại trận đấu Beitar Jerusalem",
+      "summary_vi": "Danh sách chung kêu gọi điều tra các sự kiện trong trận đấu với Bnei Sakhnin và việc Liên đoàn bóng đá Israel không hành động chống lại sự kích động chống người Ả Rập Các nhà lập pháp người Ả Rập Israel đã chính thức khiếu nại lên cơ quan quản lý bóng đá quốc tế, Fifa, sau khi một trận đấu ở Jerusalem bị hủy hoại bởi những lời tụng kinh phân biệt chủng tộc và việc trưng bày một tấm bảng giả."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
       "summary": "Dominic Calvert-Lewin sprinted over to the away fans to celebrate instigating his side’s march to fourth in what could turn out to be a memorable few months for Leeds. It was all too easy against a Hull team unable to compete on any level as their unbeaten home record was ended in style. Leeds are sitting in the Champi",
       "published": "Tue, 29 Dec 2026 21:37",
@@ -1045,24 +1062,6 @@
       ],
       "title_vi": "Leeds tiến lên vị trí thứ tư với chiến thắng áp đảo để chấm dứt chuỗi trận bất bại trên sân nhà của Hull",
       "summary_vi": "Dominic Calvert-Lewin chạy nhanh đến chỗ các cổ động viên đội khách để ăn mừng việc xúi giục đội bóng của anh ấy tiến lên vị trí thứ tư trong một vài tháng có thể trở thành một vài tháng đáng nhớ đối với Leeds. Mọi chuyện quá dễ dàng trước một đội Hull không thể cạnh tranh ở bất kỳ cấp độ nào khi thành tích bất bại trên sân nhà của họ đã kết thúc tốt đẹp. Leeds đang ngồi ở Champi"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
-      "summary": "For all their progress under Roberto De Zerbi, Tottenham are still missing something. It’s now seven matches unbeaten at a stadium where they seemed cursed until his arrival at the end of last season and Spurs still find themselves within striking distance of the top six. Yet after taking an early lead against his old ",
-      "published": "Tue, 29 Dec 2026 21:42",
-      "url": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Ftottenham-brighton-premier-league-match-report",
-      "sentiment": 0.33,
-      "injury_alert": true,
-      "teams": [
-        "Brighton",
-        "Tottenham"
-      ],
-      "title_vi": "Kostoulas kiếm điểm cho Brighton trước Tottenham sau khởi đầu nhanh chóng của Marmoush",
-      "summary_vi": "Đối với tất cả những tiến bộ của họ dưới thời Roberto De Zerbi, Tottenham vẫn đang thiếu một thứ gì đó. Bây giờ đã có bảy trận bất bại tại một sân vận động mà họ dường như bị nguyền rủa cho đến khi anh ấy đến vào cuối mùa giải trước và Spurs vẫn đang ở trong khoảng cách đáng kinh ngạc với top sáu. Tuy nhiên, sau khi sớm dẫn trước đối thủ cũ của mình"
     },
     {
       "outlet": "The Guardian Football",
@@ -1121,6 +1120,24 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+      "summary": "For all their progress under Roberto De Zerbi, Tottenham are still missing something. It’s now seven matches unbeaten at a stadium where they seemed cursed until his arrival at the end of last season and Spurs still find themselves within striking distance of the top six. Yet after taking an early lead against his old ",
+      "published": "Tue, 29 Dec 2026 21:42",
+      "url": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Ftottenham-brighton-premier-league-match-report",
+      "sentiment": 0.33,
+      "injury_alert": true,
+      "teams": [
+        "Brighton",
+        "Tottenham"
+      ],
+      "title_vi": "Kostoulas kiếm điểm cho Brighton trước Tottenham sau khởi đầu nhanh chóng của Marmoush",
+      "summary_vi": "Dù đã tiến bộ dưới thời Roberto De Zerbi, Tottenham vẫn đang thiếu thứ gì đó. Bây giờ đã có bảy trận bất bại tại một sân vận động mà họ dường như bị nguyền rủa cho đến khi anh ấy đến vào cuối mùa giải trước và Spurs vẫn đang ở trong khoảng cách đáng kinh ngạc với top sáu. Tuy nhiên, sau khi sớm dẫn trước đối thủ cũ của mình"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Championship roundup: 10-man Burnley end 437-day wait for home league win",
       "summary": "Clarets win at home in 2026 at final time of asking Preston still bottom despite thrashing West Brom 6-0 Max Alleyne ended Burnley ’s 437-day wait for a home league victory as they overcame the sending-off of their captain, Josh Cullen, to beat Lincoln 1-0. The on-loan Manchester City defender, 21, scored his first car",
       "published": "Tue, 29 Dec 2026 23:53",
@@ -1132,7 +1149,7 @@
         "Man City"
       ],
       "title_vi": "Vòng chung kết: 10 người Burnley kết thúc 437 ngày chờ đợi chiến thắng trên sân nhà",
-      "summary_vi": "Chiến thắng của Clarets trên sân nhà vào năm 2026 ở thời điểm cuối cùng gặp Preston vẫn xếp cuối bảng dù đánh bại West Brom 6-0 Max Alleyne đã chấm dứt 437 ngày chờ đợi của Burnley cho một chiến thắng trên sân nhà khi họ vượt qua việc đội trưởng Josh Cullen bị đuổi khỏi sân để đánh bại Lincoln 1-0. Hậu vệ cho mượn của Manchester City, 21 tuổi, đã có chiếc ô tô đầu tiên"
+      "summary_vi": "Chiến thắng của Clarets trên sân nhà vào năm 2026 ở thời điểm cuối cùng gặp Preston vẫn xếp cuối bảng dù đánh bại West Brom 6-0 Max Alleyne đã chấm dứt 437 ngày chờ đợi của Burnley cho một chiến thắng trên sân nhà khi họ vượt qua việc đội trưởng Josh Cullen bị đuổi khỏi sân để đánh bại Lincoln 1-0. Hậu vệ cho mượn của Manchester City, 21 tuổi, đã có chiếc xe đầu tiên"
     },
     {
       "outlet": "The Guardian Football",
@@ -1171,7 +1188,7 @@
         "Bayer Leverkusen"
       ],
       "title_vi": "Wesley Fofana xin lỗi người hâm mộ Chelsea sau khi bị la ó trong cuộc phỏng vấn",
-      "summary_vi": "Hậu vệ thừa nhận bình luận của anh ấy là 'một sai lầm' 'Tôi cần phải nói lời xin lỗi với người hâm mộ, xin lỗi câu lạc bộ' Wesley Fofana đã xin lỗi người hâm mộ Chelsea trong một cuộc phỏng vấn, trong đó anh ấy dường như nói đùa về việc đá hỏng quả phạt đền trong trận gặp Liverpool và tiết lộ rằng anh ấy gần như đã bỏ bóng đá trước khi người đại diện của anh ấy chỉ ra số tiền kiếm được là bao nhiêu."
+      "summary_vi": "Hậu vệ thừa nhận bình luận của anh ấy là 'một sai lầm' 'Tôi cần phải nói lời xin lỗi với người hâm mộ, xin lỗi câu lạc bộ' Wesley Fofana đã xin lỗi người hâm mộ Chelsea trong một cuộc phỏng vấn, trong đó anh ấy dường như nói đùa về việc bỏ lỡ một quả phạt đền trong trận gặp Liverpool và tiết lộ rằng anh ấy gần như đã bỏ bóng đá trước khi người đại diện của anh ấy chỉ ra số tiền kiếm được là bao nhiêu."
     },
     {
       "outlet": "The Guardian Football",
@@ -1197,24 +1214,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
-      "summary": "Former West Brom manager wanted as O’Neil’s successor He hopes to bring Martin Drury from Huddersfield as No 2 Ipswich are in advanced talks with Carlos Corberán as they look for a head coach to spearhead their push for Premier League survival. The former Valencia and West Brom manager has emerged as the favourite to r",
-      "published": "Mon, 28 Dec 2026 17:54",
-      "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F28%2Fipswich-carlos-corberan-advanced-talks-head-coach",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Ipswich Town"
-      ],
-      "title_vi": "Ipswich đang đàm phán nâng cao với Carlos Corberán về việc trở thành HLV trưởng",
-      "summary_vi": "Cựu huấn luyện viên West Brom muốn trở thành người kế nhiệm O'Neil. Anh ấy hy vọng sẽ đưa Martin Drury từ Huddersfield vì số 2 Ipswich đang đàm phán nâng cao với Carlos Corberán khi họ tìm kiếm một HLV trưởng để thúc đẩy sự tồn tại của họ tại Premier League. Cựu huấn luyện viên của Valencia và West Brom đã nổi lên như một ứng cử viên được yêu thích."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
       "summary": "The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debut. Continue reading...",
       "published": "Tue, 29 Dec 2026 10:00",
@@ -1232,9 +1231,27 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+      "summary": "Manchester United winger Amad Diallo will be allowed to leave in January and could move to Paris Saint-Germain. Transfer Talk has the latest.",
+      "published": "2026-12-30 11:50",
+      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50918388%2Ftransfer-rumors-news-psg-manchester-united-amad-diallo",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "PSG"
+      ],
+      "title_vi": "Tin đồn chuyển nhượng, tin tức: PSG tăng cường quan tâm đến cầu thủ chạy cánh Amad Diallo của Man United",
+      "summary_vi": "Cầu thủ chạy cánh của Manchester United, Amad Diallo sẽ được phép ra đi vào tháng 1 và có thể chuyển đến Paris Saint-Germain. Transfer Talk có bản mới nhất."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
       "summary": "Dougie Freedman, who has been linked with taking on the vacant director of football job at Manchester United, has left his role at a club in Saudi Arabia.",
-      "published": "2026-12-30 11:29",
+      "published": "2026-12-30 12:31",
       "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50919207%2Fdougie-freedman-saudi-arabia-manchester-united-director-football",
       "sentiment": 0.0,
@@ -1266,24 +1283,6 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
-      "summary": "Manchester United winger Amad Diallo will be allowed to leave in January and could move to Paris Saint-Germain. Transfer Talk has the latest.",
-      "published": "2026-12-30 08:43",
-      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50918388%2Ftransfer-rumors-news-psg-manchester-united-amad-diallo",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "PSG"
-      ],
-      "title_vi": "Tin đồn chuyển nhượng, tin tức: PSG tăng cường quan tâm đến cầu thủ chạy cánh Amad Diallo của Man United",
-      "summary_vi": "Cầu thủ chạy cánh của Manchester United, Amad Diallo sẽ được phép ra đi vào tháng 1 và có thể chuyển đến Paris Saint-Germain. Transfer Talk có bản mới nhất."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
       "title": "Wayne Rooney: Marcus Rashford doesn't want to be at Man United, sign Ivan Toney",
       "summary": "Wayne Rooney has said he does not believe Marcus Rashford \"wants to be\" at Manchester United and has identified Ivan Toney as the ideal January signing.",
       "published": "2026-12-30 08:01",
@@ -1295,7 +1294,7 @@
         "Man Utd"
       ],
       "title_vi": "Wayne Rooney: Marcus Rashford không muốn ở Man United, ký hợp đồng với Ivan Toney",
-      "summary_vi": "Wayne Rooney cho biết anh không tin Marcus Rashford “muốn ở” Manchester United và xác định Ivan Toney là bản hợp đồng lý tưởng vào tháng Giêng."
+      "summary_vi": "Wayne Rooney cho biết anh không tin Marcus Rashford \"muốn ở\" Manchester United và xác định Ivan Toney là bản hợp đồng lý tưởng vào tháng Giêng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1366,7 +1365,7 @@
         "Tottenham"
       ],
       "title_vi": "Hislop: Lẽ ra Spurs phải chuẩn bị sẵn sàng cho quả đá phạt nhanh của Brighton",
-      "summary_vi": "Shaka Hislop cho rằng Tottenham lẽ ra nên chuẩn bị cho quả đá phạt của Brighton, cho rằng đội đáng lẽ phải xử lý tình huống này tốt hơn."
+      "summary_vi": "Shaka Hislop cho rằng Tottenham đáng lẽ phải chuẩn bị cho quả đá phạt của Brighton, cho rằng đội đáng lẽ phải xử lý tình huống này tốt hơn."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1385,7 +1384,7 @@
         "Man City"
       ],
       "title_vi": "Donnarumma ngồi dự bị khi người thay thế Rulli tỏa sáng trong trận hòa Man City trước Everton",
-      "summary_vi": "Huấn luyện viên của Manchester City, Enzo Maresca cho biết Gerónimo Rulli đã khiến ông gặp khó khăn trong việc lựa chọn sau khi gây ấn tượng thay cho Gianluigi Donnarumma trong trận hòa hôm thứ Ba với Everton."
+      "summary_vi": "Huấn luyện viên của Manchester City, Enzo Maresca cho biết Gerónimo Rulli đã khiến ông gặp khó khăn trong việc lựa chọn sau khi gây ấn tượng khi thay Gianluigi Donnarumma trong trận hòa hôm thứ Ba với Everton."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
