@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T10:37:03Z",
-  "updated_at_local": "30/12/2026 10:37:03",
+  "updated_at_utc": "2026-12-30T11:31:51Z",
+  "updated_at_local": "30/12/2026 11:31:51",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -223,7 +223,7 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Rulli biện minh cho việc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
+      "title_vi": "Rulli biện minh cho cuộc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
       "summary_vi": "Geronimo Rulli biện minh cho quyết định của huấn luyện viên Manchester City Enzo Maresca khi loại Gianluigi Donnarumma số một bằng cách giữ sạch lưới trong trận hòa không bàn thắng hôm thứ Ba với Everton."
     },
     {
@@ -240,7 +240,7 @@
       "teams": [
         "Tottenham"
       ],
-      "title_vi": "Spurs đang tiến lên nhưng De Zerbi phải sửa chữa lỗ hổng tiền đạo rõ ràng",
+      "title_vi": "Spurs đang tiến lên nhưng De Zerbi phải sửa chữa lỗ hổng rõ ràng của tiền đạo",
       "summary_vi": "Phil McNulty, cây bút bóng đá trưởng cho biết, sự cải thiện rõ ràng của Tottenham Hotspur dưới thời Roberto de Zerbi có nguy cơ bị đình trệ trừ khi họ ký hợp đồng với một tiền đạo có năng lực vào tháng Giêng."
     },
     {
@@ -362,7 +362,7 @@
         "Hull City",
         "Leeds United"
       ],
-      "title_vi": "Năm sao Leeds đánh bại Hull để lọt vào top 4",
+      "title_vi": "Năm sao Leeds đánh bại Hull để vào top 4",
       "summary_vi": "Leeds United chấm dứt kỷ lục bất bại trên sân nhà của Hull City mùa này một cách ấn tượng khi đội khách giành chiến thắng 5-0 để lọt vào top 4 Premier League."
     },
     {
@@ -560,7 +560,7 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Gruev hú lên lên án Leeds thua trận tại Villa",
+      "title_vi": "Gruev hú lên kết án Leeds thua trận tại Villa",
       "summary_vi": "Bàn phản lưới nhà tai hại của Ilia Gruev giúp Aston Villa giành chiến thắng 2-0 trước Leeds United tại Villa Park, khi đội bóng của Unai Emery vượt qua đối thủ để giành vị trí thứ năm trên bảng xếp hạng Premier League."
     },
     {
@@ -1121,6 +1121,23 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Championship roundup: 10-man Burnley end 437-day wait for home league win",
+      "summary": "Clarets win at home in 2026 at final time of asking Preston still bottom despite thrashing West Brom 6-0 Max Alleyne ended Burnley ’s 437-day wait for a home league victory as they overcame the sending-off of their captain, Josh Cullen, to beat Lincoln 1-0. The on-loan Manchester City defender, 21, scored his first car",
+      "published": "Tue, 29 Dec 2026 23:53",
+      "url": "https://www.theguardian.com/football/2026/dec/29/championship-roundup-10-man-burnley-end-437-day-wait-for-home-league-win",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F29%2Fchampionship-roundup-10-man-burnley-end-437-day-wait-for-home-league-win",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man City"
+      ],
+      "title_vi": "Vòng chung kết: 10 người Burnley kết thúc 437 ngày chờ đợi chiến thắng trên sân nhà",
+      "summary_vi": "Chiến thắng của Clarets trên sân nhà vào năm 2026 ở thời điểm cuối cùng gặp Preston vẫn xếp cuối bảng dù đánh bại West Brom 6-0 Max Alleyne đã chấm dứt 437 ngày chờ đợi của Burnley cho một chiến thắng trên sân nhà khi họ vượt qua việc đội trưởng Josh Cullen bị đuổi khỏi sân để đánh bại Lincoln 1-0. Hậu vệ cho mượn của Manchester City, 21 tuổi, đã có chiếc ô tô đầu tiên"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
       "summary": "Arsenal manager says teenager ‘needs to feel important’ as his Manchester United counterpart makes a stark admission Continue reading...",
       "published": "Tue, 29 Dec 2026 22:44",
@@ -1210,6 +1227,40 @@
       ],
       "title_vi": "Di chuyển các cột khung thành | Chukwu đến Yohannes: những cầu thủ trẻ xuất sắc nhất sắp ra mắt World Cup nữ",
       "summary_vi": "Đội chủ nhà năm 2027, Brazil, đã có được một cầu thủ 18 tuổi tên là Kaylane trong khi Felicia Schröder đóng vai chính cho Real Madrid và Thụy Điển. World Cup ở Brazil vào mùa hè tới hứa hẹn sẽ giới thiệu một số tài năng trẻ mới nổi xuất sắc nhất. Dưới đây là những cầu thủ trẻ có vẻ đã sẵn sàng ra mắt giải đấu. Tiếp tục đọc..."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Dougie Freedman leaves role in Saudi Arabia amid links to Man United job",
+      "summary": "Dougie Freedman, who has been linked with taking on the vacant director of football job at Manchester United, has left his role at a club in Saudi Arabia.",
+      "published": "2026-12-30 11:29",
+      "url": "https://www.espn.com/soccer/story/_/id/50919207/dougie-freedman-saudi-arabia-manchester-united-director-football",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50919207%2Fdougie-freedman-saudi-arabia-manchester-united-director-football",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Dougie Freedman rời vai trò ở Ả Rập Saudi trong bối cảnh liên quan đến công việc của Man United",
+      "summary_vi": "Dougie Freedman, người được cho là có liên quan đến việc đảm nhận vị trí giám đốc bóng đá còn trống tại Manchester United, đã rời bỏ vai trò của mình tại một câu lạc bộ ở Ả Rập Saudi."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "David Moyes warns Everton fans: 'Be careful what you wish for'",
+      "summary": "David Moyes has warned Everton fans to be \"careful what you wish for\" after coming under pressure in recent weeks.",
+      "published": "2026-12-30 10:44",
+      "url": "https://www.espn.com/soccer/story/_/id/50918952/david-moyes-everton-man-city-transfer-market",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50918952%2Fdavid-moyes-everton-man-city-transfer-market",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Everton"
+      ],
+      "title_vi": "David Moyes cảnh báo người hâm mộ Everton: 'Hãy cẩn thận với những gì bạn mong muốn'",
+      "summary_vi": "David Moyes đã cảnh báo người hâm mộ Everton hãy “cẩn thận với những gì bạn mong muốn” sau khi phải chịu áp lực trong những tuần gần đây."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1315,7 +1366,7 @@
         "Tottenham"
       ],
       "title_vi": "Hislop: Lẽ ra Spurs phải chuẩn bị sẵn sàng cho quả đá phạt nhanh của Brighton",
-      "summary_vi": "Shaka Hislop cho rằng Tottenham đáng lẽ phải chuẩn bị cho quả đá phạt của Brighton, cho rằng đội đáng lẽ phải xử lý tình huống này tốt hơn."
+      "summary_vi": "Shaka Hislop cho rằng Tottenham lẽ ra nên chuẩn bị cho quả đá phạt của Brighton, cho rằng đội đáng lẽ phải xử lý tình huống này tốt hơn."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1334,7 +1385,7 @@
         "Man City"
       ],
       "title_vi": "Donnarumma ngồi dự bị khi người thay thế Rulli tỏa sáng trong trận hòa Man City trước Everton",
-      "summary_vi": "Huấn luyện viên của Manchester City, Enzo Maresca cho biết Gerónimo Rulli đã khiến ông gặp khó khăn trong việc lựa chọn sau khi gây ấn tượng khi thay Gianluigi Donnarumma trong trận hòa hôm thứ Ba với Everton."
+      "summary_vi": "Huấn luyện viên của Manchester City, Enzo Maresca cho biết Gerónimo Rulli đã khiến ông gặp khó khăn trong việc lựa chọn sau khi gây ấn tượng thay cho Gianluigi Donnarumma trong trận hòa hôm thứ Ba với Everton."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1479,60 +1530,6 @@
       ],
       "title_vi": "Leeds đánh bại Hull để đứng thứ tư khi Dominic Calvert-Lewin ghi bàn một lần nữa",
       "summary_vi": "Leeds United náo loạn trên sân MKM, áp đảo hoàn toàn Hull để ghi chiến thắng ngoạn mục 5-0 trong trận derby Yorkshire để lên vị trí thứ 4 tại Premier League."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Marmoush responds to De Zerbi criticism with goal as Spurs draw with Brighton",
-      "summary": "Omar Marmoush responded to Roberto De Zerbi's criticism with only a second Tottenham goal, but squandered second-half chances meant they were forced to settle for a 1-1 draw at home to Brighton.",
-      "published": "2026-12-29 21:49",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879186",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401879186",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brighton",
-        "Tottenham"
-      ],
-      "title_vi": "Marmoush đáp lại những lời chỉ trích của De Zerbi bằng bàn thắng khi Spurs hòa Brighton",
-      "summary_vi": "Omar Marmoush đáp trả lời chỉ trích của Roberto De Zerbi bằng bàn thắng thứ hai cho Tottenham, nhưng việc phung phí cơ hội trong hiệp hai khiến họ buộc phải giải quyết trận hòa 1-1 trên sân nhà trước Brighton."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Updated Man United relegation tracker: How close are they?",
-      "summary": "Man United were bottom of the Premier League at Christmas, which has been a harbinger of doom for teams in the past. We're tracking their results, week by week, as they try to plot their way out of the bottom three.",
-      "published": "2026-12-29 23:17",
-      "url": "https://www.espn.com/soccer/story/_/id/50858414/man-united-relegation-tracker-premier-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50858414%2Fman-united-relegation-tracker-premier-league",
-      "sentiment": -1.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Cập nhật theo dõi xuống hạng của Man United: Họ gần nhau đến mức nào?",
-      "summary_vi": "Man United đứng cuối bảng xếp hạng Premier League vào dịp Giáng sinh, điều này từng là điềm báo về sự diệt vong của các đội bóng trong quá khứ. Chúng tôi đang theo dõi kết quả của họ hàng tuần khi họ cố gắng tìm cách thoát khỏi ba vị trí cuối bảng."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Andoni Iraola still unsure of availability of key players for Aston Villa clash",
-      "summary": "Liverpool boss Andoni Iraola could continue to be without a number of first-team regulars as the busy festive period continues with a tricky trip to Aston Villa on Wednesday.",
-      "published": "2026-12-29 17:34",
-      "url": "https://www.espn.com/soccer/story/_/id/50910487/liverpool-andoni-iraola-aston-villa-team-news-injuries",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50910487%2Fliverpool-andoni-iraola-aston-villa-team-news-injuries",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "Bournemouth",
-        "Liverpool"
-      ],
-      "title_vi": "Andoni Iraola vẫn chưa chắc chắn về sự sẵn sàng của những cầu thủ chủ chốt cho cuộc đụng độ Aston Villa",
-      "summary_vi": "Huấn luyện viên của Liverpool, Andoni Iraola có thể tiếp tục vắng mặt một số cầu thủ thường xuyên ở đội một khi giai đoạn lễ hội bận rộn tiếp tục với chuyến đi khó khăn tới Aston Villa vào thứ Tư."
     }
   ]
 }
