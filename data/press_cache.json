@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-31T13:51:09Z",
-  "updated_at_local": "31/12/2026 13:51:09",
+  "updated_at_utc": "2026-12-31T14:42:07Z",
+  "updated_at_local": "31/12/2026 14:42:07",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -355,6 +355,23 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
+      "title": "Farke signs new Leeds deal until 2029",
+      "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+      "published": "Thu, 31 Dec 2026 13:59",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcw244qg6n9d2o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Leeds United"
+      ],
+      "title_vi": "Farke ký hợp đồng mới với Leeds đến năm 2029",
+      "summary_vi": "Huấn luyện viên của Leeds United, Daniel Farke ký hợp đồng mới với câu lạc bộ để kéo dài thời gian ở lại đến năm 2029."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
       "title": "Man Utd have clicked under Pochettino - Mainoo",
       "summary": "It has taken 10 games, but Kobbie Mainoo feels head coach Mauricio Pochettino's methods have finally \"clicked\".",
       "published": "Thu, 31 Dec 2026 12:00",
@@ -600,26 +617,6 @@
       "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock nhấn mạnh \"hết lỗi này đến lỗi khác\" ở hàng phòng ngự Coventry City khi đội bóng của Frank Lampard chịu thất bại 1-3 trên sân nhà trước Brentford ở Premier League."
     },
     {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
-      "summary": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
-      "published": "Tue, 29 Dec 2026 20:00",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcw2334r01velo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Chelsea",
-        "Everton",
-        "Man City"
-      ],
-      "title_vi": "Rulli biện minh cho việc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
-      "summary_vi": "Geronimo Rulli biện minh cho quyết định của huấn luyện viên Manchester City Enzo Maresca khi loại Gianluigi Donnarumma số một bằng cách giữ sạch lưới trong trận hòa không bàn thắng hôm thứ Ba với Everton."
-    },
-    {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
       "tier": "Tier 1 • Châu Âu",
       "lang": "en",
@@ -821,6 +818,40 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Everton latest: Moyes keen to get January business done early",
+      "summary": "",
+      "published": "Thu, 31 Dec 2026 14:10",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13279303%2Feverton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Everton"
+      ],
+      "title_vi": "Mới nhất của Everton: Moyes mong muốn hoàn thành sớm công việc kinh doanh trong tháng 1",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Farke signs new Leeds contract",
+      "summary": "Leeds manager Daniel Farke has signed a new deal with the club until the summer of 2029.",
+      "published": "Thu, 31 Dec 2026 14:00",
+      "url": "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628918%2Fdaniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Leeds United"
+      ],
+      "title_vi": "Farke ký hợp đồng mới với Leeds",
+      "summary_vi": "HLV Daniel Farke của Leeds đã ký hợp đồng mới với câu lạc bộ có thời hạn đến mùa hè năm 2029."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Dowman signs first professional Arsenal contract after turning 17",
       "summary": "Max Dowman has signed a long-term professional contract with Arsenal after turning 17.",
       "published": "Thu, 31 Dec 2026 12:00",
@@ -945,18 +976,20 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
-      "summary": "Dowman signs first professional deal on 17th birthday He says his ambition is ‘making history with the team’ Max Dowman has said he wants to make more history for Arsenal after signing his first professional contract on his 17th birthday and described his record-breaking exploits so far as “crazy”. Dowman has signed an",
-      "published": "Thu, 31 Dec 2026 13:13",
-      "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fmax-dowman-signs-arsenal-contract-2029-first-professional-deal",
-      "sentiment": 0.5,
-      "injury_alert": false,
+      "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
+      "summary": "Since joining Leeds, the striker who Everton released has sustained his form and fitness and resurrected his career Is Dominic Calvert-Lewin the best free transfer in Premier League history? The Leeds striker surely ranks as a contender but, at one recent stage, things were very different. “Eighteen months ago no one w",
+      "published": "Thu, 31 Dec 2026 14:06",
+      "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fdominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
+      "sentiment": 0.33,
+      "injury_alert": true,
       "teams": [
-        "Arsenal"
+        "Everton",
+        "Leeds United",
+        "Napoli"
       ],
-      "title_vi": "Max Dowman ký hợp đồng với Arsenal đến năm 2029 và đặt mục tiêu xây dựng khởi đầu 'điên cuồng'",
-      "summary_vi": "Tải xuống Dowman đã ký một thỏa thuận"
+      "title_vi": "Dominic Calvert-Lewin tìm thấy 'trạng thái dòng chảy' của mình để tiếp tục thời kỳ phục hưng của Leeds",
+      "summary_vi": "Kể từ khi gia nhập Leeds, tiền đạo được Everton tung ra đã duy trì được phong độ, thể lực và vực dậy sự nghiệp. Dominic Calvert-Lewin có phải là vụ chuyển nhượng tự do hay nhất lịch sử Premier League? Tiền đạo của Leeds chắc chắn được xếp hạng là một ứng cử viên nhưng ở giai đoạn gần đây, mọi thứ đã rất khác. “Mười tám tháng trước không có ai"
     },
     {
       "outlet": "The Guardian Football",
@@ -981,6 +1014,23 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
+      "summary": "Dowman signs first professional deal on 17th birthday He says his ambition is ‘making history with the team’ Max Dowman has said he wants to make more history for Arsenal after signing his first professional contract on his 17th birthday and described his record-breaking exploits so far as “crazy”. Dowman has signed an",
+      "published": "Thu, 31 Dec 2026 13:13",
+      "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fmax-dowman-signs-arsenal-contract-2029-first-professional-deal",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "Max Dowman ký hợp đồng với Arsenal đến năm 2029 và đặt mục tiêu xây dựng khởi đầu 'điên cuồng'",
+      "summary_vi": "Tải xuống Dowman đã ký một thỏa thuận"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
       "summary": "Tenth place a fitting reward for German coach who is juggling competitions and also aware the January window could prove disruptive At last, there is some green among the red and grey strands in Bournemouth’s festive form guide. Memories of their 11-game winning run had quickly grown distant as Marco Rose’s side strugg",
       "published": "Thu, 31 Dec 2026 11:38",
@@ -994,24 +1044,6 @@
       ],
       "title_vi": "Giữ chân và xoay chuyển những thách thức cho Marco Rose khi Bournemouth kết thúc năm thi đấu đỉnh cao",
       "summary_vi": "Vị trí thứ mười, phần thưởng xứng đáng dành cho huấn luyện viên người Đức đang tham gia các cuộc thi tung hứng và cũng nhận thức được kỳ chuyển nhượng tháng Giêng có thể gây xáo trộn. Cuối cùng, có một chút màu xanh lá cây giữa các sợi màu đỏ và xám trong hướng dẫn hình thức lễ hội của Bournemouth. Ký ức về chuỗi 11 trận toàn thắng của họ đã nhanh chóng trở nên xa vời khi đội bóng của Marco Rose gặp khó khăn."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
-      "summary": "Forward breaks deadlock in 2-0 win over Sunderland Pochettino insists wins will not alter transfer policy Bruno Fernandes said that Marcus Rashford always plays with joy after the forward scored the early opener in Manchester United’s 2-0 win against Sunderland on Wednesday at Old Trafford that lifted Mauricio Pochetti",
-      "published": "Wed, 30 Dec 2026 23:54",
-      "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fmarcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Sunderland"
-      ],
-      "title_vi": "Fernandes nói: Rashford 'luôn chơi với niềm vui' sau chiến thắng quan trọng cho Manchester United",
-      "summary_vi": "Tiền đạo phá vỡ thế bế tắc trong chiến thắng 2-0 trước Sunderland Pochettino khẳng định chiến thắng sẽ không làm thay đổi chính sách chuyển nhượng Bruno Fernandes nói rằng Marcus Rashford luôn chơi với niềm vui sau khi tiền đạo này ghi bàn mở tỷ số sớm trong chiến thắng 2-0 của Manchester United trước Sunderland vào thứ Tư tại Old Trafford, giúp nâng cao Mauricio Pochetti"
     },
     {
       "outlet": "The Guardian Football",
@@ -1108,6 +1140,24 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+      "summary": "Forward breaks deadlock in 2-0 win over Sunderland Pochettino insists wins will not alter transfer policy Bruno Fernandes said that Marcus Rashford always plays with joy after the forward scored the early opener in Manchester United’s 2-0 win against Sunderland on Wednesday at Old Trafford that lifted Mauricio Pochetti",
+      "published": "Wed, 30 Dec 2026 23:54",
+      "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fmarcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Sunderland"
+      ],
+      "title_vi": "Fernandes nói: Rashford 'luôn chơi với niềm vui' sau chiến thắng quan trọng cho Manchester United",
+      "summary_vi": "Tiền đạo phá vỡ thế bế tắc trong chiến thắng 2-0 trước Sunderland Pochettino khẳng định chiến thắng sẽ không làm thay đổi chính sách chuyển nhượng Bruno Fernandes nói rằng Marcus Rashford luôn chơi với niềm vui sau khi tiền đạo này ghi bàn mở tỷ số sớm trong chiến thắng 2-0 của Manchester United trước Sunderland vào thứ Tư tại Old Trafford, giúp nâng cao Mauricio Pochetti"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
       "summary": "Two years ago to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they will end 2026 bottom of the Premier League. Ten days – and two league matches – after the axing of Gary O’N",
       "published": "Wed, 30 Dec 2026 22:23",
@@ -1182,25 +1232,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
-      "summary": "Just when Thomas Frank thought Crystal Palace were starting to find their groove, a damaging defeat by a resurgent Bournemouth sucked the wind out of their sails. Marco Rose’s side were good value for their first victory in eight matches in all competitions after missing a hatful of chances in the first half before Dav",
-      "published": "Wed, 30 Dec 2026 22:01",
-      "url": "https://www.theguardian.com/football/2026/dec/30/crystal-palace-bournemouth-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fcrystal-palace-bournemouth-premier-league-match-report",
-      "sentiment": -0.33,
-      "injury_alert": true,
-      "teams": [
-        "Bournemouth",
-        "Brentford",
-        "Crystal Palace"
-      ],
-      "title_vi": "Bournemouth kết thúc chuỗi trận không thắng, đẩy Crystal Palace lún sâu hơn vào rắc rối",
-      "summary_vi": "Ngay khi Thomas Frank nghĩ rằng Crystal Palace đã bắt đầu tìm lại được lối đi của mình thì thất bại nặng nề trước Bournemouth đang trỗi dậy đã khiến họ phải hứng chịu mọi áp lực. Đội bóng của Marco Rose đã có chiến thắng đầu tiên sau 8 trận trên mọi đấu trường sau khi bỏ lỡ rất nhiều cơ hội trong hiệp một trước Dav"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
       "summary": "A winger with 20 goal involvements this season and Feyenoord’s youngest captain feature on our list Men’s transfer window: all the deals from Europe’s top five leagues The 24-year-old forward made no secret of his interest in moving to England before Christmas when he described the Premier League as “a spectacular leag",
       "published": "Wed, 30 Dec 2026 13:04",
@@ -1214,6 +1245,40 @@
       ],
       "title_vi": "Những cầu thủ bị truy nã của châu Âu: 10 mục tiêu chuyển nhượng cần để mắt tới trong kỳ chuyển nhượng tháng 1",
       "summary_vi": "Một cầu thủ chạy cánh đã ghi 20 bàn mùa này và là đội trưởng trẻ nhất của Feyenoord trong danh sách của chúng tôi Kỳ chuyển nhượng nam: tất cả các thương vụ từ 5 giải đấu hàng đầu châu Âu Tiền đạo 24 tuổi không giấu giếm ý định chuyển đến Anh trước Giáng sinh khi anh mô tả Premier League là “một mùa giải ngoạn mục”."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Daniel Farke signs new contract at high-flying Leeds United",
+      "summary": "Leeds United manager Daniel Farke has signed a new contract until the summer of 2029.",
+      "published": "2026-12-31 14:11",
+      "url": "https://www.espn.com/soccer/story/_/id/50929049/daniel-farke-new-contract-leeds-united",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50929049%2Fdaniel-farke-new-contract-leeds-united",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Leeds United"
+      ],
+      "title_vi": "Daniel Farke ký hợp đồng mới với Leeds United đang bay cao",
+      "summary_vi": "HLV của Leeds United, Daniel Farke đã ký hợp đồng mới có thời hạn đến mùa hè năm 2029."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
+      "summary": "Kobbie Mainoo has been praised as \"one of the best\" midfielders in the world by Manchester United head coach Mauricio Pochettino.",
+      "published": "2026-12-31 14:06",
+      "url": "https://www.espn.com/soccer/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50929013%2Fkobbie-mainoo-man-united-mauricio-pochettino",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Kobbie Mainoo 'một trong những tiền vệ xuất sắc nhất thế giới' - Mauricio Pochettino",
+      "summary_vi": "Kobbie Mainoo đã được HLV trưởng Mauricio Pochettino của Manchester United ca ngợi là \"một trong những tiền vệ xuất sắc nhất thế giới\"."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1466,77 +1531,6 @@
       ],
       "title_vi": "Xabi Alonso khen ngợi 'tác động to lớn' của Morgan Rogers kể từ khi đến Chelsea",
       "summary_vi": "Xabi Alonso đã ca ngợi \"tác động to lớn\" mà Morgan Rogers đã tạo ra kể từ khi anh chuyển đến mùa hè trị giá 117 triệu bảng từ Aston Villa."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Onuoha shocked by the penalty Man United were awarded vs. Sunderland",
-      "summary": "Nedum Onuoha says Reinildo's challenge on Harry Maguire was \"obviously not a penalty\" despite Manchester United being awarded the spot kick.",
-      "published": "2026-12-30 23:33",
-      "url": "https://www.espn.com/video/clip/_/id/50924013/onuoha-shocked-penalty-man-united-were-awarded-vs-sunderland",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50924013%2Fonuoha-shocked-penalty-man-united-were-awarded-vs-sunderland",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Sunderland"
-      ],
-      "title_vi": "Onuoha sốc trước quả phạt đền Man United được hưởng trước Sunderland",
-      "summary_vi": "Nedum Onuoha nói rằng pha phạm lỗi của Reinildo với Harry Maguire \"rõ ràng không phải là một quả phạt đền\" mặc dù Manchester United được hưởng quả phạt đền."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Man United's resurgence continues with 2-0 win over Sunderland",
-      "summary": "Marcus Rashford delivers a goal and an assist to spark Mauricio Pochettino's first back-to-back Premier League wins of the season and lift Manchester United four points clear of the drop zone.",
-      "published": "2026-12-30 23:30",
-      "url": "https://www.espn.com/video/clip/_/id/50924004/man-united-resurgence-continues-2-0-win-sunderland",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50924004%2Fman-united-resurgence-continues-2-0-win-sunderland",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Sunderland"
-      ],
-      "title_vi": "Man United tiếp tục hồi sinh với chiến thắng 2-0 trước Sunderland",
-      "summary_vi": "Marcus Rashford ghi một bàn thắng và một pha kiến ​​tạo để giúp Mauricio Pochettino giành chiến thắng liên tiếp đầu tiên trong mùa giải tại Premier League và giúp Manchester United thoát khỏi khu vực rớt hạng 4 điểm."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Pochettino: Man United still need signings despite easing relegation fears",
-      "summary": "Mauricio Pochettino said Manchester United still need signings in the January transfer window despite ending the year with back-to-back wins.",
-      "published": "2026-12-31 01:30",
-      "url": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50923864%2Fman-united-mauricio-pochettino-transfers-sunderland",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Pochettino: Man United vẫn cần bản hợp đồng dù nỗi lo xuống hạng đã giảm bớt",
-      "summary_vi": "Mauricio Pochettino cho biết Manchester United vẫn cần những bản hợp đồng trong kỳ chuyển nhượng tháng Giêng mặc dù đã kết thúc năm với những chiến thắng liên tiếp."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Transfer rumors, news: Several Premier League clubs eye move for Zaïre-Emery",
-      "summary": "Could Paris Saint-Germain's Warren Zaïre-Emery be headed to the Premier League? Transfer Talk has the latest.",
-      "published": "2026-12-30 23:03",
-      "url": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50918388%2Ftransfer-rumors-news-psg-manchester-united-amad-diallo",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "PSG"
-      ],
-      "title_vi": "Tin đồn chuyển nhượng, tin tức: Một số câu lạc bộ Premier League để mắt tới Zaïre-Emery",
-      "summary_vi": "Warren Zaïre-Emery của Paris Saint-Germain có thể tới Premier League không? Transfer Talk có bản mới nhất."
     }
   ]
 }
