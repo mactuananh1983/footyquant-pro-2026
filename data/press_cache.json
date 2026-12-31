@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T23:57:08Z",
-  "updated_at_local": "30/12/2026 23:57:08",
+  "updated_at_utc": "2026-12-31T00:37:11Z",
+  "updated_at_local": "31/12/2026 00:37:11",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -17,18 +17,18 @@
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
       "lang": "vi",
-      "title": "Rashford giúp Man Utd thắng hai trận liên tiếp",
+      "title": "Rashford giúp Man Utd thắng hai trận liên tiếp Ngoại hạng Anh",
       "summary": "Tiền đạo Marcus Rashford ghi bàn và kiến tạo trong trận thắng Sunderland 2-0 ở vòng 18 Ngoại hạng Anh tối 30/12, giúp Man Utd vươn lên thứ 15.",
       "published": "Thu, 31 Dec 2026 05:24",
-      "url": "https://vnexpress.net/rashford-giup-man-utd-thang-hai-tran-lien-tiep-5162057.html",
-      "translate_url": "https://vnexpress.net/rashford-giup-man-utd-thang-hai-tran-lien-tiep-5162057.html",
+      "url": "https://vnexpress.net/rashford-giup-man-utd-thang-hai-tran-lien-tiep-ngoai-hang-anh-5162057.html",
+      "translate_url": "https://vnexpress.net/rashford-giup-man-utd-thang-hai-tran-lien-tiep-ngoai-hang-anh-5162057.html",
       "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
         "Man Utd",
         "Sunderland"
       ],
-      "title_vi": "Rashford giúp Man Utd thắng hai trận liên tiếp",
+      "title_vi": "Rashford giúp Man Utd thắng hai trận liên tiếp Ngoại hạng Anh",
       "summary_vi": "Tiền đạo Marcus Rashford ghi bàn và kiến tạo trong trận thắng Sunderland 2-0 ở vòng 18 Ngoại hạng Anh tối 30/12, giúp Man Utd vươn lên thứ 15."
     },
     {
@@ -277,8 +277,8 @@
         "Bournemouth",
         "Liverpool"
       ],
-      "title_vi": "Liverpool ghi 5 bàn khi đánh bại Villa 10 người",
-      "summary_vi": "Liverpool ngược dòng với tỷ số 2-0 để đánh bại Aston Villa 5-2 tại Villa Park, khi đội bóng của Andoni Iraola tận dụng lợi thế của việc Tyrone Mings bị đuổi khỏi sân trước Villa trước khi hiệp một kết thúc và giành được chiến thắng đưa họ trở lại top 4 Premier League."
+      "title_vi": "Liverpool score five as they fight back to beat 10-man Villa",
+      "summary_vi": "Liverpool fight back from 2-0 down to beat Aston Villa 5-2 at Villa Park, as Andoni Iraola's side take advantage of Tyrone Mings being sent off for Villa before half-time and secure a win that moves them back into the Premier League top four."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -295,8 +295,8 @@
         "Man Utd",
         "Sunderland"
       ],
-      "title_vi": "Man Utd đánh bại Sunderland để giành chiến thắng liên tiếp",
-      "summary_vi": "Marcus Rashford ghi bàn thắng nhanh nhất mùa giải của Manchester United để giúp đội bóng của Mauricio Pochettino đánh bại Sunderland 2-0 tại Old Trafford và giành chiến thắng liên tiếp lần đầu tiên kể từ tháng Năm."
+      "title_vi": "Man Utd beat Sunderland to earn consecutive wins",
+      "summary_vi": "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -313,8 +313,8 @@
         "Arsenal",
         "Fulham"
       ],
-      "title_vi": "Arsenal kéo dài vị trí dẫn đầu sau khi chiến đấu trở lại để đánh bại Fulham",
-      "summary_vi": "Arsenal lội ngược dòng đánh bại Fulham 2-1 tại Craven Cottage để bỏ xa đội đầu bảng Premier League 6 điểm, khi Fulham phải chịu thất bại thứ tư liên tiếp."
+      "title_vi": "Arsenal extend lead at the top after fighting back to beat Fulham",
+      "summary_vi": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -331,8 +331,8 @@
         "Newcastle",
         "Nott'm Forest"
       ],
-      "title_vi": "Nottingham Forest lội ngược dòng giành trận hòa trước Newcastle",
-      "summary_vi": "Nottingham Forest đã bị dẫn trước 2-0 để hòa Newcastle United trong trận đấu kịch tính với 4 bàn thắng tại St James' Park."
+      "title_vi": "Nottingham Forest fight back to snatch draw against Newcastle",
+      "summary_vi": "Nottingham Forest come from 2-0 behind to draw with Newcastle United in a four-goal thriller at St James' Park."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -349,8 +349,8 @@
         "Chelsea",
         "Ipswich Town"
       ],
-      "title_vi": "Rogers ghi bàn ấn tượng khi Chelsea thêm vào nỗi đau của Ipswich",
-      "summary_vi": "Morgan Rogers ghi bàn thắng bằng một pha cứa lòng tuyệt vời khi Chelsea đánh bại Ipswich Town 4-0 trên sân Portman Road để khiến đội chủ nhà bị xếp cuối bảng Premier League."
+      "title_vi": "Rogers scores stunner as Chelsea add to Ipswich's woes",
+      "summary_vi": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -367,8 +367,8 @@
         "Brentford",
         "Coventry"
       ],
-      "title_vi": "Brentford trở lại mạch chiến thắng sau khi đánh bại Coventry",
-      "summary_vi": "Brentford khơi lại hy vọng giành quyền tham dự bóng đá châu Âu sau chiến thắng thoải mái 3-1 trước Coventry City ở Premier League."
+      "title_vi": "Brentford get back to winning ways after beating Coventry",
+      "summary_vi": "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -385,8 +385,8 @@
         "Bournemouth",
         "Crystal Palace"
       ],
-      "title_vi": "Brooks giúp Bournemouth đánh bại Crystal Palace để chấm dứt chuỗi trận không thắng",
-      "summary_vi": "David Brooks ghi bàn thắng đầu tiên ở Premier League sau 12 tháng để giúp Bournemouth đánh bại Crystal Palace 2-0 tại Selhurst Park ở Premier League, chấm dứt chuỗi 7 trận không thắng trên mọi đấu trường."
+      "title_vi": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
+      "summary_vi": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -403,8 +403,8 @@
         "Hull City",
         "Leeds United"
       ],
-      "title_vi": "Năm sao Leeds đánh bại Hull để vào top 4",
-      "summary_vi": "Leeds United chấm dứt kỷ lục bất bại trên sân nhà của Hull City mùa này một cách ấn tượng khi đội khách giành chiến thắng 5-0 để lọt vào top 4 Premier League."
+      "title_vi": "Five-star Leeds thrash Hull to move into top four",
+      "summary_vi": "Leeds United end Hull City's unbeaten home league record this season in emphatic style as the away side win 5-0 to move into the Premier League top four."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -421,8 +421,8 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Everton ra đi tiếc nuối vì bỏ lỡ cơ hội trong trận hòa không bàn thắng với Man City",
-      "summary_vi": "Geronimo Rulli giữ sạch lưới trong trận ra mắt Premier League khi thủ môn của Manchester City khiến Everton thất vọng tại sân vận động Hill Dickinson, khi trận đấu ở Premier League giữa hai bên kết thúc không bàn thắng."
+      "title_vi": "Everton left to rue missed chances in goalless draw against Man City",
+      "summary_vi": "Geronimo Rulli enjoys a clean sheet on his Premier League debut, as the Manchester City goalkeeper frustrates Everton at the Hill Dickinson Stadium, as the Premier League match between the two sides finishes goalless."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -439,8 +439,8 @@
         "Brighton",
         "Tottenham"
       ],
-      "title_vi": "Marmoush ghi bàn nhưng Tottenham bị Brighton cầm hòa trên sân nhà",
-      "summary_vi": "Omar Marmoush đáp lại những lời chỉ trích gần đây từ huấn luyện viên Roberto De Zerbi bằng cách ghi bàn cho Tottenham, nhưng điều đó là không đủ để giành chiến thắng khi đội chủ nhà bị cầm hòa 1-1 với Brighton ở Premier League."
+      "title_vi": "Marmoush scores but Tottenham held at home by Brighton",
+      "summary_vi": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -457,8 +457,8 @@
         "Arsenal",
         "Crystal Palace"
       ],
-      "title_vi": "Cú đánh đầu của Disasi giúp Palace có trận hòa xứng đáng trước Arsenal",
-      "summary_vi": "Arsenal vừa bị Crystal Palace chật vật cầm hòa trên sân Selhurst Park, đồng nghĩa với việc lợi thế dẫn đầu Premier League của họ bị giảm xuống còn 4 điểm."
+      "title_vi": "Disasi header earns Palace deserved draw against Arsenal",
+      "summary_vi": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -475,8 +475,8 @@
         "Man Utd",
         "Nott'm Forest"
       ],
-      "title_vi": "Rashford ghi bàn ấn tượng, Man Utd đánh bại Forest",
-      "summary_vi": "Manchester United đã thoát khỏi khu vực xuống hạng sau khi chỉ giành được chiến thắng thứ ba trong mùa giải trước Nottingham Forest tại Old Trafford."
+      "title_vi": "Rashford scores stunner as Man Utd beat Forest",
+      "summary_vi": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -493,8 +493,8 @@
         "Chelsea",
         "Coventry"
       ],
-      "title_vi": "Joao Pedro lập hat-trick, Chelsea thắng Coventry",
-      "summary_vi": "Cú hat-trick của Joao Pedro giúp Chelsea giành chiến thắng xứng đáng trước Coventry để thu hẹp khoảng cách với top 4 Premier League."
+      "title_vi": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+      "summary_vi": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -511,8 +511,8 @@
         "Arsenal",
         "Crystal Palace"
       ],
-      "title_vi": "Bàn thắng của Arsenal có nên bị loại vì dùng tay chơi bóng?",
-      "summary_vi": "Các chuyên gia về trận đấu trong ngày Dion Dublin và Martin Keown mổ xẻ những tranh cãi liên quan đến bàn thắng của Kai Havertz cho Arsenal tại Crystal Palace."
+      "title_vi": "Should Arsenal's goal have been ruled out for handball?",
+      "summary_vi": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kai Havertz's goal for Arsenal at Crystal Palace."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -528,8 +528,8 @@
       "teams": [
         "Man Utd"
       ],
-      "title_vi": "Rashford đã mang đến cho Man Utd điều gì đó khác biệt ở vai trò số chín như thế nào",
-      "summary_vi": "Dion Dublin nói về Marcus Rashford ấn tượng như thế nào khi anh ghi bàn thắng đầu tiên cho Manchester United trong trận đấu trong ngày."
+      "title_vi": "How Rashford gave Man Utd something different in number nine role",
+      "summary_vi": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -546,8 +546,8 @@
         "Man City",
         "Newcastle"
       ],
-      "title_vi": "Doku tha cho Donnarumma đỏ mặt khi Man City đánh bại Newcastle",
-      "summary_vi": "Nỗ lực cứa lòng xuất sắc của Jeremy Doku đã loại bỏ một cú cứa lòng khác của Gianluigi Donnarumma, khi Manchester City đánh bại Newcastle United 2-1 để giành chiến thắng trong các trận đối đầu ở Premier League lần đầu tiên kể từ tháng 10."
+      "title_vi": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+      "summary_vi": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -565,8 +565,8 @@
         "Liverpool",
         "Napoli"
       ],
-      "title_vi": "Bàn gỡ hòa của Hull gây tranh cãi giành được trận hòa với Liverpool",
-      "summary_vi": "Hull City lội ngược dòng để cầm hòa 1-1 với Liverpool, với bàn gỡ hòa đến khi đội khách tạm thời buộc phải phòng ngự với 10 người do trận đấu bị dừng vì phạm lỗi với Joe Gomez."
+      "title_vi": "Contentious Hull equaliser earns draw with Liverpool",
+      "summary_vi": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -583,8 +583,8 @@
         "Brighton",
         "Fulham"
       ],
-      "title_vi": "Hinshelwood tỏa sáng khi Brighton thống trị Fulham đang gặp khó khăn",
-      "summary_vi": "Jack Hinshelwood lập cú đúp giúp Brighton hạ Fulham 4-0 tại Craven Cottage để tiến lên vị trí thứ hai tại Premier League."
+      "title_vi": "Hinshelwood stars as Brighton dominate struggling Fulham",
+      "summary_vi": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -601,8 +601,8 @@
         "Aston Villa",
         "Leeds United"
       ],
-      "title_vi": "Gruev hú lên kết án Leeds thua trận tại Villa",
-      "summary_vi": "Bàn phản lưới nhà tai hại của Ilia Gruev giúp Aston Villa giành chiến thắng 2-0 trước Leeds United tại Villa Park, khi đội bóng của Unai Emery vượt qua đối thủ để giành vị trí thứ năm trên bảng xếp hạng Premier League."
+      "title_vi": "Gruev howler condemns Leeds to defeat at Villa",
+      "summary_vi": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -619,8 +619,25 @@
         "Bournemouth",
         "Tottenham"
       ],
-      "title_vi": "Bàn thắng sớm của Maddison giúp Spurs giành chiến thắng sít sao trước Bournemouth",
-      "summary_vi": "James Maddison ghi bàn trong các trận đấu đối đầu khi Tottenham vượt qua Bournemouth để đứng thứ 11 tại Premier League, khi đội bóng của Marco Rose kéo dài chuỗi trận không thắng của họ lên bảy trận trên mọi đấu trường."
+      "title_vi": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+      "summary_vi": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Why Man Utd's January agenda hangs on Rashford's future",
+      "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+      "published": "Thu, 31 Dec 2026 00:08",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc65yy5xl4k5qo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Why Man Utd's January agenda hangs on Rashford's future",
+      "summary_vi": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -636,8 +653,26 @@
       "teams": [
         "Arsenal"
       ],
-      "title_vi": "'Anh ấy là cầu thủ tôi yêu thích' - Arteta loại trừ động thái của Lewis-Skelly",
-      "summary_vi": "Mikel Arteta nói rằng việc loại Myles Lewis-Skelly khỏi đội hình thi đấu của Arsenal là \"cực kỳ đau đớn\" - nhưng anh ấy vẫn là cầu thủ mà anh ấy \"yêu thích\"."
+      "title_vi": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+      "summary_vi": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\"."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+      "summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
+      "published": "Wed, 30 Dec 2026 23:56",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcr622x74pg6xo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Tottenham"
+      ],
+      "title_vi": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
+      "summary_vi": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?"
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -656,63 +691,8 @@
         "Ipswich Town",
         "Bayer Leverkusen"
       ],
-      "title_vi": "Được chọn trước Welbeck và Estevao - cầu thủ trẻ Ezenwata của Chelsea là ai?",
-      "summary_vi": "Với việc Joao Pedro chỉ đủ sức ngồi dự bị trong trận gặp Ipswich, Chizaram Ezenwata là ai, HLV 18 tuổi của Chelsea, Xabi Alonso hướng tới?"
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
-      "summary": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
-      "published": "Tue, 29 Dec 2026 20:00",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcw2334r01velo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Chelsea",
-        "Everton",
-        "Man City"
-      ],
-      "title_vi": "Rulli biện minh cho cuộc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
-      "summary_vi": "Geronimo Rulli biện minh cho quyết định của huấn luyện viên Manchester City Enzo Maresca khi loại Gianluigi Donnarumma số một bằng cách giữ sạch lưới trong trận hòa không bàn thắng hôm thứ Ba với Everton."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Leeds fans dreaming of Europe after hammering Hull to reach top four",
-      "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
-      "published": "Tue, 29 Dec 2026 23:12",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcqrkkn8jzlgpo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Hull City",
-        "Leeds United"
-      ],
-      "title_vi": "Người hâm mộ Leeds mơ về châu Âu sau khi hạ gục Hull để lọt vào top 4",
-      "summary_vi": "Leeds United đang đứng thứ 4 tại Premier League, vị trí tốt nhất của họ ở giai đoạn này của mùa giải kể từ năm 2002."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-      "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
-      "published": "Tue, 29 Dec 2026 23:23",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcm3vvw70lek6o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Tottenham"
-      ],
-      "title_vi": "Spurs đang tiến lên nhưng De Zerbi phải sửa chữa lỗ hổng rõ ràng của tiền đạo",
-      "summary_vi": "Phil McNulty, cây bút bóng đá trưởng cho biết, sự cải thiện rõ ràng của Tottenham Hotspur dưới thời Roberto de Zerbi có nguy cơ bị đình trệ trừ khi họ ký hợp đồng với một tiền đạo có năng lực vào tháng Giêng."
+      "title_vi": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+      "summary_vi": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?"
     },
     {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
@@ -926,8 +906,8 @@
       "teams": [
         "Arsenal"
       ],
-      "title_vi": "Báo chí: Arsenal được Leipzig khuyến khích chờ đến hè mua Nusa",
-      "summary_vi": "Những câu chuyện đỉnh cao và tin đồn chuyển nhượng từ các tờ báo hôm thứ Năm..."
+      "title_vi": "Papers: Arsenal encouraged by Leipzig to wait until summer for Nusa",
+      "summary_vi": "The top stories and transfer rumours from Thursday's newspapers..."
     },
     {
       "outlet": "Sky Sports Football",
@@ -944,8 +924,8 @@
         "Chelsea",
         "Ipswich Town"
       ],
-      "title_vi": "Chelsea nổi cơn thịnh nộ trước Ipswich không có HLV",
-      "summary_vi": "Chelsea đã kết thúc một tháng 12 cải thiện bằng chiến thắng đậm đà 4-0 trước Ipswich."
+      "title_vi": "Chelsea rampage past managerless Ipswich",
+      "summary_vi": "Chelsea rounded off an improved December with a thumping 4-0 win over Ipswich."
     },
     {
       "outlet": "Sky Sports Football",
@@ -961,51 +941,15 @@
       "teams": [
         "Hull City"
       ],
-      "title_vi": "Hull mới nhất: Jakirovic hy vọng bộ ba trở lại có thể thúc đẩy Tigers",
+      "title_vi": "Hull latest: Jakirovic hoping returning trio can boost Tigers",
       "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Liverpool put five past 10-man Villa in astonishing turnaround",
-      "summary": "Liverpool produced an astonishing comeback from two down to defeat 10-man Aston Villa 5-2 at Villa Park and end their opponents’ 13-game unbeaten run.",
-      "published": "Wed, 30 Dec 2026 22:15",
-      "url": "https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Faston-villa-vs-liverpool%2Freport%2F559614",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "Liverpool"
-      ],
-      "title_vi": "Liverpool đã đưa 5 đội 10 người Villa vào cuộc lội ngược dòng đáng kinh ngạc",
-      "summary_vi": "Liverpool đã tạo ra một cuộc lội ngược dòng đáng kinh ngạc khi bị dẫn trước 2 bàn để đánh bại Aston Villa 10 người với tỷ số 5-2 tại Villa Park và chấm dứt chuỗi 13 trận bất bại của đối thủ."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Thiago plays key role as Brentford overcome 10-man Coventry",
-      "summary": "Igor Thiago scored one goal and set up the other two as Brentford earned a 3-1 victory over 10-man Coventry.",
-      "published": "Wed, 30 Dec 2026 21:30",
-      "url": "https://www.skysports.com/football/coventry-city-vs-brentford/report/559615",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fcoventry-city-vs-brentford%2Freport%2F559615",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Coventry"
-      ],
-      "title_vi": "Thiago đóng vai trò quan trọng giúp Brentford vượt qua Coventry 10 người",
-      "summary_vi": "Igor Thiago ghi một bàn và lập hai bàn còn lại khi Brentford giành chiến thắng 3-1 trước Coventry chỉ còn 10 người."
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Chiesa leads stunning Liverpool comeback victory as Mings red costs Aston Villa",
-      "summary": "On the opening day of last season, Federico Chiesa popped up to regain Liverpool the lead over Bournemouth with only a couple of minutes of normal time remaining. Liverpool won 4-2 that August night . Andoni Iraola was on the losing end of that seesawing contest at Anfield but this time he was able to celebrate as Chie",
+      "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+      "summary": "On the opening day of last season, Federico Chiesa popped up to restore Liverpool’s lead over Bournemouth with only a couple of minutes of normal time remaining. Liverpool won 4-2 that August night . Andoni Iraola was on the losing end of that seesawing contest at Anfield but this time he was able to celebrate as Chies",
       "published": "Wed, 30 Dec 2026 22:25",
       "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Faston-villa-liverpool-premier-league-match-report",
@@ -1018,26 +962,8 @@
         "Bayer Leverkusen",
         "Napoli"
       ],
-      "title_vi": "Chiesa dẫn đầu chiến thắng lội ngược dòng ngoạn mục của Liverpool khi trận đỏ của Mings khiến Aston Villa phải trả giá",
-      "summary_vi": "Vào ngày khai mạc mùa giải trước, Federico Chiesa đã xuất hiện để giúp Liverpool giành lại vị trí dẫn đầu trước Bournemouth khi thời gian thi đấu chính thức chỉ còn vài phút. Liverpool thắng 4-2 vào đêm tháng 8 năm đó. Andoni Iraola đã thua trong cuộc thi bập bênh ở Anfield nhưng lần này anh ấy đã có thể ăn mừng với tư cách là Chie"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
-      "summary": "The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things seem immutably fixed. Death. April tax demands. And Arsenal somehow still six points clear in this slow bicycle race of a Premier League season. In many ways this 2-1 defeat of Fulham was a statement performance from",
-      "published": "Wed, 30 Dec 2026 21:47",
-      "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Ffulham-arsenal-premier-league-match-report",
-      "sentiment": -1.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Fulham"
-      ],
-      "title_vi": "Tzolis ấn định sự trở lại khi Arsenal đánh bại Fulham",
-      "summary_vi": "Tiếng bong bóng của đồng hồ năm mới, những thời điểm bất ổn ở nước ngoài, trật tự cũ nhường chỗ cho trật tự mới. Nhưng có một số thứ dường như cố định một cách bất biến. Cái chết. Nhu cầu thuế tháng Tư. Và Arsenal bằng cách nào đó vẫn cách biệt sáu điểm trong cuộc đua xe đạp chậm chạp này của một mùa giải Premier League. Về nhiều mặt, trận thua 1-2 trước Fulham này là một màn trình diễn đáng chú ý của"
+      "title_vi": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+      "summary_vi": "On the opening day of last season, Federico Chiesa popped up to restore Liverpool’s lead over Bournemouth with only a couple of minutes of normal time remaining. Liverpool won 4-2 that August night . Andoni Iraola was on the losing end of that seesawing contest at Anfield but this time he was able to celebrate as Chies"
     },
     {
       "outlet": "The Guardian Football",
@@ -1056,14 +982,32 @@
         "Sunderland",
         "Napoli"
       ],
-      "title_vi": "Rashford và Fernandes nhấn chìm Sunderland khi Manchester United khởi sắc",
-      "summary_vi": "Manchester United đang đứng thứ 15 sau khi đăng ký chiến thắng thứ hai liên tiếp lần đầu tiên trong mùa giải này. Người hùng của họ một lần nữa là Marcus Rashford, người sau khi ghi bàn vào Chủ nhật trong chiến thắng 2-0 trước Nottingham Forest, đã ghi bàn mở tỷ số vào tối thứ Tư và kiến ​​tạo cho bàn thắng của Bruno Fernandes trong hiệp hai."
+      "title_vi": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
+      "summary_vi": "Manchester United are up to 15th after registering a second consecutive league win for the first time this season. Their hero again was Marcus Rashford who, after striking on Sunday in the 2-0 victory against Nottingham Forest , scored the opener on Wednesday night and assisted Bruno Fernandes’s goal in the second half"
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Rogers and João Pedro seal dominant Chelsea win at Ipswich after Caicedo double",
+      "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
+      "summary": "The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things seem immutably fixed. Death. April tax demands. And Arsenal somehow still six points clear in this slow bicycle race of a Premier League season. In many ways this 2-1 defeat of Fulham was a statement performance from",
+      "published": "Wed, 30 Dec 2026 21:47",
+      "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Ffulham-arsenal-premier-league-match-report",
+      "sentiment": -1.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Fulham"
+      ],
+      "title_vi": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
+      "summary_vi": "The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things seem immutably fixed. Death. April tax demands. And Arsenal somehow still six points clear in this slow bicycle race of a Premier League season. In many ways this 2-1 defeat of Fulham was a statement performance from"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
       "summary": "Two years ago to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they will end 2026 bottom of the Premier League. Ten days – and two league matches – after the axing of Gary O’N",
       "published": "Wed, 30 Dec 2026 22:23",
       "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
@@ -1075,8 +1019,8 @@
         "Chelsea",
         "Ipswich Town"
       ],
-      "title_vi": "Rogers và João Pedro ấn định chiến thắng áp đảo của Chelsea tại Ipswich sau cú đúp của Caicedo",
-      "summary_vi": "Hai năm trước, Ipswich đã ăn mừng chiến thắng duy nhất trên sân nhà trong một chiến dịch thất bại khi đánh bại Chelsea. Ở trong một cuộc đấu tranh tương tự là chán nản. Vẫn dưới sự dẫn dắt của người chăm sóc Sone Aluko, họ sẽ kết thúc năm 2026 ở vị trí cuối bảng xếp hạng Premier League. Mười ngày – và hai trận đấu – sau khi Gary O’N bị sa thải"
+      "title_vi": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
+      "summary_vi": "Two years ago to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they will end 2026 bottom of the Premier League. Ten days – and two league matches – after the axing of Gary O’N"
     },
     {
       "outlet": "The Guardian Football",
@@ -1094,26 +1038,8 @@
         "Newcastle",
         "Nott'm Forest"
       ],
-      "title_vi": "Gibbs-White truyền cảm hứng cho Forest phản công trước màu đỏ liều lĩnh của Burn cho Newcastle",
-      "summary_vi": "Các báo cáo thời tiết cảnh báo về băng tuyết sắp xảy ra ở phía đông bắc nhưng Newcastle vẫn không biết gì về mối đe dọa do Nottingham Forest gây ra cho đến khi quá muộn. Dẫn trước sau hai bàn thắng ấn tượng trong hiệp một của Harvey Barnes, có quá nhiều cầu thủ chủ nhà để tâm trí lang thang. Họ đã thực sự hiểu rõ"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
-      "summary": "Frank Lampard bemoaned the inhumanity of VAR after two tough decisions went against his Coventry side as Igor Thiago helped Brentford to continue their surge towards European qualification. The Coventry manager was aghast that Matt Grimes was adjudged to have thrown Kevin Schade to the ground, after the referee, Josh S",
-      "published": "Wed, 30 Dec 2026 21:58",
-      "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fcoventry-brentford-premier-league-match-report",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Coventry"
-      ],
-      "title_vi": "Igor Thiago giật dây khi Brentford trừng phạt Coventry 10 người",
-      "summary_vi": "Frank Lampard than phiền về sự vô nhân đạo của VAR sau hai quyết định khó khăn chống lại đội bóng Coventry của anh khi Igor Thiago giúp Brentford tiếp tục tiến tới vòng loại châu Âu. Huấn luyện viên của Coventry rất kinh ngạc khi Matt Grimes bị cho là đã ném Kevin Schade xuống đất sau khi trọng tài Josh S"
+      "title_vi": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
+      "summary_vi": "Weather reports warned of impending snow and ice in the north-east but Newcastle remained oblivious to the threat posed by Nottingham Forest until it was far too late. Leading after two first-half goals from the impressive Harvey Barnes, too many home players permitted their minds to wander. They had seriously underest"
     },
     {
       "outlet": "The Guardian Football",
@@ -1131,25 +1057,26 @@
         "Brentford",
         "Crystal Palace"
       ],
-      "title_vi": "Bournemouth kết thúc chuỗi trận không thắng, đẩy Crystal Palace lún sâu hơn vào rắc rối",
-      "summary_vi": "Ngay khi Thomas Frank nghĩ rằng Crystal Palace đã bắt đầu tìm lại được lối đi của mình thì thất bại nặng nề trước Bournemouth đang hồi sinh đã khiến họ phải hứng chịu mọi áp lực. Đội bóng của Marco Rose đã có chiến thắng đầu tiên sau 8 trận trên mọi đấu trường sau khi bỏ lỡ rất nhiều cơ hội trong hiệp một trước Dav"
+      "title_vi": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
+      "summary_vi": "Just when Thomas Frank thought Crystal Palace were starting to find their groove, a damaging defeat by a resurgent Bournemouth sucked the wind out of their sails. Marco Rose’s side were good value for their first victory in eight matches in all competitions after missing a hatful of chances in the first half before Dav"
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "The best sports photos of 2026 and the stories behind them",
-      "summary": "From Erling Haaland smacking an opponent in the face to a boxer’s missing toupee, here’s our annual wrap of the best images – with commentary from the photographers Tom Jenkins’s best sport photographs of 2026 Over the past 12 months we’ve received approximately 6 million sports photographs from around the world and we",
-      "published": "Wed, 30 Dec 2026 08:00",
-      "url": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Fsport%2F2026%2Fdec%2F30%2Fthe-best-sports-photos-of-2026-and-the-stories-behind-them",
-      "sentiment": -0.5,
-      "injury_alert": true,
+      "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+      "summary": "Frank Lampard bemoaned the inhumanity of VAR after two tough decisions went against his Coventry side as Igor Thiago helped Brentford to continue their surge towards European qualification. The Coventry manager was aghast that Matt Grimes was adjudged to have thrown Kevin Schade to the ground, after the referee, Josh S",
+      "published": "Wed, 30 Dec 2026 21:58",
+      "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fcoventry-brentford-premier-league-match-report",
+      "sentiment": 0.5,
+      "injury_alert": false,
       "teams": [
-        "Man City"
+        "Brentford",
+        "Coventry"
       ],
-      "title_vi": "Những bức ảnh thể thao đẹp nhất năm 2026 và những câu chuyện đằng sau chúng",
-      "summary_vi": "Từ việc Erling Haaland đánh vào mặt đối thủ cho đến bộ tóc giả bị mất tích của một võ sĩ quyền anh, đây là tổng hợp những hình ảnh đẹp nhất hàng năm của chúng tôi – với lời bình luận từ những bức ảnh thể thao đẹp nhất năm 2026 của nhiếp ảnh gia Tom Jenkins Trong 12 tháng qua, chúng tôi đã nhận được khoảng 6 triệu bức ảnh thể thao từ khắp nơi trên thế giới và chúng tôi"
+      "title_vi": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+      "summary_vi": "Frank Lampard bemoaned the inhumanity of VAR after two tough decisions went against his Coventry side as Igor Thiago helped Brentford to continue their surge towards European qualification. The Coventry manager was aghast that Matt Grimes was adjudged to have thrown Kevin Schade to the ground, after the referee, Josh S"
     },
     {
       "outlet": "The Guardian Football",
@@ -1166,8 +1093,8 @@
         "Everton",
         "Man Utd"
       ],
-      "title_vi": "Những cầu thủ bị truy nã của châu Âu: 10 mục tiêu chuyển nhượng cần để mắt tới trong kỳ chuyển nhượng tháng 1",
-      "summary_vi": "Một cầu thủ chạy cánh đã ghi 20 bàn mùa này và là đội trưởng trẻ nhất của Feyenoord trong danh sách của chúng tôi Kỳ chuyển nhượng nam: tất cả các thương vụ từ 5 giải đấu hàng đầu châu Âu Tiền đạo 24 tuổi không giấu giếm ý định chuyển đến Anh trước Giáng sinh khi anh mô tả Premier League là “một mùa giải ngoạn mục”."
+      "title_vi": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
+      "summary_vi": "A winger with 20 goal involvements this season and Feyenoord’s youngest captain feature on our list Men’s transfer window: all the deals from Europe’s top five leagues The 24-year-old forward made no secret of his interest in moving to England before Christmas when he described the Premier League as “a spectacular leag"
     },
     {
       "outlet": "The Guardian Football",
@@ -1183,8 +1110,8 @@
       "teams": [
         "Napoli"
       ],
-      "title_vi": "Sự ra đời của Trận đấu trong ngày: cách người thay đổi cuộc chơi của BBC thu hút khán giả là những người hâm mộ ghế bành",
-      "summary_vi": "Một cuốn sách mới khám phá cách một chương trình truyền hình tự mình mở rộng sức hấp dẫn của bóng đá, đúng lúc đội tuyển Anh vô địch World Cup. Năm 1964, BBC ra mắt một kênh mới. BBC2 được tạo ra với mục đích cung cấp nhiều thử nghiệm hơn, được hỗ trợ bởi hình ảnh chất lượng tốt hơn với các máy ảnh sử dụng định dạng UHF 625 dòng của Châu Âu. T"
+      "title_vi": "The birth of Match of the Day: how the BBC’s gamechanger bred an audience of armchair fans",
+      "summary_vi": "A new book explores how a TV show broadened football’s appeal single-handed, just in time for England to win the World Cup In 1964, the BBC launched a new channel. BBC2 was created with a remit to offer greater experimentation, supported by a better-quality picture with cameras using the European 625-line UHF format. T"
     },
     {
       "outlet": "The Guardian Football",
@@ -1254,8 +1181,8 @@
         "Arsenal",
         "West Ham"
       ],
-      "title_vi": "Aaron Ramsey xác nhận là HLV trưởng của Bristol City cùng câu lạc bộ trong cuộc chiến trụ hạng",
-      "summary_vi": "Cựu tiền vệ Arsenal gia nhập câu lạc bộ Oxford United Championship mà không có chiến thắng nào kể từ ngày 31 tháng 10, Aaron Ramsey được giao nhiệm vụ duy trì vị thế vô địch của Bristol City sau khi được bổ nhiệm làm HLV trưởng của họ theo hợp đồng ba năm rưỡi. Trận đấu đầu tiên của anh ấy sẽ diễn ra trên sân nhà trước West Ham vào thứ Sáu. lông mày"
+      "title_vi": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+      "summary_vi": "Former Arsenal midfielder joins from Oxford United Championship club without a win since 31 October Aaron Ramsey has been tasked with preserving Bristol City’s Championship status after being appointed their head coach on a three-and-a-half-year contract. His first game will be at home against West Ham on Friday. Brist"
     },
     {
       "outlet": "The Guardian Football",
@@ -1271,8 +1198,8 @@
       "teams": [
         "Nott'm Forest"
       ],
-      "title_vi": "Aldershot Town sa thải cầu thủ sau thẻ đỏ thứ hai trong một tháng vì những pha tắc bóng thô bạo",
-      "summary_vi": "Pha lao vào của Tyrese Dyce đã dẫn đến một cuộc ẩu đả với Worthing Defender cũng bị sa thải trong trận đấu với Forest Green Aldershot Town đã sa thải hậu vệ Tyrese Dyce của họ sau hai thẻ đỏ liên tiếp trong tháng này, một trong số đó đã gây ra một cuộc ẩu đả trên đường biên với đối thủ Worthing của Liên đoàn Quốc gia. Hậu vệ người Jamaica bị ra đi ngay ngày hôm đó"
+      "title_vi": "Aldershot Town sack player after second red card in a month for wild tackles",
+      "summary_vi": "Tyrese Dyce’s lunge led to a brawl against Worthing Defender also dismissed in game with Forest Green Aldershot Town have sacked their defender Tyrese Dyce after two straight red cards this month, one of which sparked a touchline brawl against National League rivals Worthing. The Jamaican defender was let go the day af"
     },
     {
       "outlet": "The Guardian Football",
@@ -1288,8 +1215,8 @@
       "teams": [
         "Real Madrid"
       ],
-      "title_vi": "Thủ môn của Santos Diógenes được tìm thấy đã chết sau thảm kịch thuyền gia đình ở Brazil",
-      "summary_vi": "Thủ môn của Santos ⁠Diógenes ​được phát hiện đã chết sau một vụ tai nạn chèo thuyền ngoài khơi ‌bờ biển bang Rio de Janeiro của Brazil. Anh ấy 25 tuổi. Vụ tai nạn gần ⁠thị trấn nghỉ mát ven biển Búzios hôm thứ Ba cũng cl"
+      "title_vi": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
+      "summary_vi": "25-year-old dies with infant son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The accident near ⁠the coastal resort town of Búzios on Tuesday also cl"
     },
     {
       "outlet": "The Guardian Football",
@@ -1305,8 +1232,63 @@
       "teams": [
         "Real Madrid"
       ],
-      "title_vi": "Di chuyển các cột khung thành | Chukwu đến Yohannes: những cầu thủ trẻ xuất sắc nhất sắp ra mắt World Cup nữ",
-      "summary_vi": "Đội chủ nhà năm 2027, Brazil, đã có được một cầu thủ 18 tuổi tên là Kaylane trong khi Felicia Schröder đóng vai chính cho Real Madrid và Thụy Điển. World Cup ở Brazil vào mùa hè tới hứa hẹn sẽ giới thiệu một số tài năng trẻ mới nổi xuất sắc nhất. Dưới đây là những cầu thủ trẻ có vẻ đã sẵn sàng ra mắt giải đấu. Tiếp tục đọc..."
+      "title_vi": "Moving the Goalposts | Chukwu to Yohannes: the best young players in line for Women’s World Cup debuts",
+      "summary_vi": "The 2027 hosts, Brazil, have got an 18-year-old sensation called Kaylane while Felicia Schröder stars for Real Madrid and Sweden The World Cup in Brazil next summer promises to showcase some of the best emerging young talent. Here are youngsters who look poised to make their tournament debut. Continue reading..."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
+      "summary": "Federico Chiesa has had precious few opportunities to shine at Liverpool, but he made the most of his chance in a stunning comeback win at Aston Villa.",
+      "published": "2026-12-31 00:31",
+      "url": "https://www.espn.com/soccer/story/_/id/50924347/federico-chiesa-liverpool-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50924347%2Ffederico-chiesa-liverpool-premier-league",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Liverpool"
+      ],
+      "title_vi": "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
+      "summary_vi": "Federico Chiesa has had precious few opportunities to shine at Liverpool, but he made the most of his chance in a stunning comeback win at Aston Villa."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
+      "summary": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2.",
+      "published": "2026-12-31 00:25",
+      "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50924166%2Fliverpool-aston-villa-federico-chiesa-andoni-iraola",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Bournemouth",
+        "Liverpool"
+      ],
+      "title_vi": "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
+      "summary_vi": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
+      "summary": "Coventry boss Frank Lampard fumed about the \"human side of VAR\" after a penalty decision went against his side in a 3-1 defeat to Brentford.",
+      "published": "2026-12-30 23:58",
+      "url": "https://www.espn.com/soccer/story/_/id/50924155/frank-lampard-human-side-var-coventry-brentford",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50924155%2Ffrank-lampard-human-side-var-coventry-brentford",
+      "sentiment": -1.0,
+      "injury_alert": false,
+      "teams": [
+        "Brentford",
+        "Coventry"
+      ],
+      "title_vi": "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
+      "summary_vi": "Coventry boss Frank Lampard fumed about the \"human side of VAR\" after a penalty decision went against his side in a 3-1 defeat to Brentford."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1314,7 +1296,7 @@
       "lang": "en",
       "title": "Xabi Alonso praises 'massive impact' of Morgan Rogers since arrival at Chelsea",
       "summary": "Xabi Alonso has hailed the \"massive impact\" Morgan Rogers has made since his £117 million summer move from Aston Villa.",
-      "published": "2026-12-30 23:33",
+      "published": "2026-12-31 00:27",
       "url": "https://www.espn.com/soccer/story/_/id/50923843/chelsea-xabi-alonso-morgan-rogers",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50923843%2Fchelsea-xabi-alonso-morgan-rogers",
       "sentiment": 0.0,
@@ -1324,8 +1306,8 @@
         "Chelsea",
         "Bayer Leverkusen"
       ],
-      "title_vi": "Xabi Alonso khen ngợi 'tác động to lớn' của Morgan Rogers kể từ khi đến Chelsea",
-      "summary_vi": "Xabi Alonso đã ca ngợi \"tác động to lớn\" mà Morgan Rogers đã tạo ra kể từ khi anh chuyển đến mùa hè trị giá 117 triệu bảng từ Aston Villa."
+      "title_vi": "Xabi Alonso praises 'massive impact' of Morgan Rogers since arrival at Chelsea",
+      "summary_vi": "Xabi Alonso has hailed the \"massive impact\" Morgan Rogers has made since his £117 million summer move from Aston Villa."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1342,8 +1324,8 @@
         "Man Utd",
         "Sunderland"
       ],
-      "title_vi": "Onuoha sốc trước quả phạt đền Man United được hưởng trước Sunderland",
-      "summary_vi": "Nedum Onuoha nói rằng pha phạm lỗi của Reinildo với Harry Maguire \"rõ ràng không phải là một quả phạt đền\" mặc dù Manchester United được hưởng quả phạt đền."
+      "title_vi": "Onuoha shocked by the penalty Man United were awarded vs. Sunderland",
+      "summary_vi": "Nedum Onuoha says Reinildo's challenge on Harry Maguire was \"obviously not a penalty\" despite Manchester United being awarded the spot kick."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1360,8 +1342,8 @@
         "Man Utd",
         "Sunderland"
       ],
-      "title_vi": "Man United tiếp tục hồi sinh với chiến thắng 2-0 trước Sunderland",
-      "summary_vi": "Marcus Rashford ghi một bàn thắng và một pha kiến ​​tạo để giúp Mauricio Pochettino giành chiến thắng liên tiếp đầu tiên trong mùa giải tại Premier League và giúp Manchester United thoát khỏi khu vực rớt hạng 4 điểm."
+      "title_vi": "Man United's resurgence continues with 2-0 win over Sunderland",
+      "summary_vi": "Marcus Rashford delivers a goal and an assist to spark Mauricio Pochettino's first back-to-back Premier League wins of the season and lift Manchester United four points clear of the drop zone."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1377,8 +1359,8 @@
       "teams": [
         "Man Utd"
       ],
-      "title_vi": "Pochettino: Man United vẫn cần bản hợp đồng dù nỗi lo xuống hạng đã giảm bớt",
-      "summary_vi": "Mauricio Pochettino cho biết Manchester United vẫn cần những bản hợp đồng trong kỳ chuyển nhượng tháng Giêng mặc dù đã kết thúc năm với những chiến thắng liên tiếp."
+      "title_vi": "Pochettino: Man United still need signings despite easing relegation fears",
+      "summary_vi": "Mauricio Pochettino said Manchester United still need signings in the January transfer window despite ending the year with back-to-back wins."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1395,8 +1377,8 @@
         "Aston Villa",
         "PSG"
       ],
-      "title_vi": "Tin đồn chuyển nhượng, tin tức: Một số câu lạc bộ Premier League để mắt đến Zaïre-Emery",
-      "summary_vi": "Warren Zaïre-Emery của Paris Saint-Germain có thể tới Premier League không? Transfer Talk có bản mới nhất."
+      "title_vi": "Transfer rumors, news: Several Premier League clubs eye move for Zaïre-Emery",
+      "summary_vi": "Could Paris Saint-Germain's Warren Zaïre-Emery be headed to the Premier League? Transfer Talk has the latest."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1413,8 +1395,8 @@
         "Arsenal",
         "Fulham"
       ],
-      "title_vi": "Walcott giải thích cách Arteta sửa chữa sai lầm của Arsenal từ thời Wenger",
-      "summary_vi": "Theo Walcott cùng đội ESPN FC phản ứng với chiến thắng lội ngược dòng của Arsenal trước Fulham ở Premier League."
+      "title_vi": "Walcott explains how Arteta is correcting an Arsenal mistake from the Wenger era",
+      "summary_vi": "Theo Walcott joins the ESPN FC crew to react to Arsenal's comeback win over Fulham in the Premier League."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1432,8 +1414,8 @@
         "Liverpool",
         "Newcastle"
       ],
-      "title_vi": "Nicol: Sao trẻ của Liverpool cứu Isak & Barcola",
-      "summary_vi": "Steve Nicol cho biết Trey Nyoni và Rio Ngumoha là những ngôi sao trong chiến thắng lội ngược dòng của Liverpool trước Aston Villa."
+      "title_vi": "Nicol: Liverpool's young stars bailed out Isak & Barcola",
+      "summary_vi": "Steve Nicol says Trey Nyoni and Rio Ngumoha were the stars of Liverpool's comeback win over Aston Villa."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1451,8 +1433,8 @@
         "Liverpool",
         "Man Utd"
       ],
-      "title_vi": "Tổng kết Premier League: Liverpool đại thắng tại Villa, Man United thắng 2 liên tiếp",
-      "summary_vi": "Liverpool đã lội ngược dòng để đánh bại Aston Villa với tỷ số 5-2, trong khi Manchester United giành chiến thắng liên tiếp vào ngày cuối cùng của Ngoại Hạng Anh năm 2026."
+      "title_vi": "Premier League recap: Liverpool rally at Villa, Man United win two straight",
+      "summary_vi": "Liverpool came from two goals down to beat Aston Villa 5-2, while Manchester United secured consecutive wins on the final day of Premier League action in 2026."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1469,8 +1451,8 @@
         "Aston Villa",
         "Liverpool"
       ],
-      "title_vi": "Liverpool ghi 5 bàn trong chiến thắng ngược dòng lịch sử trước Aston Villa 10 người",
-      "summary_vi": "Liverpool náo loạn trong hiệp hai khi họ dẫn trước 2-0 để đánh bại Aston Villa 5-2 với 10 người trong trận đấu kinh dị ở Villa Park."
+      "title_vi": "Liverpool score 5 in historic comeback win at 10-man Aston Villa",
+      "summary_vi": "Liverpool ran riot in the second half as they came from 2-0 down to beat 10-man Aston Villa 5-2 in a Villa Park thriller."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1487,8 +1469,8 @@
         "Chelsea",
         "Ipswich Town"
       ],
-      "title_vi": "Chelsea hạ gục Ipswich, Moisés Caicedo lập cú đúp",
-      "summary_vi": "Cú đúp của Moises Caicedo, sau đó là những bàn thắng muộn của Morgan Rogers và Joao Pedro đã giúp Chelsea đánh bại Ipswich với tỷ số 4-0."
+      "title_vi": "Chelsea thump Ipswich, Moisés Caicedo scores twice",
+      "summary_vi": "A brace by Moises Caicedo followed by late strikes from Morgan Rogers and Joao Pedro helped Chelsea inflict a 4-0 thrashing on Ipswich."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1505,8 +1487,8 @@
         "Arsenal",
         "Fulham"
       ],
-      "title_vi": "David Raya giải thích cú ném giật gân cho bàn thắng của Christos Tzolis trong chiến thắng của Arsenal",
-      "summary_vi": "David Raya đã trình bày chi tiết quá trình suy nghĩ của mình trước khi tung ra đường chuyền bóng lên cao để ghi bàn thắng ấn định chiến thắng cho Arsenal trước Fulham."
+      "title_vi": "David Raya explains sensational throw for Christos Tzolis goal in Arsenal win",
+      "summary_vi": "David Raya has detailed his thought-process before launching the ball upfield for Arsenal's winning goal against Fulham."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1523,8 +1505,8 @@
         "Newcastle",
         "Nott'm Forest"
       ],
-      "title_vi": "Newcastle giảm xuống còn 10 người, bị dẫn trước 2-0 trong trận hòa với Nottingham Forest",
-      "summary_vi": "Nottingham Forest đã có màn lội ngược dòng ấn tượng trong hiệp hai để có trận hòa 2-2 với Newcastle tại St James' Park."
+      "title_vi": "Newcastle reduced to 10-men, give up 2-0 lead in draw with Nottingham Forest",
+      "summary_vi": "Nottingham Forest staged an impressive second-half comeback to earn a 2-2 draw with Newcastle at St James' Park."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1541,8 +1523,26 @@
         "Brentford",
         "Coventry"
       ],
-      "title_vi": "Brentford dễ dàng giành chiến thắng trước Coventry 10 người",
-      "summary_vi": "Brentford kết thúc năm với chiến thắng 3-1 trước Coventry City chỉ có 10 người, đội đã phải chịu thất bại thứ ba liên tiếp trên sân nhà ở Premier League."
+      "title_vi": "Brentford ease to victory against 10-man Coventry",
+      "summary_vi": "Brentford ended the year with a 3-1 victory over 10-man Coventry City who suffered a third straight Premier League home defeat."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Rashford inspires Man United win to move clear of relegation places",
+      "summary": "Manchester United beat Sunderland 2-0 on Wednesday to secure back-to-back wins for the first time this season and move four points clear of the Premier League's relegation zone.",
+      "published": "2026-12-30 21:44",
+      "url": "http://www.espn.com/soccer/report/_/gameId/401879188",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401879188",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Sunderland"
+      ],
+      "title_vi": "Rashford inspires Man United win to move clear of relegation places",
+      "summary_vi": "Manchester United beat Sunderland 2-0 on Wednesday to secure back-to-back wins for the first time this season and move four points clear of the Premier League's relegation zone."
     }
   ]
 }
