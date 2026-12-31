@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-31T12:39:14Z",
-  "updated_at_local": "31/12/2026 12:39:14",
+  "updated_at_utc": "2026-12-31T13:51:09Z",
+  "updated_at_local": "31/12/2026 13:51:09",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,24 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Ngoại hạng Anh thừa nhận Man Utd được hưởng phạt đền sai trước Arsenal",
+      "summary": "Hội đồng thẩm định trọng tài Ngoại hạng Anh kết luận Harry Maguire ngã quá mức sau va chạm với Gabriel Magalhaes, khiến Man Utd được hưởng phạt đền không xác đáng trong trận thua Arsenal 2-3.",
+      "published": "Thu, 31 Dec 2026 19:42",
+      "url": "https://vnexpress.net/ngoai-hang-anh-thua-nhan-man-utd-duoc-huong-phat-den-sai-truoc-arsenal-5162450.html",
+      "translate_url": "https://vnexpress.net/ngoai-hang-anh-thua-nhan-man-utd-duoc-huong-phat-den-sai-truoc-arsenal-5162450.html",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Man Utd"
+      ],
+      "title_vi": "Ngoại hạng Anh thừa nhận Man Utd được hưởng phạt đền sai trước Arsenal",
+      "summary_vi": "Hội đồng thẩm định trọng tài Ngoại hạng Anh kết luận Harry Maguire ngã quá mức sau va chạm với Gabriel Magalhaes, khiến Man Utd được hưởng phạt đền không xác đáng trong trận thua Arsenal 2-3."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -206,24 +224,6 @@
       ],
       "title_vi": "Haaland bị xé toạc áo ở Ngoại hạng Anh",
       "summary_vi": "Tiền đạo Erling Haaland phải thay áo giữa trận vì bị đối phương kéo rách từ cổ xuống bụng, trong trận Man City hòa Everton 0-0 ở vòng 18 Ngoại hạng Anh."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Sự thật đằng sau tin đồn Vinicius tới Barca",
-      "summary": "Từ những bất ổn có thật của Vinicius tại Real, báo Mundo Deportivo dựng nên một thương vụ chuyển nhượng khó tin nhân ngày \"Cá tháng Tư\" của Tây Ban Nha.",
-      "published": "Wed, 30 Dec 2026 14:42",
-      "url": "https://vnexpress.net/su-that-dang-sau-tin-don-vinicius-toi-barca-5161477.html",
-      "translate_url": "https://vnexpress.net/su-that-dang-sau-tin-don-vinicius-toi-barca-5161477.html",
-      "sentiment": -0.5,
-      "injury_alert": true,
-      "teams": [
-        "Real Madrid",
-        "Barcelona"
-      ],
-      "title_vi": "Sự thật đằng sau tin đồn Vinicius tới Barca",
-      "summary_vi": "Từ những bất ổn có thật của Vinicius tại Real, báo Mundo Deportivo dựng nên một thương vụ chuyển nhượng khó tin nhân ngày \"Cá tháng Tư\" của Tây Ban Nha."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -908,20 +908,18 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "January transfer window 2027: what every Premier League club wants",
-      "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go Transfer window: all the deals from Europe’s top five leagues It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the departures of Gabriel Martinelli, Leandro",
-      "published": "Thu, 31 Dec 2026 07:00",
-      "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fjanuary-transfer-window-2027-what-every-premier-league-club-wants",
-      "sentiment": 0.33,
-      "injury_alert": false,
+      "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
+      "summary": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more to me 30 years ago. Back then, 1996 and we’ve got tickets to the Eagle. I hope Oli’s and Clive’s fake IDs work. I’ve got a £10 note",
+      "published": "Thu, 31 Dec 2026 13:38",
+      "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffootball-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+      "sentiment": -0.5,
+      "injury_alert": true,
       "teams": [
-        "Arsenal",
-        "Brentford",
-        "Real Madrid"
+        "Arsenal"
       ],
-      "title_vi": "Kỳ chuyển nhượng tháng 1 năm 2027: điều mọi CLB Ngoại hạng Anh mong muốn",
-      "summary_vi": "Tiền đạo tuổi teen EFL, tiền đạo Real Madrid và thủ môn cao 6ft 9in góp mặt trong cái nhìn của chúng tôi về những người có thể đến và đi Kỳ chuyển nhượng: tất cả các thương vụ từ 5 giải đấu hàng đầu châu Âu Thật bất ngờ khi Mikel Arteta quyết định không mang thêm một cầu thủ tấn công vào mùa hè sau sự ra đi của Gabriel Martinelli, Leandro"
+      "title_vi": "Từ Azteca đến AI: bóng đá trở lại vào năm 2026, giá như tôi có thể nhớ được nó | Max Rushden",
+      "summary_vi": "Anh thắng Mexico nhưng thua Argentina; Cambridge đã được thăng hạng nhưng Arsenal đã vô địch Premier League, và tôi vẫn mang giày vào đêm giao thừa – chắc chắn là một ngày có ý nghĩa hơn đối với tôi 30 năm trước. Hồi đó, năm 1996 và chúng tôi đã có vé xem Eagle. Tôi hy vọng ID giả của Oli và Clive có tác dụng. Tôi có tờ 10 bảng"
     },
     {
       "outlet": "The Guardian Football",
@@ -942,6 +940,42 @@
       ],
       "title_vi": "Kỳ chuyển nhượng tháng 1 năm 2027: điều mà mọi câu lạc bộ Women's Super League đều mong muốn",
       "summary_vi": "Từ Chelsea đến Charlton, việc tăng cường tấn công hoặc phòng thủ phù hợp có thể tạo ra hoặc phá vỡ mùa giải Tất cả các thỏa thuận từ sáu giải đấu hàng đầu thế giới Arsenal Sự thay đổi quan trọng nhất của Arsenal trong năm mới và kỳ chuyển nhượng tháng 1 đều thuộc về công tác quản lý, với việc Renée Slegers ra đi sau khởi đầu đáng thất vọng"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
+      "summary": "Dowman signs first professional deal on 17th birthday He says his ambition is ‘making history with the team’ Max Dowman has said he wants to make more history for Arsenal after signing his first professional contract on his 17th birthday and described his record-breaking exploits so far as “crazy”. Dowman has signed an",
+      "published": "Thu, 31 Dec 2026 13:13",
+      "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fmax-dowman-signs-arsenal-contract-2029-first-professional-deal",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "Max Dowman ký hợp đồng với Arsenal đến năm 2029 và đặt mục tiêu xây dựng khởi đầu 'điên cuồng'",
+      "summary_vi": "Tải xuống Dowman đã ký một thỏa thuận"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "January transfer window 2027: what every Premier League club wants",
+      "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go Transfer window: all the deals from Europe’s top five leagues It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the departures of Gabriel Martinelli, Leandro",
+      "published": "Thu, 31 Dec 2026 07:00",
+      "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fjanuary-transfer-window-2027-what-every-premier-league-club-wants",
+      "sentiment": 0.33,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Brentford",
+        "Real Madrid"
+      ],
+      "title_vi": "Kỳ chuyển nhượng tháng 1 năm 2027: điều mọi CLB Ngoại hạng Anh mong muốn",
+      "summary_vi": "Tiền đạo tuổi teen EFL, tiền đạo Real Madrid và thủ môn cao 6ft 9in góp mặt trong cái nhìn của chúng tôi về những người có thể đến và đi Kỳ chuyển nhượng: tất cả các thương vụ từ 5 giải đấu hàng đầu châu Âu Thật bất ngờ khi Mikel Arteta quyết định không mang thêm một cầu thủ tấn công vào mùa hè sau sự ra đi của Gabriel Martinelli, Leandro"
     },
     {
       "outlet": "The Guardian Football",
@@ -999,43 +1033,6 @@
       ],
       "title_vi": "Liverpool tỏ ra không thương tiếc khi ghi 5 bàn khi Mings phải trả giá bằng thẻ đỏ cho Aston Villa",
       "summary_vi": "Vào ngày khai mạc mùa giải trước, Federico Chiesa đã xuất hiện để khôi phục lại vị trí dẫn đầu cho Liverpool trước Bournemouth khi thời gian thi đấu chính thức chỉ còn vài phút. Liverpool thắng 4-2 vào đêm tháng 8 năm đó. Andoni Iraola đã thua trong cuộc thi bập bênh ở Anfield nhưng lần này anh ấy đã có thể ăn mừng với tư cách là Chies"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
-      "summary": "The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things seem immutably fixed. Death. April tax demands. And Arsenal somehow still six points clear in this slow bicycle race of a Premier League season. In many ways this 2-1 defeat of Fulham was a statement performance from",
-      "published": "Wed, 30 Dec 2026 21:47",
-      "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Ffulham-arsenal-premier-league-match-report",
-      "sentiment": -1.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Fulham"
-      ],
-      "title_vi": "Tzolis ấn định sự trở lại khi Arsenal đánh bại Fulham",
-      "summary_vi": "Tiếng bong bóng của đồng hồ năm mới, những thời điểm bất ổn ở nước ngoài, trật tự cũ nhường chỗ cho trật tự mới. Nhưng có một số thứ dường như cố định một cách bất biến. Cái chết. Nhu cầu thuế tháng Tư. Và Arsenal bằng cách nào đó vẫn cách biệt sáu điểm trong cuộc đua xe đạp chậm chạp này của một mùa giải Premier League. Về nhiều mặt, trận thua 1-2 trước Fulham này là một màn trình diễn đáng chú ý của"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
-      "summary": "Two years ago to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they will end 2026 bottom of the Premier League. Ten days – and two league matches – after the axing of Gary O’N",
-      "published": "Wed, 30 Dec 2026 22:23",
-      "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fipswich-chelsea-premier-league-match-report",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Chelsea",
-        "Ipswich Town"
-      ],
-      "title_vi": "Moisés Caicedo lập cú đúp giúp Chelsea giành chiến thắng áp đảo trước Ipswich",
-      "summary_vi": "Hai năm trước, Ipswich đã ăn mừng chiến thắng duy nhất trên sân nhà trong một chiến dịch thất bại khi đánh bại Chelsea. Ở trong một cuộc đấu tranh tương tự là chán nản. Vẫn dưới sự dẫn dắt của người chăm sóc Sone Aluko, họ sẽ kết thúc năm 2026 ở vị trí cuối bảng xếp hạng Premier League. Mười ngày – và hai trận đấu – sau khi Gary O’N bị sa thải"
     },
     {
       "outlet": "The Guardian Football",
@@ -1111,6 +1108,25 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
+      "summary": "Two years ago to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they will end 2026 bottom of the Premier League. Ten days – and two league matches – after the axing of Gary O’N",
+      "published": "Wed, 30 Dec 2026 22:23",
+      "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fipswich-chelsea-premier-league-match-report",
+      "sentiment": 0.33,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Chelsea",
+        "Ipswich Town"
+      ],
+      "title_vi": "Moisés Caicedo lập cú đúp giúp Chelsea giành chiến thắng áp đảo trước Ipswich",
+      "summary_vi": "Hai năm trước, Ipswich đã ăn mừng chiến thắng duy nhất trên sân nhà trong một chiến dịch thất bại khi đánh bại Chelsea. Ở trong một cuộc đấu tranh tương tự là chán nản. Vẫn dưới sự dẫn dắt của người chăm sóc Sone Aluko, họ sẽ kết thúc năm 2026 ở vị trí cuối bảng xếp hạng Premier League. Mười ngày – và hai trận đấu – sau khi Gary O’N bị sa thải"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
       "summary": "Frank Lampard bemoaned the inhumanity of VAR after two tough decisions went against his Coventry side as Igor Thiago helped Brentford to continue their surge towards European qualification. The Coventry manager was aghast that Matt Grimes was adjudged to have thrown Kevin Schade to the ground, after the referee, Josh S",
       "published": "Wed, 30 Dec 2026 21:58",
@@ -1148,6 +1164,24 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
+      "summary": "The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things seem immutably fixed. Death. April tax demands. And Arsenal somehow still six points clear in this slow bicycle race of a Premier League season. In many ways this 2-1 defeat of Fulham was a statement performance from",
+      "published": "Wed, 30 Dec 2026 21:47",
+      "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Ffulham-arsenal-premier-league-match-report",
+      "sentiment": -1.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Fulham"
+      ],
+      "title_vi": "Tzolis ấn định sự trở lại khi Arsenal đánh bại Fulham",
+      "summary_vi": "Tiếng bong bóng của đồng hồ năm mới, những thời điểm bất ổn ở nước ngoài, trật tự cũ nhường chỗ cho trật tự mới. Nhưng có một số thứ dường như cố định một cách bất biến. Cái chết. Nhu cầu thuế tháng Tư. Và Arsenal bằng cách nào đó vẫn cách biệt sáu điểm trong cuộc đua xe đạp chậm chạp này của một mùa giải Premier League. Về nhiều mặt, trận thua 1-2 trước Fulham này là một màn trình diễn đáng chú ý của"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
       "summary": "Just when Thomas Frank thought Crystal Palace were starting to find their groove, a damaging defeat by a resurgent Bournemouth sucked the wind out of their sails. Marco Rose’s side were good value for their first victory in eight matches in all competitions after missing a hatful of chances in the first half before Dav",
       "published": "Wed, 30 Dec 2026 22:01",
@@ -1167,23 +1201,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
-      "summary": "25-year-old dies with infant son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The accident near ⁠the coastal resort town of Búzios on Tuesday also cl",
-      "published": "Wed, 30 Dec 2026 15:43",
-      "url": "https://www.theguardian.com/football/2026/dec/30/santos-goalkeeper-diogenes-boat-accident-brazil",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fsantos-goalkeeper-diogenes-boat-accident-brazil",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Real Madrid"
-      ],
-      "title_vi": "Thủ môn của Santos Diógenes được tìm thấy đã chết sau thảm kịch thuyền gia đình ở Brazil",
-      "summary_vi": "Thủ môn của Santos ⁠Diógenes ​được phát hiện đã chết sau một vụ tai nạn chèo thuyền ngoài khơi ‌bờ biển bang Rio de Janeiro của Brazil. Anh ấy 25 tuổi. Vụ tai nạn gần ⁠thị trấn nghỉ mát ven biển Búzios hôm thứ Ba cũng cl"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
       "summary": "A winger with 20 goal involvements this season and Feyenoord’s youngest captain feature on our list Men’s transfer window: all the deals from Europe’s top five leagues The 24-year-old forward made no secret of his interest in moving to England before Christmas when he described the Premier League as “a spectacular leag",
       "published": "Wed, 30 Dec 2026 13:04",
@@ -1197,6 +1214,23 @@
       ],
       "title_vi": "Những cầu thủ bị truy nã của châu Âu: 10 mục tiêu chuyển nhượng cần để mắt tới trong kỳ chuyển nhượng tháng 1",
       "summary_vi": "Một cầu thủ chạy cánh đã ghi 20 bàn mùa này và là đội trưởng trẻ nhất của Feyenoord trong danh sách của chúng tôi Kỳ chuyển nhượng nam: tất cả các thương vụ từ 5 giải đấu hàng đầu châu Âu Tiền đạo 24 tuổi không giấu giếm ý định chuyển đến Anh trước Giáng sinh khi anh mô tả Premier League là “một mùa giải ngoạn mục”."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "ESPN's Premier League midseason awards: Best players, worst signings, more",
+      "summary": "With Man United in a relegation scrap, it really has been a Premier League season like no other. So who's thriving, who's flopping and who's rewriting expectations? Bill Connelly hands out ESPN's midseason awards.",
+      "published": "2026-12-31 13:41",
+      "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50926349%2Fpremier-league-midseason-awards-2026-27-best-team-players",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Giải thưởng giữa mùa giải Premier League của ESPN: Cầu thủ xuất sắc nhất, bản hợp đồng tệ nhất, hơn thế nữa",
+      "summary_vi": "Với việc Man United đang trong nguy cơ xuống hạng, đây thực sự là một mùa giải Premier League không giống bất kỳ mùa giải nào khác. Vậy ai đang phát đạt, ai đang thất bại và ai đang viết lại những kỳ vọng? Bill Connelly trao giải thưởng giữa mùa giải của ESPN."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1503,41 +1537,6 @@
       ],
       "title_vi": "Tin đồn chuyển nhượng, tin tức: Một số câu lạc bộ Premier League để mắt tới Zaïre-Emery",
       "summary_vi": "Warren Zaïre-Emery của Paris Saint-Germain có thể tới Premier League không? Transfer Talk có bản mới nhất."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Walcott explains how Arteta is correcting an Arsenal mistake from the Wenger era",
-      "summary": "Theo Walcott joins the ESPN FC crew to react to Arsenal's comeback win over Fulham in the Premier League.",
-      "published": "2026-12-30 23:03",
-      "url": "https://www.espn.com/video/clip/_/id/50923819/walcott-explains-how-arteta-correcting-arsenal-mistake-wenger-era",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50923819%2Fwalcott-explains-how-arteta-correcting-arsenal-mistake-wenger-era",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Fulham"
-      ],
-      "title_vi": "Walcott giải thích cách Arteta sửa chữa sai lầm của Arsenal từ thời Wenger",
-      "summary_vi": "Theo Walcott cùng đội ESPN FC phản ứng với chiến thắng lội ngược dòng của Arsenal trước Fulham ở Premier League."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Bruno Fernandes: Marcus Rashford 'always had joy, people misunderstand'",
-      "summary": "Bruno Fernandes has said that Marcus Rashford \"always had joy\" amid his resurgence to goalscoring form.",
-      "published": "2026-12-31 07:12",
-      "url": "https://www.espn.com/soccer/story/_/id/50923768/bruno-fernandes-marcus-rashford-man-united",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50923768%2Fbruno-fernandes-marcus-rashford-man-united",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Bruno Fernandes: Marcus Rashford 'luôn vui vẻ, mọi người hiểu lầm'",
-      "summary_vi": "Bruno Fernandes đã nói rằng Marcus Rashford \"luôn có niềm vui\" khi anh lấy lại phong độ ghi bàn."
     }
   ]
 }
