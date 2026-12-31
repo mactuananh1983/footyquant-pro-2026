@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-31T06:48:23Z",
-  "updated_at_local": "31/12/2026 06:48:23",
+  "updated_at_utc": "2026-12-31T07:59:14Z",
+  "updated_at_local": "31/12/2026 07:59:14",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -842,6 +842,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "What unmissable sporting moments are coming up in 2027?",
+      "summary": "2027 promises to be one of the biggest sporting years yet! Can Team Europe defend the Ryder Cup, will Arsenal win back-to-back Premier Legue titles, and who will be crowned Formula 1 World Champion? Here are the top storylines to follow…",
+      "published": "Thu, 31 Dec 2026 07:00",
+      "url": "https://www.skysports.com/football/news/12040/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627820%2Fsport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
+      "sentiment": 0.33,
+      "injury_alert": true,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "What unmissable sporting moments are coming up in 2027?",
+      "summary_vi": "2027 promises to be one of the biggest sporting years yet! Can Team Europe defend the Ryder Cup, will Arsenal win back-to-back Premier Legue titles, and who will be crowned Formula 1 World Champion? Here are the top storylines to follow…"
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Papers: Arsenal encouraged by Leipzig to wait until summer for Nusa",
       "summary": "The top stories and transfer rumours from Thursday's newspapers...",
       "published": "Wed, 30 Dec 2026 23:20",
@@ -856,39 +873,23 @@
       "summary_vi": "The top stories and transfer rumours from Thursday's newspapers..."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Chelsea rampage past managerless Ipswich",
-      "summary": "Chelsea rounded off an improved December with a thumping 4-0 win over Ipswich.",
-      "published": "Wed, 30 Dec 2026 22:15",
-      "url": "https://www.skysports.com/football/ipswich-town-vs-chelsea/report/559620",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fipswich-town-vs-chelsea%2Freport%2F559620",
-      "sentiment": 0.5,
+      "title": "January transfer window 2027: what every Premier League club wants",
+      "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the departures of Gabriel Martinelli, Leandro Trossard and Gabriel Jesus, and recent performances have sugg",
+      "published": "Thu, 31 Dec 2026 07:00",
+      "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fjanuary-transfer-window-2027-what-every-premier-league-club-wants",
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Chelsea",
-        "Ipswich Town"
+        "Arsenal",
+        "Brentford",
+        "Real Madrid"
       ],
-      "title_vi": "Chelsea rampage past managerless Ipswich",
-      "summary_vi": "Chelsea rounded off an improved December with a thumping 4-0 win over Ipswich."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Hull latest: Jakirovic hoping returning trio can boost Tigers",
-      "summary": "",
-      "published": "Wed, 30 Dec 2026 13:00",
-      "url": "https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13548674%2Fhull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Hull City"
-      ],
-      "title_vi": "Hull latest: Jakirovic hoping returning trio can boost Tigers",
-      "summary_vi": ""
+      "title_vi": "January transfer window 2027: what every Premier League club wants",
+      "summary_vi": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the departures of Gabriel Martinelli, Leandro Trossard and Gabriel Jesus, and recent performances have sugg"
     },
     {
       "outlet": "The Guardian Football",
@@ -915,21 +916,19 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
-      "summary": "Manchester United are up to 15th after registering a second consecutive league win for the first time this season. Their hero again was Marcus Rashford who, after striking on Sunday in the 2-0 victory against Nottingham Forest , scored the opener on Wednesday night and assisted Bruno Fernandes’s goal in the second half",
-      "published": "Wed, 30 Dec 2026 22:03",
-      "url": "https://www.theguardian.com/football/2026/dec/30/manchester-united-sunderland-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fmanchester-united-sunderland-premier-league-match-report",
-      "sentiment": 0.33,
-      "injury_alert": true,
+      "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+      "summary": "Forward breaks deadlock in 2-0 win over Sunderland Pochettino insists wins will not alter transfer policy Bruno Fernandes said that Marcus Rashford always plays with joy after the forward scored the early opener in Manchester United’s 2-0 win against Sunderland on Wednesday at Old Trafford that lifted Mauricio Pochetti",
+      "published": "Wed, 30 Dec 2026 23:54",
+      "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fmarcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
+      "sentiment": 1.0,
+      "injury_alert": false,
       "teams": [
         "Man Utd",
-        "Nott'm Forest",
-        "Sunderland",
-        "Napoli"
+        "Sunderland"
       ],
-      "title_vi": "Rashford and Fernandes sink Sunderland as Manchester United turn on style",
-      "summary_vi": "Manchester United are up to 15th after registering a second consecutive league win for the first time this season. Their hero again was Marcus Rashford who, after striking on Sunday in the 2-0 victory against Nottingham Forest , scored the opener on Wednesday night and assisted Bruno Fernandes’s goal in the second half"
+      "title_vi": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
+      "summary_vi": "Forward breaks deadlock in 2-0 win over Sunderland Pochettino insists wins will not alter transfer policy Bruno Fernandes said that Marcus Rashford always plays with joy after the forward scored the early opener in Manchester United’s 2-0 win against Sunderland on Wednesday at Old Trafford that lifted Mauricio Pochetti"
     },
     {
       "outlet": "The Guardian Football",
@@ -1023,24 +1022,6 @@
       ],
       "title_vi": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
       "summary_vi": "Frank Lampard bemoaned the inhumanity of VAR after two tough decisions went against his Coventry side as Igor Thiago helped Brentford to continue their surge towards European qualification. The Coventry manager was aghast that Matt Grimes was adjudged to have thrown Kevin Schade to the ground, after the referee, Josh S"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
-      "summary": "A winger with 20 goal involvements this season and Feyenoord’s youngest captain feature on our list Men’s transfer window: all the deals from Europe’s top five leagues The 24-year-old forward made no secret of his interest in moving to England before Christmas when he described the Premier League as “a spectacular leag",
-      "published": "Wed, 30 Dec 2026 13:04",
-      "url": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Ftransfer-targets-january-window-europe",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Man Utd"
-      ],
-      "title_vi": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
-      "summary_vi": "A winger with 20 goal involvements this season and Feyenoord’s youngest captain feature on our list Men’s transfer window: all the deals from Europe’s top five leagues The 24-year-old forward made no secret of his interest in moving to England before Christmas when he described the Premier League as “a spectacular leag"
     },
     {
       "outlet": "The Guardian Football",
@@ -1185,18 +1166,37 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "The best sports photos of 2026 and the stories behind them",
-      "summary": "From Erling Haaland smacking an opponent in the face to a boxer’s missing toupee, here’s our annual wrap of the best images – with commentary from the photographers Tom Jenkins’s best sport photographs of 2026 Over the past 12 months we’ve received approximately 6 million sports photographs from around the world and we",
-      "published": "Wed, 30 Dec 2026 08:00",
-      "url": "https://www.theguardian.com/sport/2026/dec/30/the-best-sports-photos-of-2026-and-the-stories-behind-them",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Fsport%2F2026%2Fdec%2F30%2Fthe-best-sports-photos-of-2026-and-the-stories-behind-them",
-      "sentiment": -0.5,
-      "injury_alert": true,
+      "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
+      "summary": "A winger with 20 goal involvements this season and Feyenoord’s youngest captain feature on our list Men’s transfer window: all the deals from Europe’s top five leagues The 24-year-old forward made no secret of his interest in moving to England before Christmas when he described the Premier League as “a spectacular leag",
+      "published": "Wed, 30 Dec 2026 13:04",
+      "url": "https://www.theguardian.com/football/2026/dec/30/transfer-targets-january-window-europe",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Ftransfer-targets-january-window-europe",
+      "sentiment": 1.0,
+      "injury_alert": false,
       "teams": [
-        "Man City"
+        "Everton",
+        "Man Utd"
       ],
-      "title_vi": "The best sports photos of 2026 and the stories behind them",
-      "summary_vi": "From Erling Haaland smacking an opponent in the face to a boxer’s missing toupee, here’s our annual wrap of the best images – with commentary from the photographers Tom Jenkins’s best sport photographs of 2026 Over the past 12 months we’ve received approximately 6 million sports photographs from around the world and we"
+      "title_vi": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
+      "summary_vi": "A winger with 20 goal involvements this season and Feyenoord’s youngest captain feature on our list Men’s transfer window: all the deals from Europe’s top five leagues The 24-year-old forward made no secret of his interest in moving to England before Christmas when he described the Premier League as “a spectacular leag"
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
+      "summary": "Mikel Arteta has said that Myles Lewis-Skelly's continued absence from the Arsenal squad is related to \"form\" after Gunners fans sang the player's name during the 2-1 win at Fulham.",
+      "published": "2026-12-31 07:17",
+      "url": "https://www.espn.com/soccer/story/_/id/50924034/mikel-arteta-myles-lewis-skelly-arsenal",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50924034%2Fmikel-arteta-myles-lewis-skelly-arsenal",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Fulham"
+      ],
+      "title_vi": "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
+      "summary_vi": "Mikel Arteta has said that Myles Lewis-Skelly's continued absence from the Arsenal squad is related to \"form\" after Gunners fans sang the player's name during the 2-1 win at Fulham."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1365,6 +1365,23 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Bruno Fernandes: Marcus Rashford 'always had joy, people misunderstand'",
+      "summary": "Bruno Fernandes has said that Marcus Rashford \"always had joy\" amid his resurgence to goalscoring form.",
+      "published": "2026-12-31 07:12",
+      "url": "https://www.espn.com/soccer/story/_/id/50923768/bruno-fernandes-marcus-rashford-man-united",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50923768%2Fbruno-fernandes-marcus-rashford-man-united",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Bruno Fernandes: Marcus Rashford 'always had joy, people misunderstand'",
+      "summary_vi": "Bruno Fernandes has said that Marcus Rashford \"always had joy\" amid his resurgence to goalscoring form."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Nicol: Liverpool's young stars bailed out Isak & Barcola",
       "summary": "Steve Nicol says Trey Nyoni and Rio Ngumoha were the stars of Liverpool's comeback win over Aston Villa.",
       "published": "2026-12-30 22:43",
@@ -1524,24 +1541,6 @@
       ],
       "title_vi": "Raya's throw allows Arsenal to beat Fulham, extend lead",
       "summary_vi": "Arsenal restored their six-point lead at the top of the Premier League table after coming from behind to beat struggling Fulham 2-1."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Arsenal extend Premier League lead, edge Fulham after brilliant David Raya throw",
-      "summary": "Arsenal defeated Fulham 2-1 on Wednesday night at Craven Cottage to extend their lead at the top of the Premier League to six points.",
-      "published": "2026-12-30 22:50",
-      "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50922932%2Farsenal-fulham-david-raya-premier-league",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Fulham"
-      ],
-      "title_vi": "Arsenal extend Premier League lead, edge Fulham after brilliant David Raya throw",
-      "summary_vi": "Arsenal defeated Fulham 2-1 on Wednesday night at Craven Cottage to extend their lead at the top of the Premier League to six points."
     }
   ]
 }
