@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-31T09:42:31Z",
-  "updated_at_local": "31/12/2026 09:42:31",
+  "updated_at_utc": "2026-12-31T10:40:25Z",
+  "updated_at_local": "31/12/2026 10:40:25",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -372,7 +372,7 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
-      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+      "title": "A sliding-doors moment - so will the real Liverpool now stand up?",
       "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
       "published": "Thu, 31 Dec 2026 00:58",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
@@ -383,7 +383,7 @@
         "Aston Villa",
         "Liverpool"
       ],
-      "title_vi": "Khoảnh khắc cửa trượt - liệu Liverpool thực sự có đứng dậy được bây giờ?",
+      "title_vi": "Khoảnh khắc cửa trượt - liệu Liverpool thực sự có đứng dậy được không?",
       "summary_vi": "Thẻ đỏ của Tyrone Mings giúp Liverpool giành chiến thắng ngược dòng khó tin 5-2 trước Aston Villa - nhưng vẫn còn lo ngại về những sai sót dai dẳng của họ."
     },
     {
@@ -402,6 +402,24 @@
       ],
       "title_vi": "Tại sao chương trình nghị sự tháng Giêng của Man Utd phụ thuộc vào tương lai của Rashford",
       "summary_vi": "Phong độ gần đây của Marcus Rashford đã thay đổi tâm trạng xung quanh anh ấy - và liệu anh ấy có ở lại Manchester United hay không sẽ quyết định chiến lược tháng Giêng của họ."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "Maguire penalty award at Arsenal was incorrect - panel",
+      "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+      "published": "Thu, 31 Dec 2026 10:02",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcjlyyzd6nl5lo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Man Utd"
+      ],
+      "title_vi": "Quả phạt đền của Maguire ở Arsenal là không chính xác - bảng điều khiển",
+      "summary_vi": "Manchester United lẽ ra không được hưởng một quả phạt đền trong trận thua 2-3 trước Arsenal vào ngày 2 tháng 12, theo quy định của Hội đồng các sự cố trận đấu quan trọng của Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -583,26 +601,6 @@
       ],
       "title_vi": "Man Utd đánh bại Sunderland để giành chiến thắng liên tiếp",
       "summary_vi": "Arsenal dẫn trước 6 điểm và Liverpool lội ngược dòng ấn tượng"
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
-      "summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso turned to?",
-      "published": "Wed, 30 Dec 2026 23:21",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcm755dweyy73o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Crystal Palace",
-        "Ipswich Town",
-        "Bayer Leverkusen"
-      ],
-      "title_vi": "Được chọn trước Welbeck và Estevao - cầu thủ trẻ Ezenwata của Chelsea là ai?",
-      "summary_vi": "Với việc Joao Pedro chỉ đủ sức ngồi dự bị trong trận gặp Ipswich, Chizaram Ezenwata là ai, HLV 18 tuổi của Chelsea, Xabi Alonso hướng tới?"
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -843,7 +841,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Carra still concerned about Liverpool despite Villa recovery",
+      "title": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
       "summary": "Jamie Carragher says he is still worried about Liverpool despite their 5-2 comeback win at Aston Villa .",
       "published": "Thu, 31 Dec 2026 09:10",
       "url": "https://www.skysports.com/football/news/12040/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
@@ -854,14 +852,14 @@
         "Aston Villa",
         "Liverpool"
       ],
-      "title_vi": "Carra vẫn lo ngại cho Liverpool dù Villa đã hồi phục",
+      "title_vi": "'Không thể chấp nhận được' - Carra chỉ trích Liverpool dù lội ngược dòng ở Villa",
       "summary_vi": "Jamie Carragher cho biết anh vẫn lo lắng về Liverpool bất chấp chiến thắng ngược dòng 5-2 của họ trước Aston Villa."
     },
     {
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "'He's part of my plans' - Arteta will not Lewis-Skelly leave Arsenal",
+      "title": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal",
       "summary": "Mikel Arteta has defiantly said Myles Lewis-Skelly will not be sold despite leaving the England international out of his squad for a third consecutive match as Arsenal won 2-1 at Fulham.",
       "published": "Thu, 31 Dec 2026 09:25",
       "url": "https://www.skysports.com/football/news/12040/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
@@ -872,7 +870,7 @@
         "Arsenal",
         "Fulham"
       ],
-      "title_vi": "'Anh ấy là một phần trong kế hoạch của tôi' - Arteta sẽ không Lewis-Skelly rời Arsenal",
+      "title_vi": "'Anh ấy là một phần trong kế hoạch của tôi' - Arteta sẽ không để Lewis-Skelly rời Arsenal",
       "summary_vi": "Mikel Arteta đã thách thức tuyên bố Myles Lewis-Skelly sẽ không bị bán mặc dù đã loại tuyển thủ Anh khỏi đội hình của anh ấy trong trận đấu thứ ba liên tiếp khi Arsenal giành chiến thắng 2-1 trước Fulham."
     },
     {
@@ -896,18 +894,18 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "What unmissable sporting moments are coming up in 2027?",
-      "summary": "2027 promises to be one of the biggest sporting years yet! Can Team Europe defend the Ryder Cup, will Arsenal win back-to-back Premier Legue titles, and who will be crowned Formula 1 World Champion? Here are the top storylines to follow…",
-      "published": "Thu, 31 Dec 2026 07:00",
-      "url": "https://www.skysports.com/football/news/12040/13627820/sport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13627820%2Fsport-in-2027-premier-league-f1-ryder-cup-rugby-world-cup-the-ashes-pdc-darts-super-league-and-more",
-      "sentiment": 0.33,
-      "injury_alert": true,
+      "title": "Innovative coach Rydstrom talks relationism tactics and why Man City are boring",
+      "summary": "Henrik Rydstrom was one game away from pulling off a dramatic title win in Sweden. Eleven points behind when appointed in June, victory on the final day would have been enough for Hammarby to become champions for the first time in 25 years.",
+      "published": "Thu, 31 Dec 2026 10:00",
+      "url": "https://www.skysports.com/football/news/12040/13626620/henrik-rydstrom-interview-hammarby-coach-talks-tactical-innovation-the-rise-of-relationism-and-his-columbus-crew-exit",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13626620%2Fhenrik-rydstrom-interview-hammarby-coach-talks-tactical-innovation-the-rise-of-relationism-and-his-columbus-crew-exit",
+      "sentiment": 0.5,
+      "injury_alert": false,
       "teams": [
-        "Arsenal"
+        "Man City"
       ],
-      "title_vi": "Những khoảnh khắc thể thao không thể bỏ qua nào sẽ diễn ra vào năm 2027?",
-      "summary_vi": "Năm 2027 hứa hẹn sẽ là một trong những năm thể thao lớn nhất! Liệu đội Châu Âu có thể bảo vệ được Ryder Cup hay không, liệu Arsenal có giành được các chức vô địch Premier Legue liên tiếp và ai sẽ đăng quang Nhà vô địch Thế giới Công thức 1? Dưới đây là những cốt truyện hàng đầu để theo dõi…"
+      "title_vi": "Huấn luyện viên sáng tạo Rydstrom nói về chiến thuật quan hệ và tại sao Man City nhàm chán",
+      "summary_vi": "Henrik Rydstrom chỉ còn một trận đấu nữa là có thể giành được danh hiệu ấn tượng ở Thụy Điển. Kém 11 điểm khi được bổ nhiệm vào tháng 6, chiến thắng trong ngày thi đấu cuối cùng sẽ là đủ để Hammarby trở thành nhà vô địch lần đầu tiên sau 25 năm."
     },
     {
       "outlet": "The Guardian Football",
