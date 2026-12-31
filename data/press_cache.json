@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-31T19:34:15Z",
-  "updated_at_local": "31/12/2026 19:34:15",
+  "updated_at_utc": "2026-12-31T20:28:24Z",
+  "updated_at_local": "31/12/2026 20:28:24",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -355,6 +355,23 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
+      "title": "Everton to open talks with Espanyol striker Fernandez",
+      "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+      "published": "Thu, 31 Dec 2026 20:03",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fckm225d7mn31o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": -1.0,
+      "injury_alert": true,
+      "teams": [
+        "Everton"
+      ],
+      "title_vi": "Everton mở cuộc đàm phán với tiền đạo Fernandez của Espanyol",
+      "summary_vi": "Espanyol đã cho phép Everton nói chuyện với tiền đạo Roberto Fernandez về một vụ chuyển nhượng vào tháng Giêng."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
       "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
       "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
       "published": "Thu, 31 Dec 2026 16:28",
@@ -613,7 +630,7 @@
         "Fulham"
       ],
       "title_vi": "Arsenal tiếp tục tìm những cách khác nhau để giành chiến thắng",
-      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal tiếp tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
+      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal liên tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -969,7 +986,7 @@
         "Man Utd"
       ],
       "title_vi": "Pochettino đã đánh thức lại những người tạo ra sự khác biệt của Man Utd như thế nào",
-      "summary_vi": "Manchester United chao đảo từ thái cực này sang thái cực khác là một kết thúc khá phù hợp cho một năm 2026 đầy khó khăn. Đáy lòng vào ngày Giáng sinh. Hai chiến thắng và hai trận giữ sạch lưới sau đó, việc thăng hạng đột ngột như vậy được cho là đáng kinh ngạc."
+      "summary_vi": "Manchester United chao đảo từ thái cực này sang thái cực khác là một kết thúc khá phù hợp cho một năm 2026 đầy rắc rối. Đáy lòng vào ngày Giáng sinh. Hai chiến thắng và hai trận giữ sạch lưới sau đó, việc thăng hạng đột ngột như vậy được cho là đáng kinh ngạc."
     },
     {
       "outlet": "The Guardian Football",
@@ -993,6 +1010,25 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "January transfer window 2027: what every Premier League club wants",
+      "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go Transfer window: all the deals from Europe’s top five leagues It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the departures of Gabriel Martinelli, Leandro",
+      "published": "Thu, 31 Dec 2026 07:00",
+      "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fjanuary-transfer-window-2027-what-every-premier-league-club-wants",
+      "sentiment": 0.33,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Brentford",
+        "Real Madrid"
+      ],
+      "title_vi": "Kỳ chuyển nhượng tháng 1 năm 2027: điều mọi CLB Ngoại hạng Anh mong muốn",
+      "summary_vi": "Tiền đạo tuổi teen EFL, tiền đạo Real Madrid và thủ môn cao 6ft 9in góp mặt trong cái nhìn của chúng tôi về những người có thể đến và đi Kỳ chuyển nhượng: tất cả các thương vụ từ 5 giải đấu hàng đầu châu Âu Thật bất ngờ khi Mikel Arteta quyết định không mang thêm một cầu thủ tấn công vào mùa hè sau sự ra đi của Gabriel Martinelli, Leandro"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
       "summary": "Defender sent off for foul on Alexis Mac Allister in 5-2 loss Unai Emery unhappy with perceived VAR inconsistencies Aston Villa have appealed to the Football Association against Tyrone Mings’ red card that triggered Liverpool’s 5-2 Premier League comeback victory on Wednesday. The referee, Andy Madley, deemed Mings’ fi",
       "published": "Thu, 31 Dec 2026 16:00",
@@ -1011,39 +1047,18 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
-      "summary": "Former Everton striker is staking a claim to be the Premier League’s greatest free transfer after flourishing in Yorkshire Is Dominic Calvert-Lewin the best free transfer in Premier League history? The Leeds striker surely ranks as a contender but, at one recent stage, things were very different. “Eighteen months ago n",
-      "published": "Thu, 31 Dec 2026 14:06",
-      "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fdominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
-      "sentiment": 0.0,
-      "injury_alert": true,
-      "teams": [
-        "Everton",
-        "Leeds United",
-        "Napoli"
-      ],
-      "title_vi": "Dominic Calvert-Lewin tìm thấy 'trạng thái dòng chảy' của mình để tiếp tục thời kỳ phục hưng của Leeds",
-      "summary_vi": "Cựu tiền đạo Everton đang khẳng định mình là vụ chuyển nhượng tự do vĩ đại nhất Premier League sau khi khởi sắc ở Yorkshire Liệu Dominic Calvert-Lewin có phải là vụ chuyển nhượng tự do hay nhất lịch sử Premier League? Tiền đạo của Leeds chắc chắn được xếp hạng là một ứng cử viên nhưng ở giai đoạn gần đây, mọi thứ đã rất khác. “Mười tám tháng trước n"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "January transfer window 2027: what every Premier League club wants",
-      "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go Transfer window: all the deals from Europe’s top five leagues It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the departures of Gabriel Martinelli, Leandro",
-      "published": "Thu, 31 Dec 2026 07:00",
-      "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fjanuary-transfer-window-2027-what-every-premier-league-club-wants",
-      "sentiment": 0.33,
+      "title": "Five great Premier League free transfers, from Gullit to Okocha",
+      "summary": "With Dominic Calvert-Lewin staking a claim to being the Premier League’s best free, we look at another quintet who made a mark without a fee Calvert-Lewin finds ‘flow state’ to continue renaissance An arrival that made it clear English football’s top-flight had well and truly entered a new era. Gullit was a bona fide s",
+      "published": "Thu, 31 Dec 2026 18:00",
+      "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffive-great-premier-league-free-signings",
+      "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
-        "Arsenal",
-        "Brentford",
-        "Real Madrid"
+        "Chelsea"
       ],
-      "title_vi": "Kỳ chuyển nhượng tháng 1 năm 2027: điều mọi CLB Ngoại hạng Anh mong muốn",
-      "summary_vi": "Tiền đạo tuổi teen EFL, tiền đạo Real Madrid và thủ môn cao 6ft 9in góp mặt trong cái nhìn của chúng tôi về những người có thể đến và đi Kỳ chuyển nhượng: tất cả các thương vụ từ 5 giải đấu hàng đầu châu Âu Thật bất ngờ khi Mikel Arteta quyết định không mang thêm một cầu thủ tấn công vào mùa hè sau sự ra đi của Gabriel Martinelli, Leandro"
+      "title_vi": "Năm vụ chuyển nhượng miễn phí tuyệt vời ở Premier League, từ Gullit đến Okocha",
+      "summary_vi": "Với việc Dominic Calvert-Lewin khẳng định mình là cầu thủ tự do tốt nhất Premier League, chúng ta xem xét một bộ tứ khác đã ghi dấu ấn mà không phải trả phí. Calvert-Lewin nhận thấy 'trạng thái dòng chảy' để tiếp tục thời kỳ phục hưng. Một sự xuất hiện cho thấy rõ ràng giải đấu hàng đầu của bóng đá Anh đã thành công và thực sự bước vào một kỷ nguyên mới. Gullit là một người thành thật"
     },
     {
       "outlet": "The Guardian Football",
@@ -1158,18 +1173,20 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Five great Premier League free transfers, from Gullit to Okocha",
-      "summary": "With Dominic Calvert-Lewin staking a claim to being the Premier League’s best free, we look at another quintet who made a mark without a fee Calvert-Lewin finds ‘flow state’ to continue renaissance An arrival that made it clear English football’s top-flight had well and truly entered a new era. Gullit was a bona fide s",
-      "published": "Thu, 31 Dec 2026 18:00",
-      "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffive-great-premier-league-free-signings",
-      "sentiment": 0.5,
-      "injury_alert": false,
+      "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
+      "summary": "Former Everton striker is staking a claim to be the Premier League’s greatest free transfer after flourishing in Yorkshire Is Dominic Calvert-Lewin the best free transfer in Premier League history? The Leeds striker surely ranks as a contender but, at one recent stage, things were very different. “Eighteen months ago n",
+      "published": "Thu, 31 Dec 2026 14:06",
+      "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fdominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
+      "sentiment": 0.0,
+      "injury_alert": true,
       "teams": [
-        "Chelsea"
+        "Everton",
+        "Leeds United",
+        "Napoli"
       ],
-      "title_vi": "Năm vụ chuyển nhượng miễn phí tuyệt vời ở Premier League, từ Gullit đến Okocha",
-      "summary_vi": "Với việc Dominic Calvert-Lewin khẳng định mình là cầu thủ tự do tốt nhất Premier League, chúng ta xem xét một bộ tứ khác đã ghi dấu ấn mà không phải trả phí. Calvert-Lewin nhận thấy 'trạng thái dòng chảy' để tiếp tục thời kỳ phục hưng. Một sự xuất hiện cho thấy rõ ràng giải đấu hàng đầu của bóng đá Anh đã thành công và thực sự bước vào một kỷ nguyên mới. Gullit là một người thành thật"
+      "title_vi": "Dominic Calvert-Lewin tìm thấy 'trạng thái dòng chảy' của mình để tiếp tục thời kỳ phục hưng của Leeds",
+      "summary_vi": "Cựu tiền đạo Everton đang khẳng định mình là vụ chuyển nhượng tự do vĩ đại nhất Premier League sau khi khởi sắc ở Yorkshire Liệu Dominic Calvert-Lewin có phải là vụ chuyển nhượng tự do hay nhất lịch sử Premier League? Tiền đạo của Leeds chắc chắn được xếp hạng là một ứng cử viên nhưng ở giai đoạn gần đây, mọi thứ đã rất khác. “Mười tám tháng trước n"
     },
     {
       "outlet": "The Guardian Football",
@@ -1399,7 +1416,7 @@
         "Man Utd",
         "Barcelona"
       ],
-      "title_vi": "Kỳ chuyển nhượng tháng 1 của Manchester United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
+      "title_vi": "Kỳ chuyển nhượng tháng Giêng của Manchester United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
       "summary_vi": "Kobbie Mainoo đi? Ký hợp đồng với Robert Lewandowski? Với nguy cơ xuống hạng vẫn là nguy cơ thực sự, Mark Ogden và Gab Marcotti tranh luận về những động thái táo bạo trong tháng Giêng có thể giải cứu mùa giải của Manchester United."
     },
     {
@@ -1509,23 +1526,6 @@
       ],
       "title_vi": "Đánh giá VAR: Tại sao Dan Burn của Newcastle bị đuổi khỏi sân với 2 pha bóng trên sân?",
       "summary_vi": "Dan Burn của Newcastle bị đuổi khỏi sân sau pha phạm lỗi nghiêm trọng với Ryan Yates của Nottingham Forest, nhưng bóng có ra ngoài cuộc không?"
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Man United achieve Premier League first with rapid climb out of relegation zone",
-      "summary": "Manchester United's resurgence over the festive period has seen them achieve something no English top-flight team has managed since 1910.",
-      "published": "2026-12-31 08:01",
-      "url": "https://www.espn.com/soccer/story/_/id/50927816/man-united-premier-league-relegation-zone",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50927816%2Fman-united-premier-league-relegation-zone",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Man United vô địch Premier League nhanh chóng thoát khỏi khu vực xuống hạng",
-      "summary_vi": "Sự hồi sinh của Manchester United trong mùa lễ hội đã chứng kiến ​​họ đạt được điều mà không đội bóng hàng đầu nước Anh nào làm được kể từ năm 1910."
     }
   ]
 }
