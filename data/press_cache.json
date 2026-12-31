@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-31T10:40:25Z",
-  "updated_at_local": "31/12/2026 10:40:25",
+  "updated_at_utc": "2026-12-31T11:36:48Z",
+  "updated_at_local": "31/12/2026 11:36:48",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -226,23 +226,6 @@
       "summary_vi": "Từ những bất ổn có thật của Vinicius tại Real, báo Mundo Deportivo dựng nên một thương vụ chuyển nhượng khó tin nhân ngày \"Cá tháng Tư\" của Tây Ban Nha."
     },
     {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Man Utd không giữ nguyên bộ tứ vệ suốt 21 trận",
-      "summary": "Là đội giữ sạch lưới trễ nhất trong bốn hạng đấu cao nhất nước Anh, Man Utd cần Mauricio Pochettino sớm chốt được hàng thủ tối ưu.",
-      "published": "Wed, 30 Dec 2026 14:22",
-      "url": "https://vnexpress.net/man-utd-khong-giu-nguyen-bo-tu-ve-suot-21-tran-5161620.html",
-      "translate_url": "https://vnexpress.net/man-utd-khong-giu-nguyen-bo-tu-ve-suot-21-tran-5161620.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Man Utd không giữ nguyên bộ tứ vệ suốt 21 trận",
-      "summary_vi": "Là đội giữ sạch lưới trễ nhất trong bốn hạng đấu cao nhất nước Anh, Man Utd cần Mauricio Pochettino sớm chốt được hàng thủ tối ưu."
-    },
-    {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
@@ -419,7 +402,7 @@
         "Man Utd"
       ],
       "title_vi": "Quả phạt đền của Maguire ở Arsenal là không chính xác - bảng điều khiển",
-      "summary_vi": "Manchester United lẽ ra không được hưởng một quả phạt đền trong trận thua 2-3 trước Arsenal vào ngày 2 tháng 12, theo quy định của Hội đồng các sự cố trận đấu quan trọng của Premier League."
+      "summary_vi": "Manchester United lẽ ra không được hưởng một quả phạt đền trong trận thua 2-3 trước Arsenal vào ngày 2 tháng 12, theo quy định của Hội đồng xử lý các sự cố trận đấu quan trọng của Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -544,7 +527,7 @@
         "Fulham"
       ],
       "title_vi": "Arsenal tiếp tục tìm những cách khác nhau để giành chiến thắng",
-      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal liên tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
+      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal tiếp tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -619,7 +602,7 @@
         "Everton",
         "Man City"
       ],
-      "title_vi": "Rulli biện minh cho việc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
+      "title_vi": "Rulli biện minh cho cuộc gọi Donnarumma nhưng Man City không gây áp lực lên Arsenal",
       "summary_vi": "Geronimo Rulli biện minh cho quyết định của huấn luyện viên Manchester City Enzo Maresca khi loại Gianluigi Donnarumma số một bằng cách giữ sạch lưới trong trận hòa không bàn thắng hôm thứ Ba với Everton."
     },
     {
@@ -944,7 +927,7 @@
         "Bayer Leverkusen",
         "Napoli"
       ],
-      "title_vi": "Liverpool tỏ ra không thương xót khi ghi 5 bàn khi Mings phải trả giá bằng thẻ đỏ cho Aston Villa",
+      "title_vi": "Liverpool tỏ ra không thương tiếc khi ghi 5 bàn khi Mings phải trả giá bằng thẻ đỏ cho Aston Villa",
       "summary_vi": "Vào ngày khai mạc mùa giải trước, Federico Chiesa đã xuất hiện để khôi phục lại vị trí dẫn đầu cho Liverpool trước Bournemouth khi thời gian thi đấu chính thức chỉ còn vài phút. Liverpool thắng 4-2 vào đêm tháng 8 năm đó. Andoni Iraola đã thua trong cuộc thi bập bênh ở Anfield nhưng lần này anh ấy đã có thể ăn mừng với tư cách là Chies"
     },
     {
@@ -1038,7 +1021,7 @@
         "Crystal Palace"
       ],
       "title_vi": "Bournemouth kết thúc chuỗi trận không thắng, đẩy Crystal Palace lún sâu hơn vào rắc rối",
-      "summary_vi": "Ngay khi Thomas Frank nghĩ rằng Crystal Palace đang bắt đầu tìm lại được lối đi của mình thì thất bại nặng nề trước Bournemouth đang hồi sinh đã khiến họ phải hứng chịu mọi áp lực. Đội bóng của Marco Rose đã có chiến thắng đầu tiên sau 8 trận trên mọi đấu trường sau khi bỏ lỡ rất nhiều cơ hội trong hiệp một trước Dav"
+      "summary_vi": "Ngay khi Thomas Frank nghĩ rằng Crystal Palace đã bắt đầu tìm lại được lối đi của mình thì thất bại nặng nề trước Bournemouth đang hồi sinh đã khiến họ phải hứng chịu mọi áp lực. Đội bóng của Marco Rose đã có chiến thắng đầu tiên sau 8 trận trên mọi đấu trường sau khi bỏ lỡ rất nhiều cơ hội trong hiệp một trước Dav"
     },
     {
       "outlet": "The Guardian Football",
@@ -1161,7 +1144,7 @@
         "West Ham"
       ],
       "title_vi": "Aaron Ramsey xác nhận là HLV trưởng của Bristol City cùng câu lạc bộ trong cuộc chiến trụ hạng",
-      "summary_vi": "Cựu tiền vệ Arsenal gia nhập câu lạc bộ Oxford United Championship mà không giành được chiến thắng nào kể từ ngày 31 tháng 10, Aaron Ramsey được giao nhiệm vụ duy trì vị thế vô địch của Bristol City sau khi được bổ nhiệm làm HLV trưởng của họ theo hợp đồng 3 năm rưỡi. Trận đấu đầu tiên của anh ấy sẽ diễn ra trên sân nhà trước West Ham vào thứ Sáu. lông mày"
+      "summary_vi": "Cựu tiền vệ Arsenal gia nhập câu lạc bộ Oxford United Championship mà không có chiến thắng nào kể từ ngày 31 tháng 10, Aaron Ramsey được giao nhiệm vụ duy trì vị thế vô địch của Bristol City sau khi được bổ nhiệm làm HLV trưởng của họ theo hợp đồng ba năm rưỡi. Trận đấu đầu tiên của anh ấy sẽ diễn ra trên sân nhà trước West Ham vào thứ Sáu. lông mày"
     },
     {
       "outlet": "The Guardian Football",
@@ -1195,8 +1178,44 @@
         "Everton",
         "Man Utd"
       ],
-      "title_vi": "Những cầu thủ bị truy nã của châu Âu: 10 mục tiêu chuyển nhượng cần để mắt trong kỳ chuyển nhượng tháng 1",
+      "title_vi": "Những cầu thủ bị truy nã của châu Âu: 10 mục tiêu chuyển nhượng cần để mắt tới trong kỳ chuyển nhượng tháng 1",
       "summary_vi": "Một cầu thủ chạy cánh đã ghi 20 bàn mùa này và là đội trưởng trẻ nhất của Feyenoord trong danh sách của chúng tôi Kỳ chuyển nhượng nam: tất cả các thương vụ từ 5 giải đấu hàng đầu châu Âu Tiền đạo 24 tuổi không giấu giếm ý định chuyển đến Anh trước Giáng sinh khi anh mô tả Premier League là “một mùa giải ngoạn mục”."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Man United, Harry Maguire wrongly awarded penalty against Arsenal - PL panel",
+      "summary": "Manchester United should not have been awarded a penalty in their defeat at Arsenal, the Premier League Key Match Incidents (KMI) Panel has unanimously ruled.",
+      "published": "2026-12-31 11:15",
+      "url": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50928275%2Fman-united-harry-maguire-arsenal-penalty",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Man Utd"
+      ],
+      "title_vi": "Man United, Harry Maguire được hưởng sai quả phạt đền trong trận gặp Arsenal - PL",
+      "summary_vi": "Manchester United lẽ ra không được hưởng một quả phạt đền trong trận thua Arsenal, Hội đồng các sự cố trận đấu quan trọng (KMI) của Premier League đã nhất trí ra phán quyết."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Nottingham Forest in talks to sign Sporting's Maxi Araújo - sources",
+      "summary": "Nottingham Forest are working on a deal to bring in Sporting CP and Uruguay full back Maxi Araújo, sources have told ESPN.",
+      "published": "2026-12-31 11:05",
+      "url": "https://www.espn.com/soccer/story/_/id/50928259/nottingham-forest-transfer-maxi-araujo",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50928259%2Fnottingham-forest-transfer-maxi-araujo",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Nott'm Forest",
+        "Sporting CP"
+      ],
+      "title_vi": "Nottingham Forest đang đàm phán để ký hợp đồng với Maxi Araújo của Sporting – nguồn",
+      "summary_vi": "Các nguồn tin nói với ESPN rằng Nottingham Forest đang thực hiện một thỏa thuận để mang về Sporting CP và hậu vệ cánh Maxi Araújo của Uruguay."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1231,7 +1250,7 @@
         "Man Utd",
         "Barcelona"
       ],
-      "title_vi": "Kỳ chuyển nhượng tháng Giêng của Manchester United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
+      "title_vi": "Kỳ chuyển nhượng tháng 1 của Manchester United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
       "summary_vi": "Kobbie Mainoo đi? Ký hợp đồng với Robert Lewandowski? Với nguy cơ xuống hạng vẫn là nguy cơ thực sự, Mark Ogden và Gab Marcotti tranh luận về những động thái táo bạo trong tháng Giêng có thể giải cứu mùa giải của Manchester United."
     },
     {
@@ -1428,7 +1447,7 @@
         "Aston Villa",
         "PSG"
       ],
-      "title_vi": "Tin đồn chuyển nhượng, tin tức: Một số câu lạc bộ Premier League để mắt tới Zaïre-Emery",
+      "title_vi": "Tin đồn chuyển nhượng, tin tức: Một số câu lạc bộ Premier League để mắt đến Zaïre-Emery",
       "summary_vi": "Warren Zaïre-Emery của Paris Saint-Germain có thể tới Premier League không? Transfer Talk có bản mới nhất."
     },
     {
@@ -1521,24 +1540,6 @@
       ],
       "title_vi": "Liverpool ghi 5 bàn trong chiến thắng ngược dòng lịch sử trước Aston Villa 10 người",
       "summary_vi": "Liverpool náo loạn trong hiệp hai khi họ dẫn trước 2-0 để đánh bại Aston Villa 5-2 với 10 người trong trận đấu kinh dị ở Villa Park."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Chelsea thump Ipswich, Moisés Caicedo scores twice",
-      "summary": "A brace by Moises Caicedo followed by late strikes from Morgan Rogers and Joao Pedro helped Chelsea inflict a 4-0 thrashing on Ipswich.",
-      "published": "2026-12-30 22:25",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879189",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401879189",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Ipswich Town"
-      ],
-      "title_vi": "Chelsea hạ gục Ipswich, Moisés Caicedo lập cú đúp",
-      "summary_vi": "Cú đúp của Moises Caicedo, sau đó là những bàn thắng muộn của Morgan Rogers và Joao Pedro đã giúp Chelsea đánh bại Ipswich với tỷ số 4-0."
     }
   ]
 }
