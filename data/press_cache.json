@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-31T15:38:13Z",
-  "updated_at_local": "31/12/2026 15:38:13",
+  "updated_at_utc": "2026-12-31T16:38:30Z",
+  "updated_at_local": "31/12/2026 16:38:30",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -355,6 +355,24 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
+      "title": "Real Madrid agree to sign Gabriel on three-year deal",
+      "summary": "Real Madrid agree to sign Manchester United's highly rated striker JJ Gabriel on a three-year contract.",
+      "published": "Thu, 31 Dec 2026 16:28",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcjy566g6ggvro%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Real Madrid"
+      ],
+      "title_vi": "Real Madrid đồng ý ký hợp đồng với Gabriel với thời hạn 3 năm",
+      "summary_vi": "Real Madrid đồng ý ký hợp đồng với tiền đạo được đánh giá cao JJ Gabriel của Manchester United theo hợp đồng 3 năm."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
       "title": "Farke signs new Leeds deal until 2029",
       "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
       "published": "Thu, 31 Dec 2026 13:59",
@@ -470,7 +488,7 @@
         "Man Utd"
       ],
       "title_vi": "Quả phạt đền của Maguire ở Arsenal là không chính xác - bảng điều khiển",
-      "summary_vi": "Manchester United lẽ ra không được hưởng một quả phạt đền trong trận thua 2-3 trước Arsenal vào ngày 2 tháng 12, theo quy định của Hội đồng xử lý các sự cố trận đấu quan trọng của Premier League."
+      "summary_vi": "Manchester United lẽ ra không được hưởng một quả phạt đền trong trận thua 2-3 trước Arsenal vào ngày 2 tháng 12, theo quy định của Hội đồng các sự cố trận đấu quan trọng của Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -595,7 +613,7 @@
         "Fulham"
       ],
       "title_vi": "Arsenal tiếp tục tìm những cách khác nhau để giành chiến thắng",
-      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal tiếp tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
+      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal liên tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -835,6 +853,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
+      "summary": "Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel.",
+      "published": "Thu, 31 Dec 2026 16:14",
+      "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628940%2Fjj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Real Madrid"
+      ],
+      "title_vi": "Real Madrid đạt thỏa thuận với Man Utd để ký hợp đồng với cầu thủ 16 tuổi JJ Gabriel",
+      "summary_vi": "Real Madrid đã đồng ý thỏa thuận với Manchester United để ký hợp đồng với cầu thủ 16 tuổi JJ Gabriel."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Everton latest: Moyes keen to get January business done early",
       "summary": "",
       "published": "Thu, 31 Dec 2026 14:10",
@@ -933,7 +969,7 @@
         "Man Utd"
       ],
       "title_vi": "Pochettino đã đánh thức lại những người tạo ra sự khác biệt của Man Utd như thế nào",
-      "summary_vi": "Manchester United chao đảo từ thái cực này sang thái cực khác là một kết thúc khá phù hợp cho một năm 2026 đầy khó khăn. Đáy lòng vào ngày Giáng sinh. Hai chiến thắng và hai trận giữ sạch lưới sau đó, việc thăng hạng đột ngột như vậy được cho là đáng kinh ngạc."
+      "summary_vi": "Manchester United chao đảo từ thái cực này sang thái cực khác là một kết thúc khá phù hợp cho một năm 2026 đầy rắc rối. Đáy lòng vào ngày Giáng sinh. Hai chiến thắng và hai trận giữ sạch lưới sau đó, việc thăng hạng đột ngột như vậy được cho là đáng kinh ngạc."
     },
     {
       "outlet": "Sky Sports Football",
@@ -951,6 +987,24 @@
       ],
       "title_vi": "Ai đã đủ điều kiện tham gia Giải phi tiêu Premier League và ai đang tranh chấp?",
       "summary_vi": "Số 1 thế giới và đương kim vô địch Luke Littler sẽ dẫn đầu giải Phi tiêu Premier League năm nay cùng với Luke Humphries, nhưng ai sẽ tham gia cùng họ?"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Aston Villa launch appeal against Tyrone Mings’s red card in Liverpool game",
+      "summary": "Defender sent off for foul on Alexis Mac Allister in 5-2 loss Unai Emery unhappy with perceived VAR inconsistencies Aston Villa have appealed to the Football Association against Tyrone Mings’s red card that triggered Liverpool’s 5-2 comeback victory on Wednesday. The referee, Andy Madley, deemed Mings’s first-half tack",
+      "published": "Thu, 31 Dec 2026 16:00",
+      "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Faston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Liverpool"
+      ],
+      "title_vi": "Aston Villa ra mắt kháng cáo thẻ đỏ của Tyrone Mings trong trận đấu với Liverpool",
+      "summary_vi": "Hậu vệ bị đuổi khỏi sân vì phạm lỗi với Alexis Mac Allister trong trận thua 5-2 Unai Emery không hài lòng với sự mâu thuẫn của VAR. Aston Villa đã kháng cáo Liên đoàn bóng đá chống lại chiếc thẻ đỏ của Tyrone Mings, nguyên nhân dẫn đến chiến thắng lội ngược dòng 5-2 của Liverpool vào thứ Tư. Trọng tài Andy Madley cho rằng pha phạm lỗi trong hiệp một của Mings"
     },
     {
       "outlet": "The Guardian Football",
@@ -994,7 +1048,7 @@
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
-      "summary": "Since joining Leeds, the striker who Everton released has sustained his form and fitness and resurrected his career Is Dominic Calvert-Lewin the best free transfer in Premier League history? The Leeds striker surely ranks as a contender but, at one recent stage, things were very different. “Eighteen months ago no one w",
+      "summary": "Since arriving in Yorkshire, the former Everton striker has found form and fitness while resurrecting his career Is Dominic Calvert-Lewin the best free transfer in Premier League history? The Leeds striker surely ranks as a contender but, at one recent stage, things were very different. “Eighteen months ago no one want",
       "published": "Thu, 31 Dec 2026 14:06",
       "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fdominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
@@ -1006,7 +1060,7 @@
         "Napoli"
       ],
       "title_vi": "Dominic Calvert-Lewin tìm thấy 'trạng thái dòng chảy' của mình để tiếp tục thời kỳ phục hưng của Leeds",
-      "summary_vi": "Kể từ khi gia nhập Leeds, tiền đạo được Everton tung ra đã duy trì được phong độ, thể lực và vực dậy sự nghiệp. Dominic Calvert-Lewin có phải là vụ chuyển nhượng tự do hay nhất lịch sử Premier League? Tiền đạo của Leeds chắc chắn được xếp hạng là một ứng cử viên nhưng ở giai đoạn gần đây, mọi thứ đã rất khác. “Mười tám tháng trước không có ai"
+      "summary_vi": "Kể từ khi đến Yorkshire, cựu tiền đạo Everton đã tìm lại được phong độ và thể lực khi vực dậy sự nghiệp. Dominic Calvert-Lewin có phải là vụ chuyển nhượng tự do hay nhất lịch sử Premier League? Tiền đạo của Leeds chắc chắn được xếp hạng là một ứng cử viên nhưng ở giai đoạn gần đây, mọi thứ đã rất khác. “Mười tám tháng trước không ai muốn"
     },
     {
       "outlet": "The Guardian Football",
@@ -1061,27 +1115,6 @@
       ],
       "title_vi": "Giữ chân và xoay chuyển những thách thức cho Marco Rose khi Bournemouth kết thúc năm thi đấu đỉnh cao",
       "summary_vi": "Vị trí thứ mười, phần thưởng xứng đáng dành cho huấn luyện viên người Đức đang tham gia các cuộc thi tung hứng và cũng nhận thức được kỳ chuyển nhượng tháng Giêng có thể gây xáo trộn. Cuối cùng, có một chút màu xanh lá cây giữa các sợi màu đỏ và xám trong hướng dẫn hình thức lễ hội của Bournemouth. Ký ức về chuỗi 11 trận toàn thắng của họ đã nhanh chóng trở nên xa vời khi đội bóng của Marco Rose gặp khó khăn."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
-      "summary": "On the opening day of last season, Federico Chiesa popped up to restore Liverpool’s lead over Bournemouth with only a couple of minutes of normal time remaining. Liverpool won 4-2 that August night . Andoni Iraola was on the losing end of that seesawing contest at Anfield but this time he was able to celebrate as Chies",
-      "published": "Wed, 30 Dec 2026 22:25",
-      "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Faston-villa-liverpool-premier-league-match-report",
-      "sentiment": -0.33,
-      "injury_alert": true,
-      "teams": [
-        "Aston Villa",
-        "Bournemouth",
-        "Liverpool",
-        "Bayer Leverkusen",
-        "Napoli"
-      ],
-      "title_vi": "Liverpool tỏ ra không thương tiếc khi ghi 5 bàn khi Mings phải trả giá bằng thẻ đỏ cho Aston Villa",
-      "summary_vi": "Vào ngày khai mạc mùa giải trước, Federico Chiesa đã xuất hiện để khôi phục lại vị trí dẫn đầu cho Liverpool trước Bournemouth khi thời gian thi đấu chính thức chỉ còn vài phút. Liverpool thắng 4-2 vào đêm tháng 8 năm đó. Andoni Iraola đã thua trong cuộc thi bập bênh ở Anfield nhưng lần này anh ấy đã có thể ăn mừng với tư cách là Chies"
     },
     {
       "outlet": "The Guardian Football",
@@ -1260,7 +1293,7 @@
         "Everton",
         "Man Utd"
       ],
-      "title_vi": "Những cầu thủ bị truy nã của châu Âu: 10 mục tiêu chuyển nhượng cần để mắt tới trong kỳ chuyển nhượng tháng 1",
+      "title_vi": "Những cầu thủ bị truy nã của châu Âu: 10 mục tiêu chuyển nhượng cần để mắt trong kỳ chuyển nhượng tháng 1",
       "summary_vi": "Một cầu thủ chạy cánh đã ghi 20 bàn mùa này và là đội trưởng trẻ nhất của Feyenoord trong danh sách của chúng tôi Kỳ chuyển nhượng nam: tất cả các thương vụ từ 5 giải đấu hàng đầu châu Âu Tiền đạo 24 tuổi không giấu giếm ý định chuyển đến Anh trước Giáng sinh khi anh mô tả Premier League là “một mùa giải ngoạn mục”."
     },
     {
@@ -1303,7 +1336,7 @@
       "lang": "en",
       "title": "ESPN's Premier League midseason awards: Best players, worst signings, more",
       "summary": "With Man United in a relegation scrap, it really has been a Premier League season like no other. So who's thriving, who's flopping and who's rewriting expectations? Bill Connelly hands out ESPN's midseason awards.",
-      "published": "2026-12-31 14:59",
+      "published": "2026-12-31 16:34",
       "url": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50926349%2Fpremier-league-midseason-awards-2026-27-best-team-players",
       "sentiment": -0.5,
@@ -1329,7 +1362,7 @@
         "Man Utd",
         "Barcelona"
       ],
-      "title_vi": "Kỳ chuyển nhượng tháng 1 của Manchester United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
+      "title_vi": "Kỳ chuyển nhượng tháng Giêng của Manchester United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
       "summary_vi": "Kobbie Mainoo đi? Ký hợp đồng với Robert Lewandowski? Với nguy cơ xuống hạng vẫn là nguy cơ thực sự, Mark Ogden và Gab Marcotti tranh luận về những động thái táo bạo trong tháng Giêng có thể giải cứu mùa giải của Manchester United."
     },
     {
@@ -1492,43 +1525,6 @@
       ],
       "title_vi": "Người đàn ông bị lãng quên của Liverpool Federico Chiesa mang đến khi điều quan trọng nhất",
       "summary_vi": "Federico Chiesa có rất ít cơ hội quý giá để tỏa sáng ở Liverpool, nhưng anh đã tận dụng tối đa cơ hội của mình trong chiến thắng lội ngược dòng ngoạn mục trước Aston Villa."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-      "summary": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2.",
-      "published": "2026-12-31 00:40",
-      "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50924166%2Fliverpool-aston-villa-federico-chiesa-andoni-iraola",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "Bournemouth",
-        "Liverpool"
-      ],
-      "title_vi": "Federico Chiesa cung cấp 'năng lượng' cho chiến thắng lội ngược dòng lịch sử của Liverpool tại Villa",
-      "summary_vi": "Huấn luyện viên trưởng Andoni Iraola đã dành nhiều lời khen ngợi cho tiền đạo Federico Chiesa sau khi bàn thắng của anh giúp Liverpool lội ngược dòng thắng Aston Villa 5-2."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
-      "summary": "Coventry boss Frank Lampard fumed about the \"human side of VAR\" after a penalty decision went against his side in a 3-1 defeat to Brentford.",
-      "published": "2026-12-31 08:24",
-      "url": "https://www.espn.com/soccer/story/_/id/50924155/frank-lampard-human-side-var-coventry-brentford",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50924155%2Ffrank-lampard-human-side-var-coventry-brentford",
-      "sentiment": -1.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Coventry"
-      ],
-      "title_vi": "Frank Lampard tức giận về 'khía cạnh con người của VAR' sau khi Coventry chịu thua Brentford",
-      "summary_vi": "Huấn luyện viên của Coventry, Frank Lampard, tỏ ra tức giận về \"khía cạnh con người của VAR\" sau khi đội bóng của ông thực hiện một quả phạt đền trong trận thua 1-3 trước Brentford."
     }
   ]
 }
