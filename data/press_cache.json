@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-31T03:40:52Z",
-  "updated_at_local": "31/12/2026 03:40:52",
+  "updated_at_utc": "2026-12-31T04:44:43Z",
+  "updated_at_local": "31/12/2026 04:44:43",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,24 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Raya gây sốt với cú ném bóng 64 m mang về chiến thắng cho Arsenal",
+      "summary": "Thủ môn David Raya khiến người hâm mộ kinh ngạc với cú ném bóng dài 64 m, mở ra pha phản công tám giây giúp Arsenal thắng Fulham 2-1 ở vòng 18 Ngoại hạng Anh.",
+      "published": "Thu, 31 Dec 2026 10:35",
+      "url": "https://vnexpress.net/raya-gay-sot-voi-cu-nem-bong-64-m-mang-ve-chien-thang-cho-arsenal-5162055.html",
+      "translate_url": "https://vnexpress.net/raya-gay-sot-voi-cu-nem-bong-64-m-mang-ve-chien-thang-cho-arsenal-5162055.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Fulham"
+      ],
+      "title_vi": "Raya gây sốt với cú ném bóng 64 m mang về chiến thắng cho Arsenal",
+      "summary_vi": "Thủ môn David Raya khiến người hâm mộ kinh ngạc với cú ném bóng dài 64 m, mở ra pha phản công tám giây giúp Arsenal thắng Fulham 2-1 ở vòng 18 Ngoại hạng Anh."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -1525,24 +1543,6 @@
       ],
       "title_vi": "Raya's throw allows Arsenal to beat Fulham, extend lead",
       "summary_vi": "Arsenal restored their six-point lead at the top of the Premier League table after coming from behind to beat struggling Fulham 2-1."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Arsenal extend Premier League lead, edge Fulham after brilliant David Raya throw",
-      "summary": "Arsenal defeated Fulham 2-1 on Wednesday night at Craven Cottage to extend their lead at the top of the Premier League to six points.",
-      "published": "2026-12-30 22:50",
-      "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50922932%2Farsenal-fulham-david-raya-premier-league",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Fulham"
-      ],
-      "title_vi": "Arsenal extend Premier League lead, edge Fulham after brilliant David Raya throw",
-      "summary_vi": "Arsenal defeated Fulham 2-1 on Wednesday night at Craven Cottage to extend their lead at the top of the Premier League to six points."
     }
   ]
 }
