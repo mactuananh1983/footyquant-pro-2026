@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-31T21:07:54Z",
-  "updated_at_local": "31/12/2026 21:07:54",
+  "updated_at_utc": "2026-12-31T21:59:59Z",
+  "updated_at_local": "31/12/2026 21:59:59",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -366,7 +366,7 @@
         "Everton"
       ],
       "title_vi": "Everton mở cuộc đàm phán với tiền đạo Fernandez của Espanyol",
-      "summary_vi": "Espanyol đã cho phép Everton nói chuyện với tiền đạo Roberto Fernandez về vụ chuyển nhượng vào tháng Giêng."
+      "summary_vi": "Espanyol đã cho phép Everton nói chuyện với tiền đạo Roberto Fernandez về một vụ chuyển nhượng vào tháng Giêng."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -630,7 +630,7 @@
         "Fulham"
       ],
       "title_vi": "Arsenal tiếp tục tìm những cách khác nhau để giành chiến thắng",
-      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal tiếp tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
+      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal liên tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -986,7 +986,7 @@
         "Man Utd"
       ],
       "title_vi": "Pochettino đã đánh thức lại những người tạo ra sự khác biệt của Man Utd như thế nào",
-      "summary_vi": "Manchester United chao đảo từ thái cực này sang thái cực khác là một kết thúc khá phù hợp cho một năm 2026 đầy khó khăn. Đáy lòng vào ngày Giáng sinh. Hai chiến thắng và hai trận giữ sạch lưới sau đó, việc thăng hạng đột ngột như vậy được cho là đáng kinh ngạc."
+      "summary_vi": "Manchester United chao đảo từ thái cực này sang thái cực khác là một kết thúc khá phù hợp cho một năm 2026 đầy rắc rối. Đáy lòng vào ngày Giáng sinh. Hai chiến thắng và hai trận giữ sạch lưới sau đó, việc thăng hạng đột ngột như vậy được cho là đáng kinh ngạc."
     },
     {
       "outlet": "The Guardian Football",
@@ -1010,20 +1010,54 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "January transfer window 2027: what every Premier League club wants",
-      "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go Transfer window: all the deals from Europe’s top five leagues It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the departures of Gabriel Martinelli, Leandro",
-      "published": "Thu, 31 Dec 2026 07:00",
-      "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fjanuary-transfer-window-2027-what-every-premier-league-club-wants",
-      "sentiment": 0.33,
+      "title": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
+      "summary": "Blues given permission to talk to Spain striker Everton hope to have new owners for 2027-28 season Everton have been given permission to speak to Espanyol’s Roberto Fernández after triggering the striker’s buyout clause. The 24-year-old has a release clause of €35m (£29m) which is applicable only to Barcelona and Engli",
+      "published": "Thu, 31 Dec 2026 21:00",
+      "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Feverton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
+      "sentiment": -0.33,
+      "injury_alert": true,
+      "teams": [
+        "Chelsea",
+        "Everton",
+        "Barcelona"
+      ],
+      "title_vi": "Everton ra giá 29 triệu bảng để kích hoạt điều khoản mua lại Roberto Fernández tại Espanyol",
+      "summary_vi": "Blues được phép nói chuyện với tiền đạo người Tây Ban Nha Everton hy vọng có chủ mới cho mùa giải 2027-28 Everton đã được phép nói chuyện với Roberto Fernández của Espanyol sau khi kích hoạt điều khoản mua đứt tiền đạo này. Cầu thủ 24 tuổi này có điều khoản giải phóng 35 triệu euro (29 triệu bảng) chỉ áp dụng cho Barcelona và Engli."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Five great Premier League free transfers, from Gullit to Okocha",
+      "summary": "With Dominic Calvert-Lewin staking a claim to being the Premier League’s best freebie, we look at another quintet who made a mark without a fee Calvert-Lewin finds ‘flow state’ to continue renaissance An arrival that made it clear English football’s top flight had well and truly entered a new era. Gullit was a bona fid",
+      "published": "Thu, 31 Dec 2026 18:00",
+      "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffive-great-premier-league-free-signings",
+      "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
-        "Arsenal",
-        "Brentford",
-        "Real Madrid"
+        "Chelsea"
       ],
-      "title_vi": "Kỳ chuyển nhượng tháng 1 năm 2027: điều mọi CLB Ngoại hạng Anh mong muốn",
-      "summary_vi": "Tiền đạo tuổi teen EFL, tiền đạo Real Madrid và thủ môn cao 6ft 9in góp mặt trong cái nhìn của chúng tôi về những người có thể đến và đi Kỳ chuyển nhượng: tất cả các thương vụ từ 5 giải đấu hàng đầu châu Âu Thật bất ngờ khi Mikel Arteta quyết định không mang thêm một cầu thủ tấn công vào mùa hè sau sự ra đi của Gabriel Martinelli, Leandro"
+      "title_vi": "Năm vụ chuyển nhượng miễn phí tuyệt vời ở Premier League, từ Gullit đến Okocha",
+      "summary_vi": "Với việc Dominic Calvert-Lewin khẳng định mình là cầu thủ miễn phí hay nhất Premier League, chúng ta xem xét một bộ tứ khác đã ghi dấu ấn mà không phải trả phí. Calvert-Lewin nhận thấy 'trạng thái dòng chảy' để tiếp tục thời kỳ phục hưng. Một sự xuất hiện cho thấy rõ ràng giải đấu hàng đầu của bóng đá Anh đã thành công và thực sự bước vào một kỷ nguyên mới. Gullit là một người thành thật"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
+      "summary": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more to me 30 years ago. Back then, 1996 and we’ve got tickets to the Eagle. I hope Oli’s and Clive’s fake IDs work. I’ve got a £10 note",
+      "published": "Thu, 31 Dec 2026 13:38",
+      "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffootball-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "Từ Azteca đến AI: bóng đá trở lại vào năm 2026, giá như tôi có thể nhớ được nó | Max Rushden",
+      "summary_vi": "Anh thắng Mexico nhưng thua Argentina; Cambridge đã được thăng hạng nhưng Arsenal đã vô địch Premier League, và tôi vẫn mang giày vào đêm giao thừa – chắc chắn là một ngày có ý nghĩa hơn đối với tôi 30 năm trước. Hồi đó, năm 1996 và chúng tôi đã có vé xem Eagle. Tôi hy vọng ID giả của Oli và Clive có tác dụng. Tôi có tờ 10 bảng"
     },
     {
       "outlet": "The Guardian Football",
@@ -1042,40 +1076,6 @@
       ],
       "title_vi": "Aston Villa ra mắt kháng cáo thẻ đỏ của Tyrone Mings trong trận đấu với Liverpool",
       "summary_vi": "Hậu vệ bị đuổi khỏi sân vì phạm lỗi với Alexis Mac Allister trong trận thua 5-2 Unai Emery không hài lòng với sự mâu thuẫn của VAR. Aston Villa đã kháng cáo Liên đoàn bóng đá chống lại chiếc thẻ đỏ của Tyrone Mings, dẫn đến chiến thắng lội ngược dòng 5-2 của Liverpool tại Premier League vào thứ Tư. Trọng tài Andy Madley cho rằng Mings đã phạm tội"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Five great Premier League free transfers, from Gullit to Okocha",
-      "summary": "With Dominic Calvert-Lewin staking a claim to being the Premier League’s best free, we look at another quintet who made a mark without a fee Calvert-Lewin finds ‘flow state’ to continue renaissance An arrival that made it clear English football’s top flight had well and truly entered a new era. Gullit was a bona fide s",
-      "published": "Thu, 31 Dec 2026 18:00",
-      "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffive-great-premier-league-free-signings",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea"
-      ],
-      "title_vi": "Năm vụ chuyển nhượng miễn phí tuyệt vời ở Premier League, từ Gullit đến Okocha",
-      "summary_vi": "Với việc Dominic Calvert-Lewin khẳng định mình là cầu thủ tự do tốt nhất Premier League, chúng ta xem xét một bộ tứ khác đã ghi dấu ấn mà không phải trả phí. Calvert-Lewin nhận thấy 'trạng thái dòng chảy' để tiếp tục thời kỳ phục hưng. Một sự xuất hiện cho thấy rõ ràng giải đấu hàng đầu của bóng đá Anh đã thành công và thực sự bước vào một kỷ nguyên mới. Gullit là một người thành thật"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
-      "summary": "Dowman signs first professional deal on 17th birthday He says his ambition is ‘making history with the team’ Max Dowman has said he wants to make more history for Arsenal after signing his first professional contract on his 17th birthday and described his record-breaking exploits so far as “crazy”. Dowman has signed an",
-      "published": "Thu, 31 Dec 2026 13:13",
-      "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fmax-dowman-signs-arsenal-contract-2029-first-professional-deal",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Max Dowman ký hợp đồng với Arsenal đến năm 2029 và đặt mục tiêu xây dựng khởi đầu 'điên cuồng'",
-      "summary_vi": "Tải xuống Dowman đã ký một thỏa thuận"
     },
     {
       "outlet": "The Guardian Football",
@@ -1101,18 +1101,20 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-      "summary": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more to me 30 years ago. Back then, 1996 and we’ve got tickets to the Eagle. I hope Oli’s and Clive’s fake IDs work. I’ve got a £10 note",
-      "published": "Thu, 31 Dec 2026 13:38",
-      "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffootball-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
-      "sentiment": -0.5,
-      "injury_alert": true,
+      "title": "January transfer window 2027: what every Premier League club wants",
+      "summary": "A teenage EFL forward, Real Madrid striker and 6ft 9in goalkeeper feature in our look at who could come and go Transfer window: all the deals from Europe’s top five leagues It was a surprise when Mikel Arteta decided against bringing in an extra attacker in the summer after the departures of Gabriel Martinelli, Leandro",
+      "published": "Thu, 31 Dec 2026 07:00",
+      "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fjanuary-transfer-window-2027-what-every-premier-league-club-wants",
+      "sentiment": 0.33,
+      "injury_alert": false,
       "teams": [
-        "Arsenal"
+        "Arsenal",
+        "Brentford",
+        "Real Madrid"
       ],
-      "title_vi": "Từ Azteca đến AI: bóng đá trở lại vào năm 2026, giá như tôi có thể nhớ được nó | Max Rushden",
-      "summary_vi": "Anh thắng Mexico nhưng thua Argentina; Cambridge đã được thăng hạng nhưng Arsenal đã vô địch Premier League, và tôi vẫn mang giày vào đêm giao thừa – chắc chắn là một ngày có ý nghĩa hơn đối với tôi 30 năm trước. Hồi đó, năm 1996 và chúng tôi đã có vé xem Eagle. Tôi hy vọng ID giả của Oli và Clive có tác dụng. Tôi có tờ 10 bảng"
+      "title_vi": "Kỳ chuyển nhượng tháng 1 năm 2027: điều mọi CLB Ngoại hạng Anh mong muốn",
+      "summary_vi": "Tiền đạo tuổi teen EFL, tiền đạo Real Madrid và thủ môn cao 6ft 9in góp mặt trong cái nhìn của chúng tôi về những người có thể đến và đi Kỳ chuyển nhượng: tất cả các thương vụ từ 5 giải đấu hàng đầu châu Âu Thật bất ngờ khi Mikel Arteta quyết định không mang thêm một cầu thủ tấn công vào mùa hè sau sự ra đi của Gabriel Martinelli, Leandro"
     },
     {
       "outlet": "The Guardian Football",
@@ -1245,6 +1247,23 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
+      "summary": "Dowman signs first professional deal on 17th birthday He says his ambition is ‘making history with the team’ Max Dowman has said he wants to make more history for Arsenal after signing his first professional contract on his 17th birthday and described his record-breaking exploits so far as “crazy”. Dowman has signed an",
+      "published": "Thu, 31 Dec 2026 13:13",
+      "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fmax-dowman-signs-arsenal-contract-2029-first-professional-deal",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "Max Dowman ký hợp đồng với Arsenal đến năm 2029 và đặt mục tiêu xây dựng khởi đầu 'điên cuồng'",
+      "summary_vi": "Tải xuống Dowman đã ký một thỏa thuận"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
       "summary": "Forward breaks deadlock in 2-0 win over Sunderland Pochettino insists wins will not alter transfer policy Bruno Fernandes said that Marcus Rashford always plays with joy after the forward scored the early opener in Manchester United’s 2-0 win against Sunderland on Wednesday at Old Trafford that lifted Mauricio Pochetti",
       "published": "Wed, 30 Dec 2026 23:54",
@@ -1314,24 +1333,6 @@
       ],
       "title_vi": "Gibbs-White truyền cảm hứng cho Forest phản công trước màu đỏ liều lĩnh của Burn cho Newcastle",
       "summary_vi": "Các báo cáo thời tiết cảnh báo về băng tuyết sắp xảy ra ở phía đông bắc nhưng Newcastle vẫn không biết gì về mối đe dọa do Nottingham Forest gây ra cho đến khi quá muộn. Dẫn trước sau hai bàn thắng ấn tượng trong hiệp một của Harvey Barnes, có quá nhiều cầu thủ chủ nhà để tâm trí lang thang. Họ đã thực sự hiểu rõ"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
-      "summary": "The bongs of the new year clock, uncertain times abroad, the old order yielding to new. But some things seem immutably fixed. Death. April tax demands. And Arsenal somehow still six points clear in this slow bicycle race of a Premier League season. In many ways this 2-1 defeat of Fulham was a statement performance from",
-      "published": "Wed, 30 Dec 2026 21:47",
-      "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Ffulham-arsenal-premier-league-match-report",
-      "sentiment": -1.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Fulham"
-      ],
-      "title_vi": "Tzolis ấn định sự trở lại khi Arsenal đánh bại Fulham",
-      "summary_vi": "Tiếng bong bóng của đồng hồ năm mới, những thời điểm bất ổn ở nước ngoài, trật tự cũ nhường chỗ cho trật tự mới. Nhưng có một số thứ dường như cố định một cách bất biến. Cái chết. Nhu cầu thuế tháng Tư. Và Arsenal bằng cách nào đó vẫn cách biệt sáu điểm trong cuộc đua xe đạp chậm chạp này của một mùa giải Premier League. Về nhiều mặt, trận thua 1-2 trước Fulham này là một màn trình diễn đáng chú ý của"
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1416,7 +1417,7 @@
         "Man Utd",
         "Barcelona"
       ],
-      "title_vi": "Kỳ chuyển nhượng tháng 1 của Manchester United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
+      "title_vi": "Kỳ chuyển nhượng tháng Giêng của Manchester United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
       "summary_vi": "Kobbie Mainoo đi? Ký hợp đồng với Robert Lewandowski? Với nguy cơ xuống hạng vẫn là nguy cơ thực sự, Mark Ogden và Gab Marcotti tranh luận về những động thái táo bạo trong tháng Giêng có thể giải cứu mùa giải của Manchester United."
     },
     {
