@@ -1,17 +1,247 @@
 {
-  "updated_at_utc": "2026-12-31T08:48:40Z",
-  "updated_at_local": "31/12/2026 08:48:40",
-  "sources_count": 6,
+  "updated_at_utc": "2026-12-31T09:42:31Z",
+  "updated_at_local": "31/12/2026 09:42:31",
+  "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
     "BBC Sport (Cúp C1 Châu Âu)",
     "Sky Sports Football",
     "The Guardian Football",
     "ESPN FC (Ngoại Hạng Anh)",
-    "ESPN FC (Cúp C1 Châu Âu)"
+    "ESPN FC (Cúp C1 Châu Âu)",
+    "VnExpress Thể Thao"
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Vì sao Arsenal, Man Utd dễ bị ép giá khi mua sắm trong tháng 1?",
+      "summary": "Một đội cần viện binh để bảo vệ ngôi vô địch, đội kia phải chạy đua trụ hạng, nhưng cả Arsenal lẫn Man Utd đều có nguy cơ phải trả giá đắt cho những thương vụ dang dở từ mùa hè.",
+      "published": "Thu, 31 Dec 2026 15:00",
+      "url": "https://vnexpress.net/vi-sao-arsenal-man-utd-de-bi-ep-gia-khi-mua-sam-trong-thang-1-5162046.html",
+      "translate_url": "https://vnexpress.net/vi-sao-arsenal-man-utd-de-bi-ep-gia-khi-mua-sam-trong-thang-1-5162046.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Man Utd"
+      ],
+      "title_vi": "Vì sao Arsenal, Man Utd dễ bị ép giá khi mua sắm trong tháng 1?",
+      "summary_vi": "Một đội cần viện binh để bảo vệ ngôi vô địch, đội kia phải chạy đua trụ hạng, nhưng cả Arsenal lẫn Man Utd đều có nguy cơ phải trả giá đắt cho những thương vụ dang dở từ mùa hè."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Lautaro Martinez: 'Bàn thắng của tôi sẽ được nhớ mãi như Maradona năm 1986'",
+      "summary": "Trả lời báo Italy Corriere della Sera, thủ quân Inter Milan Lautaro Martinez tin rằng bàn thắng ở bán kết World Cup 2026 sẽ sống mãi trong lòng người Argentina, đồng thời trải lòng về trận chung kết phải ngồi dự bị và những buổi trao đổi hàng tuần với chuyên gia tâm lý.",
+      "published": "Thu, 31 Dec 2026 11:54",
+      "url": "https://vnexpress.net/lautaro-martinez-ban-thang-cua-toi-se-duoc-nho-mai-nhu-maradona-nam-1986-5162053.html",
+      "translate_url": "https://vnexpress.net/lautaro-martinez-ban-thang-cua-toi-se-duoc-nho-mai-nhu-maradona-nam-1986-5162053.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Inter Milan"
+      ],
+      "title_vi": "Lautaro Martinez: 'Bàn thắng của tôi sẽ được nhớ mãi như Maradona năm 1986'",
+      "summary_vi": "Trả lời báo Italy Corriere della Sera, thủ quân Inter Milan Lautaro Martinez tin rằng bàn thắng ở bán kết World Cup 2026 sẽ sống mãi trong lòng người Argentina, đồng thời trải lòng về trận chung kết phải ngồi dự bị và những buổi trao đổi hàng tuần với chuyên gia tâm lý."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Raya gây sốt với cú ném bóng 64 m mang về chiến thắng cho Arsenal",
+      "summary": "Thủ môn David Raya khiến người hâm mộ kinh ngạc với cú ném bóng dài 64 m, mở ra pha phản công tám giây giúp Arsenal thắng Fulham 2-1 ở vòng 18 Ngoại hạng Anh.",
+      "published": "Thu, 31 Dec 2026 10:35",
+      "url": "https://vnexpress.net/raya-gay-sot-voi-cu-nem-bong-64-m-mang-ve-chien-thang-cho-arsenal-5162055.html",
+      "translate_url": "https://vnexpress.net/raya-gay-sot-voi-cu-nem-bong-64-m-mang-ve-chien-thang-cho-arsenal-5162055.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Fulham"
+      ],
+      "title_vi": "Raya gây sốt với cú ném bóng 64 m mang về chiến thắng cho Arsenal",
+      "summary_vi": "Thủ môn David Raya khiến người hâm mộ kinh ngạc với cú ném bóng dài 64 m, mở ra pha phản công tám giây giúp Arsenal thắng Fulham 2-1 ở vòng 18 Ngoại hạng Anh."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Pochettino tin đã đặt nền móng cho sự hồi sinh của Man Utd",
+      "summary": "HLV Mauricio Pochettino tin đã từng bước khôi phục niềm tin và sự gắn kết ở Man Utd, sau khoảng một tháng rưỡi dẫn dắt đội bóng.",
+      "published": "Thu, 31 Dec 2026 09:07",
+      "url": "https://vnexpress.net/pochettino-tin-da-dat-nen-mong-cho-su-hoi-sinh-cua-man-utd-5162090.html",
+      "translate_url": "https://vnexpress.net/pochettino-tin-da-dat-nen-mong-cho-su-hoi-sinh-cua-man-utd-5162090.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Pochettino tin đã đặt nền móng cho sự hồi sinh của Man Utd",
+      "summary_vi": "HLV Mauricio Pochettino tin đã từng bước khôi phục niềm tin và sự gắn kết ở Man Utd, sau khoảng một tháng rưỡi dẫn dắt đội bóng."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Liverpool đè bẹp Aston Villa dù bị dẫn hai bàn",
+      "summary": "Liverpool ghi liền năm bàn sau khi bị dẫn 0-2, trong cuộc đối đầu với Aston Villa ở vòng 18 Ngoại hạng Anh.",
+      "published": "Thu, 31 Dec 2026 05:24",
+      "url": "https://vnexpress.net/liverpool-de-bep-aston-villa-du-bi-dan-hai-ban-5162056.html",
+      "translate_url": "https://vnexpress.net/liverpool-de-bep-aston-villa-du-bi-dan-hai-ban-5162056.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Liverpool"
+      ],
+      "title_vi": "Liverpool đè bẹp Aston Villa dù bị dẫn hai bàn",
+      "summary_vi": "Liverpool ghi liền năm bàn sau khi bị dẫn 0-2, trong cuộc đối đầu với Aston Villa ở vòng 18 Ngoại hạng Anh."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Rashford giúp Man Utd thắng hai trận liên tiếp Ngoại hạng Anh",
+      "summary": "Tiền đạo Marcus Rashford ghi bàn và kiến tạo trong trận thắng Sunderland 2-0 ở vòng 18 Ngoại hạng Anh tối 30/12, giúp Man Utd vươn lên thứ 15.",
+      "published": "Thu, 31 Dec 2026 05:24",
+      "url": "https://vnexpress.net/rashford-giup-man-utd-thang-hai-tran-lien-tiep-ngoai-hang-anh-5162057.html",
+      "translate_url": "https://vnexpress.net/rashford-giup-man-utd-thang-hai-tran-lien-tiep-ngoai-hang-anh-5162057.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Sunderland"
+      ],
+      "title_vi": "Rashford giúp Man Utd thắng hai trận liên tiếp Ngoại hạng Anh",
+      "summary_vi": "Tiền đạo Marcus Rashford ghi bàn và kiến tạo trong trận thắng Sunderland 2-0 ở vòng 18 Ngoại hạng Anh tối 30/12, giúp Man Utd vươn lên thứ 15."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Arsenal bỏ xa Man City ở Ngoại hạng Anh",
+      "summary": "Arsenal thắng ngược chủ nhà Fulham 2-1 ở vòng 18 Ngoại hạng Anh để nới rộng cách biệt với đội nhì bảng Man City lên sáu điểm.",
+      "published": "Thu, 31 Dec 2026 04:44",
+      "url": "https://vnexpress.net/arsenal-bo-xa-man-city-o-ngoai-hang-anh-5162054.html",
+      "translate_url": "https://vnexpress.net/arsenal-bo-xa-man-city-o-ngoai-hang-anh-5162054.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Fulham",
+        "Man City"
+      ],
+      "title_vi": "Arsenal bỏ xa Man City ở Ngoại hạng Anh",
+      "summary_vi": "Arsenal thắng ngược chủ nhà Fulham 2-1 ở vòng 18 Ngoại hạng Anh để nới rộng cách biệt với đội nhì bảng Man City lên sáu điểm."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Al Hilal tính trả lương cao nhất lịch sử cho Simeone",
+      "summary": "Al Hilal được cho là cân nhắc chi 318 triệu USD để chiêu mộ Diego Simeone, biến nhà cầm quân Argentina thành HLV hưởng lương cao nhất lịch sử bóng đá.",
+      "published": "Thu, 31 Dec 2026 00:00",
+      "url": "https://vnexpress.net/al-hilal-tinh-tra-luong-cao-nhat-lich-su-cho-simeone-5162044.html",
+      "translate_url": "https://vnexpress.net/al-hilal-tinh-tra-luong-cao-nhat-lich-su-cho-simeone-5162044.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Atletico Madrid"
+      ],
+      "title_vi": "Al Hilal tính trả lương cao nhất lịch sử cho Simeone",
+      "summary_vi": "Al Hilal được cho là cân nhắc chi 318 triệu USD để chiêu mộ Diego Simeone, biến nhà cầm quân Argentina thành HLV hưởng lương cao nhất lịch sử bóng đá."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Pochettino né xem bảng điểm Ngoại hạng Anh",
+      "summary": "HHLV Mauricio Pochettino tiết lộ ông tránh nhìn bảng điểm Ngoại hạng Anh trong nhiều tuần qua để tập trung giúp Man Utd cải thiện phong độ.",
+      "published": "Wed, 30 Dec 2026 14:01",
+      "url": "https://vnexpress.net/pochettino-ne-xem-bang-diem-ngoai-hang-anh-5161622.html",
+      "translate_url": "https://vnexpress.net/pochettino-ne-xem-bang-diem-ngoai-hang-anh-5161622.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Pochettino né xem bảng điểm Ngoại hạng Anh",
+      "summary_vi": "HHLV Mauricio Pochettino tiết lộ ông tránh nhìn bảng điểm Ngoại hạng Anh trong nhiều tuần qua để tập trung giúp Man Utd cải thiện phong độ."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Man Utd - 'Con tàu chở dầu' trong tay Pochettino",
+      "summary": "Đứng cuối bảng vào dịp Giáng sinh rồi thắng Nottingham 2-0 để thoát nhóm cầm đèn đỏ, Man Utd đang được Mauricio Pochettino chèo lái bằng những gì ông học ở lần trụ hạng đầu sự nghiệp HLV.",
+      "published": "Wed, 30 Dec 2026 11:53",
+      "url": "https://vnexpress.net/man-utd-con-tau-cho-dau-trong-tay-pochettino-5161552.html",
+      "translate_url": "https://vnexpress.net/man-utd-con-tau-cho-dau-trong-tay-pochettino-5161552.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Man Utd - 'Con tàu chở dầu' trong tay Pochettino",
+      "summary_vi": "Đứng cuối bảng vào dịp Giáng sinh rồi thắng Nottingham 2-0 để thoát nhóm cầm đèn đỏ, Man Utd đang được Mauricio Pochettino chèo lái bằng những gì ông học ở lần trụ hạng đầu sự nghiệp HLV."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Haaland bị xé toạc áo ở Ngoại hạng Anh",
+      "summary": "Tiền đạo Erling Haaland phải thay áo giữa trận vì bị đối phương kéo rách từ cổ xuống bụng, trong trận Man City hòa Everton 0-0 ở vòng 18 Ngoại hạng Anh.",
+      "published": "Wed, 30 Dec 2026 06:03",
+      "url": "https://vnexpress.net/haaland-bi-xe-toac-ao-o-ngoai-hang-anh-5161625.html",
+      "translate_url": "https://vnexpress.net/haaland-bi-xe-toac-ao-o-ngoai-hang-anh-5161625.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "Haaland bị xé toạc áo ở Ngoại hạng Anh",
+      "summary_vi": "Tiền đạo Erling Haaland phải thay áo giữa trận vì bị đối phương kéo rách từ cổ xuống bụng, trong trận Man City hòa Everton 0-0 ở vòng 18 Ngoại hạng Anh."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Sự thật đằng sau tin đồn Vinicius tới Barca",
+      "summary": "Từ những bất ổn có thật của Vinicius tại Real, báo Mundo Deportivo dựng nên một thương vụ chuyển nhượng khó tin nhân ngày \"Cá tháng Tư\" của Tây Ban Nha.",
+      "published": "Wed, 30 Dec 2026 14:42",
+      "url": "https://vnexpress.net/su-that-dang-sau-tin-don-vinicius-toi-barca-5161477.html",
+      "translate_url": "https://vnexpress.net/su-that-dang-sau-tin-don-vinicius-toi-barca-5161477.html",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Real Madrid",
+        "Barcelona"
+      ],
+      "title_vi": "Sự thật đằng sau tin đồn Vinicius tới Barca",
+      "summary_vi": "Từ những bất ổn có thật của Vinicius tại Real, báo Mundo Deportivo dựng nên một thương vụ chuyển nhượng khó tin nhân ngày \"Cá tháng Tư\" của Tây Ban Nha."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Man Utd không giữ nguyên bộ tứ vệ suốt 21 trận",
+      "summary": "Là đội giữ sạch lưới trễ nhất trong bốn hạng đấu cao nhất nước Anh, Man Utd cần Mauricio Pochettino sớm chốt được hàng thủ tối ưu.",
+      "published": "Wed, 30 Dec 2026 14:22",
+      "url": "https://vnexpress.net/man-utd-khong-giu-nguyen-bo-tu-ve-suot-21-tran-5161620.html",
+      "translate_url": "https://vnexpress.net/man-utd-khong-giu-nguyen-bo-tu-ve-suot-21-tran-5161620.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Man Utd không giữ nguyên bộ tứ vệ suốt 21 trận",
+      "summary_vi": "Là đội giữ sạch lưới trễ nhất trong bốn hạng đấu cao nhất nước Anh, Man Utd cần Mauricio Pochettino sớm chốt được hàng thủ tối ưu."
+    },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
@@ -408,7 +638,7 @@
       "teams": [
         "Tottenham"
       ],
-      "title_vi": "Spurs đang tiến lên nhưng De Zerbi phải sửa chữa lỗ hổng tiền đạo rõ ràng",
+      "title_vi": "Spurs đang tiến lên nhưng De Zerbi phải sửa chữa lỗ hổng rõ ràng của tiền đạo",
       "summary_vi": "Phil McNulty, cây bút bóng đá trưởng cho biết, sự cải thiện rõ ràng của Tottenham Hotspur dưới thời Roberto de Zerbi có nguy cơ bị đình trệ trừ khi họ ký hợp đồng với một tiền đạo có năng lực vào tháng Giêng."
     },
     {
@@ -613,6 +843,42 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Carra still concerned about Liverpool despite Villa recovery",
+      "summary": "Jamie Carragher says he is still worried about Liverpool despite their 5-2 comeback win at Aston Villa .",
+      "published": "Thu, 31 Dec 2026 09:10",
+      "url": "https://www.skysports.com/football/news/12040/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628842%2Fliverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Liverpool"
+      ],
+      "title_vi": "Carra vẫn lo ngại cho Liverpool dù Villa đã hồi phục",
+      "summary_vi": "Jamie Carragher cho biết anh vẫn lo lắng về Liverpool bất chấp chiến thắng ngược dòng 5-2 của họ trước Aston Villa."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "'He's part of my plans' - Arteta will not Lewis-Skelly leave Arsenal",
+      "summary": "Mikel Arteta has defiantly said Myles Lewis-Skelly will not be sold despite leaving the England international out of his squad for a third consecutive match as Arsenal won 2-1 at Fulham.",
+      "published": "Thu, 31 Dec 2026 09:25",
+      "url": "https://www.skysports.com/football/news/12040/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628846%2Fmyles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Fulham"
+      ],
+      "title_vi": "'Anh ấy là một phần trong kế hoạch của tôi' - Arteta sẽ không Lewis-Skelly rời Arsenal",
+      "summary_vi": "Mikel Arteta đã thách thức tuyên bố Myles Lewis-Skelly sẽ không bị bán mặc dù đã loại tuyển thủ Anh khỏi đội hình của anh ấy trong trận đấu thứ ba liên tiếp khi Arsenal giành chiến thắng 2-1 trước Fulham."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Who has qualified for Premier League Darts and who's in contention?",
       "summary": "World No 1 and defending champion Luke Littler will headline this year's Premier League Darts alongside Luke Humphries, but who will join them?",
       "published": "Thu, 31 Dec 2026 08:00",
@@ -680,7 +946,7 @@
         "Bayer Leverkusen",
         "Napoli"
       ],
-      "title_vi": "Liverpool tỏ ra không thương tiếc khi ghi 5 bàn khi Mings phải trả giá bằng thẻ đỏ cho Aston Villa",
+      "title_vi": "Liverpool tỏ ra không thương xót khi ghi 5 bàn khi Mings phải trả giá bằng thẻ đỏ cho Aston Villa",
       "summary_vi": "Vào ngày khai mạc mùa giải trước, Federico Chiesa đã xuất hiện để khôi phục lại vị trí dẫn đầu cho Liverpool trước Bournemouth khi thời gian thi đấu chính thức chỉ còn vài phút. Liverpool thắng 4-2 vào đêm tháng 8 năm đó. Andoni Iraola đã thua trong cuộc thi bập bênh ở Anfield nhưng lần này anh ấy đã có thể ăn mừng với tư cách là Chies"
     },
     {
@@ -774,25 +1040,7 @@
         "Crystal Palace"
       ],
       "title_vi": "Bournemouth kết thúc chuỗi trận không thắng, đẩy Crystal Palace lún sâu hơn vào rắc rối",
-      "summary_vi": "Ngay khi Thomas Frank nghĩ rằng Crystal Palace đã bắt đầu tìm lại được lối đi của mình thì thất bại nặng nề trước Bournemouth đang trỗi dậy đã khiến họ phải hứng chịu mọi áp lực. Đội bóng của Marco Rose đã có chiến thắng đầu tiên sau 8 trận trên mọi đấu trường sau khi bỏ lỡ rất nhiều cơ hội trong hiệp một trước Dav"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
-      "summary": "Frank Lampard bemoaned the inhumanity of VAR after two tough decisions went against his Coventry side as Igor Thiago helped Brentford to continue their surge towards European qualification. The Coventry manager was aghast that Matt Grimes was adjudged to have thrown Kevin Schade to the ground, after the referee, Josh S",
-      "published": "Wed, 30 Dec 2026 21:58",
-      "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fcoventry-brentford-premier-league-match-report",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Coventry"
-      ],
-      "title_vi": "Igor Thiago giật dây khi Brentford trừng phạt Coventry 10 người",
-      "summary_vi": "Frank Lampard than phiền về sự vô nhân đạo của VAR sau hai quyết định khó khăn chống lại đội bóng Coventry của anh khi Igor Thiago giúp Brentford tiếp tục tiến tới vòng loại châu Âu. Huấn luyện viên của Coventry rất kinh ngạc khi Matt Grimes bị cho là đã ném Kevin Schade xuống đất sau khi trọng tài Josh S"
+      "summary_vi": "Ngay khi Thomas Frank nghĩ rằng Crystal Palace đang bắt đầu tìm lại được lối đi của mình thì thất bại nặng nề trước Bournemouth đang hồi sinh đã khiến họ phải hứng chịu mọi áp lực. Đội bóng của Marco Rose đã có chiến thắng đầu tiên sau 8 trận trên mọi đấu trường sau khi bỏ lỡ rất nhiều cơ hội trong hiệp một trước Dav"
     },
     {
       "outlet": "The Guardian Football",
@@ -868,6 +1116,24 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+      "summary": "Frank Lampard bemoaned the inhumanity of VAR after two tough decisions went against his Coventry side as Igor Thiago helped Brentford to continue their surge towards European qualification. The Coventry manager was aghast that Matt Grimes was adjudged to have thrown Kevin Schade to the ground, after the referee, Josh S",
+      "published": "Wed, 30 Dec 2026 21:58",
+      "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fcoventry-brentford-premier-league-match-report",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Brentford",
+        "Coventry"
+      ],
+      "title_vi": "Igor Thiago giật dây khi Brentford trừng phạt Coventry 10 người",
+      "summary_vi": "Frank Lampard than phiền về sự vô nhân đạo của VAR sau hai quyết định khó khăn chống lại đội bóng Coventry của anh khi Igor Thiago giúp Brentford tiếp tục tiến tới vòng loại châu Âu. Huấn luyện viên của Coventry rất kinh ngạc khi Matt Grimes bị cho là đã ném Kevin Schade xuống đất sau khi trọng tài Josh S"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "Santos goalkeeper Diógenes found dead after family boat tragedy in Brazil",
       "summary": "25-year-old dies with infant son, mother and nanny Diógenes had emerged as Santos’s starting goalkeeper The Santos ⁠goalkeeper ⁠Diógenes ​has been ⁠found dead after ⁠a ​boating ‌accident off ‌the coast ‌of Brazil’s Rio de Janeiro state. He ​was 25. The accident near ⁠the coastal resort town of Búzios on Tuesday also cl",
       "published": "Wed, 30 Dec 2026 15:43",
@@ -897,7 +1163,7 @@
         "West Ham"
       ],
       "title_vi": "Aaron Ramsey xác nhận là HLV trưởng của Bristol City cùng câu lạc bộ trong cuộc chiến trụ hạng",
-      "summary_vi": "Cựu tiền vệ Arsenal gia nhập câu lạc bộ Oxford United Championship mà không có chiến thắng nào kể từ ngày 31 tháng 10, Aaron Ramsey được giao nhiệm vụ duy trì vị thế vô địch của Bristol City sau khi được bổ nhiệm làm HLV trưởng của họ theo hợp đồng ba năm rưỡi. Trận đấu đầu tiên của anh ấy sẽ diễn ra trên sân nhà trước West Ham vào thứ Sáu. lông mày"
+      "summary_vi": "Cựu tiền vệ Arsenal gia nhập câu lạc bộ Oxford United Championship mà không giành được chiến thắng nào kể từ ngày 31 tháng 10, Aaron Ramsey được giao nhiệm vụ duy trì vị thế vô địch của Bristol City sau khi được bổ nhiệm làm HLV trưởng của họ theo hợp đồng 3 năm rưỡi. Trận đấu đầu tiên của anh ấy sẽ diễn ra trên sân nhà trước West Ham vào thứ Sáu. lông mày"
     },
     {
       "outlet": "The Guardian Football",
@@ -920,23 +1186,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Israeli Arab lawmakers complain to Fifa over racist chants at Beitar Jerusalem match",
-      "summary": "Joint List calls for investigation into events at match against Bnei Sakhnin and Israeli FA’s failure to act against anti-Arab incitement Israeli Arab lawmakers have formally complained to football’s international governing body, Fifa, after a match in Jerusalem was marred by racist chanting and the display of a fake p",
-      "published": "Wed, 30 Dec 2026 14:36",
-      "url": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Fworld%2F2026%2Fdec%2F30%2Fisrael-beitar-jerusalem-chants-fifa-complaint",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa"
-      ],
-      "title_vi": "Các nhà lập pháp Ả Rập Israel phàn nàn với FIFA về những lời ca tụng phân biệt chủng tộc tại trận đấu Beitar Jerusalem",
-      "summary_vi": "Danh sách chung kêu gọi điều tra các sự kiện trong trận đấu với Bnei Sakhnin và việc Liên đoàn bóng đá Israel không hành động chống lại sự kích động chống người Ả Rập Các nhà lập pháp người Ả Rập Israel đã chính thức khiếu nại lên cơ quan quản lý bóng đá quốc tế, Fifa, sau khi một trận đấu ở Jerusalem bị hủy hoại bởi những lời tụng kinh phân biệt chủng tộc và việc trưng bày một tấm bảng giả."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
       "summary": "A winger with 20 goal involvements this season and Feyenoord’s youngest captain feature on our list Men’s transfer window: all the deals from Europe’s top five leagues The 24-year-old forward made no secret of his interest in moving to England before Christmas when he described the Premier League as “a spectacular leag",
       "published": "Wed, 30 Dec 2026 13:04",
@@ -948,8 +1197,61 @@
         "Everton",
         "Man Utd"
       ],
-      "title_vi": "Những cầu thủ bị truy nã của châu Âu: 10 mục tiêu chuyển nhượng cần để mắt tới trong kỳ chuyển nhượng tháng 1",
+      "title_vi": "Những cầu thủ bị truy nã của châu Âu: 10 mục tiêu chuyển nhượng cần để mắt trong kỳ chuyển nhượng tháng 1",
       "summary_vi": "Một cầu thủ chạy cánh đã ghi 20 bàn mùa này và là đội trưởng trẻ nhất của Feyenoord trong danh sách của chúng tôi Kỳ chuyển nhượng nam: tất cả các thương vụ từ 5 giải đấu hàng đầu châu Âu Tiền đạo 24 tuổi không giấu giếm ý định chuyển đến Anh trước Giáng sinh khi anh mô tả Premier League là “một mùa giải ngoạn mục”."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "VAR review: Why was Newcastle's Dan Burn sent off with two balls on the pitch?",
+      "summary": "Newcastle's Dan Burn was sent off for a serious foul play challenge on Nottingham Forest's Ryan Yates, but was the ball out of play?",
+      "published": "2026-12-31 09:33",
+      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-red-penalty-handball-technology",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F49703019%2Fpremier-league-var-red-penalty-handball-technology",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Newcastle",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Đánh giá VAR: Tại sao Dan Burn của Newcastle bị đuổi khỏi sân với 2 pha bóng trên sân?",
+      "summary_vi": "Dan Burn của Newcastle bị đuổi khỏi sân sau pha phạm lỗi nghiêm trọng với Ryan Yates của Nottingham Forest, nhưng bóng có ra ngoài cuộc không?"
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Manchester United's January transfer window: Budget, needs and potential exits",
+      "summary": "Kobbie Mainoo to go? Sign Robert Lewandowski? With relegation still a real risk, Mark Ogden and Gab Marcotti debate the bold January moves that could rescue Manchester United's season.",
+      "published": "2026-12-31 09:16",
+      "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50911361%2Fmanchester-united-january-transfers-signings-exits",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Barcelona"
+      ],
+      "title_vi": "Kỳ chuyển nhượng tháng Giêng của Manchester United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
+      "summary_vi": "Kobbie Mainoo đi? Ký hợp đồng với Robert Lewandowski? Với nguy cơ xuống hạng vẫn là nguy cơ thực sự, Mark Ogden và Gab Marcotti tranh luận về những động thái táo bạo trong tháng Giêng có thể giải cứu mùa giải của Manchester United."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic",
+      "summary": "Manchester United have ask about the availability of Besiktas striker Dusan Vlahovic. Transfer Talk has the latest.",
+      "published": "2026-12-31 08:59",
+      "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50927856%2Ftransfer-rumors-news-manchester-united-vlahovic-besiktas",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Tin đồn chuyển nhượng, tin tức: Manchester United muốn tiền đạo Dusan Vlahovic của Besiktas",
+      "summary_vi": "Manchester United đang hỏi về sự sẵn có của tiền đạo Dusan Vlahovic của Besiktas. Transfer Talk có bản mới nhất."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1239,312 +1541,6 @@
       ],
       "title_vi": "Chelsea hạ gục Ipswich, Moisés Caicedo lập cú đúp",
       "summary_vi": "Cú đúp của Moises Caicedo, sau đó là những bàn thắng muộn của Morgan Rogers và Joao Pedro đã giúp Chelsea đánh bại Ipswich với tỷ số 4-0."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "David Raya explains sensational throw for Christos Tzolis goal in Arsenal win",
-      "summary": "David Raya has detailed his thought-process before launching the ball upfield for Arsenal's winning goal against Fulham.",
-      "published": "2026-12-30 22:17",
-      "url": "https://www.espn.com/soccer/story/_/id/50923437/arsenal-fulham-david-raya-tzolis-premier-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50923437%2Farsenal-fulham-david-raya-tzolis-premier-league",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Fulham"
-      ],
-      "title_vi": "David Raya giải thích cú ném giật gân cho bàn thắng của Christos Tzolis trong chiến thắng của Arsenal",
-      "summary_vi": "David Raya đã trình bày chi tiết quá trình suy nghĩ của mình trước khi tung ra đường chuyền bóng lên cao để ghi bàn thắng ấn định chiến thắng cho Arsenal trước Fulham."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Newcastle give up 2-0 lead in draw with Nottingham Forest",
-      "summary": "Nottingham Forest staged an impressive second-half comeback to earn a 2-2 draw with Newcastle at St James' Park.",
-      "published": "2026-12-31 05:02",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879187",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401879187",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Newcastle",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Newcastle bị dẫn trước 2-0 trong trận hòa với Nottingham Forest",
-      "summary_vi": "Nottingham Forest đã có màn lội ngược dòng ấn tượng trong hiệp hai để có trận hòa 2-2 với Newcastle tại St James' Park."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Brentford ease to victory against 10-man Coventry",
-      "summary": "Brentford ended the year with a 3-1 victory over 10-man Coventry City who suffered a third straight Premier League home defeat.",
-      "published": "2026-12-30 21:48",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401878730",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401878730",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Coventry"
-      ],
-      "title_vi": "Brentford dễ dàng giành chiến thắng trước Coventry 10 người",
-      "summary_vi": "Brentford kết thúc năm với chiến thắng 3-1 trước Coventry City chỉ có 10 người, đội đã phải chịu thất bại thứ ba liên tiếp trên sân nhà ở Premier League."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Rashford inspires Man United win to move clear of relegation places",
-      "summary": "Manchester United beat Sunderland 2-0 on Wednesday to secure back-to-back wins for the first time this season and move four points clear of the Premier League's relegation zone.",
-      "published": "2026-12-30 21:44",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879188",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401879188",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Sunderland"
-      ],
-      "title_vi": "Rashford truyền cảm hứng cho Man United giành chiến thắng để thoát khỏi vị trí xuống hạng",
-      "summary_vi": "Manchester United đã đánh bại Sunderland 2-0 vào thứ Tư để giành chiến thắng liên tiếp lần đầu tiên trong mùa giải này và bỏ xa khu vực xuống hạng của Premier League 4 điểm."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Raya's throw allows Arsenal to beat Fulham, extend lead",
-      "summary": "Arsenal restored their six-point lead at the top of the Premier League table after coming from behind to beat struggling Fulham 2-1.",
-      "published": "2026-12-30 21:31",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879191",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401879191",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Fulham"
-      ],
-      "title_vi": "Cú ném của Raya giúp Arsenal đánh bại Fulham, kéo dài khoảng cách",
-      "summary_vi": "Arsenal khôi phục lại vị trí dẫn đầu sáu điểm ở ngôi đầu bảng Premier League sau khi lội ngược dòng đánh bại Fulham với tỷ số 2-1."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Arsenal extend Premier League lead, edge Fulham after brilliant David Raya throw",
-      "summary": "Arsenal defeated Fulham 2-1 on Wednesday night at Craven Cottage to extend their lead at the top of the Premier League to six points.",
-      "published": "2026-12-30 22:50",
-      "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50922932%2Farsenal-fulham-david-raya-premier-league",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Fulham"
-      ],
-      "title_vi": "Arsenal kéo dài vị trí dẫn đầu Premier League, vượt qua Fulham sau cú ném xuất sắc của David Raya",
-      "summary_vi": "Arsenal đã đánh bại Fulham 2-1 vào tối thứ Tư tại Craven Cottage để kéo dài khoảng cách dẫn đầu Premier League lên sáu điểm."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Could Arsenal return to sign Vinícius Júnior in January?",
-      "summary": "James Olley assesses Arsenal's hopes in the January transfer window.",
-      "published": "2026-12-28 22:50",
-      "url": "https://www.espn.com/video/clip/_/id/50904180/could-arsenal-return-sign-vinicius-junior-january",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50904180%2Fcould-arsenal-return-sign-vinicius-junior-january",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Arsenal có thể trở lại ký hợp đồng với Vinícius Júnior vào tháng 1 không?",
-      "summary_vi": "James Olley đánh giá hy vọng của Arsenal trong kỳ chuyển nhượng tháng Giêng."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "How Real Madrid look six months into José Mourinho's new reign at LaLiga giants",
-      "summary": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
-      "published": "2026-12-23 11:30",
-      "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50863477%2Freal-madrid-jose-mourinho-coach-analysis-laliga",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Real Madrid",
-        "Fenerbahce"
-      ],
-      "title_vi": "Real Madrid nhìn thế nào sau sáu tháng dưới triều đại mới của José Mourinho tại gã khổng lồ LaLiga",
-      "summary_vi": "Quyết định mang về José Mourinho của Real Madrid gây nhiều tranh cãi. Vậy cho đến nay nó đã diễn ra như thế nào?"
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Could Endrick leave Real Madrid in January?",
-      "summary": "Nedum Onuoha discusses the 'tricky' situation facing Endrick at Real Madrid as José Mourinho continues to limit his playing time.",
-      "published": "2026-12-22 00:18",
-      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50852684%2Fcould-endrick-leave-real-madrid-january",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Real Madrid",
-        "Fenerbahce"
-      ],
-      "title_vi": "Endrick có thể rời Real Madrid vào tháng 1?",
-      "summary_vi": "Nedum Onuoha thảo luận về tình huống 'khó khăn' mà Endrick phải đối mặt tại Real Madrid khi José Mourinho tiếp tục hạn chế thời gian thi đấu."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Maresca confident Man City's appeal won't affect January signings",
-      "summary": "Enzo Maresca speaks about the impact Man City's appeal could have on the January transfer window.",
-      "published": "2026-12-18 11:07",
-      "url": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50817219%2Fmaresca-confident-man-city-appeal-affect-january-signings",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Man City"
-      ],
-      "title_vi": "Maresca tự tin lời kêu gọi của Man City sẽ không ảnh hưởng đến bản hợp đồng tháng Giêng",
-      "summary_vi": "Enzo Maresca nói về tác động của sự hấp dẫn của Man City đối với kỳ chuyển nhượng tháng Giêng"
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Harry Kane targets Champions League, Nations League glory after incredible 12 months",
-      "summary": "Harry Kane has targeted Champions League and Nations League glory as the freshly-crowned BBC Sports Personality of the Year seeks to surpass the best 12 months of his career.",
-      "published": "2026-12-14 13:41",
-      "url": "https://www.espn.com/soccer/story/_/id/50779589/harry-kane-champions-league-nations-league-glory",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50779589%2Fharry-kane-champions-league-nations-league-glory",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Bayern Munich"
-      ],
-      "title_vi": "Harry Kane nhắm tới chức vô địch Champions League, Nations League sau 12 tháng đáng kinh ngạc",
-      "summary_vi": "Harry Kane đã nhắm tới vinh quang Champions League và Nations League khi Nhân vật thể thao của năm của BBC mới đăng quang đang tìm cách vượt qua 12 tháng tuyệt vời nhất trong sự nghiệp của anh ấy."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Soccer's main characters: Arsenal, Bayern Munich have issues that need fixing",
-      "summary": "Arsenal were humbled by Real Madrid, while Slavia Prague stunned a Bayern Munich side that might be facing a much tougher season than we thought. Bill Connelly takes a look at the week that was.",
-      "published": "2026-12-10 19:12",
-      "url": "https://www.espn.com/soccer/story/_/id/50741954/champions-league-arsenal-bayern-munich-main-characters",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50741954%2Fchampions-league-arsenal-bayern-munich-main-characters",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Real Madrid",
-        "Bayern Munich"
-      ],
-      "title_vi": "Nhân vật chính của bóng đá: Arsenal, Bayern Munich có vấn đề cần khắc phục",
-      "summary_vi": "Arsenal đã bị Real Madrid đánh bại, trong khi Slavia Praha đã khiến Bayern Munich choáng váng khi đội bóng này có thể đang phải đối mặt với một mùa giải khó khăn hơn nhiều so với những gì chúng ta nghĩ. Bill Connelly nhìn lại tuần đó."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "David Beckham backs Paris Saint-Germain to win third Champions League in a row",
-      "summary": "David Beckham has hailed the impact of Luis Enrique at Paris Saint-Germain and said his former club are capable of winning a third straight Champions League.",
-      "published": "2026-12-10 12:51",
-      "url": "https://www.espn.com/soccer/story/_/id/50740875/david-beckham-psg-luis-enrique-champions-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50740875%2Fdavid-beckham-psg-luis-enrique-champions-league",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "PSG"
-      ],
-      "title_vi": "David Beckham ủng hộ Paris Saint-Germain vô địch Champions League lần thứ ba liên tiếp",
-      "summary_vi": "David Beckham đã ca ngợi tác động của Luis Enrique tại Paris Saint-Germain và cho biết câu lạc bộ cũ của anh có khả năng giành chức vô địch Champions League thứ ba liên tiếp."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Kylian Mbappé's goal vs. Arsenal showed why he's the best, even without a Ballon d'Or",
-      "summary": "Kylian Mbappé's goal against Arsenal was a reminder of why we all watch soccer. When great players do things that their peers can't, it shows why they occupy a different stratosphere.",
-      "published": "2026-12-10 11:13",
-      "url": "https://www.espn.com/soccer/story/_/id/50739658/champions-league-real-madrid-kylian-mbappe-arsenal-goal",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50739658%2Fchampions-league-real-madrid-kylian-mbappe-arsenal-goal",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Bàn thắng của Kylian Mbappé vào lưới Arsenal cho thấy tại sao anh ấy là người giỏi nhất, ngay cả khi không có Quả bóng vàng",
-      "summary_vi": "Bàn thắng của Kylian Mbappé vào lưới Arsenal là lời nhắc nhở về lý do tại sao tất cả chúng ta đều xem bóng đá. Khi những cầu thủ vĩ đại làm được những điều mà đồng nghiệp của họ không thể, điều đó cho thấy lý do tại sao họ chiếm lĩnh một tầng bình lưu khác."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "José Mourinho on 'crazy' Kylian Mbappé goal for Real Madrid: 'How can I comment?'",
-      "summary": "Real Madrid coach José Mourinho described Kylian Mbappé's stunning second goal in his side's 4-2 Champions League win over Arsenal as \"crazy.\"",
-      "published": "2026-12-10 18:20",
-      "url": "https://www.espn.com/soccer/story/_/id/50740297/mbappe-goal-arsenal-real-madrid-champions-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50740297%2Fmbappe-goal-arsenal-real-madrid-champions-league",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Real Madrid",
-        "Fenerbahce"
-      ],
-      "title_vi": "José Mourinho về bàn thắng 'điên cuồng' của Kylian Mbappé cho Real Madrid: 'Tôi có thể bình luận thế nào đây?'",
-      "summary_vi": "Huấn luyện viên Jose Mourinho của Real Madrid mô tả bàn thắng thứ hai tuyệt đẹp của Kylian Mbappé trong chiến thắng 4-2 tại Champions League của đội bóng trước Arsenal là \"điên rồ\"."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Haaland looks past Mbappé wonder-goal, praises Bellingham and Ødegaard",
-      "summary": "Manchester City forward Erling Haaland has taken to social media to react to Real Madrid's astonishing 4-2 win over Arsenal in the Champions League.",
-      "published": "2026-12-10 10:15",
-      "url": "https://www.espn.com/soccer/story/_/id/50739975/haaland-real-madrid-arsenal-champions-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50739975%2Fhaaland-real-madrid-arsenal-champions-league",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Man City",
-        "Real Madrid"
-      ],
-      "title_vi": "Haaland nhìn qua bàn thắng tuyệt vời của Mbappé, khen ngợi Bellingham và Ødegaard",
-      "summary_vi": "Tiền đạo Erling Haaland của Manchester City đã lên mạng xã hội để phản ứng với chiến thắng đáng kinh ngạc 4-2 của Real Madrid trước Arsenal ở Champions League."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Jude Bellingham: José Mourinho the reason for 'really complete' Real Madrid form",
-      "summary": "Jude Bellingham said he now feels \"really complete\" playing for coach José Mourinho after starring and scoring in Real Madrid's 4-2 Champions League win at Arsenal.",
-      "published": "2026-12-10 09:57",
-      "url": "https://www.espn.com/soccer/story/_/id/50739936/jude-bellingham-jose-mourinho-real-madrid",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50739936%2Fjude-bellingham-jose-mourinho-real-madrid",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Real Madrid",
-        "Fenerbahce"
-      ],
-      "title_vi": "Jude Bellingham: José Mourinho là lý do giúp Real Madrid có phong độ 'thực sự hoàn thiện'",
-      "summary_vi": "Jude Bellingham cho biết giờ đây anh cảm thấy \"thực sự trọn vẹn\" khi được chơi cho HLV José Mourinho sau khi góp mặt và ghi bàn trong chiến thắng 4-2 của Real Madrid trước Arsenal tại Champions League."
     }
   ]
 }
