@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-31T01:48:55Z",
-  "updated_at_local": "31/12/2026 01:48:55",
+  "updated_at_utc": "2026-12-31T02:39:47Z",
+  "updated_at_local": "31/12/2026 02:39:47",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,23 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Pochettino tin đã đặt nền móng cho sự hồi sinh của Man Utd",
+      "summary": "HLV Mauricio Pochettino tin đã từng bước khôi phục niềm tin và sự gắn kết ở Man Utd, sau khoảng một tháng rưỡi dẫn dắt đội bóng.",
+      "published": "Thu, 31 Dec 2026 09:07",
+      "url": "https://vnexpress.net/pochettino-tin-da-dat-nen-mong-cho-su-hoi-sinh-cua-man-utd-5162090.html",
+      "translate_url": "https://vnexpress.net/pochettino-tin-da-dat-nen-mong-cho-su-hoi-sinh-cua-man-utd-5162090.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Pochettino tin đã đặt nền móng cho sự hồi sinh của Man Utd",
+      "summary_vi": "HLV Mauricio Pochettino tin đã từng bước khôi phục niềm tin và sự gắn kết ở Man Utd, sau khoảng một tháng rưỡi dẫn dắt đội bóng."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -123,6 +140,24 @@
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
       "lang": "vi",
+      "title": "Haaland bị xé toạc áo ở Ngoại hạng Anh",
+      "summary": "Tiền đạo Erling Haaland phải thay áo giữa trận vì bị đối phương kéo rách từ cổ xuống bụng, trong trận Man City hòa Everton 0-0 ở vòng 18 Ngoại hạng Anh.",
+      "published": "Wed, 30 Dec 2026 06:03",
+      "url": "https://vnexpress.net/haaland-bi-xe-toac-ao-o-ngoai-hang-anh-5161625.html",
+      "translate_url": "https://vnexpress.net/haaland-bi-xe-toac-ao-o-ngoai-hang-anh-5161625.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "Haaland bị xé toạc áo ở Ngoại hạng Anh",
+      "summary_vi": "Tiền đạo Erling Haaland phải thay áo giữa trận vì bị đối phương kéo rách từ cổ xuống bụng, trong trận Man City hòa Everton 0-0 ở vòng 18 Ngoại hạng Anh."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
       "title": "Sự thật đằng sau tin đồn Vinicius tới Barca",
       "summary": "Từ những bất ổn có thật của Vinicius tại Real, báo Mundo Deportivo dựng nên một thương vụ chuyển nhượng khó tin nhân ngày \"Cá tháng Tư\" của Tây Ban Nha.",
       "published": "Wed, 30 Dec 2026 14:42",
@@ -193,24 +228,6 @@
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
       "lang": "vi",
-      "title": "Haaland bị xé toạc áo",
-      "summary": "Tiền đạo Erling Haaland phải thay áo giữa trận vì bị đối phương kéo rách từ cổ xuống bụng, trong trận Man City hòa Everton 0-0 ở vòng 18 Ngoại hạng Anh, tối 29/12.",
-      "published": "Wed, 30 Dec 2026 06:03",
-      "url": "https://vnexpress.net/haaland-bi-xe-toac-ao-5161625.html",
-      "translate_url": "https://vnexpress.net/haaland-bi-xe-toac-ao-5161625.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Man City"
-      ],
-      "title_vi": "Haaland bị xé toạc áo",
-      "summary_vi": "Tiền đạo Erling Haaland phải thay áo giữa trận vì bị đối phương kéo rách từ cổ xuống bụng, trong trận Man City hòa Everton 0-0 ở vòng 18 Ngoại hạng Anh, tối 29/12."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
       "title": "Man Utd có thể phải đối đầu Carrick trong cuộc đua trụ hạng",
       "summary": "Hơn một tháng sau khi bị Man Utd sa thải, Michael Carrick có thể trở lại Ngoại hạng Anh để dẫn dắt Fulham, đối thủ trực tiếp của đội chủ sân Old Trafford trong cuộc đua trụ hạng.",
       "published": "Wed, 30 Dec 2026 05:49",
@@ -224,42 +241,6 @@
       ],
       "title_vi": "Man Utd có thể phải đối đầu Carrick trong cuộc đua trụ hạng",
       "summary_vi": "Hơn một tháng sau khi bị Man Utd sa thải, Michael Carrick có thể trở lại Ngoại hạng Anh để dẫn dắt Fulham, đối thủ trực tiếp của đội chủ sân Old Trafford trong cuộc đua trụ hạng."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Pogba: 'Neville, Keane và Rooney đang hủy hoại cầu thủ Man Utd'",
-      "summary": "Tiền vệ Paul Pogba kêu gọi các huyền thoại Man Utd ngừng vùi dập đàn em trên truyền thông, khi CLB đang vật lộn trong cuộc chiến trụ hạng ở Ngoại hạng Anh.",
-      "published": "Wed, 30 Dec 2026 00:00",
-      "url": "https://vnexpress.net/pogba-neville-keane-va-rooney-dang-huy-hoai-cau-thu-man-utd-5161595.html",
-      "translate_url": "https://vnexpress.net/pogba-neville-keane-va-rooney-dang-huy-hoai-cau-thu-man-utd-5161595.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Pogba: 'Neville, Keane và Rooney đang hủy hoại cầu thủ Man Utd'",
-      "summary_vi": "Tiền vệ Paul Pogba kêu gọi các huyền thoại Man Utd ngừng vùi dập đàn em trên truyền thông, khi CLB đang vật lộn trong cuộc chiến trụ hạng ở Ngoại hạng Anh."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Man City lỡ cơ hội áp sát Arsenal ở Ngoại hạng Anh",
-      "summary": "Man City hòa Everton 0-0 trong trận đấu sớm vòng 18 Ngoại hạng Anh tối 29/12, trong trận đấu thủ môn Gianluigi Donnarumma bị gạt khỏi đội hình xuất phát.",
-      "published": "Wed, 30 Dec 2026 05:44",
-      "url": "https://vnexpress.net/man-city-lo-co-hoi-ap-sat-arsenal-o-ngoai-hang-anh-5161621.html",
-      "translate_url": "https://vnexpress.net/man-city-lo-co-hoi-ap-sat-arsenal-o-ngoai-hang-anh-5161621.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Everton",
-        "Man City"
-      ],
-      "title_vi": "Man City lỡ cơ hội áp sát Arsenal ở Ngoại hạng Anh",
-      "summary_vi": "Man City hòa Everton 0-0 trong trận đấu sớm vòng 18 Ngoại hạng Anh tối 29/12, trong trận đấu thủ môn Gianluigi Donnarumma bị gạt khỏi đội hình xuất phát."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -657,7 +638,7 @@
       "teams": [
         "Tottenham"
       ],
-      "title_vi": "Spurs đang tiến lên nhưng De Zerbi phải sửa chữa lỗ hổng rõ ràng của tiền đạo",
+      "title_vi": "Spurs đang tiến lên nhưng De Zerbi phải sửa chữa lỗ hổng tiền đạo rõ ràng",
       "summary_vi": "Phil McNulty, cây bút bóng đá trưởng cho biết, sự cải thiện rõ ràng của Tottenham Hotspur dưới thời Roberto de Zerbi có nguy cơ bị đình trệ trừ khi họ ký hợp đồng với một tiền đạo có năng lực vào tháng Giêng."
     },
     {
@@ -928,7 +909,7 @@
         "Bayer Leverkusen",
         "Napoli"
       ],
-      "title_vi": "Liverpool tỏ ra không thương xót khi ghi 5 bàn khi Mings phải trả giá bằng thẻ đỏ cho Aston Villa",
+      "title_vi": "Liverpool tỏ ra không thương tiếc khi ghi 5 bàn khi Mings phải trả giá bằng thẻ đỏ cho Aston Villa",
       "summary_vi": "Vào ngày khai mạc mùa giải trước, Federico Chiesa đã xuất hiện để khôi phục lại vị trí dẫn đầu cho Liverpool trước Bournemouth khi thời gian thi đấu chính thức chỉ còn vài phút. Liverpool thắng 4-2 vào đêm tháng 8 năm đó. Andoni Iraola đã thua trong cuộc thi bập bênh ở Anfield nhưng lần này anh ấy đã có thể ăn mừng với tư cách là Chies"
     },
     {
@@ -1024,7 +1005,7 @@
         "Crystal Palace"
       ],
       "title_vi": "Bournemouth kết thúc chuỗi trận không thắng, đẩy Crystal Palace lún sâu hơn vào rắc rối",
-      "summary_vi": "Ngay khi Thomas Frank nghĩ rằng Crystal Palace đang bắt đầu tìm lại được lối đi của mình thì thất bại nặng nề trước Bournemouth đang hồi sinh đã khiến họ phải hứng chịu mọi áp lực. Đội bóng của Marco Rose đã có chiến thắng đầu tiên sau 8 trận trên mọi đấu trường sau khi bỏ lỡ rất nhiều cơ hội trong hiệp một trước Dav"
+      "summary_vi": "Ngay khi Thomas Frank nghĩ rằng Crystal Palace đã bắt đầu tìm lại được lối đi của mình thì thất bại nặng nề trước Bournemouth đang trỗi dậy đã khiến họ phải hứng chịu mọi áp lực. Đội bóng của Marco Rose đã có chiến thắng đầu tiên sau 8 trận trên mọi đấu trường sau khi bỏ lỡ rất nhiều cơ hội trong hiệp một trước Dav"
     },
     {
       "outlet": "The Guardian Football",
@@ -1059,7 +1040,7 @@
         "Everton",
         "Man Utd"
       ],
-      "title_vi": "Những cầu thủ bị truy nã của châu Âu: 10 mục tiêu chuyển nhượng cần để mắt trong kỳ chuyển nhượng tháng 1",
+      "title_vi": "Những cầu thủ bị truy nã của châu Âu: 10 mục tiêu chuyển nhượng cần để mắt tới trong kỳ chuyển nhượng tháng 1",
       "summary_vi": "Một cầu thủ chạy cánh đã ghi 20 bàn mùa này và là đội trưởng trẻ nhất của Feyenoord trong danh sách của chúng tôi Kỳ chuyển nhượng nam: tất cả các thương vụ từ 5 giải đấu hàng đầu châu Âu Tiền đạo 24 tuổi không giấu giếm ý định chuyển đến Anh trước Giáng sinh khi anh mô tả Premier League là “một mùa giải ngoạn mục”."
     },
     {
@@ -1165,7 +1146,7 @@
         "West Ham"
       ],
       "title_vi": "Aaron Ramsey xác nhận là HLV trưởng của Bristol City cùng câu lạc bộ trong cuộc chiến trụ hạng",
-      "summary_vi": "Cựu tiền vệ Arsenal gia nhập câu lạc bộ Oxford United Championship mà không giành được chiến thắng nào kể từ ngày 31 tháng 10, Aaron Ramsey được giao nhiệm vụ duy trì vị thế vô địch của Bristol City sau khi được bổ nhiệm làm HLV trưởng của họ theo hợp đồng 3 năm rưỡi. Trận đấu đầu tiên của anh ấy sẽ diễn ra trên sân nhà trước West Ham vào thứ Sáu. lông mày"
+      "summary_vi": "Cựu tiền vệ Arsenal gia nhập câu lạc bộ Oxford United Championship mà không có chiến thắng nào kể từ ngày 31 tháng 10, Aaron Ramsey được giao nhiệm vụ duy trì vị thế vô địch của Bristol City sau khi được bổ nhiệm làm HLV trưởng của họ theo hợp đồng ba năm rưỡi. Trận đấu đầu tiên của anh ấy sẽ diễn ra trên sân nhà trước West Ham vào thứ Sáu. lông mày"
     },
     {
       "outlet": "The Guardian Football",
@@ -1544,6 +1525,24 @@
       ],
       "title_vi": "Cú ném của Raya giúp Arsenal đánh bại Fulham, kéo dài khoảng cách",
       "summary_vi": "Arsenal khôi phục lại vị trí dẫn đầu sáu điểm ở ngôi đầu bảng Premier League sau khi lội ngược dòng đánh bại Fulham với tỷ số 2-1."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Arsenal extend Premier League lead, edge Fulham after brilliant David Raya throw",
+      "summary": "Arsenal defeated Fulham 2-1 on Wednesday night at Craven Cottage to extend their lead at the top of the Premier League to six points.",
+      "published": "2026-12-30 22:50",
+      "url": "https://www.espn.com/soccer/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50922932%2Farsenal-fulham-david-raya-premier-league",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Fulham"
+      ],
+      "title_vi": "Arsenal kéo dài vị trí dẫn đầu Premier League, vượt qua Fulham sau cú ném xuất sắc của David Raya",
+      "summary_vi": "Arsenal đã đánh bại Fulham 2-1 vào tối thứ Tư tại Craven Cottage để kéo dài khoảng cách dẫn đầu Premier League lên sáu điểm."
     }
   ]
 }
