@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-31T21:59:59Z",
-  "updated_at_local": "31/12/2026 21:59:59",
+  "updated_at_utc": "2026-12-31T22:34:15Z",
+  "updated_at_local": "31/12/2026 22:34:15",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -366,7 +366,7 @@
         "Everton"
       ],
       "title_vi": "Everton mở cuộc đàm phán với tiền đạo Fernandez của Espanyol",
-      "summary_vi": "Espanyol đã cho phép Everton nói chuyện với tiền đạo Roberto Fernandez về một vụ chuyển nhượng vào tháng Giêng."
+      "summary_vi": "Espanyol đã cho phép Everton nói chuyện với tiền đạo Roberto Fernandez về vụ chuyển nhượng vào tháng Giêng."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -630,7 +630,7 @@
         "Fulham"
       ],
       "title_vi": "Arsenal tiếp tục tìm những cách khác nhau để giành chiến thắng",
-      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal liên tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
+      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal tiếp tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -986,7 +986,7 @@
         "Man Utd"
       ],
       "title_vi": "Pochettino đã đánh thức lại những người tạo ra sự khác biệt của Man Utd như thế nào",
-      "summary_vi": "Manchester United chao đảo từ thái cực này sang thái cực khác là một kết thúc khá phù hợp cho một năm 2026 đầy rắc rối. Đáy lòng vào ngày Giáng sinh. Hai chiến thắng và hai trận giữ sạch lưới sau đó, việc thăng hạng đột ngột như vậy được cho là đáng kinh ngạc."
+      "summary_vi": "Manchester United chao đảo từ thái cực này sang thái cực khác là một kết thúc khá phù hợp cho một năm 2026 đầy khó khăn. Đáy lòng vào ngày Giáng sinh. Hai chiến thắng và hai trận giữ sạch lưới sau đó, việc thăng hạng đột ngột như vậy được cho là đáng kinh ngạc."
     },
     {
       "outlet": "The Guardian Football",
@@ -1011,7 +1011,7 @@
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
-      "summary": "Blues given permission to talk to Spain striker Everton hope to have new owners for 2027-28 season Everton have been given permission to speak to Espanyol’s Roberto Fernández after triggering the striker’s buyout clause. The 24-year-old has a release clause of €35m (£29m) which is applicable only to Barcelona and Engli",
+      "summary": "Blues given permission to talk to Spain striker Everton hope to have new owners for 2027-28 season Everton have been given permission to speak to Espanyol’s Roberto Fernández after triggering the striker’s buyout clause. The 24-year-old has a release sum of €35m (£29m) which is applicable only to Barcelona and English ",
       "published": "Thu, 31 Dec 2026 21:00",
       "url": "https://www.theguardian.com/football/2026/dec/31/everton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Feverton-bid-29m-roberto-fernandez-trigger-espanyol-buyout-clause",
@@ -1023,7 +1023,24 @@
         "Barcelona"
       ],
       "title_vi": "Everton ra giá 29 triệu bảng để kích hoạt điều khoản mua lại Roberto Fernández tại Espanyol",
-      "summary_vi": "Blues được phép nói chuyện với tiền đạo người Tây Ban Nha Everton hy vọng có chủ mới cho mùa giải 2027-28 Everton đã được phép nói chuyện với Roberto Fernández của Espanyol sau khi kích hoạt điều khoản mua đứt tiền đạo này. Cầu thủ 24 tuổi này có điều khoản giải phóng 35 triệu euro (29 triệu bảng) chỉ áp dụng cho Barcelona và Engli."
+      "summary_vi": "Blues được phép nói chuyện với tiền đạo người Tây Ban Nha Everton hy vọng có chủ mới cho mùa giải 2027-28 Everton đã được phép nói chuyện với Roberto Fernández của Espanyol sau khi kích hoạt điều khoản mua đứt tiền đạo này. Cầu thủ 24 tuổi này có số tiền giải phóng là 35 triệu euro (29 triệu bảng), chỉ áp dụng cho Barcelona và Anh."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+      "summary": "Midfielder released ‘on grounds of gross misconduct’ Neal had been suspended since the start of December Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related incident”. The midfielder has not featured for Fleetwood since their 1-0 League Two victory at Northampton ",
+      "published": "Thu, 31 Dec 2026 22:14",
+      "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Everton"
+      ],
+      "title_vi": "Fleetwood Town chấm dứt hợp đồng với Harrison Neal vì 'sự cố không liên quan đến bóng đá'",
+      "summary_vi": "Tiền vệ được thả ‘vì có hành vi sai trái nghiêm trọng’ Neal đã bị treo giò kể từ đầu tháng 12. Fleetwood Town đã tuyên bố chấm dứt hợp đồng với Harrison Neal “sau một sự cố không liên quan đến bóng đá”. Tiền vệ này đã không ra sân cho Fleetwood kể từ chiến thắng 1-0 tại League Two trước Northampton."
     },
     {
       "outlet": "The Guardian Football",
@@ -1041,23 +1058,6 @@
       ],
       "title_vi": "Năm vụ chuyển nhượng miễn phí tuyệt vời ở Premier League, từ Gullit đến Okocha",
       "summary_vi": "Với việc Dominic Calvert-Lewin khẳng định mình là cầu thủ miễn phí hay nhất Premier League, chúng ta xem xét một bộ tứ khác đã ghi dấu ấn mà không phải trả phí. Calvert-Lewin nhận thấy 'trạng thái dòng chảy' để tiếp tục thời kỳ phục hưng. Một sự xuất hiện cho thấy rõ ràng giải đấu hàng đầu của bóng đá Anh đã thành công và thực sự bước vào một kỷ nguyên mới. Gullit là một người thành thật"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-      "summary": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more to me 30 years ago. Back then, 1996 and we’ve got tickets to the Eagle. I hope Oli’s and Clive’s fake IDs work. I’ve got a £10 note",
-      "published": "Thu, 31 Dec 2026 13:38",
-      "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffootball-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
-      "sentiment": -0.5,
-      "injury_alert": true,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Từ Azteca đến AI: bóng đá trở lại vào năm 2026, giá như tôi có thể nhớ được nó | Max Rushden",
-      "summary_vi": "Anh thắng Mexico nhưng thua Argentina; Cambridge đã được thăng hạng nhưng Arsenal đã vô địch Premier League, và tôi vẫn mang giày vào đêm giao thừa – chắc chắn là một ngày có ý nghĩa hơn đối với tôi 30 năm trước. Hồi đó, năm 1996 và chúng tôi đã có vé xem Eagle. Tôi hy vọng ID giả của Oli và Clive có tác dụng. Tôi có tờ 10 bảng"
     },
     {
       "outlet": "The Guardian Football",
@@ -1081,21 +1081,36 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "January transfer window 2027: what every Women’s Super League club wants",
-      "summary": "From Chelsea to Charlton, the right attacking or defensive reinforcement could make or break the season All the deals from the world’s top six leagues Arsenal Arsenal’s most significant change going into the new year and January transfer window has been managerial, with Renée Slegers’s exit after a disappointing start ",
-      "published": "Thu, 31 Dec 2026 11:25",
-      "url": "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fwomens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
-      "sentiment": 1.0,
+      "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
+      "summary": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more to me 30 years ago. Back then, 1996 and we’ve got tickets to the Eagle. I hope Oli’s and Clive’s fake IDs work. I’ve got a £10 note",
+      "published": "Thu, 31 Dec 2026 13:38",
+      "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffootball-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Arsenal"
+      ],
+      "title_vi": "Từ Azteca đến AI: bóng đá trở lại vào năm 2026, giá như tôi có thể nhớ được nó | Max Rushden",
+      "summary_vi": "Anh thắng Mexico nhưng thua Argentina; Cambridge đã được thăng hạng nhưng Arsenal đã vô địch Premier League, và tôi vẫn mang giày vào đêm giao thừa – chắc chắn là một ngày có ý nghĩa hơn đối với tôi 30 năm trước. Hồi đó, năm 1996 và chúng tôi đã có vé xem Eagle. Tôi hy vọng ID giả của Oli và Clive có tác dụng. Tôi có tờ 10 bảng"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
+      "summary": "Tenth place a fitting reward for German coach who is juggling competitions and also aware the January window could prove disruptive At last, there is some green among the red and grey strands in Bournemouth’s festive form guide. Memories of their 11-game winning run had quickly grown distant as Marco Rose’s side strugg",
+      "published": "Thu, 31 Dec 2026 11:38",
+      "url": "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fmarco-rose-bournemouth-premier-league-tactics",
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Arsenal",
-        "Aston Villa",
-        "Chelsea",
-        "Everton"
+        "Bournemouth",
+        "Crystal Palace"
       ],
-      "title_vi": "Kỳ chuyển nhượng tháng 1 năm 2027: điều mà mọi câu lạc bộ Women's Super League đều mong muốn",
-      "summary_vi": "Từ Chelsea đến Charlton, việc tăng cường tấn công hoặc phòng thủ phù hợp có thể tạo ra hoặc phá vỡ mùa giải Tất cả các thỏa thuận từ sáu giải đấu hàng đầu thế giới Arsenal Sự thay đổi quan trọng nhất của Arsenal trong năm mới và kỳ chuyển nhượng tháng 1 đều thuộc về công tác quản lý, với việc Renée Slegers ra đi sau khởi đầu đáng thất vọng"
+      "title_vi": "Giữ chân và xoay chuyển những thách thức cho Marco Rose khi Bournemouth kết thúc năm thi đấu đỉnh cao",
+      "summary_vi": "Vị trí thứ mười, phần thưởng xứng đáng dành cho huấn luyện viên người Đức đang tham gia các cuộc thi tung hứng và cũng nhận thức được kỳ chuyển nhượng tháng Giêng có thể gây xáo trộn. Cuối cùng, có một chút màu xanh lá cây giữa các sợi màu đỏ và xám trong hướng dẫn hình thức lễ hội của Bournemouth. Ký ức về chuỗi 11 trận toàn thắng của họ đã nhanh chóng trở nên xa vời khi đội bóng của Marco Rose gặp khó khăn."
     },
     {
       "outlet": "The Guardian Football",
@@ -1120,24 +1135,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
-      "summary": "Tenth place a fitting reward for German coach who is juggling competitions and also aware the January window could prove disruptive At last, there is some green among the red and grey strands in Bournemouth’s festive form guide. Memories of their 11-game winning run had quickly grown distant as Marco Rose’s side strugg",
-      "published": "Thu, 31 Dec 2026 11:38",
-      "url": "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fmarco-rose-bournemouth-premier-league-tactics",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Bournemouth",
-        "Crystal Palace"
-      ],
-      "title_vi": "Giữ chân và xoay chuyển những thách thức cho Marco Rose khi Bournemouth kết thúc năm thi đấu đỉnh cao",
-      "summary_vi": "Vị trí thứ mười, phần thưởng xứng đáng dành cho huấn luyện viên người Đức đang tham gia các cuộc thi tung hứng và cũng nhận thức được kỳ chuyển nhượng tháng Giêng có thể gây xáo trộn. Cuối cùng, có một chút màu xanh lá cây giữa các sợi màu đỏ và xám trong hướng dẫn hình thức lễ hội của Bournemouth. Ký ức về chuỗi 11 trận toàn thắng của họ đã nhanh chóng trở nên xa vời khi đội bóng của Marco Rose gặp khó khăn."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
       "summary": "A winger with 20 goal involvements this season and Feyenoord’s youngest captain feature on our list Men’s transfer window: all the deals from Europe’s top five leagues The 24-year-old forward made no secret of his interest in moving to England before Christmas when he described the Premier League as “a spectacular leag",
       "published": "Wed, 30 Dec 2026 13:04",
@@ -1156,20 +1153,21 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
-      "summary": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the squad after the brush with relegation and",
-      "published": "Fri, 25 Dec 2026 22:30",
-      "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F25%2Fde-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
-      "sentiment": 0.0,
+      "title": "January transfer window 2027: what every Women’s Super League club wants",
+      "summary": "From Chelsea to Charlton, the right attacking or defensive reinforcement could make or break the season All the deals from the world’s top six leagues Arsenal Arsenal’s most significant change going into the new year and January transfer window has been managerial, with Renée Slegers’s exit after a disappointing start ",
+      "published": "Thu, 31 Dec 2026 11:25",
+      "url": "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fwomens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
+      "sentiment": 1.0,
       "injury_alert": false,
       "teams": [
         "Arsenal",
-        "Liverpool",
-        "Tottenham"
+        "Aston Villa",
+        "Chelsea",
+        "Everton"
       ],
-      "title_vi": "De Zerbi nói Tottenham phải chi tiêu vào tháng 1 để theo kịp sự cạnh tranh",
-      "summary_vi": "'Arsenal, Liverpool thắng và họ chi tiền' Ủng hộ Dominic Solanke để tìm lại phong độ ghi bàn Roberto De Zerbi nói rằng Tottenham phải tìm cách chi tiêu trong thị trường chuyển nhượng tháng Giêng để giữ cho dự án của họ đi đúng hướng. HLV đã giám sát khoản chi ròng 156 triệu bảng vào mùa hè để đại tu đội hình sau trận xuống hạng và"
+      "title_vi": "Kỳ chuyển nhượng tháng 1 năm 2027: điều mà mọi câu lạc bộ Women's Super League đều mong muốn",
+      "summary_vi": "Từ Chelsea đến Charlton, việc tăng cường tấn công hoặc phòng thủ phù hợp có thể tạo ra hoặc phá vỡ mùa giải Tất cả các thỏa thuận từ sáu giải đấu hàng đầu thế giới Arsenal Sự thay đổi quan trọng nhất của Arsenal trong năm mới và kỳ chuyển nhượng tháng 1 đều thuộc về công tác quản lý, với việc Renée Slegers ra đi sau khởi đầu đáng thất vọng"
     },
     {
       "outlet": "The Guardian Football",
@@ -1316,23 +1314,21 @@
       "summary_vi": "Frank Lampard than phiền về sự vô nhân đạo của VAR sau hai quyết định khó khăn chống lại đội bóng Coventry của anh khi Igor Thiago giúp Brentford tiếp tục tiến tới vòng loại châu Âu. Huấn luyện viên của Coventry rất kinh ngạc khi Matt Grimes bị cho là đã ném Kevin Schade xuống đất sau khi trọng tài Josh S"
     },
     {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
-      "summary": "Weather reports warned of impending snow and ice in the north-east but Newcastle remained oblivious to the threat posed by Nottingham Forest until it was far too late. Leading after two first-half goals from the impressive Harvey Barnes, too many home players permitted their minds to wander. They had seriously underest",
-      "published": "Wed, 30 Dec 2026 21:48",
-      "url": "https://www.theguardian.com/football/2026/dec/30/newcastle-united-nottingham-forest-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fnewcastle-united-nottingham-forest-premier-league-match-report",
-      "sentiment": 0.5,
+      "title": "Everton hope to have new owners in place before 2027/28 season - reports",
+      "summary": "Everton hope to have new owners before next season as current incumbent The Friedkin Group has been encouraged by the quality and interest of prospective candidates.",
+      "published": "2026-12-31 22:07",
+      "url": "https://www.espn.com/soccer/story/_/id/50931535/everton-premier-league-ownership-takeover",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50931535%2Feverton-premier-league-ownership-takeover",
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Crystal Palace",
-        "Newcastle",
-        "Nott'm Forest"
+        "Everton"
       ],
-      "title_vi": "Gibbs-White truyền cảm hứng cho Forest phản công trước màu đỏ liều lĩnh của Burn cho Newcastle",
-      "summary_vi": "Các báo cáo thời tiết cảnh báo về băng tuyết sắp xảy ra ở phía đông bắc nhưng Newcastle vẫn không biết gì về mối đe dọa do Nottingham Forest gây ra cho đến khi quá muộn. Dẫn trước sau hai bàn thắng ấn tượng trong hiệp một của Harvey Barnes, có quá nhiều cầu thủ chủ nhà để tâm trí lang thang. Họ đã thực sự hiểu rõ"
+      "title_vi": "Everton hy vọng có chủ mới trước mùa giải 2027/28",
+      "summary_vi": "Everton hy vọng sẽ có chủ sở hữu mới trước mùa giải tới vì đương nhiệm Tập đoàn Friedkin đã được khuyến khích bởi chất lượng và sự quan tâm của các ứng viên tiềm năng."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1417,7 +1413,7 @@
         "Man Utd",
         "Barcelona"
       ],
-      "title_vi": "Kỳ chuyển nhượng tháng Giêng của Manchester United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
+      "title_vi": "Kỳ chuyển nhượng tháng 1 của Manchester United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
       "summary_vi": "Kobbie Mainoo đi? Ký hợp đồng với Robert Lewandowski? Với nguy cơ xuống hạng vẫn là nguy cơ thực sự, Mark Ogden và Gab Marcotti tranh luận về những động thái táo bạo trong tháng Giêng có thể giải cứu mùa giải của Manchester United."
     },
     {
