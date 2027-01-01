@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-31T23:56:38Z",
-  "updated_at_local": "31/12/2026 23:56:38",
+  "updated_at_utc": "2027-01-01T00:37:52Z",
+  "updated_at_local": "01/01/2027 00:37:52",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,23 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "10 ngôi sao trở thành cầu thủ tự do hè 2027",
+      "summary": "Cristiano Ronaldo, Kevin De Bruyne, Virgil van Dijk hay Alisson Becker là những cầu thủ có thể đàm phán và ký hợp đồng với CLB khác từ ngày 1/1/2027, trước khi ra đi tự do vào mùa hè.",
+      "published": "Fri, 01 Jan 2027 07:00",
+      "url": "https://vnexpress.net/10-ngoi-sao-tro-thanh-cau-thu-tu-do-he-2027-5162375.html",
+      "translate_url": "https://vnexpress.net/10-ngoi-sao-tro-thanh-cau-thu-tu-do-he-2027-5162375.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Liverpool"
+      ],
+      "title_vi": "10 ngôi sao trở thành cầu thủ tự do hè 2027",
+      "summary_vi": "Cristiano Ronaldo, Kevin De Bruyne, Virgil van Dijk hay Alisson Becker là những cầu thủ có thể đàm phán và ký hợp đồng với CLB khác từ ngày 1/1/2027, trước khi ra đi tự do vào mùa hè."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -172,58 +189,6 @@
       ],
       "title_vi": "Al Hilal tính trả lương cao nhất lịch sử cho Simeone",
       "summary_vi": "Al Hilal được cho là cân nhắc chi 318 triệu USD để chiêu mộ Diego Simeone, biến nhà cầm quân Argentina thành HLV hưởng lương cao nhất lịch sử bóng đá."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Pochettino né xem bảng điểm Ngoại hạng Anh",
-      "summary": "HHLV Mauricio Pochettino tiết lộ ông tránh nhìn bảng điểm Ngoại hạng Anh trong nhiều tuần qua để tập trung giúp Man Utd cải thiện phong độ.",
-      "published": "Wed, 30 Dec 2026 14:01",
-      "url": "https://vnexpress.net/pochettino-ne-xem-bang-diem-ngoai-hang-anh-5161622.html",
-      "translate_url": "https://vnexpress.net/pochettino-ne-xem-bang-diem-ngoai-hang-anh-5161622.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Pochettino né xem bảng điểm Ngoại hạng Anh",
-      "summary_vi": "HHLV Mauricio Pochettino tiết lộ ông tránh nhìn bảng điểm Ngoại hạng Anh trong nhiều tuần qua để tập trung giúp Man Utd cải thiện phong độ."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Man Utd - 'Con tàu chở dầu' trong tay Pochettino",
-      "summary": "Đứng cuối bảng vào dịp Giáng sinh rồi thắng Nottingham 2-0 để thoát nhóm cầm đèn đỏ, Man Utd đang được Mauricio Pochettino chèo lái bằng những gì ông học ở lần trụ hạng đầu sự nghiệp HLV.",
-      "published": "Wed, 30 Dec 2026 11:53",
-      "url": "https://vnexpress.net/man-utd-con-tau-cho-dau-trong-tay-pochettino-5161552.html",
-      "translate_url": "https://vnexpress.net/man-utd-con-tau-cho-dau-trong-tay-pochettino-5161552.html",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Man Utd - 'Con tàu chở dầu' trong tay Pochettino",
-      "summary_vi": "Đứng cuối bảng vào dịp Giáng sinh rồi thắng Nottingham 2-0 để thoát nhóm cầm đèn đỏ, Man Utd đang được Mauricio Pochettino chèo lái bằng những gì ông học ở lần trụ hạng đầu sự nghiệp HLV."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Haaland bị xé toạc áo ở Ngoại hạng Anh",
-      "summary": "Tiền đạo Erling Haaland phải thay áo giữa trận vì bị đối phương kéo rách từ cổ xuống bụng, trong trận Man City hòa Everton 0-0 ở vòng 18 Ngoại hạng Anh.",
-      "published": "Wed, 30 Dec 2026 06:03",
-      "url": "https://vnexpress.net/haaland-bi-xe-toac-ao-o-ngoai-hang-anh-5161625.html",
-      "translate_url": "https://vnexpress.net/haaland-bi-xe-toac-ao-o-ngoai-hang-anh-5161625.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Man City"
-      ],
-      "title_vi": "Haaland bị xé toạc áo ở Ngoại hạng Anh",
-      "summary_vi": "Tiền đạo Erling Haaland phải thay áo giữa trận vì bị đối phương kéo rách từ cổ xuống bụng, trong trận Man City hòa Everton 0-0 ở vòng 18 Ngoại hạng Anh."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -992,6 +957,50 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Premier League: 10 things to look out for this weekend",
+      "summary": "Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exit Latest table | Top scorers | Follow us on TikTok too Victory at Elland Road on Friday night would propel Leeds into the top four on goal difference, simultaneously deepening Everton’s relegation fears ",
+      "published": "Fri, 01 Jan 2027 00:00",
+      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2027%2Fjan%2F01%2Fpremier-league-10-things-to-look-out-for-this-weekend",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Brentford",
+        "Brighton",
+        "Crystal Palace",
+        "Everton",
+        "Ipswich Town",
+        "Leeds United",
+        "Man Utd"
+      ],
+      "title_vi": "Premier League: 10 things to look out for this weekend",
+      "summary_vi": "Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exit Latest table | Top scorers | Follow us on TikTok too Victory at Elland Road on Friday night would propel Leeds into the top four on goal difference, simultaneously deepening Everton’s relegation fears"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+      "summary": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing out of human society are all on the early agenda, as is the return of the transfer window, here to li",
+      "published": "Fri, 01 Jan 2027 00:00",
+      "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2027%2Fjan%2F01%2Ffootball-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+      "sentiment": 0.6,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Nott'm Forest",
+        "Sunderland",
+        "Bayern Munich"
+      ],
+      "title_vi": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+      "summary_vi": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing out of human society are all on the early agenda, as is the return of the transfer window, here to li"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
       "summary": "Forward cut ties with United in September Madrid confirm 16-year-old joining their academy Manchester United have agreed a compensation fee for JJ Gabriel with Real Madrid believed to be more than the Fifa-regulation £300,000, after the 16-year-old walked out on the club in September. United did not want to lose the fo",
       "published": "Thu, 31 Dec 2026 17:43",
@@ -1046,23 +1055,6 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Five great Premier League free transfers, from Gullit to Okocha",
-      "summary": "With Dominic Calvert-Lewin staking a claim to being the Premier League’s best freebie, we look at another quintet who made a mark without a fee Calvert-Lewin finds ‘flow state’ to continue renaissance An arrival that made it clear English football’s top flight had well and truly entered a new era. Gullit was a bona fid",
-      "published": "Thu, 31 Dec 2026 18:00",
-      "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffive-great-premier-league-free-signings",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea"
-      ],
-      "title_vi": "Five great Premier League free transfers, from Gullit to Okocha",
-      "summary_vi": "With Dominic Calvert-Lewin staking a claim to being the Premier League’s best freebie, we look at another quintet who made a mark without a fee Calvert-Lewin finds ‘flow state’ to continue renaissance An arrival that made it clear English football’s top flight had well and truly entered a new era. Gullit was a bona fid"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
       "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
       "summary": "Defender sent off for foul on Alexis Mac Allister in 5-2 loss Unai Emery unhappy with perceived VAR inconsistencies Aston Villa have appealed to the Football Association against Tyrone Mings’ red card that triggered Liverpool’s 5-2 Premier League comeback victory on Wednesday. The referee, Andy Madley, deemed Mings’ fi",
       "published": "Thu, 31 Dec 2026 16:00",
@@ -1081,6 +1073,25 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
+      "summary": "Former Everton striker is staking a claim to be the Premier League’s greatest free transfer after flourishing in Yorkshire Is Dominic Calvert-Lewin the best free transfer in Premier League history? The Leeds striker surely ranks as a contender but, at one recent stage, things were very different. “Eighteen months ago n",
+      "published": "Thu, 31 Dec 2026 14:06",
+      "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fdominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
+      "sentiment": 0.0,
+      "injury_alert": true,
+      "teams": [
+        "Everton",
+        "Leeds United",
+        "Napoli"
+      ],
+      "title_vi": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
+      "summary_vi": "Former Everton striker is staking a claim to be the Premier League’s greatest free transfer after flourishing in Yorkshire Is Dominic Calvert-Lewin the best free transfer in Premier League history? The Leeds striker surely ranks as a contender but, at one recent stage, things were very different. “Eighteen months ago n"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
       "summary": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more to me 30 years ago. Back then, 1996 and we’ve got tickets to the Eagle. I hope Oli’s and Clive’s fake IDs work. I’ve got a £10 note",
       "published": "Thu, 31 Dec 2026 13:38",
@@ -1093,24 +1104,6 @@
       ],
       "title_vi": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
       "summary_vi": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more to me 30 years ago. Back then, 1996 and we’ve got tickets to the Eagle. I hope Oli’s and Clive’s fake IDs work. I’ve got a £10 note"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
-      "summary": "Tenth place a fitting reward for German coach who is juggling competitions and also aware the January window could prove disruptive At last, there is some green among the red and grey strands in Bournemouth’s festive form guide. Memories of their 11-game winning run had quickly grown distant as Marco Rose’s side strugg",
-      "published": "Thu, 31 Dec 2026 11:38",
-      "url": "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fmarco-rose-bournemouth-premier-league-tactics",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Bournemouth",
-        "Crystal Palace"
-      ],
-      "title_vi": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
-      "summary_vi": "Tenth place a fitting reward for German coach who is juggling competitions and also aware the January window could prove disruptive At last, there is some green among the red and grey strands in Bournemouth’s festive form guide. Memories of their 11-game winning run had quickly grown distant as Marco Rose’s side strugg"
     },
     {
       "outlet": "The Guardian Football",
@@ -1150,6 +1143,23 @@
       ],
       "title_vi": "January transfer window 2027: what every Women’s Super League club wants",
       "summary_vi": "From Chelsea to Charlton, the right attacking or defensive reinforcement could make or break the season All the deals from the world’s top six leagues Arsenal Arsenal’s most significant change going into the new year and January transfer window has been managerial, with Renée Slegers’s exit after a disappointing start"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Five great Premier League free transfers, from Gullit to Okocha",
+      "summary": "With Dominic Calvert-Lewin staking a claim to being the Premier League’s best freebie, we look at another quintet who made a mark without a fee Calvert-Lewin finds ‘flow state’ to continue renaissance An arrival that made it clear English football’s top flight had well and truly entered a new era. Gullit was a bona fid",
+      "published": "Thu, 31 Dec 2026 18:00",
+      "url": "https://www.theguardian.com/football/2026/dec/31/five-great-premier-league-free-signings",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffive-great-premier-league-free-signings",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea"
+      ],
+      "title_vi": "Five great Premier League free transfers, from Gullit to Okocha",
+      "summary_vi": "With Dominic Calvert-Lewin staking a claim to being the Premier League’s best freebie, we look at another quintet who made a mark without a fee Calvert-Lewin finds ‘flow state’ to continue renaissance An arrival that made it clear English football’s top flight had well and truly entered a new era. Gullit was a bona fid"
     },
     {
       "outlet": "The Guardian Football",
