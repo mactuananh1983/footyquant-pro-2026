@@ -1,17 +1,250 @@
 {
-  "updated_at_utc": "2027-01-01T03:44:38Z",
-  "updated_at_local": "01/01/2027 03:44:38",
-  "sources_count": 6,
+  "updated_at_utc": "2027-01-01T04:48:46Z",
+  "updated_at_local": "01/01/2027 04:48:46",
+  "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
     "BBC Sport (Cúp C1 Châu Âu)",
     "Sky Sports Football",
     "The Guardian Football",
     "ESPN FC (Ngoại Hạng Anh)",
-    "ESPN FC (Cúp C1 Châu Âu)"
+    "ESPN FC (Cúp C1 Châu Âu)",
+    "VnExpress Thể Thao"
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "10 cầu thủ hay nhất thế giới năm 2026",
+      "summary": "Harry Kane vượt Lamine Yamal và Kylian Mbappe để đứng đầu cuộc bình chọn của báo Anh Guardian, còn Lionel Messi trở lại top 10 ở tuổi 39.",
+      "published": "Fri, 01 Jan 2027 10:00",
+      "url": "https://vnexpress.net/10-cau-thu-hay-nhat-the-gioi-nam-2026-5162532.html",
+      "translate_url": "https://vnexpress.net/10-cau-thu-hay-nhat-the-gioi-nam-2026-5162532.html",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Real Madrid",
+        "Barcelona",
+        "Bayern Munich"
+      ],
+      "title_vi": "10 cầu thủ hay nhất thế giới năm 2026",
+      "summary_vi": "Harry Kane vượt Lamine Yamal và Kylian Mbappe để đứng đầu cuộc bình chọn của báo Anh Guardian, còn Lionel Messi trở lại top 10 ở tuổi 39."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Man Utd mất thần đồng vào tay Real, Arsenal giữ chân Dowman",
+      "summary": "Trong khi Man Utd phải để tài năng 16 tuổi JJ Gabriel sang Real Madrid, Arsenal giữ chân thành công thần đồng Max Dowman bằng hợp đồng chuyên nghiệp ngay ngày anh tròn 17 tuổi.",
+      "published": "Fri, 01 Jan 2027 07:37",
+      "url": "https://vnexpress.net/man-utd-mat-than-dong-vao-tay-real-arsenal-giu-chan-dowman-5162528.html",
+      "translate_url": "https://vnexpress.net/man-utd-mat-than-dong-vao-tay-real-arsenal-giu-chan-dowman-5162528.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Man Utd",
+        "Real Madrid"
+      ],
+      "title_vi": "Man Utd mất thần đồng vào tay Real, Arsenal giữ chân Dowman",
+      "summary_vi": "Trong khi Man Utd phải để tài năng 16 tuổi JJ Gabriel sang Real Madrid, Arsenal giữ chân thành công thần đồng Max Dowman bằng hợp đồng chuyên nghiệp ngay ngày anh tròn 17 tuổi."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Man Utd bám víu vào điều gì sau một năm thất vọng?",
+      "summary": "Hai chiến thắng liên tiếp chưa thể xóa nhòa một năm đầy biến động, nhưng mang đến cho Man Utd những cơ sở để hy vọng vào sự hồi sinh dưới thời Mauricio Pochettino trong năm 2027.",
+      "published": "Fri, 01 Jan 2027 07:15",
+      "url": "https://vnexpress.net/man-utd-bam-viu-vao-dieu-gi-sau-mot-nam-that-vong-5162231.html",
+      "translate_url": "https://vnexpress.net/man-utd-bam-viu-vao-dieu-gi-sau-mot-nam-that-vong-5162231.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Man Utd bám víu vào điều gì sau một năm thất vọng?",
+      "summary_vi": "Hai chiến thắng liên tiếp chưa thể xóa nhòa một năm đầy biến động, nhưng mang đến cho Man Utd những cơ sở để hy vọng vào sự hồi sinh dưới thời Mauricio Pochettino trong năm 2027."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "10 ngôi sao trở thành cầu thủ tự do hè 2027",
+      "summary": "Cristiano Ronaldo, Kevin De Bruyne, Virgil van Dijk hay Alisson Becker là những cầu thủ có thể đàm phán và ký hợp đồng với CLB khác từ ngày 1/1/2027, trước khi ra đi tự do vào mùa hè.",
+      "published": "Fri, 01 Jan 2027 07:00",
+      "url": "https://vnexpress.net/10-ngoi-sao-tro-thanh-cau-thu-tu-do-he-2027-5162375.html",
+      "translate_url": "https://vnexpress.net/10-ngoi-sao-tro-thanh-cau-thu-tu-do-he-2027-5162375.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Liverpool"
+      ],
+      "title_vi": "10 ngôi sao trở thành cầu thủ tự do hè 2027",
+      "summary_vi": "Cristiano Ronaldo, Kevin De Bruyne, Virgil van Dijk hay Alisson Becker là những cầu thủ có thể đàm phán và ký hợp đồng với CLB khác từ ngày 1/1/2027, trước khi ra đi tự do vào mùa hè."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Ban tổ chức Ngoại hạng Anh thừa nhận Man Utd được hưởng phạt đền sai trước Arsenal",
+      "summary": "Hội đồng thẩm định trọng tài Ngoại hạng Anh kết luận Harry Maguire ngã quá mức sau va chạm với Gabriel Magalhaes, khiến Man Utd được hưởng phạt đền không xác đáng trong trận thua Arsenal 2-3.",
+      "published": "Thu, 31 Dec 2026 19:42",
+      "url": "https://vnexpress.net/ban-to-chuc-ngoai-hang-anh-thua-nhan-man-utd-duoc-huong-phat-den-sai-truoc-arsenal-5162450.html",
+      "translate_url": "https://vnexpress.net/ban-to-chuc-ngoai-hang-anh-thua-nhan-man-utd-duoc-huong-phat-den-sai-truoc-arsenal-5162450.html",
+      "sentiment": -1.0,
+      "injury_alert": true,
+      "teams": [
+        "Arsenal",
+        "Man Utd"
+      ],
+      "title_vi": "Ban tổ chức Ngoại hạng Anh thừa nhận Man Utd được hưởng phạt đền sai trước Arsenal",
+      "summary_vi": "Hội đồng thẩm định trọng tài Ngoại hạng Anh kết luận Harry Maguire ngã quá mức sau va chạm với Gabriel Magalhaes, khiến Man Utd được hưởng phạt đền không xác đáng trong trận thua Arsenal 2-3."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Vì sao Arsenal, Man Utd dễ bị ép giá khi mua sắm trong tháng 1?",
+      "summary": "Một đội cần viện binh để bảo vệ ngôi vô địch, đội kia phải chạy đua trụ hạng, nhưng cả Arsenal lẫn Man Utd đều có nguy cơ phải trả giá đắt cho những thương vụ dang dở từ mùa hè.",
+      "published": "Thu, 31 Dec 2026 15:00",
+      "url": "https://vnexpress.net/vi-sao-arsenal-man-utd-de-bi-ep-gia-khi-mua-sam-trong-thang-1-5162046.html",
+      "translate_url": "https://vnexpress.net/vi-sao-arsenal-man-utd-de-bi-ep-gia-khi-mua-sam-trong-thang-1-5162046.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Man Utd"
+      ],
+      "title_vi": "Vì sao Arsenal, Man Utd dễ bị ép giá khi mua sắm trong tháng 1?",
+      "summary_vi": "Một đội cần viện binh để bảo vệ ngôi vô địch, đội kia phải chạy đua trụ hạng, nhưng cả Arsenal lẫn Man Utd đều có nguy cơ phải trả giá đắt cho những thương vụ dang dở từ mùa hè."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Lautaro Martinez: 'Bàn thắng của tôi sẽ được nhớ mãi như Maradona năm 1986'",
+      "summary": "Trả lời báo Italy Corriere della Sera, thủ quân Inter Milan Lautaro Martinez tin rằng bàn thắng ở bán kết World Cup 2026 sẽ sống mãi trong lòng người Argentina, đồng thời trải lòng về trận chung kết phải ngồi dự bị và những buổi trao đổi hàng tuần với chuyên gia tâm lý.",
+      "published": "Thu, 31 Dec 2026 11:54",
+      "url": "https://vnexpress.net/lautaro-martinez-ban-thang-cua-toi-se-duoc-nho-mai-nhu-maradona-nam-1986-5162053.html",
+      "translate_url": "https://vnexpress.net/lautaro-martinez-ban-thang-cua-toi-se-duoc-nho-mai-nhu-maradona-nam-1986-5162053.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Inter Milan"
+      ],
+      "title_vi": "Lautaro Martinez: 'Bàn thắng của tôi sẽ được nhớ mãi như Maradona năm 1986'",
+      "summary_vi": "Trả lời báo Italy Corriere della Sera, thủ quân Inter Milan Lautaro Martinez tin rằng bàn thắng ở bán kết World Cup 2026 sẽ sống mãi trong lòng người Argentina, đồng thời trải lòng về trận chung kết phải ngồi dự bị và những buổi trao đổi hàng tuần với chuyên gia tâm lý."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Raya gây sốt với cú ném bóng 64 m mang về chiến thắng cho Arsenal",
+      "summary": "Thủ môn David Raya khiến người hâm mộ kinh ngạc với cú ném bóng dài 64 m, mở ra pha phản công tám giây giúp Arsenal thắng Fulham 2-1 ở vòng 18 Ngoại hạng Anh.",
+      "published": "Thu, 31 Dec 2026 10:35",
+      "url": "https://vnexpress.net/raya-gay-sot-voi-cu-nem-bong-64-m-mang-ve-chien-thang-cho-arsenal-5162055.html",
+      "translate_url": "https://vnexpress.net/raya-gay-sot-voi-cu-nem-bong-64-m-mang-ve-chien-thang-cho-arsenal-5162055.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Fulham"
+      ],
+      "title_vi": "Raya gây sốt với cú ném bóng 64 m mang về chiến thắng cho Arsenal",
+      "summary_vi": "Thủ môn David Raya khiến người hâm mộ kinh ngạc với cú ném bóng dài 64 m, mở ra pha phản công tám giây giúp Arsenal thắng Fulham 2-1 ở vòng 18 Ngoại hạng Anh."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Pochettino tin đã đặt nền móng cho sự hồi sinh của Man Utd",
+      "summary": "HLV Mauricio Pochettino tin đã từng bước khôi phục niềm tin và sự gắn kết ở Man Utd, sau khoảng một tháng rưỡi dẫn dắt đội bóng.",
+      "published": "Thu, 31 Dec 2026 09:07",
+      "url": "https://vnexpress.net/pochettino-tin-da-dat-nen-mong-cho-su-hoi-sinh-cua-man-utd-5162090.html",
+      "translate_url": "https://vnexpress.net/pochettino-tin-da-dat-nen-mong-cho-su-hoi-sinh-cua-man-utd-5162090.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Pochettino tin đã đặt nền móng cho sự hồi sinh của Man Utd",
+      "summary_vi": "HLV Mauricio Pochettino tin đã từng bước khôi phục niềm tin và sự gắn kết ở Man Utd, sau khoảng một tháng rưỡi dẫn dắt đội bóng."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Liverpool đè bẹp Aston Villa dù bị dẫn hai bàn",
+      "summary": "Liverpool ghi liền năm bàn sau khi bị dẫn 0-2, trong cuộc đối đầu với Aston Villa ở vòng 18 Ngoại hạng Anh.",
+      "published": "Thu, 31 Dec 2026 05:24",
+      "url": "https://vnexpress.net/liverpool-de-bep-aston-villa-du-bi-dan-hai-ban-5162056.html",
+      "translate_url": "https://vnexpress.net/liverpool-de-bep-aston-villa-du-bi-dan-hai-ban-5162056.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Liverpool"
+      ],
+      "title_vi": "Liverpool đè bẹp Aston Villa dù bị dẫn hai bàn",
+      "summary_vi": "Liverpool ghi liền năm bàn sau khi bị dẫn 0-2, trong cuộc đối đầu với Aston Villa ở vòng 18 Ngoại hạng Anh."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Rashford giúp Man Utd thắng hai trận liên tiếp Ngoại hạng Anh",
+      "summary": "Tiền đạo Marcus Rashford ghi bàn và kiến tạo trong trận thắng Sunderland 2-0 ở vòng 18 Ngoại hạng Anh tối 30/12, giúp Man Utd vươn lên thứ 15.",
+      "published": "Thu, 31 Dec 2026 05:24",
+      "url": "https://vnexpress.net/rashford-giup-man-utd-thang-hai-tran-lien-tiep-ngoai-hang-anh-5162057.html",
+      "translate_url": "https://vnexpress.net/rashford-giup-man-utd-thang-hai-tran-lien-tiep-ngoai-hang-anh-5162057.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Sunderland"
+      ],
+      "title_vi": "Rashford giúp Man Utd thắng hai trận liên tiếp Ngoại hạng Anh",
+      "summary_vi": "Tiền đạo Marcus Rashford ghi bàn và kiến tạo trong trận thắng Sunderland 2-0 ở vòng 18 Ngoại hạng Anh tối 30/12, giúp Man Utd vươn lên thứ 15."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Arsenal bỏ xa Man City ở Ngoại hạng Anh",
+      "summary": "Arsenal thắng ngược chủ nhà Fulham 2-1 ở vòng 18 Ngoại hạng Anh để nới rộng cách biệt với đội nhì bảng Man City lên sáu điểm.",
+      "published": "Thu, 31 Dec 2026 04:44",
+      "url": "https://vnexpress.net/arsenal-bo-xa-man-city-o-ngoai-hang-anh-5162054.html",
+      "translate_url": "https://vnexpress.net/arsenal-bo-xa-man-city-o-ngoai-hang-anh-5162054.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "Fulham",
+        "Man City"
+      ],
+      "title_vi": "Arsenal bỏ xa Man City ở Ngoại hạng Anh",
+      "summary_vi": "Arsenal thắng ngược chủ nhà Fulham 2-1 ở vòng 18 Ngoại hạng Anh để nới rộng cách biệt với đội nhì bảng Man City lên sáu điểm."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Al Hilal tính trả lương cao nhất lịch sử cho Simeone",
+      "summary": "Al Hilal được cho là cân nhắc chi 318 triệu USD để chiêu mộ Diego Simeone, biến nhà cầm quân Argentina thành HLV hưởng lương cao nhất lịch sử bóng đá.",
+      "published": "Thu, 31 Dec 2026 00:00",
+      "url": "https://vnexpress.net/al-hilal-tinh-tra-luong-cao-nhat-lich-su-cho-simeone-5162044.html",
+      "translate_url": "https://vnexpress.net/al-hilal-tinh-tra-luong-cao-nhat-lich-su-cho-simeone-5162044.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Atletico Madrid"
+      ],
+      "title_vi": "Al Hilal tính trả lương cao nhất lịch sử cho Simeone",
+      "summary_vi": "Al Hilal được cho là cân nhắc chi 318 triệu USD để chiêu mộ Diego Simeone, biến nhà cầm quân Argentina thành HLV hưởng lương cao nhất lịch sử bóng đá."
+    },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
@@ -153,7 +386,7 @@
         "Everton"
       ],
       "title_vi": "Everton mở cuộc đàm phán với tiền đạo Fernandez của Espanyol",
-      "summary_vi": "Espanyol đã cho phép Everton nói chuyện với tiền đạo Roberto Fernandez về vụ chuyển nhượng vào tháng Giêng."
+      "summary_vi": "Espanyol đã cho phép Everton nói chuyện với tiền đạo Roberto Fernandez về một vụ chuyển nhượng vào tháng Giêng."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -417,7 +650,7 @@
         "Fulham"
       ],
       "title_vi": "Arsenal tiếp tục tìm những cách khác nhau để giành chiến thắng",
-      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal tiếp tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
+      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal liên tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -773,7 +1006,7 @@
         "Man Utd"
       ],
       "title_vi": "Pochettino đã đánh thức lại những người tạo ra sự khác biệt của Man Utd như thế nào",
-      "summary_vi": "Manchester United chao đảo từ thái cực này sang thái cực khác là một kết thúc khá phù hợp cho một năm 2026 đầy khó khăn. Đáy lòng vào ngày Giáng sinh. Hai chiến thắng và hai trận giữ sạch lưới sau đó, việc thăng hạng đột ngột như vậy được cho là đáng kinh ngạc."
+      "summary_vi": "Manchester United chao đảo từ thái cực này sang thái cực khác là một kết thúc khá phù hợp cho một năm 2026 đầy rắc rối. Đáy lòng vào ngày Giáng sinh. Hai chiến thắng và hai trận giữ sạch lưới sau đó, việc thăng hạng đột ngột như vậy được cho là đáng kinh ngạc."
     },
     {
       "outlet": "The Guardian Football",
@@ -1225,7 +1458,7 @@
         "Man Utd",
         "Barcelona"
       ],
-      "title_vi": "Kỳ chuyển nhượng tháng 1 của Manchester United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
+      "title_vi": "Kỳ chuyển nhượng tháng Giêng của Manchester United: Ngân sách, nhu cầu và những lối thoát tiềm năng",
       "summary_vi": "Kobbie Mainoo đi? Ký hợp đồng với Robert Lewandowski? Với nguy cơ xuống hạng vẫn là nguy cơ thực sự, Mark Ogden và Gab Marcotti tranh luận về những động thái táo bạo trong tháng Giêng có thể giải cứu mùa giải của Manchester United."
     },
     {
@@ -1300,240 +1533,6 @@
       ],
       "title_vi": "Nottingham Forest đang đàm phán để ký hợp đồng với Maxi Araújo của Sporting – nguồn",
       "summary_vi": "Các nguồn tin nói với ESPN rằng Nottingham Forest đang thực hiện một thỏa thuận để mang về Sporting CP và hậu vệ cánh Maxi Araújo của Uruguay."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "VAR review: Why was Newcastle's Dan Burn sent off with two balls on the pitch?",
-      "summary": "Newcastle's Dan Burn was sent off for a serious foul play challenge on Nottingham Forest's Ryan Yates, but was the ball out of play?",
-      "published": "2026-12-31 09:33",
-      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-red-penalty-handball-technology",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F49703019%2Fpremier-league-var-red-penalty-handball-technology",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Newcastle",
-        "Nott'm Forest"
-      ],
-      "title_vi": "Đánh giá VAR: Tại sao Dan Burn của Newcastle bị đuổi khỏi sân với 2 pha bóng trên sân?",
-      "summary_vi": "Dan Burn của Newcastle bị đuổi khỏi sân sau pha phạm lỗi nghiêm trọng với Ryan Yates của Nottingham Forest, nhưng bóng có ra ngoài cuộc không?"
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Man United achieve Premier League first with rapid climb out of relegation zone",
-      "summary": "Manchester United's resurgence over the festive period has seen them achieve something no English top-flight team has managed since 1910.",
-      "published": "2026-12-31 08:01",
-      "url": "https://www.espn.com/soccer/story/_/id/50927816/man-united-premier-league-relegation-zone",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50927816%2Fman-united-premier-league-relegation-zone",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Man United vô địch Premier League nhanh chóng thoát khỏi khu vực xuống hạng",
-      "summary_vi": "Sự hồi sinh của Manchester United trong mùa lễ hội đã chứng kiến ​​họ đạt được điều mà không đội bóng hàng đầu nước Anh nào làm được kể từ năm 1910."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
-      "summary": "Mikel Arteta has said that Myles Lewis-Skelly's continued absence from the Arsenal squad is related to \"form\" after Gunners fans sang the player's name during the 2-1 win at Fulham.",
-      "published": "2026-12-31 07:17",
-      "url": "https://www.espn.com/soccer/story/_/id/50924034/mikel-arteta-myles-lewis-skelly-arsenal",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50924034%2Fmikel-arteta-myles-lewis-skelly-arsenal",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Fulham"
-      ],
-      "title_vi": "Mikel Arteta sau tiếng hô vang của người hâm mộ Arsenal: Sự vắng mặt của Myles Lewis-Skelly liên quan đến 'phong độ'",
-      "summary_vi": "Mikel Arteta cho rằng việc Myles Lewis-Skelly tiếp tục vắng mặt trong đội hình Arsenal có liên quan đến \"phong độ\" sau khi người hâm mộ Pháo thủ hát tên cầu thủ này trong trận thắng Fulham 2-1."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
-      "summary": "Federico Chiesa has had precious few opportunities to shine at Liverpool, but he made the most of his chance in a stunning comeback win at Aston Villa.",
-      "published": "2026-12-31 00:31",
-      "url": "https://www.espn.com/soccer/story/_/id/50924347/federico-chiesa-liverpool-premier-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50924347%2Ffederico-chiesa-liverpool-premier-league",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "Liverpool"
-      ],
-      "title_vi": "Người đàn ông bị lãng quên của Liverpool Federico Chiesa mang đến khi điều quan trọng nhất",
-      "summary_vi": "Federico Chiesa có rất ít cơ hội quý giá để tỏa sáng ở Liverpool, nhưng anh đã tận dụng tối đa cơ hội của mình trong chiến thắng lội ngược dòng ngoạn mục trước Aston Villa."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-      "summary": "Head coach Andoni Iraola has heaped praise on forward Federico Chiesa after his goal helped Liverpool come from 2-0 down at Aston Villa to win 5-2.",
-      "published": "2026-12-31 00:40",
-      "url": "https://www.espn.com/soccer/story/_/id/50924166/liverpool-aston-villa-federico-chiesa-andoni-iraola",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50924166%2Fliverpool-aston-villa-federico-chiesa-andoni-iraola",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "Bournemouth",
-        "Liverpool"
-      ],
-      "title_vi": "Federico Chiesa cung cấp 'năng lượng' cho chiến thắng lội ngược dòng lịch sử của Liverpool tại Villa",
-      "summary_vi": "Huấn luyện viên trưởng Andoni Iraola đã dành nhiều lời khen ngợi cho tiền đạo Federico Chiesa sau khi bàn thắng của anh giúp Liverpool lội ngược dòng thắng Aston Villa 5-2."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
-      "summary": "Coventry boss Frank Lampard fumed about the \"human side of VAR\" after a penalty decision went against his side in a 3-1 defeat to Brentford.",
-      "published": "2026-12-31 08:24",
-      "url": "https://www.espn.com/soccer/story/_/id/50924155/frank-lampard-human-side-var-coventry-brentford",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50924155%2Ffrank-lampard-human-side-var-coventry-brentford",
-      "sentiment": -1.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Coventry"
-      ],
-      "title_vi": "Frank Lampard tức giận về 'khía cạnh con người của VAR' sau khi Coventry chịu thua Brentford",
-      "summary_vi": "Huấn luyện viên của Coventry, Frank Lampard, tỏ ra tức giận về \"khía cạnh con người của VAR\" sau khi đội bóng của ông thực hiện một quả phạt đền trong trận thua 1-3 trước Brentford."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Xabi Alonso praises 'massive impact' of Morgan Rogers since arrival at Chelsea",
-      "summary": "Xabi Alonso has hailed the \"massive impact\" Morgan Rogers has made since his £117 million summer move from Aston Villa.",
-      "published": "2026-12-31 00:27",
-      "url": "https://www.espn.com/soccer/story/_/id/50923843/chelsea-xabi-alonso-morgan-rogers",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50923843%2Fchelsea-xabi-alonso-morgan-rogers",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "Chelsea",
-        "Bayer Leverkusen"
-      ],
-      "title_vi": "Xabi Alonso khen ngợi 'tác động to lớn' của Morgan Rogers kể từ khi đến Chelsea",
-      "summary_vi": "Xabi Alonso đã ca ngợi \"tác động to lớn\" mà Morgan Rogers đã tạo ra kể từ khi anh chuyển đến mùa hè trị giá 117 triệu bảng từ Aston Villa."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Onuoha shocked by the penalty Man United were awarded vs. Sunderland",
-      "summary": "Nedum Onuoha says Reinildo's challenge on Harry Maguire was \"obviously not a penalty\" despite Manchester United being awarded the spot kick.",
-      "published": "2026-12-30 23:33",
-      "url": "https://www.espn.com/video/clip/_/id/50924013/onuoha-shocked-penalty-man-united-were-awarded-vs-sunderland",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50924013%2Fonuoha-shocked-penalty-man-united-were-awarded-vs-sunderland",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Sunderland"
-      ],
-      "title_vi": "Onuoha sốc trước quả phạt đền Man United được hưởng trước Sunderland",
-      "summary_vi": "Nedum Onuoha nói rằng pha phạm lỗi của Reinildo với Harry Maguire \"rõ ràng không phải là một quả phạt đền\" mặc dù Manchester United được hưởng quả phạt đền."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Man United's resurgence continues with 2-0 win over Sunderland",
-      "summary": "Marcus Rashford delivers a goal and an assist to spark Mauricio Pochettino's first back-to-back Premier League wins of the season and lift Manchester United four points clear of the drop zone.",
-      "published": "2026-12-30 23:30",
-      "url": "https://www.espn.com/video/clip/_/id/50924004/man-united-resurgence-continues-2-0-win-sunderland",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50924004%2Fman-united-resurgence-continues-2-0-win-sunderland",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Sunderland"
-      ],
-      "title_vi": "Man United tiếp tục hồi sinh với chiến thắng 2-0 trước Sunderland",
-      "summary_vi": "Marcus Rashford ghi một bàn thắng và một pha kiến ​​tạo để giúp Mauricio Pochettino giành chiến thắng liên tiếp đầu tiên trong mùa giải tại Premier League và giúp Manchester United thoát khỏi khu vực rớt hạng 4 điểm."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Could Arsenal return to sign Vinícius Júnior in January?",
-      "summary": "James Olley assesses Arsenal's hopes in the January transfer window.",
-      "published": "2026-12-28 22:50",
-      "url": "https://www.espn.com/video/clip/_/id/50904180/could-arsenal-return-sign-vinicius-junior-january",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50904180%2Fcould-arsenal-return-sign-vinicius-junior-january",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Arsenal có thể trở lại ký hợp đồng với Vinícius Júnior vào tháng 1 không?",
-      "summary_vi": "James Olley đánh giá hy vọng của Arsenal trong kỳ chuyển nhượng tháng Giêng."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "How Real Madrid look six months into José Mourinho's new reign at LaLiga giants",
-      "summary": "Real Madrid's decision to bring back José Mourinho was a controversial one. So, how has it worked out so far?",
-      "published": "2026-12-23 11:30",
-      "url": "https://www.espn.com/soccer/story/_/id/50863477/real-madrid-jose-mourinho-coach-analysis-laliga",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50863477%2Freal-madrid-jose-mourinho-coach-analysis-laliga",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Real Madrid",
-        "Fenerbahce"
-      ],
-      "title_vi": "Real Madrid nhìn thế nào sau sáu tháng dưới triều đại mới của José Mourinho tại gã khổng lồ LaLiga",
-      "summary_vi": "Quyết định mang về José Mourinho của Real Madrid gây nhiều tranh cãi. Vậy cho đến nay nó đã diễn ra như thế nào?"
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Could Endrick leave Real Madrid in January?",
-      "summary": "Nedum Onuoha discusses the 'tricky' situation facing Endrick at Real Madrid as José Mourinho continues to limit his playing time.",
-      "published": "2026-12-22 00:18",
-      "url": "https://www.espn.com/video/clip/_/id/50852684/could-endrick-leave-real-madrid-january",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50852684%2Fcould-endrick-leave-real-madrid-january",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Real Madrid",
-        "Fenerbahce"
-      ],
-      "title_vi": "Endrick có thể rời Real Madrid vào tháng 1?",
-      "summary_vi": "Nedum Onuoha thảo luận về tình huống 'khó khăn' mà Endrick phải đối mặt tại Real Madrid khi José Mourinho tiếp tục hạn chế thời gian thi đấu."
-    },
-    {
-      "outlet": "ESPN FC (Cúp C1 Châu Âu)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Maresca confident Man City's appeal won't affect January signings",
-      "summary": "Enzo Maresca speaks about the impact Man City's appeal could have on the January transfer window.",
-      "published": "2026-12-18 11:07",
-      "url": "https://www.espn.com/video/clip/_/id/50817219/maresca-confident-man-city-appeal-affect-january-signings",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50817219%2Fmaresca-confident-man-city-appeal-affect-january-signings",
-      "sentiment": 0.33,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Man City"
-      ],
-      "title_vi": "Maresca tự tin lời kêu gọi của Man City sẽ không ảnh hưởng đến bản hợp đồng tháng Giêng",
-      "summary_vi": "Enzo Maresca nói về tác động của sự hấp dẫn của Man City đối với kỳ chuyển nhượng tháng Giêng"
     }
   ]
 }
