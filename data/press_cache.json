@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-01T16:10:52Z",
-  "updated_at_local": "01/01/2027 16:10:52",
+  "updated_at_utc": "2027-01-01T17:07:45Z",
+  "updated_at_local": "01/01/2027 17:07:45",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -890,7 +890,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Nightmare start for Ramsey! West Ham lead at Bristol City LIVE!",
+      "title": "West Ham beat Bristol City; Burnley vs Sheffield United to come LIVE!",
       "summary": "",
       "published": "Fri, 01 Jan 2027 12:00",
       "url": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/live/560787",
@@ -900,7 +900,7 @@
       "teams": [
         "West Ham"
       ],
-      "title_vi": "Nightmare start for Ramsey! West Ham lead at Bristol City LIVE!",
+      "title_vi": "West Ham beat Bristol City; Burnley vs Sheffield United to come LIVE!",
       "summary_vi": ""
     },
     {
@@ -936,6 +936,23 @@
       ],
       "title_vi": "Villa latest: Emery hopeful club can continue progression in 2027",
       "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "FNF Prediction: A slow burner but Leeds to go marching on?",
+      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
+      "published": "Fri, 01 Jan 2027 15:00",
+      "url": "https://www.skysports.com/football/news/12040/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13629103%2Fpremier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Leeds United"
+      ],
+      "title_vi": "FNF Prediction: A slow burner but Leeds to go marching on?",
+      "summary_vi": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League ."
     },
     {
       "outlet": "Sky Sports Football",
@@ -1058,29 +1075,12 @@
       "summary_vi": "Mathis Servais makes it two for Millwall with an easy penalty in the Championship game against Wolves."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "What a goal! Millwall open scoring with stunner vs Wolves",
-      "summary": "Mathis Servais opens the scoring for Millwall in the Championship game against Wolves.",
-      "published": "Fri, 01 Jan 2027 12:48",
-      "url": "https://www.skysports.com/watch/video/13629076/millwall-open-scoring-with-stunner-against-wolves",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13629076%2Fmillwall-open-scoring-with-stunner-against-wolves",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Wolves"
-      ],
-      "title_vi": "What a goal! Millwall open scoring with stunner vs Wolves",
-      "summary_vi": "Mathis Servais opens the scoring for Millwall in the Championship game against Wolves."
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
-      "summary": "⚽ Happy new year! Get all the latest news and updates ⚽ Today’s fixtures | Tables | And you can email Michael January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to pl",
-      "published": "Fri, 01 Jan 2027 15:48",
+      "title": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
+      "summary": "⚽ All the latest news and updates on busy day of games ⚽ Today’s fixtures | Tables | And you can email Michael January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to p",
+      "published": "Fri, 01 Jan 2027 16:54",
       "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2027%2Fjan%2F01%2Ftransfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
       "sentiment": 0.0,
@@ -1088,8 +1088,42 @@
       "teams": [
         "West Ham"
       ],
-      "title_vi": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
-      "summary_vi": "⚽ Happy new year! Get all the latest news and updates ⚽ Today’s fixtures | Tables | And you can email Michael January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to pl"
+      "title_vi": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
+      "summary_vi": "⚽ All the latest news and updates on busy day of games ⚽ Today’s fixtures | Tables | And you can email Michael January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to p"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+      "summary": "South African club ‘deeply saddened’ after player dies of head injury sustained on 19 December The Brazilian forward Arthur Sales has died at the age of 24 after sustaining a head injury in training with his South African club Mamelodi Sundowns. Sales, who previously played in Brazil, Belgium and Portugal, was part of ",
+      "published": "Fri, 01 Jan 2027 16:51",
+      "url": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2027%2Fjan%2F01%2Farthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
+      "sentiment": -1.0,
+      "injury_alert": true,
+      "teams": [
+        "PSG"
+      ],
+      "title_vi": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
+      "summary_vi": "South African club ‘deeply saddened’ after player dies of head injury sustained on 19 December The Brazilian forward Arthur Sales has died at the age of 24 after sustaining a head injury in training with his South African club Mamelodi Sundowns. Sales, who previously played in Brazil, Belgium and Portugal, was part of"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
+      "summary": "The son of a black GI soldier was born in Bristol Defender played 119 times for Wrexham in the 1960s Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in the UK, after he passed away at the age of 82. Stacey, the son of a black GI soldier, was born in Bris",
+      "published": "Fri, 01 Jan 2027 11:33",
+      "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2027%2Fjan%2F01%2Fsteve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Ipswich Town"
+      ],
+      "title_vi": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
+      "summary_vi": "The son of a black GI soldier was born in Bristol Defender played 119 times for Wrexham in the 1960s Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in the UK, after he passed away at the age of 82. Stacey, the son of a black GI soldier, was born in Bris"
     },
     {
       "outlet": "The Guardian Football",
@@ -1148,18 +1182,21 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
-      "summary": "The son of a black GI soldier was born in Bristol Defender played 119 times for Wrexham in the 1960s Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in the UK, after he passed away at the age of 82. Stacey, the son of a black GI soldier, was born in Bris",
-      "published": "Fri, 01 Jan 2027 11:33",
-      "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2027%2Fjan%2F01%2Fsteve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
-      "sentiment": 0.0,
+      "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+      "summary": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing out of human society are all on the early agenda, as is the return of the transfer window, here to li",
+      "published": "Fri, 01 Jan 2027 00:00",
+      "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2027%2Fjan%2F01%2Ffootball-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+      "sentiment": 0.6,
       "injury_alert": false,
       "teams": [
-        "Ipswich Town"
+        "Man Utd",
+        "Nott'm Forest",
+        "Sunderland",
+        "Bayern Munich"
       ],
-      "title_vi": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
-      "summary_vi": "The son of a black GI soldier was born in Bristol Defender played 119 times for Wrexham in the 1960s Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in the UK, after he passed away at the age of 82. Stacey, the son of a black GI soldier, was born in Bris"
+      "title_vi": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+      "summary_vi": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing out of human society are all on the early agenda, as is the return of the transfer window, here to li"
     },
     {
       "outlet": "The Guardian Football",
@@ -1184,43 +1221,6 @@
       ],
       "title_vi": "Premier League: 10 things to look out for this weekend",
       "summary_vi": "Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exit Latest table | Top scorers | Follow us on TikTok too Victory at Elland Road on Friday night would propel Leeds into the top four on goal difference, simultaneously deepening Everton’s relegation fears"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
-      "summary": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing out of human society are all on the early agenda, as is the return of the transfer window, here to li",
-      "published": "Fri, 01 Jan 2027 00:00",
-      "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2027%2Fjan%2F01%2Ffootball-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
-      "sentiment": 0.6,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Nott'm Forest",
-        "Sunderland",
-        "Bayern Munich"
-      ],
-      "title_vi": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
-      "summary_vi": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing out of human society are all on the early agenda, as is the return of the transfer window, here to li"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
-      "summary": "Midfielder released ‘on grounds of gross misconduct’ Neal had been suspended since the start of December Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related incident”. The midfielder has not featured for Fleetwood since their 1-0 League Two victory at Northampton ",
-      "published": "Thu, 31 Dec 2026 22:14",
-      "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
-      "sentiment": -0.5,
-      "injury_alert": true,
-      "teams": [
-        "Everton"
-      ],
-      "title_vi": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
-      "summary_vi": "Midfielder released ‘on grounds of gross misconduct’ Neal had been suspended since the start of December Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related incident”. The midfielder has not featured for Fleetwood since their 1-0 League Two victory at Northampton"
     },
     {
       "outlet": "The Guardian Football",
@@ -1348,6 +1348,23 @@
       ],
       "title_vi": "'Đó là một vinh dự lớn': Alexia Putellas đứng đầu danh sách 100 cầu thủ bóng đá nữ xuất sắc nhất năm 2026 của Guardian",
       "summary_vi": "Tiền vệ của London City Lionesses trong một năm đầy thành công khi được Guardian bầu chọn là cầu thủ nữ xuất sắc nhất thế giới lần thứ ba Alexia Putellas đã được Guardian bầu chọn là cầu thủ nữ xuất sắc nhất thế giới năm 2026 sau một năm cô vô địch Liga F và Champions League trước khi chuyển đi"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+      "summary": "Midfielder released ‘on grounds of gross misconduct’ Neal had been suspended since the start of December Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related incident”. The midfielder has not featured for Fleetwood since their 1-0 League Two victory at Northampton ",
+      "published": "Thu, 31 Dec 2026 22:14",
+      "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Everton"
+      ],
+      "title_vi": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+      "summary_vi": "Midfielder released ‘on grounds of gross misconduct’ Neal had been suspended since the start of December Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related incident”. The midfielder has not featured for Fleetwood since their 1-0 League Two victory at Northampton"
     },
     {
       "outlet": "The Guardian Football",
@@ -1510,24 +1527,6 @@
       ],
       "title_vi": "Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
       "summary_vi": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 awards."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
-      "summary": "JJ Gabriel caused a storm earlier this season when he requested to leave Manchester United. Now he is at Real Madrid. What makes him so highly rated?",
-      "published": "2027-01-01 10:26",
-      "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F49970964%2Freal-madrid-manchester-united-jj-gabriel",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Real Madrid"
-      ],
-      "title_vi": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
-      "summary_vi": "JJ Gabriel caused a storm earlier this season when he requested to leave Manchester United. Now he is at Real Madrid. What makes him so highly rated?"
     }
   ]
 }
