@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-01T22:29:48Z",
-  "updated_at_local": "01/01/2027 22:29:48",
+  "updated_at_utc": "2027-01-01T23:03:58Z",
+  "updated_at_local": "01/01/2027 23:03:58",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -249,6 +249,24 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
+      "title": "My family received death threats - Calvert-Lewin",
+      "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+      "published": "Fri, 01 Jan 2027 23:00",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcrgqq3ny2q4no%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Leeds United"
+      ],
+      "title_vi": "My family received death threats - Calvert-Lewin",
+      "summary_vi": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
       "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
       "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
       "published": "Fri, 01 Jan 2027 15:44",
@@ -423,18 +441,19 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
-      "title": "Why Man Utd's January agenda hangs on Rashford's future",
-      "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-      "published": "Thu, 31 Dec 2026 00:08",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc65yy5xl4k5qo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
+      "title": "Leeds beat struggling Everton to jump into top four",
+      "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+      "published": "Fri, 01 Jan 2027 22:39",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcwkggnxm5n25o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.33,
       "injury_alert": false,
       "teams": [
-        "Man Utd"
+        "Everton",
+        "Leeds United"
       ],
-      "title_vi": "Why Man Utd's January agenda hangs on Rashford's future",
-      "summary_vi": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy."
+      "title_vi": "Leeds beat struggling Everton to jump into top four",
+      "summary_vi": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -548,19 +567,36 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
-      "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
-      "summary": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions.",
-      "published": "Wed, 30 Dec 2026 22:33",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcq8j4kkkkrpzo%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "title": "Everton have been in more difficult positions before - Moyes",
+      "summary": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past.",
+      "published": "Fri, 01 Jan 2027 22:55",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c63rrle3dwq8o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fc63rrle3dwq8o%3Fat_medium%3DRSS%26at_campaign%3Drss",
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Bournemouth",
-        "Crystal Palace"
+        "Everton"
       ],
-      "title_vi": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
-      "summary_vi": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions."
+      "title_vi": "Everton have been in more difficult positions before - Moyes",
+      "summary_vi": "Everton manager David Moyes maintains his club have a fighting chance of staying in the Premier League, believing both himself and Everton have overcome tougher positions in the past."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
+      "title": "I'm happy to have Calvert-Lewin - Farke",
+      "summary": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton.",
+      "published": "Fri, 01 Jan 2027 22:46",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcm9wwk4nnle5o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Leeds United"
+      ],
+      "title_vi": "I'm happy to have Calvert-Lewin - Farke",
+      "summary_vi": "Leeds United manager Daniel Farke praises the performance of Dominic Calvert-Lewin, who scored and assisted in a win against the striker's former club Everton."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -651,42 +687,6 @@
       ],
       "title_vi": "How Arsenal keep finding different ways to win",
       "summary_vi": "Match of the Day pundit Stephen Warnock breaks down how Arsenal keep finding different ways to win in the Premier League, including in their 2-1 victory over Fulham at Craven Cottage."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "VAR is being ruined by the 'human' element - Lampard",
-      "summary": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League.",
-      "published": "Wed, 30 Dec 2026 22:54",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6rmm2jzv1j1o?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fc6rmm2jzv1j1o%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Coventry"
-      ],
-      "title_vi": "VAR is being ruined by the 'human' element - Lampard",
-      "summary_vi": "Coventry City manager Frank Lampard criticises the decision to award Brentford a penalty for a grab by Matt Grimes on Kevin Schade, arguing that VAR \"could be a good thing\" but that \"the human side of it isn't working correctly,\" as his side are beaten 3-1 at home in the Premier League."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Coventry can't afford defensive errors - Warnock",
-      "summary": "Match of the Day pundit Stephen Warnock highlights \"error after error\" in the Coventry City defence as Frank Lampard's side suffer a 3-1 home defeat to Brentford in the Premier League.",
-      "published": "Thu, 31 Dec 2026 00:08",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwr7788rl9llo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Fvideos%2Fcwr7788rl9llo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Brentford",
-        "Coventry"
-      ],
-      "title_vi": "Coventry can't afford defensive errors - Warnock",
-      "summary_vi": "Match of the Day pundit Stephen Warnock highlights \"error after error\" in the Coventry City defence as Frank Lampard's side suffer a 3-1 home defeat to Brentford in the Premier League."
     },
     {
       "outlet": "BBC Sport (Cúp C1 Châu Âu)",
@@ -890,7 +890,25 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Calvert-Lewin shines as Leeds thrash Everton on poor night for Pickford",
+      "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
+      "summary": "Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
+      "published": "Fri, 01 Jan 2027 22:30",
+      "url": "https://www.skysports.com/football/news/12040/13628882/bukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628882%2Fbukayo-saka-arsenal-boss-mikel-arteta-reveals-england-forward-could-return-from-injury-against-ipswich-on-saturday",
+      "sentiment": 0.0,
+      "injury_alert": true,
+      "teams": [
+        "Arsenal",
+        "Ipswich Town"
+      ],
+      "title_vi": "Arteta: Saka closing in on Arsenal return against Ipswich",
+      "summary_vi": "Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
       "summary": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
       "published": "Fri, 01 Jan 2027 22:00",
       "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
@@ -901,7 +919,7 @@
         "Everton",
         "Leeds United"
       ],
-      "title_vi": "Calvert-Lewin shines as Leeds thrash Everton on poor night for Pickford",
+      "title_vi": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
       "summary_vi": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order."
     },
     {
@@ -962,6 +980,40 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Littler beats Cross in thriller to set up Humphries showdown",
+      "summary": "Luke Littler set up a semi-final showdown with Luke Humphries at the World Darts Championship after beating Rob Cross 5-3 in an Alexandra Palace thriller.",
+      "published": "Fri, 01 Jan 2027 22:25",
+      "url": "https://www.skysports.com/darts/news/12040/13629113/world-darts-championship-luke-littler-books-luke-humphries-semi-final-after-beating-rob-cross-in-alexandra-palace-thriller",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fdarts%2Fnews%2F12040%2F13629113%2Fworld-darts-championship-luke-littler-books-luke-humphries-semi-final-after-beating-rob-cross-in-alexandra-palace-thriller",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Crystal Palace"
+      ],
+      "title_vi": "Littler beats Cross in thriller to set up Humphries showdown",
+      "summary_vi": "Luke Littler set up a semi-final showdown with Luke Humphries at the World Darts Championship after beating Rob Cross 5-3 in an Alexandra Palace thriller."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Leeds latest: Champions League hopes 'a reality' - but where will Leeds finish?",
+      "summary": "",
+      "published": "Fri, 01 Jan 2027 22:30",
+      "url": "https://www.skysports.com/football/live-blog/12040/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13353569%2Fleeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Leeds United"
+      ],
+      "title_vi": "Leeds latest: Champions League hopes 'a reality' - but where will Leeds finish?",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Newcastle latest: Jaissle admits Burn suspension a 'big loss'",
       "summary": "",
       "published": "Thu, 31 Dec 2026 13:02",
@@ -1012,29 +1064,11 @@
       "summary_vi": "The top stories and transfer rumours from Saturday's newspapers..."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Leeds up to fourth after sweeping Everton aside LIVE!",
-      "summary": "",
-      "published": "Fri, 01 Jan 2027 18:28",
-      "url": "https://www.skysports.com/football/leeds-united-vs-everton/live/559629",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fleeds-united-vs-everton%2Flive%2F559629",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Leeds United"
-      ],
-      "title_vi": "Leeds up to fourth after sweeping Everton aside LIVE!",
-      "summary_vi": ""
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
-      "summary": "Leeds’ push for European football continued at pace with another statement victory, as they began the new year with a comfortable win over an Everton side whose winless run in the league has now stretched to nine matches. Daniel Farke’s side enjoyed a transformative 2026, and 2027 could be even better on this evidence.",
+      "summary": "Leeds’s push for European football continued at pace with another statement victory, as they began the new year with a comfortable win over an Everton side whose winless run in the league has now stretched to nine matches. Daniel Farke’s side enjoyed a transformative 2026, and 2027 could be even better on this evidence",
       "published": "Fri, 01 Jan 2027 22:03",
       "url": "https://www.theguardian.com/football/2027/jan/01/everton-leeds-premier-league-match-report",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2027%2Fjan%2F01%2Feverton-leeds-premier-league-match-report",
@@ -1046,7 +1080,7 @@
         "Napoli"
       ],
       "title_vi": "Calvert-Lewin haunts Everton to move Leeds up to fourth and boost European push",
-      "summary_vi": "Leeds’ push for European football continued at pace with another statement victory, as they began the new year with a comfortable win over an Everton side whose winless run in the league has now stretched to nine matches. Daniel Farke’s side enjoyed a transformative 2026, and 2027 could be even better on this evidence."
+      "summary_vi": "Leeds’s push for European football continued at pace with another statement victory, as they began the new year with a comfortable win over an Everton side whose winless run in the league has now stretched to nine matches. Daniel Farke’s side enjoyed a transformative 2026, and 2027 could be even better on this evidence"
     },
     {
       "outlet": "The Guardian Football",
@@ -1069,19 +1103,20 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
-      "summary": "Manchester City’s to decide on Donnarumma on Saturday Alonso backs FPL ban over risks of team-news leaks Continue reading...",
-      "published": "Fri, 01 Jan 2027 13:00",
+      "title": "Premier League news: Maresca to make late keeper call, Arteta says Rice is ‘thermostat’",
+      "summary": "Manchester City to decide on Donnarumma on Saturday Arsenal manager says midfielder can ‘raise temperature’ Continue reading...",
+      "published": "Fri, 01 Jan 2027 22:30",
       "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2027%2Fjan%2F01%2Fpremier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
-      "sentiment": -0.5,
-      "injury_alert": true,
+      "sentiment": 0.0,
+      "injury_alert": false,
       "teams": [
+        "Arsenal",
         "Chelsea",
         "Man City"
       ],
-      "title_vi": "Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
-      "summary_vi": "Manchester City’s to decide on Donnarumma on Saturday Alonso backs FPL ban over risks of team-news leaks Continue reading..."
+      "title_vi": "Premier League news: Maresca to make late keeper call, Arteta says Rice is ‘thermostat’",
+      "summary_vi": "Manchester City to decide on Donnarumma on Saturday Arsenal manager says midfielder can ‘raise temperature’ Continue reading..."
     },
     {
       "outlet": "The Guardian Football",
@@ -1397,6 +1432,23 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Man United recall Chido Obi from Willem II loan after 7 games, boss criticism",
+      "summary": "Manchester United have recalled teenage striker Chido Obi from his loan spell at Willem II.",
+      "published": "2027-01-01 22:39",
+      "url": "https://www.espn.com/soccer/story/_/id/50940766/man-united-chido-obi-willem-loan",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50940766%2Fman-united-chido-obi-willem-loan",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Man United recall Chido Obi from Willem II loan after 7 games, boss criticism",
+      "summary_vi": "Manchester United have recalled teenage striker Chido Obi from his loan spell at Willem II."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Calvert-Lewin scores against former club as Leeds brush past Everton, go 4th",
       "summary": "Dominic Calvert-Lewin scored against his former club as Leeds comfortably beat Everton 3-1 for their fifth straight Premier League win at Elland Road.",
       "published": "2027-01-01 22:14",
@@ -1482,59 +1534,6 @@
       ],
       "title_vi": "Does Mikel Arteta trust young Arsenal players? Lewis-Skelly case offers clues",
       "summary_vi": "In seven years as Arsenal manager, Mikel Arteta has handed Premier League debuts to just five players aged 21 or under. Should he have more faith in youth?"
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
-      "summary": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 awards.",
-      "published": "2027-01-01 08:39",
-      "url": "https://www.espn.com/soccer/story/_/id/50750936/fifa-puskas-marta-award-goal-season-contenders-2027",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50750936%2Ffifa-puskas-marta-award-goal-season-contenders-2027",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Real Madrid",
-        "Napoli"
-      ],
-      "title_vi": "Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
-      "summary_vi": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 awards."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
-      "summary": "JJ Gabriel caused a storm earlier this season when he requested to leave Manchester United. Now he is at Real Madrid. What makes him so highly rated?",
-      "published": "2027-01-01 10:26",
-      "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F49970964%2Freal-madrid-manchester-united-jj-gabriel",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Real Madrid"
-      ],
-      "title_vi": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
-      "summary_vi": "JJ Gabriel caused a storm earlier this season when he requested to leave Manchester United. Now he is at Real Madrid. What makes him so highly rated?"
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
-      "summary": "Hull City head coach Sergej Jakirovic has said \"I don't really know\" where striker Robinio Vaz is after not seeing him for 12 days.",
-      "published": "2027-01-01 17:30",
-      "url": "https://www.espn.com/soccer/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50936181%2Fhull-city-robinio-vaz-sergej-jakirovic",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Hull City"
-      ],
-      "title_vi": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
-      "summary_vi": "Hull City head coach Sergej Jakirovic has said \"I don't really know\" where striker Robinio Vaz is after not seeing him for 12 days."
     }
   ]
 }
