@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-01T05:48:10Z",
-  "updated_at_local": "01/01/2027 05:48:10",
+  "updated_at_utc": "2027-01-01T06:51:01Z",
+  "updated_at_local": "01/01/2027 06:51:01",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -386,7 +386,7 @@
         "Everton"
       ],
       "title_vi": "Everton mở cuộc đàm phán với tiền đạo Fernandez của Espanyol",
-      "summary_vi": "Espanyol đã cho phép Everton nói chuyện với tiền đạo Roberto Fernandez về một vụ chuyển nhượng vào tháng Giêng."
+      "summary_vi": "Espanyol đã cho phép Everton nói chuyện với tiền đạo Roberto Fernandez về vụ chuyển nhượng vào tháng Giêng."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -542,7 +542,7 @@
         "Man Utd"
       ],
       "title_vi": "Quả phạt đền của Maguire ở Arsenal là không chính xác - bảng điều khiển",
-      "summary_vi": "Manchester United lẽ ra không được hưởng một quả phạt đền trong trận thua 2-3 trước Arsenal vào ngày 2 tháng 12, theo quy định của Hội đồng xử lý các sự cố trận đấu quan trọng của Premier League."
+      "summary_vi": "Manchester United lẽ ra không được hưởng một quả phạt đền trong trận thua 2-3 trước Arsenal vào ngày 2 tháng 12, theo quy định của Hội đồng các sự cố trận đấu quan trọng của Premier League."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -1056,6 +1056,23 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
+      "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+      "summary": "Midfielder released ‘on grounds of gross misconduct’ Neal had been suspended since the start of December Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related incident”. The midfielder has not featured for Fleetwood since their 1-0 League Two victory at Northampton ",
+      "published": "Thu, 31 Dec 2026 22:14",
+      "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Everton"
+      ],
+      "title_vi": "Fleetwood Town chấm dứt hợp đồng với Harrison Neal vì 'sự cố không liên quan đến bóng đá'",
+      "summary_vi": "Tiền vệ được thả ‘vì có hành vi sai trái nghiêm trọng’ Neal đã bị treo giò kể từ đầu tháng 12. Fleetwood Town đã tuyên bố chấm dứt hợp đồng với Harrison Neal “sau một sự cố không liên quan đến bóng đá”. Tiền vệ này đã không ra sân cho Fleetwood kể từ chiến thắng 1-0 tại League Two trước Northampton."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
       "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
       "summary": "Forward cut ties with United in September Madrid confirm 16-year-old joining their academy Manchester United have agreed a compensation fee for JJ Gabriel with Real Madrid believed to be more than the Fifa-regulation £300,000, after the 16-year-old walked out on the club in September. United did not want to lose the fo",
       "published": "Thu, 31 Dec 2026 17:43",
@@ -1088,23 +1105,6 @@
       ],
       "title_vi": "Everton ra giá 29 triệu bảng để kích hoạt điều khoản mua lại Roberto Fernández tại Espanyol",
       "summary_vi": "Blues được phép nói chuyện với tiền đạo người Tây Ban Nha Everton hy vọng có chủ mới cho mùa giải 2027-28 Everton đã được phép nói chuyện với Roberto Fernández của Espanyol sau khi kích hoạt điều khoản mua đứt tiền đạo này. Cầu thủ 24 tuổi này có số tiền giải phóng là 35 triệu euro (29 triệu bảng), chỉ áp dụng cho Barcelona và Anh."
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
-      "summary": "Midfielder released ‘on grounds of gross misconduct’ Neal had been suspended since the start of December Fleetwood Town have announced the termination of Harrison Neal’s contract “following a non-football-related incident”. The midfielder has not featured for Fleetwood since their 1-0 League Two victory at Northampton ",
-      "published": "Thu, 31 Dec 2026 22:14",
-      "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
-      "sentiment": -0.5,
-      "injury_alert": true,
-      "teams": [
-        "Everton"
-      ],
-      "title_vi": "Fleetwood Town chấm dứt hợp đồng với Harrison Neal vì 'sự cố không liên quan đến bóng đá'",
-      "summary_vi": "Tiền vệ được thả ‘vì có hành vi sai trái nghiêm trọng’ Neal đã bị treo giò kể từ đầu tháng 12. Fleetwood Town đã tuyên bố chấm dứt hợp đồng với Harrison Neal “sau một sự cố không liên quan đến bóng đá”. Tiền vệ này đã không ra sân cho Fleetwood kể từ chiến thắng 1-0 tại League Two trước Northampton."
     },
     {
       "outlet": "The Guardian Football",
