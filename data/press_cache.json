@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-01T20:27:08Z",
-  "updated_at_local": "01/01/2027 20:27:08",
+  "updated_at_utc": "2027-01-01T21:05:53Z",
+  "updated_at_local": "01/01/2027 21:05:53",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -650,7 +650,7 @@
         "Fulham"
       ],
       "title_vi": "Arsenal tiếp tục tìm những cách khác nhau để giành chiến thắng",
-      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal tiếp tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
+      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal liên tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -890,6 +890,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Longstaff STUNNER doubles Leeds' lead over Everton",
+      "summary": "Sean Longstaff's beauty doubles Leeds' advantage over Everton in the Premier League.",
+      "published": "Fri, 01 Jan 2027 20:33",
+      "url": "https://www.skysports.com/watch/video/13629221/goal-s-longstaff-24-leeds-2-0-everton",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13629221%2Fgoal-s-longstaff-24-leeds-2-0-everton",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Leeds United"
+      ],
+      "title_vi": "Longstaff STUNNER nhân đôi cách biệt cho Leeds trước Everton",
+      "summary_vi": "Vẻ đẹp của Sean Longstaff nhân đôi lợi thế cho Leeds trước Everton ở Premier League."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Hull latest: Tigers interested in Liverpool's Elliott",
       "summary": "",
       "published": "Fri, 01 Jan 2027 17:35",
@@ -942,7 +960,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Leeds take early lead vs Everton LIVE!",
+      "title": "Leeds 3-0 up at half-time AGAIN vs sorry Everton LIVE!",
       "summary": "",
       "published": "Fri, 01 Jan 2027 18:28",
       "url": "https://www.skysports.com/football/leeds-united-vs-everton/live/559629",
@@ -953,7 +971,7 @@
         "Everton",
         "Leeds United"
       ],
-      "title_vi": "Leeds dẫn trước sớm vs Everton TRỰC TIẾP!",
+      "title_vi": "Leeds dẫn trước 3-0 ở hiệp một LẠI vs xin lỗi Everton TRỰC TIẾP!",
       "summary_vi": ""
     },
     {
@@ -962,7 +980,7 @@
       "lang": "en",
       "title": "Leeds United v Everton: Premier League – live",
       "summary": "⚽ Premier League updates from the 8pm GMT kick-off ⚽ Live scores | Latest table | Top scorers | Email Barry Championship news: The full-time whistle has just blown at Turf Moor, where Burnley have come from 2-0 down at half-time against Sheffield United to win 4-2 and move out of the bottom three for the first time sin",
-      "published": "Fri, 01 Jan 2027 20:14",
+      "published": "Fri, 01 Jan 2027 20:50",
       "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2027%2Fjan%2F01%2Fleeds-united-v-everton-premier-league-live-score-updates",
       "sentiment": 0.0,
@@ -1391,7 +1409,7 @@
         "Napoli"
       ],
       "title_vi": "Ứng cử viên cho giải thưởng FIFA Puskás, Marta đầu năm 2027? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
-      "summary_vi": "Chúng tôi vẫn đang chờ đợi các đề cử bàn thắng đẹp nhất năm của FIFA mùa trước. Vì vậy, thay vào đó, đây là một số mục tiêu tuyệt vời có thể xứng đáng cho giải thưởng năm 2027."
+      "summary_vi": "Chúng tôi vẫn đang chờ đợi những đề cử bàn thắng đẹp nhất năm của FIFA mùa trước. Vì vậy, thay vào đó, đây là một số mục tiêu tuyệt vời có thể xứng đáng cho giải thưởng năm 2027."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1446,7 +1464,7 @@
         "Hull City"
       ],
       "title_vi": "Tiền đạo Premier League bất tỉnh, HLV: 'Tôi chưa gặp anh ấy'",
-      "summary_vi": "Huấn luyện viên trưởng của Hull City, Sergej Jakirovic đã nói \"Tôi thực sự không biết\" tiền đạo Robinio Vaz đang ở đâu sau 12 ngày không gặp anh."
+      "summary_vi": "Huấn luyện viên trưởng của Hull City, Sergej Jakirovic đã nói \"Tôi thực sự không biết\" tiền đạo Robinio Vaz đang ở đâu sau 12 ngày không gặp."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1464,7 +1482,7 @@
         "Man Utd"
       ],
       "title_vi": "Man United 'không xứng đáng' ở vị trí thấp ở giải VĐQG - HLV Brighton",
-      "summary_vi": "Huấn luyện viên của Brighton, Fabian Hurzeler, khẳng định vị trí của Manchester United tại Premier League là sai lầm khi gã khổng lồ sa ngã đang chiến đấu để sinh tồn."
+      "summary_vi": "Huấn luyện viên của Brighton, Fabian Hurzeler khẳng định vị trí của Manchester United tại Premier League là sai lầm khi gã khổng lồ sa ngã đang chiến đấu để sinh tồn."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1516,23 +1534,6 @@
       ],
       "title_vi": "Tại sao Ogden không thể loại trừ khả năng Rashford rời Man Utd vào tháng 1",
       "summary_vi": "Mark Ogden giải thích lý do tại sao việc Marcus Rashford trở lại phong độ không đảm bảo tiền đạo này sẽ ở lại Manchester United sau kỳ chuyển nhượng tháng Giêng."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Daniel Farke signs new contract at high-flying Leeds United",
-      "summary": "Leeds United manager Daniel Farke has signed a new contract until the summer of 2029.",
-      "published": "2026-12-31 14:11",
-      "url": "https://www.espn.com/soccer/story/_/id/50929049/daniel-farke-new-contract-leeds-united",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50929049%2Fdaniel-farke-new-contract-leeds-united",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Leeds United"
-      ],
-      "title_vi": "Daniel Farke ký hợp đồng mới với Leeds United đang bay cao",
-      "summary_vi": "HLV của Leeds United, Daniel Farke đã ký hợp đồng mới có thời hạn đến mùa hè năm 2029."
     }
   ]
 }
