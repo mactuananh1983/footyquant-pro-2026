@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-01T14:18:06Z",
-  "updated_at_local": "01/01/2027 14:18:06",
+  "updated_at_utc": "2027-01-01T15:12:15Z",
+  "updated_at_local": "01/01/2027 15:12:15",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -890,6 +890,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Nightmare start for Ramsey! West Ham lead at Bristol City LIVE!",
+      "summary": "",
+      "published": "Fri, 01 Jan 2027 12:00",
+      "url": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/live/560787",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fbristol-city-vs-west-ham-united%2Flive%2F560787",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "West Ham"
+      ],
+      "title_vi": "Nightmare start for Ramsey! West Ham lead at Bristol City LIVE!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Newcastle latest: Jaissle admits Burn suspension a 'big loss'",
       "summary": "",
       "published": "Thu, 31 Dec 2026 13:02",
@@ -924,23 +941,6 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Wolves searching for way back at Millwall LIVE!",
-      "summary": "",
-      "published": "Fri, 01 Jan 2027 12:00",
-      "url": "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/live/560791",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fmillwall-vs-wolverhampton-wanderers%2Flive%2F560791",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Wolves"
-      ],
-      "title_vi": "Wolves searching for way back at Millwall LIVE!",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
       "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
       "summary": "Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel.",
       "published": "Thu, 31 Dec 2026 16:14",
@@ -954,6 +954,57 @@
       ],
       "title_vi": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
       "summary_vi": "Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "'It's all kicking off!' Millwall and Wolves in FIERY clash after final whistle",
+      "summary": "Wolves and Millwall players get into an altercation after their Championship match.",
+      "published": "Fri, 01 Jan 2027 14:29",
+      "url": "https://www.skysports.com/watch/video/13629089/wolves-pile-in-on-millwall-post-2-0-victory-its-all-kicking-off",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13629089%2Fwolves-pile-in-on-millwall-post-2-0-victory-its-all-kicking-off",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Wolves"
+      ],
+      "title_vi": "'It's all kicking off!' Millwall and Wolves in FIERY clash after final whistle",
+      "summary_vi": "Wolves and Millwall players get into an altercation after their Championship match."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Servais double steers Millwall past Wolves",
+      "summary": "Mathis Servais scored both goals as Millwall made it three wins in a row in the Sky Bet Championship by beating a spluttering Wolves 2-0 at The Den.",
+      "published": "Fri, 01 Jan 2027 14:20",
+      "url": "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/report/560791",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fmillwall-vs-wolverhampton-wanderers%2Freport%2F560791",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Wolves"
+      ],
+      "title_vi": "Servais double steers Millwall past Wolves",
+      "summary_vi": "Mathis Servais scored both goals as Millwall made it three wins in a row in the Sky Bet Championship by beating a spluttering Wolves 2-0 at The Den."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Servais double leads Millwall to a comfortable victory over Wolves",
+      "summary": "Highlights of the Sky Bet Championship match between Millwall and Wolves.",
+      "published": "Fri, 01 Jan 2027 14:20",
+      "url": "https://www.skysports.com/watch/video/13629088/millwall-2-0-wolves-8211-championship-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13629088%2Fmillwall-2-0-wolves-8211-championship-highlights",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Wolves"
+      ],
+      "title_vi": "Servais double leads Millwall to a comfortable victory over Wolves",
+      "summary_vi": "Highlights of the Sky Bet Championship match between Millwall and Wolves."
     },
     {
       "outlet": "Sky Sports Football",
@@ -1041,39 +1092,20 @@
       "summary_vi": "Max Dowman has signed a long-term professional contract with Arsenal after turning 17."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
-      "summary": "Jamie Carragher says he is still worried about Liverpool despite their 5-2 comeback win at Aston Villa .",
-      "published": "Thu, 31 Dec 2026 09:10",
-      "url": "https://www.skysports.com/football/news/12040/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628842%2Fliverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "Liverpool"
-      ],
-      "title_vi": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
-      "summary_vi": "Jamie Carragher says he is still worried about Liverpool despite their 5-2 comeback win at Aston Villa ."
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Millwall v Wolves, transfer window opens, Gabriel ‘fulfilling dream’ at Madrid: football news – live",
+      "title": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
       "summary": "⚽ Happy new year! Get all the latest news and updates ⚽ Today’s fixtures | Tables | And you can email Michael January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to pl",
-      "published": "Fri, 01 Jan 2027 14:02",
+      "published": "Fri, 01 Jan 2027 15:04",
       "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2027%2Fjan%2F01%2Ftransfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
-      "sentiment": 0.5,
+      "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Wolves",
-        "Real Madrid"
+        "West Ham"
       ],
-      "title_vi": "Millwall v Wolves, transfer window opens, Gabriel ‘fulfilling dream’ at Madrid: football news – live",
+      "title_vi": "Bristol City v West Ham, Middlesbrough v Preston, Gabriel ‘fulfilling dream’: football news – live",
       "summary_vi": "⚽ Happy new year! Get all the latest news and updates ⚽ Today’s fixtures | Tables | And you can email Michael January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to pl"
     },
     {
@@ -1496,41 +1528,6 @@
       ],
       "title_vi": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
       "summary_vi": "Benfica striker Vangelis Pavlidis is being monitored by Barcelona, Manchester United and Tottenham Hotspur. Transfer Talk has the latest."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
-      "summary": "Hull City head coach Sergej Jakirovic has said \"I don't really know\" where striker Robinio Vaz is after not seeing him for 12 days.",
-      "published": "2027-01-01 08:31",
-      "url": "https://www.espn.com/soccer/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50936181%2Fhull-city-robinio-vaz-sergej-jakirovic",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Hull City"
-      ],
-      "title_vi": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
-      "summary_vi": "Hull City head coach Sergej Jakirovic has said \"I don't really know\" where striker Robinio Vaz is after not seeing him for 12 days."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Man United 'don't deserve' lowly league position - Brighton boss",
-      "summary": "Brighton boss Fabian Hurzeler insists Manchester United's position in the Premier League is deceptive as the fallen giants battle for survival.",
-      "published": "2027-01-01 11:24",
-      "url": "https://www.espn.com/soccer/story/_/id/50929132/hurzeler-man-united-brighton",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50929132%2Fhurzeler-man-united-brighton",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brighton",
-        "Man Utd"
-      ],
-      "title_vi": "Man United 'don't deserve' lowly league position - Brighton boss",
-      "summary_vi": "Brighton boss Fabian Hurzeler insists Manchester United's position in the Premier League is deceptive as the fallen giants battle for survival."
     }
   ]
 }
