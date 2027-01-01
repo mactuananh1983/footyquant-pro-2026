@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-01T21:05:53Z",
-  "updated_at_local": "01/01/2027 21:05:53",
+  "updated_at_utc": "2027-01-01T21:58:19Z",
+  "updated_at_local": "01/01/2027 21:58:19",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -296,7 +296,7 @@
         "Everton"
       ],
       "title_vi": "Everton mở cuộc đàm phán với tiền đạo Fernandez của Espanyol",
-      "summary_vi": "Espanyol đã cho phép Everton nói chuyện với tiền đạo Roberto Fernandez về vụ chuyển nhượng vào tháng Giêng."
+      "summary_vi": "Espanyol đã cho phép Everton nói chuyện với tiền đạo Roberto Fernandez về một vụ chuyển nhượng vào tháng Giêng."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -960,7 +960,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Leeds 3-0 up at half-time AGAIN vs sorry Everton LIVE!",
+      "title": "Leeds up to fourth after sweeping Everton aside LIVE!",
       "summary": "",
       "published": "Fri, 01 Jan 2027 18:28",
       "url": "https://www.skysports.com/football/leeds-united-vs-everton/live/559629",
@@ -971,7 +971,7 @@
         "Everton",
         "Leeds United"
       ],
-      "title_vi": "Leeds dẫn trước 3-0 ở hiệp một LẠI vs xin lỗi Everton TRỰC TIẾP!",
+      "title_vi": "Leeds lên vị trí thứ tư sau khi loại Everton TRỰC TIẾP!",
       "summary_vi": ""
     },
     {
@@ -980,7 +980,7 @@
       "lang": "en",
       "title": "Leeds United v Everton: Premier League – live",
       "summary": "⚽ Premier League updates from the 8pm GMT kick-off ⚽ Live scores | Latest table | Top scorers | Email Barry Championship news: The full-time whistle has just blown at Turf Moor, where Burnley have come from 2-0 down at half-time against Sheffield United to win 4-2 and move out of the bottom three for the first time sin",
-      "published": "Fri, 01 Jan 2027 20:50",
+      "published": "Fri, 01 Jan 2027 21:38",
       "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2027%2Fjan%2F01%2Fleeds-united-v-everton-premier-league-live-score-updates",
       "sentiment": 0.0,
@@ -1129,7 +1129,7 @@
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "January transfer window 2027: what every Women’s Super League club wants",
-      "summary": "From Chelsea to Charlton, the right attacking or defensive reinforcement could make or break the season All the deals from the world’s top six leagues Arsenal Arsenal’s most significant change going into the new year and January transfer window has been managerial, with Renée Slegers’s exit after a disappointing start ",
+      "summary": "From Chelsea to Charlton, the right attacking or defensive reinforcement could make or break the season All the deals from the world’s top six leagues Arsenal Arsenal’s most significant change going into the new year and January transfer window has been managerial, with Renée Slegers’ exit after a disappointing start t",
       "published": "Thu, 31 Dec 2026 11:25",
       "url": "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Fwomens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
@@ -1137,12 +1137,10 @@
       "injury_alert": false,
       "teams": [
         "Arsenal",
-        "Aston Villa",
-        "Chelsea",
-        "Everton"
+        "Chelsea"
       ],
       "title_vi": "Kỳ chuyển nhượng tháng 1 năm 2027: điều mà mọi câu lạc bộ Women's Super League đều mong muốn",
-      "summary_vi": "Từ Chelsea đến Charlton, việc tăng cường tấn công hoặc phòng thủ phù hợp có thể tạo ra hoặc phá vỡ mùa giải Tất cả các thỏa thuận từ sáu giải đấu hàng đầu thế giới Arsenal Sự thay đổi quan trọng nhất của Arsenal trong năm mới và kỳ chuyển nhượng tháng 1 đều thuộc về công tác quản lý, với việc Renée Slegers ra đi sau khởi đầu đáng thất vọng"
+      "summary_vi": "Từ Chelsea đến Charlton, việc tăng cường tấn công hoặc phòng thủ phù hợp có thể tạo ra hoặc phá vỡ mùa giải Tất cả các thỏa thuận từ sáu giải đấu hàng đầu thế giới Arsenal Sự thay đổi quan trọng nhất của Arsenal trong năm mới và kỳ chuyển nhượng tháng 1 đều thuộc về công tác quản lý, với việc Renée Slegers ra đi sau khởi đầu đáng thất vọng."
     },
     {
       "outlet": "The Guardian Football",
@@ -1409,7 +1407,7 @@
         "Napoli"
       ],
       "title_vi": "Ứng cử viên cho giải thưởng FIFA Puskás, Marta đầu năm 2027? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
-      "summary_vi": "Chúng tôi vẫn đang chờ đợi những đề cử bàn thắng đẹp nhất năm của FIFA mùa trước. Vì vậy, thay vào đó, đây là một số mục tiêu tuyệt vời có thể xứng đáng cho giải thưởng năm 2027."
+      "summary_vi": "Chúng tôi vẫn đang chờ đợi các đề cử bàn thắng đẹp nhất năm của FIFA mùa trước. Vì vậy, thay vào đó, đây là một số mục tiêu tuyệt vời có thể xứng đáng cho giải thưởng năm 2027."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",

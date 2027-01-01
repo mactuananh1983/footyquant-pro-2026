@@ -4,14 +4,14 @@
     "league_name": "English Premier League",
     "season": "2026-2027",
     "file": "epl_2026-2027.json",
-    "updated_at_utc": "2027-01-01T21:05:48Z",
+    "updated_at_utc": "2027-01-01T21:58:12Z",
     "sources": [
       "https://fixturedownload.com/feed/json/epl-2026",
       "https://www.football-data.co.uk/mmz4281/2627/E0.csv"
     ],
     "total_matches": 380,
-    "finished_matches": 180,
-    "scheduled_matches": 200,
+    "finished_matches": 181,
+    "scheduled_matches": 199,
     "teams_count": 20
   },
   "teams": [
@@ -7429,10 +7429,10 @@
       "venue": "Elland Road",
       "home_team": "Leeds United",
       "away_team": "Everton",
-      "status": "SCHEDULED",
-      "home_goals": null,
-      "away_goals": null,
-      "result": null,
+      "status": "FINISHED",
+      "home_goals": 3,
+      "away_goals": 1,
+      "result": "H",
       "ht_home_goals": null,
       "ht_away_goals": null,
       "referee": null,
