@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-01T12:00:44Z",
-  "updated_at_local": "01/01/2027 12:00:44",
+  "updated_at_utc": "2027-01-01T13:27:03Z",
+  "updated_at_local": "01/01/2027 13:27:03",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -249,6 +249,25 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
+      "title": "We discussed following legends - Maresca on Moyes chat",
+      "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
+      "published": "Fri, 01 Jan 2027 12:50",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc6r77zny7jd7o%3Fat_medium%3DRSS%26at_campaign%3Drss",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Chelsea",
+        "Everton",
+        "Man City"
+      ],
+      "title_vi": "We discussed following legends - Maresca on Moyes chat",
+      "summary_vi": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola."
+    },
+    {
+      "outlet": "BBC Sport (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Anh Quốc",
+      "lang": "en",
       "title": "Everton to open talks with Espanyol striker Fernandez",
       "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
       "published": "Thu, 31 Dec 2026 20:03",
@@ -399,24 +418,6 @@
       ],
       "title_vi": "Why Man Utd's January agenda hangs on Rashford's future",
       "summary_vi": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy."
-    },
-    {
-      "outlet": "BBC Sport (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Anh Quốc",
-      "lang": "en",
-      "title": "Maguire penalty award at Arsenal was incorrect - panel",
-      "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
-      "published": "Thu, 31 Dec 2026 10:02",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fcjlyyzd6nl5lo%3Fat_medium%3DRSS%26at_campaign%3Drss",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Man Utd"
-      ],
-      "title_vi": "Maguire penalty award at Arsenal was incorrect - panel",
-      "summary_vi": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -872,6 +873,23 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Early Servais double puts Millwall in control vs Wolves LIVE!",
+      "summary": "",
+      "published": "Fri, 01 Jan 2027 12:00",
+      "url": "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/live/560791",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fmillwall-vs-wolverhampton-wanderers%2Flive%2F560791",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Wolves"
+      ],
+      "title_vi": "Early Servais double puts Millwall in control vs Wolves LIVE!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
       "summary": "Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel.",
       "published": "Thu, 31 Dec 2026 16:14",
@@ -924,6 +942,40 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Servais doubles Millwall's lead with his second in under 10 minutes!",
+      "summary": "Mathis Servais makes it two for Millwall with an easy penalty in the Championship game against Wolves.",
+      "published": "Fri, 01 Jan 2027 12:56",
+      "url": "https://www.skysports.com/watch/video/13629077/servais-doubles-millwalls-advantage-with-easy-penalty",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13629077%2Fservais-doubles-millwalls-advantage-with-easy-penalty",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Wolves"
+      ],
+      "title_vi": "Servais doubles Millwall's lead with his second in under 10 minutes!",
+      "summary_vi": "Mathis Servais makes it two for Millwall with an easy penalty in the Championship game against Wolves."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "What a goal! Millwall open scoring with stunner vs Wolves",
+      "summary": "Mathis Servais opens the scoring for Millwall in the Championship game against Wolves.",
+      "published": "Fri, 01 Jan 2027 12:48",
+      "url": "https://www.skysports.com/watch/video/13629076/millwall-open-scoring-with-stunner-against-wolves",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13629076%2Fmillwall-open-scoring-with-stunner-against-wolves",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Wolves"
+      ],
+      "title_vi": "What a goal! Millwall open scoring with stunner vs Wolves",
+      "summary_vi": "Mathis Servais opens the scoring for Millwall in the Championship game against Wolves."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Dowman signs first professional Arsenal contract after turning 17",
       "summary": "Max Dowman has signed a long-term professional contract with Arsenal after turning 17.",
       "published": "Thu, 31 Dec 2026 12:00",
@@ -956,39 +1008,57 @@
       "summary_vi": "Jamie Carragher says he is still worried about Liverpool despite their 5-2 comeback win at Aston Villa ."
     },
     {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal",
-      "summary": "Mikel Arteta has defiantly said Myles Lewis-Skelly will not be sold despite leaving the England international out of his squad for a third consecutive match as Arsenal won 2-1 at Fulham.",
-      "published": "Thu, 31 Dec 2026 09:25",
-      "url": "https://www.skysports.com/football/news/12040/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628846%2Fmyles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal",
-        "Fulham"
-      ],
-      "title_vi": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal",
-      "summary_vi": "Mikel Arteta has defiantly said Myles Lewis-Skelly will not be sold despite leaving the England international out of his squad for a third consecutive match as Arsenal won 2-1 at Fulham."
-    },
-    {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Transfer window opens, JJ Gabriel ‘fulfilling dream’ by joining Real Madrid: football news – live",
+      "title": "Millwall v Wolves, transfer window opens, Gabriel ‘fulfilling dream’ at Madrid: football news – live",
       "summary": "⚽ Happy new year! Get all the latest news and updates ⚽ Today’s fixtures | Tables | And you can mail Luke January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play p",
-      "published": "Fri, 01 Jan 2027 11:52",
+      "published": "Fri, 01 Jan 2027 13:14",
       "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2027%2Fjan%2F01%2Ftransfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
       "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
+        "Wolves",
         "Real Madrid"
       ],
-      "title_vi": "Transfer window opens, JJ Gabriel ‘fulfilling dream’ by joining Real Madrid: football news – live",
+      "title_vi": "Millwall v Wolves, transfer window opens, Gabriel ‘fulfilling dream’ at Madrid: football news – live",
       "summary_vi": "⚽ Happy new year! Get all the latest news and updates ⚽ Today’s fixtures | Tables | And you can mail Luke January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play p"
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
+      "summary": "Manchester City’s head coach claims he will decide whether to recall Donnarumma after Saturday’s training Continue reading...",
+      "published": "Fri, 01 Jan 2027 13:00",
+      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2027%2Fjan%2F01%2Fpremier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+      "sentiment": -0.5,
+      "injury_alert": true,
+      "teams": [
+        "Chelsea",
+        "Man City"
+      ],
+      "title_vi": "Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
+      "summary_vi": "Manchester City’s head coach claims he will decide whether to recall Donnarumma after Saturday’s training Continue reading..."
+    },
+    {
+      "outlet": "The Guardian Football",
+      "tier": "Tier 1 • Phân tích chiến thuật",
+      "lang": "en",
+      "title": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
+      "summary": "The son of a black GI soldier was born in Bristol Defender played 119 times for Wrexham in the 1960s Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in UK, after he passed away at the age of 82. Stacey, the son of a black GI soldier, was born in Bristol ",
+      "published": "Fri, 01 Jan 2027 11:33",
+      "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2027%2Fjan%2F01%2Fsteve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Ipswich Town"
+      ],
+      "title_vi": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
+      "summary_vi": "The son of a black GI soldier was born in Bristol Defender played 119 times for Wrexham in the 1960s Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in UK, after he passed away at the age of 82. Stacey, the son of a black GI soldier, was born in Bristol"
     },
     {
       "outlet": "The Guardian Football",
@@ -1013,23 +1083,6 @@
       ],
       "title_vi": "Premier League: 10 things to look out for this weekend",
       "summary_vi": "Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exit Latest table | Top scorers | Follow us on TikTok too Victory at Elland Road on Friday night would propel Leeds into the top four on goal difference, simultaneously deepening Everton’s relegation fears"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
-      "summary": "The son of a black GI soldier was born in Bristol Defender played 119 times for Wrexham in the 1960s Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in UK, after he passed away at the age of 82. Stacey, the son of a black GI soldier, was born in Bristol ",
-      "published": "Fri, 01 Jan 2027 11:33",
-      "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2027%2Fjan%2F01%2Fsteve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Ipswich Town"
-      ],
-      "title_vi": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
-      "summary_vi": "The son of a black GI soldier was born in Bristol Defender played 119 times for Wrexham in the 1960s Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in UK, after he passed away at the age of 82. Stacey, the son of a black GI soldier, was born in Bristol"
     },
     {
       "outlet": "The Guardian Football",
@@ -1104,23 +1157,6 @@
       ],
       "title_vi": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
       "summary_vi": "Defender sent off for foul on Alexis Mac Allister in 5-2 loss Unai Emery unhappy with perceived VAR inconsistencies Aston Villa have appealed to the Football Association against Tyrone Mings’ red card that triggered Liverpool’s 5-2 Premier League comeback victory on Wednesday. The referee, Andy Madley, deemed Mings’ fi"
-    },
-    {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
-      "lang": "en",
-      "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-      "summary": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more to me 30 years ago. Back then, 1996 and we’ve got tickets to the Eagle. I hope Oli’s and Clive’s fake IDs work. I’ve got a £10 note",
-      "published": "Thu, 31 Dec 2026 13:38",
-      "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F31%2Ffootball-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
-      "sentiment": -0.5,
-      "injury_alert": true,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-      "summary_vi": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots on It’s New Year’s Eve – definitely a day that meant more to me 30 years ago. Back then, 1996 and we’ve got tickets to the Eagle. I hope Oli’s and Clive’s fake IDs work. I’ve got a £10 note"
     },
     {
       "outlet": "The Guardian Football",
@@ -1303,23 +1339,22 @@
       "summary_vi": "Forward breaks deadlock in 2-0 win over Sunderland Pochettino insists wins will not alter transfer policy Bruno Fernandes said that Marcus Rashford always plays with joy after the forward scored the early opener in Manchester United’s 2-0 win against Sunderland on Wednesday at Old Trafford that lifted Mauricio Pochetti"
     },
     {
-      "outlet": "The Guardian Football",
-      "tier": "Tier 1 • Phân tích chiến thuật",
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
-      "summary": "Two years ago to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they will end 2026 bottom of the Premier League. Ten days – and two league matches – after the axing of Gary O’N",
-      "published": "Wed, 30 Dec 2026 22:23",
-      "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2026%2Fdec%2F30%2Fipswich-chelsea-premier-league-match-report",
-      "sentiment": 0.33,
-      "injury_alert": false,
+      "title": "Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso",
+      "summary": "Xabi Alonso has described Wesley Fofana's apology as an \"important step\" in his Chelsea career and ruled out a January departure.",
+      "published": "2027-01-01 13:00",
+      "url": "https://www.espn.com/soccer/story/_/id/50937581/wesley-fofana-xabi-alonso-chelsea-apology",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50937581%2Fwesley-fofana-xabi-alonso-chelsea-apology",
+      "sentiment": -0.5,
+      "injury_alert": true,
       "teams": [
-        "Arsenal",
         "Chelsea",
-        "Ipswich Town"
+        "Bayer Leverkusen"
       ],
-      "title_vi": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
-      "summary_vi": "Two years ago to the day, Ipswich had celebrated their sole home league win of a doomed campaign when beating Chelsea. To be in a similar struggle is disheartening. Still under Sone Aluko’s caretaker charge, they will end 2026 bottom of the Premier League. Ten days – and two league matches – after the axing of Gary O’N"
+      "title_vi": "Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso",
+      "summary_vi": "Xabi Alonso has described Wesley Fofana's apology as an \"important step\" in his Chelsea career and ruled out a January departure."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1497,40 +1532,6 @@
       ],
       "title_vi": "Why Ogden can't rule out Rashford leaving Man Utd in January",
       "summary_vi": "Mark Ogden explains why Marcus Rashford's return to form doesn't guarantee the forward will stay at Manchester United beyond the January transfer window."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Daniel Farke signs new contract at high-flying Leeds United",
-      "summary": "Leeds United manager Daniel Farke has signed a new contract until the summer of 2029.",
-      "published": "2026-12-31 14:11",
-      "url": "https://www.espn.com/soccer/story/_/id/50929049/daniel-farke-new-contract-leeds-united",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50929049%2Fdaniel-farke-new-contract-leeds-united",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Leeds United"
-      ],
-      "title_vi": "Daniel Farke signs new contract at high-flying Leeds United",
-      "summary_vi": "Leeds United manager Daniel Farke has signed a new contract until the summer of 2029."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
-      "summary": "Kobbie Mainoo has been praised as \"one of the best\" midfielders in the world by Manchester United head coach Mauricio Pochettino.",
-      "published": "2026-12-31 14:06",
-      "url": "https://www.espn.com/soccer/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50929013%2Fkobbie-mainoo-man-united-mauricio-pochettino",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd"
-      ],
-      "title_vi": "Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
-      "summary_vi": "Kobbie Mainoo has been praised as \"one of the best\" midfielders in the world by Manchester United head coach Mauricio Pochettino."
     }
   ]
 }
