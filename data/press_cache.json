@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-01T17:07:45Z",
-  "updated_at_local": "01/01/2027 17:07:45",
+  "updated_at_utc": "2027-01-01T17:56:55Z",
+  "updated_at_local": "01/01/2027 17:56:55",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -890,17 +890,18 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "West Ham beat Bristol City; Burnley vs Sheffield United to come LIVE!",
+      "title": "Hull latest: Tigers interested in Liverpool's Elliott",
       "summary": "",
-      "published": "Fri, 01 Jan 2027 12:00",
-      "url": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/live/560787",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fbristol-city-vs-west-ham-united%2Flive%2F560787",
+      "published": "Fri, 01 Jan 2027 17:35",
+      "url": "https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13548674%2Fhull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "West Ham"
+        "Hull City",
+        "Liverpool"
       ],
-      "title_vi": "West Ham beat Bristol City; Burnley vs Sheffield United to come LIVE!",
+      "title_vi": "Hull latest: Tigers interested in Liverpool's Elliott",
       "summary_vi": ""
     },
     {
@@ -941,146 +942,26 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "FNF Prediction: A slow burner but Leeds to go marching on?",
-      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League .",
-      "published": "Fri, 01 Jan 2027 15:00",
-      "url": "https://www.skysports.com/football/news/12040/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13629103%2Fpremier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
+      "title": "Ramsey's Bristol City bow ruined by late West Ham winner",
+      "summary": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kante's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate.",
+      "published": "Fri, 01 Jan 2027 17:00",
+      "url": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/report/560787",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fbristol-city-vs-west-ham-united%2Freport%2F560787",
       "sentiment": 0.5,
       "injury_alert": false,
       "teams": [
-        "Leeds United"
+        "West Ham"
       ],
-      "title_vi": "FNF Prediction: A slow burner but Leeds to go marching on?",
-      "summary_vi": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League ."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
-      "summary": "Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel.",
-      "published": "Thu, 31 Dec 2026 16:14",
-      "url": "https://www.skysports.com/football/news/12040/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628940%2Fjj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Real Madrid"
-      ],
-      "title_vi": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
-      "summary_vi": "Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "'It's all kicking off!' Millwall and Wolves in FIERY clash after final whistle",
-      "summary": "Wolves and Millwall players get into an altercation after their Championship match.",
-      "published": "Fri, 01 Jan 2027 14:29",
-      "url": "https://www.skysports.com/watch/video/13629089/wolves-pile-in-on-millwall-post-2-0-victory-its-all-kicking-off",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13629089%2Fwolves-pile-in-on-millwall-post-2-0-victory-its-all-kicking-off",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Wolves"
-      ],
-      "title_vi": "'It's all kicking off!' Millwall and Wolves in FIERY clash after final whistle",
-      "summary_vi": "Wolves and Millwall players get into an altercation after their Championship match."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Servais double steers Millwall past Wolves",
-      "summary": "Mathis Servais scored both goals as Millwall made it three wins in a row in the Sky Bet Championship by beating a spluttering Wolves 2-0 at The Den.",
-      "published": "Fri, 01 Jan 2027 14:20",
-      "url": "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/report/560791",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fmillwall-vs-wolverhampton-wanderers%2Freport%2F560791",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Wolves"
-      ],
-      "title_vi": "Servais double steers Millwall past Wolves",
-      "summary_vi": "Mathis Servais scored both goals as Millwall made it three wins in a row in the Sky Bet Championship by beating a spluttering Wolves 2-0 at The Den."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Servais double leads Millwall to a comfortable victory over Wolves",
-      "summary": "Highlights of the Sky Bet Championship match between Millwall and Wolves.",
-      "published": "Fri, 01 Jan 2027 14:20",
-      "url": "https://www.skysports.com/watch/video/13629088/millwall-2-0-wolves-8211-championship-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13629088%2Fmillwall-2-0-wolves-8211-championship-highlights",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Wolves"
-      ],
-      "title_vi": "Servais double leads Millwall to a comfortable victory over Wolves",
-      "summary_vi": "Highlights of the Sky Bet Championship match between Millwall and Wolves."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Everton latest: Offer made for Espanyol striker",
-      "summary": "",
-      "published": "Thu, 31 Dec 2026 17:00",
-      "url": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13279303%2Feverton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Everton"
-      ],
-      "title_vi": "Everton latest: Offer made for Espanyol striker",
-      "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Farke signs new Leeds contract",
-      "summary": "Leeds manager Daniel Farke has signed a new deal with the club until the summer of 2029.",
-      "published": "Thu, 31 Dec 2026 14:00",
-      "url": "https://www.skysports.com/football/news/12040/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13628918%2Fdaniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Leeds United"
-      ],
-      "title_vi": "Farke signs new Leeds contract",
-      "summary_vi": "Leeds manager Daniel Farke has signed a new deal with the club until the summer of 2029."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Servais doubles Millwall's lead with his second in under 10 minutes!",
-      "summary": "Mathis Servais makes it two for Millwall with an easy penalty in the Championship game against Wolves.",
-      "published": "Fri, 01 Jan 2027 12:56",
-      "url": "https://www.skysports.com/watch/video/13629077/servais-doubles-millwalls-advantage-with-easy-penalty",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13629077%2Fservais-doubles-millwalls-advantage-with-easy-penalty",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Wolves"
-      ],
-      "title_vi": "Servais doubles Millwall's lead with his second in under 10 minutes!",
-      "summary_vi": "Mathis Servais makes it two for Millwall with an easy penalty in the Championship game against Wolves."
+      "title_vi": "Ramsey's Bristol City bow ruined by late West Ham winner",
+      "summary_vi": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kante's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate."
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
-      "summary": "⚽ All the latest news and updates on busy day of games ⚽ Today’s fixtures | Tables | And you can email Michael January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to p",
-      "published": "Fri, 01 Jan 2027 16:54",
+      "summary": "⚽ All the latest news and updates on busy day of games ⚽ Today’s fixtures | Tables | And you can email Luke January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play",
+      "published": "Fri, 01 Jan 2027 17:45",
       "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2027%2Fjan%2F01%2Ftransfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
       "sentiment": 0.0,
@@ -1089,7 +970,7 @@
         "West Ham"
       ],
       "title_vi": "Bristol City 1-2 West Ham, Middlesbrough 7-1 Preston, Gabriel ‘fulfilling dream’: football news – live",
-      "summary_vi": "⚽ All the latest news and updates on busy day of games ⚽ Today’s fixtures | Tables | And you can email Michael January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to p"
+      "summary_vi": "⚽ All the latest news and updates on busy day of games ⚽ Today’s fixtures | Tables | And you can email Luke January is an expensive time to buy , unless you’re shopping at Debenhams, and these 10 players won’t come cheap: Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play"
     },
     {
       "outlet": "The Guardian Football",
@@ -1182,21 +1063,21 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
-      "summary": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing out of human society are all on the early agenda, as is the return of the transfer window, here to li",
-      "published": "Fri, 01 Jan 2027 00:00",
-      "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2027%2Fjan%2F01%2Ffootball-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
-      "sentiment": 0.6,
+      "title": "Premier League team news: predicted lineups for the weekend action",
+      "summary": "It’s top versus bottom as Arsenal host Ipswich while Manchester United bid for a third straight win at Brighton Saturday 12.30pm TNT Sports 1 Venue Amex Stadium Continue reading...",
+      "published": "Fri, 01 Jan 2027 17:06",
+      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-team-news-predicted-lineups-for-the-weekend-action",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2F2027%2Fjan%2F01%2Fpremier-league-team-news-predicted-lineups-for-the-weekend-action",
+      "sentiment": 1.0,
       "injury_alert": false,
       "teams": [
-        "Man Utd",
-        "Nott'm Forest",
-        "Sunderland",
-        "Bayern Munich"
+        "Arsenal",
+        "Brighton",
+        "Ipswich Town",
+        "Man Utd"
       ],
-      "title_vi": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
-      "summary_vi": "Today’s rumours will take a cup o’ kindness yet Transfer window: all the deals from Europe’s top five leagues Goodbye 2026, hello 2027 – and what a year it’s shaping up to be. Snow storms, mog battles and the hollowing out of human society are all on the early agenda, as is the return of the transfer window, here to li"
+      "title_vi": "Premier League team news: predicted lineups for the weekend action",
+      "summary_vi": "It’s top versus bottom as Arsenal host Ipswich while Manchester United bid for a third straight win at Brighton Saturday 12.30pm TNT Sports 1 Venue Amex Stadium Continue reading..."
     },
     {
       "outlet": "The Guardian Football",
@@ -1527,6 +1408,130 @@
       ],
       "title_vi": "Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
       "summary_vi": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 awards."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
+      "summary": "JJ Gabriel caused a storm earlier this season when he requested to leave Manchester United. Now he is at Real Madrid. What makes him so highly rated?",
+      "published": "2027-01-01 10:26",
+      "url": "https://www.espn.com/soccer/story/_/id/49970964/real-madrid-manchester-united-jj-gabriel",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F49970964%2Freal-madrid-manchester-united-jj-gabriel",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Real Madrid"
+      ],
+      "title_vi": "Why Real Madrid wanted Man United's 16-year-old wonderkid JJ Gabriel",
+      "summary_vi": "JJ Gabriel caused a storm earlier this season when he requested to leave Manchester United. Now he is at Real Madrid. What makes him so highly rated?"
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
+      "summary": "Benfica striker Vangelis Pavlidis is being monitored by Barcelona, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
+      "published": "2027-01-01 08:38",
+      "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50936180%2Ftransfer-rumors-news-barcelona-manchester-united-pavlidis",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd",
+        "Tottenham",
+        "Barcelona",
+        "Benfica"
+      ],
+      "title_vi": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
+      "summary_vi": "Benfica striker Vangelis Pavlidis is being monitored by Barcelona, Manchester United and Tottenham Hotspur. Transfer Talk has the latest."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
+      "summary": "Hull City head coach Sergej Jakirovic has said \"I don't really know\" where striker Robinio Vaz is after not seeing him for 12 days.",
+      "published": "2027-01-01 17:30",
+      "url": "https://www.espn.com/soccer/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50936181%2Fhull-city-robinio-vaz-sergej-jakirovic",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Hull City"
+      ],
+      "title_vi": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
+      "summary_vi": "Hull City head coach Sergej Jakirovic has said \"I don't really know\" where striker Robinio Vaz is after not seeing him for 12 days."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Man United 'don't deserve' lowly league position - Brighton boss",
+      "summary": "Brighton boss Fabian Hurzeler insists Manchester United's position in the Premier League is deceptive as the fallen giants battle for survival.",
+      "published": "2027-01-01 11:24",
+      "url": "https://www.espn.com/soccer/story/_/id/50929132/hurzeler-man-united-brighton",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50929132%2Fhurzeler-man-united-brighton",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Brighton",
+        "Man Utd"
+      ],
+      "title_vi": "Man United 'don't deserve' lowly league position - Brighton boss",
+      "summary_vi": "Brighton boss Fabian Hurzeler insists Manchester United's position in the Premier League is deceptive as the fallen giants battle for survival."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Transfer rumors, news: Chelsea eye move for Oxford United's Mo Missanga",
+      "summary": "Could Chelsea end up signing Oxford United winger Mo Missanga? Transfer Talk has the latest.",
+      "published": "2026-12-31 23:32",
+      "url": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50927856%2Ftransfer-rumors-news-manchester-united-vlahovic-besiktas",
+      "sentiment": 0.0,
+      "injury_alert": true,
+      "teams": [
+        "Chelsea"
+      ],
+      "title_vi": "Transfer rumors, news: Chelsea eye move for Oxford United's Mo Missanga",
+      "summary_vi": "Could Chelsea end up signing Oxford United winger Mo Missanga? Transfer Talk has the latest."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Everton hope to have new owners in place before 2027/28 season - reports",
+      "summary": "Everton hope to have new owners before next season as current incumbent The Friedkin Group has been encouraged by the quality and interest of prospective candidates.",
+      "published": "2026-12-31 22:07",
+      "url": "https://www.espn.com/soccer/story/_/id/50931535/everton-premier-league-ownership-takeover",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50931535%2Feverton-premier-league-ownership-takeover",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Everton"
+      ],
+      "title_vi": "Everton hope to have new owners in place before 2027/28 season - reports",
+      "summary_vi": "Everton hope to have new owners before next season as current incumbent The Friedkin Group has been encouraged by the quality and interest of prospective candidates."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Why Ogden can't rule out Rashford leaving Man Utd in January",
+      "summary": "Mark Ogden explains why Marcus Rashford's return to form doesn't guarantee the forward will stay at Manchester United beyond the January transfer window.",
+      "published": "2026-12-31 17:32",
+      "url": "https://www.espn.com/video/clip/_/id/50930577/why-ogden-rule-rashford-leaving-man-utd-january",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fvideo%2Fclip%2F_%2Fid%2F50930577%2Fwhy-ogden-rule-rashford-leaving-man-utd-january",
+      "sentiment": 0.33,
+      "injury_alert": false,
+      "teams": [
+        "Man Utd"
+      ],
+      "title_vi": "Why Ogden can't rule out Rashford leaving Man Utd in January",
+      "summary_vi": "Mark Ogden explains why Marcus Rashford's return to form doesn't guarantee the forward will stay at Manchester United beyond the January transfer window."
     }
   ]
 }
