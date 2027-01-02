@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-02T11:26:21Z",
-  "updated_at_local": "02/01/2027 11:26:21",
+  "updated_at_utc": "2027-01-02T11:57:06Z",
+  "updated_at_local": "02/01/2027 11:57:06",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -195,9 +195,9 @@
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
-      "title": "Benitez appointed new Ipswich boss",
+      "title": "Benitez appointed as Ipswich boss",
       "summary": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
-      "published": "Sat, 02 Jan 2027 11:19",
+      "published": "Sat, 02 Jan 2027 11:50",
       "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc9m22yp3gm28o%3Fat_medium%3DRSS%26at_campaign%3Drss",
       "sentiment": 0.0,
@@ -205,7 +205,7 @@
       "teams": [
         "Ipswich Town"
       ],
-      "title_vi": "Benitez appointed new Ipswich boss",
+      "title_vi": "Benitez appointed as Ipswich boss",
       "summary_vi": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029."
     },
     {
@@ -854,8 +854,8 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Ipswich appoint Benitez as head coach",
-      "summary": "Ipswich have appointed Rafa Benitez as their new head coach.",
+      "title": "Ipswich appoint Benitez as manager",
+      "summary": "Ipswich have appointed Rafa Benitez as their new manager.",
       "published": "Sat, 02 Jan 2027 11:00",
       "url": "https://www.skysports.com/football/news/12040/13626924/rafa-benitez-appointed-ipswich-head-coach-on-contract-until-2029-following-gary-oneil-sacking",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13626924%2Frafa-benitez-appointed-ipswich-head-coach-on-contract-until-2029-following-gary-oneil-sacking",
@@ -864,8 +864,26 @@
       "teams": [
         "Ipswich Town"
       ],
-      "title_vi": "Ipswich appoint Benitez as head coach",
-      "summary_vi": "Ipswich have appointed Rafa Benitez as their new head coach."
+      "title_vi": "Ipswich appoint Benitez as manager",
+      "summary_vi": "Ipswich have appointed Rafa Benitez as their new manager."
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Man Utd latest: Pochettino without 10 first-team players for Brighton game",
+      "summary": "",
+      "published": "Sat, 02 Jan 2027 11:30",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13025492%2Fman-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Brighton",
+        "Man Utd"
+      ],
+      "title_vi": "Man Utd latest: Pochettino without 10 first-team players for Brighton game",
+      "summary_vi": ""
     },
     {
       "outlet": "Sky Sports Football",
@@ -907,7 +925,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Ipswich appoint Rafa Benitez as manager",
+      "title": "Ipswich latest: 'An honour' - Benitez on his shock Town appointment",
       "summary": "",
       "published": "Fri, 01 Jan 2027 14:27",
       "url": "https://www.skysports.com/football/live-blog/12040/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
@@ -917,8 +935,27 @@
       "teams": [
         "Ipswich Town"
       ],
-      "title_vi": "Ipswich appoint Rafa Benitez as manager",
+      "title_vi": "Ipswich latest: 'An honour' - Benitez on his shock Town appointment",
       "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "'What? Is this a joke?!' - O'Hara's HILARIOUS live reaction to Benitez's appointment",
+      "summary": "The moment Jamie O'Hara, Alan Pardew and Clinton Morrison found out that former Liverpool and Everton boss Rafa Benitez had been appointed the new Ipswich manager.",
+      "published": "Sat, 02 Jan 2027 11:15",
+      "url": "https://www.skysports.com/watch/video/13629329/rafael-benitez-jamie-ohara-left-stunned-at-ipswich-announcement-of-new-manager",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13629329%2Frafael-benitez-jamie-ohara-left-stunned-at-ipswich-announcement-of-new-manager",
+      "sentiment": -0.5,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Ipswich Town",
+        "Liverpool"
+      ],
+      "title_vi": "'What? Is this a joke?!' - O'Hara's HILARIOUS live reaction to Benitez's appointment",
+      "summary_vi": "The moment Jamie O'Hara, Alan Pardew and Clinton Morrison found out that former Liverpool and Everton boss Rafa Benitez had been appointed the new Ipswich manager."
     },
     {
       "outlet": "Sky Sports Football",
@@ -1032,38 +1069,38 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Brighton v Manchester United: Premier League – live",
-      "summary": "⚽ Premier League updates from the 12.30pm GMT kick-off ⚽ Live scores | Table | Follow us on Instagram | Mail Barry For Manchester United, Leny Yoro and Carlos Baleba remain sidelined with hamstring injuries, while Mason Mount is expected to miss “a few weeks” with an ankle injury. Benjamin Sesko, Matthijs De Ligt, Math",
-      "published": "Sat, 02 Jan 2027 11:00",
-      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2027%2Fjan%2F02%2Fbrighton-v-manchester-united-premier-league-live-score-updates",
-      "sentiment": -0.67,
-      "injury_alert": true,
+      "title": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
+      "summary": "⚽ Seven Premier League games in store, 12.30pm GMT start ⚽ Today’s games | Latest tables | Top scorers | Mail Dominic So if Declan Rice is a thermostat … what other Premier League footballers can we equate to household devices? Is Virgil van Dijk a dishwasher because of his ability to clean everything up and make other",
+      "published": "Sat, 02 Jan 2027 11:40",
+      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2027%2Fjan%2F02%2Fbrighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+      "sentiment": 0.2,
+      "injury_alert": false,
       "teams": [
-        "Brighton",
-        "Man Utd",
-        "Sunderland"
+        "Ipswich Town",
+        "Liverpool",
+        "Man Utd"
       ],
-      "title_vi": "Brighton v Manchester United: Premier League – live",
-      "summary_vi": "⚽ Premier League updates from the 12.30pm GMT kick-off ⚽ Live scores | Table | Follow us on Instagram | Mail Barry For Manchester United, Leny Yoro and Carlos Baleba remain sidelined with hamstring injuries, while Mason Mount is expected to miss “a few weeks” with an ankle injury. Benjamin Sesko, Matthijs De Ligt, Math"
+      "title_vi": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
+      "summary_vi": "⚽ Seven Premier League games in store, 12.30pm GMT start ⚽ Today’s games | Latest tables | Top scorers | Mail Dominic So if Declan Rice is a thermostat … what other Premier League footballers can we equate to household devices? Is Virgil van Dijk a dishwasher because of his ability to clean everything up and make other"
     },
     {
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Fleetwood say Neal sacked for ‘discriminatory behaviour’; Calvert-Lewin on death threats – matchday live",
-      "summary": "⚽ Seven Premier League games in store, 12.30pm GMT start ⚽ Today’s games | Latest tables | Top scorers | Mail Dominic So if Declan Rice is a thermostat … what other Premier League footballers can we equate to household devices? Is Virgil van Dijk a dishwasher because of his ability to clean everything up and make other",
-      "published": "Sat, 02 Jan 2027 11:14",
-      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2027%2Fjan%2F02%2Fbrighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
+      "title": "Brighton v Manchester United: Premier League – live",
+      "summary": "⚽ Premier League updates from the 12.30pm GMT kick-off ⚽ Live scores | Table | Follow us on Instagram | Mail Barry Referee: Paul Tierney Assistants: Richard West and Scott Ledger Fourth official: Josh Smith VAR: Andrew Kitchen Assistant VAR: Blake Antrobus Continue reading...",
+      "published": "Sat, 02 Jan 2027 11:45",
+      "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2027%2Fjan%2F02%2Fbrighton-v-manchester-united-premier-league-live-score-updates",
       "sentiment": 0.0,
       "injury_alert": false,
       "teams": [
-        "Liverpool",
+        "Brighton",
         "Man Utd"
       ],
-      "title_vi": "Fleetwood say Neal sacked for ‘discriminatory behaviour’; Calvert-Lewin on death threats – matchday live",
-      "summary_vi": "⚽ Seven Premier League games in store, 12.30pm GMT start ⚽ Today’s games | Latest tables | Top scorers | Mail Dominic So if Declan Rice is a thermostat … what other Premier League footballers can we equate to household devices? Is Virgil van Dijk a dishwasher because of his ability to clean everything up and make other"
+      "title_vi": "Brighton v Manchester United: Premier League – live",
+      "summary_vi": "⚽ Premier League updates from the 12.30pm GMT kick-off ⚽ Live scores | Table | Follow us on Instagram | Mail Barry Referee: Paul Tierney Assistants: Richard West and Scott Ledger Fourth official: Josh Smith VAR: Andrew Kitchen Assistant VAR: Blake Antrobus Continue reading..."
     },
     {
       "outlet": "The Guardian Football",
@@ -1345,6 +1382,25 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
+      "title": "Transfer rumors, news: Yildiz ready to snub Arsenal for PSG",
+      "summary": "Arsenal's hunt for a left winger has taken a blow as Juventus' Kenan Yildiz prefers to join PSG. Transfer Talk has the latest.",
+      "published": "2027-01-02 11:35",
+      "url": "https://www.espn.com/soccer/story/_/id/50943979/transfer-rumors-news-kenan-yildiz-arsenal-psg",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50943979%2Ftransfer-rumors-news-kenan-yildiz-arsenal-psg",
+      "sentiment": 0.33,
+      "injury_alert": false,
+      "teams": [
+        "Arsenal",
+        "PSG",
+        "Juventus"
+      ],
+      "title_vi": "Transfer rumors, news: Yildiz ready to snub Arsenal for PSG",
+      "summary_vi": "Arsenal's hunt for a left winger has taken a blow as Juventus' Kenan Yildiz prefers to join PSG. Transfer Talk has the latest."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
       "title": "Ipswich Town appoint Rafael Benitez as new manager",
       "summary": "Ipswich Town have announced the shock appointment of Rafael Benitez as their new manager.",
       "published": "2027-01-02 11:23",
@@ -1357,6 +1413,24 @@
       ],
       "title_vi": "Ipswich Town appoint Rafael Benitez as new manager",
       "summary_vi": "Ipswich Town have announced the shock appointment of Rafael Benitez as their new manager."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Premier League live updates: Man United take on Brighton",
+      "summary": "Manchester United look to make it three consecutive league wins under Mauricio Pochettino as the first Premier League weekend of 2027 continues.",
+      "published": "2027-01-02 11:54",
+      "url": "https://www.espn.com/soccer/story/_/id/50931841/premier-league-live-updates-manchester-united-arsenal",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50931841%2Fpremier-league-live-updates-manchester-united-arsenal",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Brighton",
+        "Man Utd"
+      ],
+      "title_vi": "Premier League live updates: Man United take on Brighton",
+      "summary_vi": "Manchester United look to make it three consecutive league wins under Mauricio Pochettino as the first Premier League weekend of 2027 continues."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1465,77 +1539,6 @@
       ],
       "title_vi": "Iraola rules Van Dijk out of Liverpool's clash with Coventry",
       "summary_vi": "Liverpool manager Andoni Iraola confirms that club captain Virgil van Dijk will miss their upcoming match against Coventry."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso",
-      "summary": "Xabi Alonso has described Wesley Fofana's apology as an \"important step\" in his Chelsea career and ruled out a January departure.",
-      "published": "2027-01-01 13:00",
-      "url": "https://www.espn.com/soccer/story/_/id/50937581/wesley-fofana-xabi-alonso-chelsea-apology",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50937581%2Fwesley-fofana-xabi-alonso-chelsea-apology",
-      "sentiment": -0.5,
-      "injury_alert": true,
-      "teams": [
-        "Chelsea",
-        "Bayer Leverkusen"
-      ],
-      "title_vi": "Wesley Fofana apology 'important,' Chelsea exit ruled out - Xabi Alonso",
-      "summary_vi": "Xabi Alonso has described Wesley Fofana's apology as an \"important step\" in his Chelsea career and ruled out a January departure."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?",
-      "summary": "Ezenwata, November's Premier League 2 Player of the Month, enjoyed a bright debut, but will face plenty of obstacles ahead of him if he is to realise his potential.",
-      "published": "2027-01-01 10:24",
-      "url": "https://www.espn.com/espn/story/_/id/50936486/chelsea-chizaram-ezenwata-nigeria-premier-league-wonderkids",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fespn%2Fstory%2F_%2Fid%2F50936486%2Fchelsea-chizaram-ezenwata-nigeria-premier-league-wonderkids",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Chelsea",
-        "Crystal Palace"
-      ],
-      "title_vi": "Where will Chelsea's Chizaram Ezenwata fall amongst Nigeria's Premier League wonderkids?",
-      "summary_vi": "Ezenwata, November's Premier League 2 Player of the Month, enjoyed a bright debut, but will face plenty of obstacles ahead of him if he is to realise his potential."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Does Mikel Arteta trust young Arsenal players? Lewis-Skelly case offers clues",
-      "summary": "In seven years as Arsenal manager, Mikel Arteta has handed Premier League debuts to just five players aged 21 or under. Should he have more faith in youth?",
-      "published": "2027-01-01 09:23",
-      "url": "https://www.espn.com/soccer/story/_/id/50809611/arsenal-mikel-arteta-myles-lewis-skelly",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50809611%2Farsenal-mikel-arteta-myles-lewis-skelly",
-      "sentiment": -0.5,
-      "injury_alert": false,
-      "teams": [
-        "Arsenal"
-      ],
-      "title_vi": "Does Mikel Arteta trust young Arsenal players? Lewis-Skelly case offers clues",
-      "summary_vi": "In seven years as Arsenal manager, Mikel Arteta has handed Premier League debuts to just five players aged 21 or under. Should he have more faith in youth?"
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
-      "summary": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 awards.",
-      "published": "2027-01-01 08:39",
-      "url": "https://www.espn.com/soccer/story/_/id/50750936/fifa-puskas-marta-award-goal-season-contenders-2027",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50750936%2Ffifa-puskas-marta-award-goal-season-contenders-2027",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Real Madrid",
-        "Napoli"
-      ],
-      "title_vi": "Early 2027 FIFA Puskás, Marta award contenders? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
-      "summary_vi": "We're still waiting for last season's FIFA goal of the year nominees. So instead, here are some amazing goals that could be up for the 2027 awards."
     }
   ]
 }
