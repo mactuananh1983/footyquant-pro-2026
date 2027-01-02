@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-02T00:36:29Z",
-  "updated_at_local": "02/01/2027 00:36:29",
+  "updated_at_utc": "2027-01-02T01:46:25Z",
+  "updated_at_local": "02/01/2027 01:46:25",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,42 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Casillas: 'Tôi không may gặp Barca hay nhất lịch sử'",
+      "summary": "Cựu thủ thành Iker Casillas vẫn không thấy Jose Mourinho hợp với Real Madrid hiện tại, tiết lộ về thần đồng hay hơn Lamine Yamal và thừa nhận ghen tị khi thấy Barca liên tục đưa cầu thủ trẻ lên đội một.",
+      "published": "Sat, 02 Jan 2027 07:40",
+      "url": "https://vnexpress.net/casillas-toi-khong-may-gap-barca-hay-nhat-lich-su-5162731.html",
+      "translate_url": "https://vnexpress.net/casillas-toi-khong-may-gap-barca-hay-nhat-lich-su-5162731.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Real Madrid",
+        "Barcelona",
+        "Fenerbahce"
+      ],
+      "title_vi": "Casillas: 'Tôi không may gặp Barca hay nhất lịch sử'",
+      "summary_vi": "Cựu thủ thành Iker Casillas vẫn không thấy Jose Mourinho hợp với Real Madrid hiện tại, tiết lộ về thần đồng hay hơn Lamine Yamal và thừa nhận ghen tị khi thấy Barca liên tục đưa cầu thủ trẻ lên đội một."
+    },
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "Hậu vệ Barca nổi giận dù được báo chí ca ngợi",
+      "summary": "Một bài viết ca ngợi sự hồi sinh của Jules Kounde ở Barca lại khiến chính hậu vệ người Pháp lên mạng xã hội chất vấn tác giả, đồng thời đòi làm rõ những nguồn tin không ai biết tên.",
+      "published": "Sat, 02 Jan 2027 07:28",
+      "url": "https://vnexpress.net/hau-ve-barca-noi-gian-du-duoc-bao-chi-ca-ngoi-5162733.html",
+      "translate_url": "https://vnexpress.net/hau-ve-barca-noi-gian-du-duoc-bao-chi-ca-ngoi-5162733.html",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Barcelona"
+      ],
+      "title_vi": "Hậu vệ Barca nổi giận dù được báo chí ca ngợi",
+      "summary_vi": "Một bài viết ca ngợi sự hồi sinh của Jules Kounde ở Barca lại khiến chính hậu vệ người Pháp lên mạng xã hội chất vấn tác giả, đồng thời đòi làm rõ những nguồn tin không ai biết tên."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -189,42 +225,6 @@
       ],
       "title_vi": "Pochettino tin đã đặt nền móng cho sự hồi sinh của Man Utd",
       "summary_vi": "HLV Mauricio Pochettino tin đã từng bước khôi phục niềm tin và sự gắn kết ở Man Utd, sau khoảng một tháng rưỡi dẫn dắt đội bóng."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Liverpool đè bẹp Aston Villa dù bị dẫn hai bàn",
-      "summary": "Liverpool ghi liền năm bàn sau khi bị dẫn 0-2, trong cuộc đối đầu với Aston Villa ở vòng 18 Ngoại hạng Anh.",
-      "published": "Thu, 31 Dec 2026 05:24",
-      "url": "https://vnexpress.net/liverpool-de-bep-aston-villa-du-bi-dan-hai-ban-5162056.html",
-      "translate_url": "https://vnexpress.net/liverpool-de-bep-aston-villa-du-bi-dan-hai-ban-5162056.html",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Aston Villa",
-        "Liverpool"
-      ],
-      "title_vi": "Liverpool đè bẹp Aston Villa dù bị dẫn hai bàn",
-      "summary_vi": "Liverpool ghi liền năm bàn sau khi bị dẫn 0-2, trong cuộc đối đầu với Aston Villa ở vòng 18 Ngoại hạng Anh."
-    },
-    {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Rashford giúp Man Utd thắng hai trận liên tiếp Ngoại hạng Anh",
-      "summary": "Tiền đạo Marcus Rashford ghi bàn và kiến tạo trong trận thắng Sunderland 2-0 ở vòng 18 Ngoại hạng Anh tối 30/12, giúp Man Utd vươn lên thứ 15.",
-      "published": "Thu, 31 Dec 2026 05:24",
-      "url": "https://vnexpress.net/rashford-giup-man-utd-thang-hai-tran-lien-tiep-ngoai-hang-anh-5162057.html",
-      "translate_url": "https://vnexpress.net/rashford-giup-man-utd-thang-hai-tran-lien-tiep-ngoai-hang-anh-5162057.html",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Man Utd",
-        "Sunderland"
-      ],
-      "title_vi": "Rashford giúp Man Utd thắng hai trận liên tiếp Ngoại hạng Anh",
-      "summary_vi": "Tiền đạo Marcus Rashford ghi bàn và kiến tạo trong trận thắng Sunderland 2-0 ở vòng 18 Ngoại hạng Anh tối 30/12, giúp Man Utd vươn lên thứ 15."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
