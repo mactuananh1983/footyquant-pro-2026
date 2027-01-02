@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-02T10:04:40Z",
-  "updated_at_local": "02/01/2027 10:04:40",
+  "updated_at_utc": "2027-01-02T10:58:10Z",
+  "updated_at_local": "02/01/2027 10:58:10",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -241,7 +241,7 @@
       "teams": [
         "Arsenal"
       ],
-      "title_vi": "Arteta: Người chủ chốt Rice là 'máy điều nhiệt' của Arsenal",
+      "title_vi": "Arteta: Chủ chốt Rice là 'máy điều nhiệt' của Arsenal",
       "summary_vi": "HLV Mikel Arteta của Arsenal cho rằng tiền vệ Declan Rice là “người điều hòa nhiệt độ” cho đội bóng."
     },
     {
@@ -853,7 +853,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Aston Villa latest: Chelsea feel onus on Villa to sort Garnacho future amid Roma interest",
+      "title": "Everton latest: O'Hara fears 'no encouraging signs' for Toffees",
+      "summary": "",
+      "published": "Fri, 01 Jan 2027 22:20",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13279303%2Feverton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Everton"
+      ],
+      "title_vi": "Mới nhất của Everton: O'Hara lo ngại 'không có dấu hiệu đáng khích lệ' cho Toffees",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Villa latest: Chelsea feel onus on Villa to sort Garnacho future amid Roma interest",
       "summary": "",
       "published": "Fri, 01 Jan 2027 22:00",
       "url": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
@@ -865,7 +882,25 @@
         "Chelsea",
         "AS Roma"
       ],
-      "title_vi": "Mới nhất của Aston Villa: Chelsea cảm thấy có trách nhiệm với Villa để sắp xếp tương lai của Garnacho trong bối cảnh Roma quan tâm",
+      "title_vi": "Villa mới nhất: Chelsea cảm thấy có trách nhiệm với Villa để sắp xếp tương lai của Garnacho trong bối cảnh Roma quan tâm",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Ipswich latest: Forest bid for Davis rejected",
+      "summary": "",
+      "published": "Fri, 01 Jan 2027 14:27",
+      "url": "https://www.skysports.com/football/live-blog/12040/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13279317%2Fipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Ipswich Town",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Mới nhất của Ipswich: Giá thầu rừng cho Davis bị từ chối",
       "summary_vi": ""
     },
     {
@@ -890,7 +925,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Calvert-Lewin: Scoring against Everton was about more than football",
+      "title": "Calvert-Lewin: My family received death threats after Everton exit",
       "summary": "Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
       "published": "Fri, 01 Jan 2027 22:17",
       "url": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
@@ -901,7 +936,7 @@
         "Everton",
         "Leeds United"
       ],
-      "title_vi": "Calvert-Lewin: Ghi bàn vào lưới Everton không chỉ là bóng đá",
+      "title_vi": "Calvert-Lewin: Gia đình tôi nhận được lời đe dọa giết sau khi rời Everton",
       "summary_vi": "Tiền đạo của Leeds, Dominic Calvert-Lewin cho biết bàn thắng của anh vào lưới câu lạc bộ cũ Everton \"không chỉ là bóng đá\" sau khi tiết lộ cảm xúc đau đớn khi nhận được những lời đe dọa tử vong sau khi Toffees ra đi."
     },
     {
@@ -991,24 +1026,7 @@
         "Crystal Palace"
       ],
       "title_vi": "Littler đánh bại Cross trong phim kinh dị để thiết lập cuộc đấu với Humphries",
-      "summary_vi": "Luke Littler đã thiết lập một trận đấu bán kết với Luke Humphries tại Giải vô địch phi tiêu thế giới sau khi đánh bại Rob Cross 5-3 trong một bộ phim kinh dị của Alexandra Palace."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Leeds latest: Champions League hopes 'a reality' - but where will Leeds finish?",
-      "summary": "",
-      "published": "Fri, 01 Jan 2027 22:30",
-      "url": "https://www.skysports.com/football/live-blog/12040/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13353569%2Fleeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Leeds United"
-      ],
-      "title_vi": "Mới nhất của Leeds: Hy vọng Champions League 'thành hiện thực' - nhưng Leeds sẽ kết thúc ở đâu?",
-      "summary_vi": ""
+      "summary_vi": "Luke Littler đã thiết lập trận bán kết với Luke Humphries tại Giải vô địch phi tiêu thế giới sau khi đánh bại Rob Cross 5-3 trong một bộ phim kinh dị của Alexandra Palace."
     },
     {
       "outlet": "The Guardian Football",
@@ -1016,7 +1034,7 @@
       "lang": "en",
       "title": "Brighton v Manchester United buildup, Calvert-Lewin on death threats, transfer news – matchday live",
       "summary": "⚽ Seven Premier League games in store, 12.30pm GMT start ⚽ Today’s games | Latest tables | Top scorers | Mail Dominic So if Declan Rice is a thermostat … what other Premier League footballers can we equate to household devices? Is Virgil van Dijk a dishwasher because of his ability to clean everything up and make other",
-      "published": "Sat, 02 Jan 2027 09:54",
+      "published": "Sat, 02 Jan 2027 10:36",
       "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2027%2Fjan%2F02%2Fbrighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
       "sentiment": 0.33,
@@ -1336,7 +1354,7 @@
       "teams": [
         "Arsenal"
       ],
-      "title_vi": "Mikel Arteta: Declan Rice là 'máy điều nhiệt' cho chức vô địch của Arsenal",
+      "title_vi": "Mikel Arteta: Declan Rice là 'người điều hòa' chức vô địch của Arsenal",
       "summary_vi": "Mikel Arteta cho biết Declan Rice là “máy điều nhiệt” của Arsenal khi anh vạch ra vai trò “quan trọng” của tuyển thủ Anh trong nỗ lực giành chức vô địch Premier League liên tiếp của đội bóng."
     },
     {
@@ -1499,7 +1517,7 @@
         "Napoli"
       ],
       "title_vi": "Ứng cử viên cho giải thưởng FIFA Puskás, Marta đầu năm 2027? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
-      "summary_vi": "Chúng tôi vẫn đang chờ đợi những đề cử bàn thắng đẹp nhất năm của FIFA mùa trước. Vì vậy, thay vào đó, đây là một số mục tiêu tuyệt vời có thể xứng đáng cho giải thưởng năm 2027."
+      "summary_vi": "Chúng tôi vẫn đang chờ đợi các đề cử bàn thắng đẹp nhất năm của FIFA mùa trước. Vì vậy, thay vào đó, đây là một số mục tiêu tuyệt vời có thể xứng đáng cho giải thưởng năm 2027."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1518,23 +1536,6 @@
       ],
       "title_vi": "Tại sao Real Madrid muốn có thần đồng 16 tuổi JJ Gabriel của Man United",
       "summary_vi": "JJ Gabriel đã gây bão hồi đầu mùa giải này khi yêu cầu được rời Manchester United. Bây giờ anh ấy đang ở Real Madrid. Điều gì khiến anh được đánh giá cao đến vậy?"
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
-      "summary": "Hull City head coach Sergej Jakirovic has said \"I don't really know\" where striker Robinio Vaz is after not seeing him for 12 days.",
-      "published": "2027-01-01 17:30",
-      "url": "https://www.espn.com/soccer/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50936181%2Fhull-city-robinio-vaz-sergej-jakirovic",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Hull City"
-      ],
-      "title_vi": "Tiền đạo Premier League bất tỉnh, HLV: 'Tôi chưa gặp anh ấy'",
-      "summary_vi": "Huấn luyện viên trưởng của Hull City, Sergej Jakirovic đã nói \"Tôi thực sự không biết\" tiền đạo Robinio Vaz đang ở đâu sau 12 ngày không gặp."
     }
   ]
 }
