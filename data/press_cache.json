@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-02T09:27:48Z",
-  "updated_at_local": "02/01/2027 09:27:48",
+  "updated_at_utc": "2027-01-02T10:04:40Z",
+  "updated_at_local": "02/01/2027 10:04:40",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -295,7 +295,7 @@
         "Everton"
       ],
       "title_vi": "Everton mở cuộc đàm phán với tiền đạo Fernandez của Espanyol",
-      "summary_vi": "Espanyol đã cho phép Everton nói chuyện với tiền đạo Roberto Fernandez về một vụ chuyển nhượng vào tháng Giêng."
+      "summary_vi": "Espanyol đã cho phép Everton nói chuyện với tiền đạo Roberto Fernandez về vụ chuyển nhượng vào tháng Giêng."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -853,6 +853,25 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Aston Villa latest: Chelsea feel onus on Villa to sort Garnacho future amid Roma interest",
+      "summary": "",
+      "published": "Fri, 01 Jan 2027 22:00",
+      "url": "https://www.skysports.com/football/live-blog/12040/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Flive-blog%2F12040%2F13025491%2Faston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Aston Villa",
+        "Chelsea",
+        "AS Roma"
+      ],
+      "title_vi": "Mới nhất của Aston Villa: Chelsea cảm thấy có trách nhiệm với Villa để sắp xếp tương lai của Garnacho trong bối cảnh Roma quan tâm",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
       "summary": "Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
       "published": "Fri, 01 Jan 2027 22:30",
@@ -995,9 +1014,9 @@
       "outlet": "The Guardian Football",
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
-      "title": "Brighton v Manchester United buildup, transfer news and more – matchday live",
+      "title": "Brighton v Manchester United buildup, Calvert-Lewin on death threats, transfer news – matchday live",
       "summary": "⚽ Seven Premier League games in store, 12.30pm GMT start ⚽ Today’s games | Latest tables | Top scorers | Mail Dominic So if Declan Rice is a thermostat … what other Premier League footballers can we equate to household devices? Is Virgil van Dijk a dishwasher because of his ability to clean everything up and make other",
-      "published": "Sat, 02 Jan 2027 09:12",
+      "published": "Sat, 02 Jan 2027 09:54",
       "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2027%2Fjan%2F02%2Fbrighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
       "sentiment": 0.33,
@@ -1007,7 +1026,7 @@
         "Liverpool",
         "Man Utd"
       ],
-      "title_vi": "Thông tin trận đấu Brighton v Manchester United, tin tức chuyển nhượng và nhiều thông tin khác – trực tiếp ngày thi đấu",
+      "title_vi": "Trận đấu Brighton v Manchester United, Calvert-Lewin về các mối đe dọa tử vong, tin tức chuyển nhượng – trực tiếp ngày thi đấu",
       "summary_vi": "⚽ Bảy trận đấu tại Premier League sắp diễn ra, bắt đầu lúc 12:30 trưa theo giờ GMT ⚽ Các trận đấu hôm nay | Bảng mới nhất | Vua phá lưới | Gửi thư cho Dominic Vậy nếu Declan Rice là một máy điều nhiệt… chúng ta có thể đánh đồng những cầu thủ bóng đá Premier League nào khác với các thiết bị gia dụng? Virgil van Dijk có phải là một người rửa bát vì khả năng dọn dẹp mọi thứ và làm những việc khác không?"
     },
     {
@@ -1317,7 +1336,7 @@
       "teams": [
         "Arsenal"
       ],
-      "title_vi": "Mikel Arteta: Declan Rice là 'người điều hòa' chức vô địch của Arsenal",
+      "title_vi": "Mikel Arteta: Declan Rice là 'máy điều nhiệt' cho chức vô địch của Arsenal",
       "summary_vi": "Mikel Arteta cho biết Declan Rice là “máy điều nhiệt” của Arsenal khi anh vạch ra vai trò “quan trọng” của tuyển thủ Anh trong nỗ lực giành chức vô địch Premier League liên tiếp của đội bóng."
     },
     {
@@ -1354,7 +1373,7 @@
         "Arsenal",
         "Man Utd"
       ],
-      "title_vi": "Tin đồn chuyển nhượng, tin tức: Man United trong số các câu lạc bộ để mắt đến Myles Lewis-Skelly",
+      "title_vi": "Tin đồn chuyển nhượng, tin tức: Man United trong số các câu lạc bộ để mắt tới Myles Lewis-Skelly",
       "summary_vi": "Manchester United được cho là đang theo dõi tình hình của Myles Lewis-Skelly tại Arsenal. Transfer Talk có bản mới nhất."
     },
     {
@@ -1480,7 +1499,7 @@
         "Napoli"
       ],
       "title_vi": "Ứng cử viên cho giải thưởng FIFA Puskás, Marta đầu năm 2027? Jude Bellingham, Kylian Mbappé, Lily Yohannes",
-      "summary_vi": "Chúng tôi vẫn đang chờ đợi các đề cử bàn thắng đẹp nhất năm của FIFA mùa trước. Vì vậy, thay vào đó, đây là một số mục tiêu tuyệt vời có thể xứng đáng cho giải thưởng năm 2027."
+      "summary_vi": "Chúng tôi vẫn đang chờ đợi những đề cử bàn thắng đẹp nhất năm của FIFA mùa trước. Vì vậy, thay vào đó, đây là một số mục tiêu tuyệt vời có thể xứng đáng cho giải thưởng năm 2027."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1516,24 +1535,6 @@
       ],
       "title_vi": "Tiền đạo Premier League bất tỉnh, HLV: 'Tôi chưa gặp anh ấy'",
       "summary_vi": "Huấn luyện viên trưởng của Hull City, Sergej Jakirovic đã nói \"Tôi thực sự không biết\" tiền đạo Robinio Vaz đang ở đâu sau 12 ngày không gặp."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Man United 'don't deserve' lowly league position - Brighton boss",
-      "summary": "Brighton boss Fabian Hurzeler insists Manchester United's position in the Premier League is deceptive as the fallen giants battle for survival.",
-      "published": "2027-01-01 11:24",
-      "url": "https://www.espn.com/soccer/story/_/id/50929132/hurzeler-man-united-brighton",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50929132%2Fhurzeler-man-united-brighton",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Brighton",
-        "Man Utd"
-      ],
-      "title_vi": "Man United 'không xứng đáng' ở vị trí thấp ở giải VĐQG - HLV Brighton",
-      "summary_vi": "Huấn luyện viên của Brighton, Fabian Hurzeler khẳng định vị trí của Manchester United tại Premier League là sai lầm khi gã khổng lồ sa ngã đang chiến đấu để sinh tồn."
     }
   ]
 }
