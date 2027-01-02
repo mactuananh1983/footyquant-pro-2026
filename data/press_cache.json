@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2027-01-02T12:32:56Z",
-  "updated_at_local": "02/01/2027 12:32:56",
+  "updated_at_utc": "2027-01-02T13:36:59Z",
+  "updated_at_local": "02/01/2027 13:36:59",
   "sources_count": 7,
   "sources_succeeded": [
     "BBC Sport (Ngoại Hạng Anh)",
@@ -13,6 +13,24 @@
   ],
   "total_articles": 85,
   "articles": [
+    {
+      "outlet": "VnExpress Thể Thao",
+      "tier": "Báo chí Việt Nam Uy tín",
+      "lang": "vi",
+      "title": "HLV Benitez bất ngờ tái xuất ở Ngoại hạng Anh",
+      "summary": "Gần 5 năm sau khi bị Everton sa thải, HLV Rafael Benitez trở lại Ngoại hạng Anh, với nhiệm vụ giúp đội cuối bảng Ipswich Town trụ hạng.",
+      "published": "Sat, 02 Jan 2027 19:20",
+      "url": "https://vnexpress.net/hlv-benitez-bat-ngo-tai-xuat-o-ngoai-hang-anh-5162875.html",
+      "translate_url": "https://vnexpress.net/hlv-benitez-bat-ngo-tai-xuat-o-ngoai-hang-anh-5162875.html",
+      "sentiment": 0.5,
+      "injury_alert": false,
+      "teams": [
+        "Everton",
+        "Ipswich Town"
+      ],
+      "title_vi": "HLV Benitez bất ngờ tái xuất ở Ngoại hạng Anh",
+      "summary_vi": "Gần 5 năm sau khi bị Everton sa thải, HLV Rafael Benitez trở lại Ngoại hạng Anh, với nhiệm vụ giúp đội cuối bảng Ipswich Town trụ hạng."
+    },
     {
       "outlet": "VnExpress Thể Thao",
       "tier": "Báo chí Việt Nam Uy tín",
@@ -175,29 +193,12 @@
       "summary_vi": "Một đội cần viện binh để bảo vệ ngôi vô địch, đội kia phải chạy đua trụ hạng, nhưng cả Arsenal lẫn Man Utd đều có nguy cơ phải trả giá đắt cho những thương vụ dang dở từ mùa hè."
     },
     {
-      "outlet": "VnExpress Thể Thao",
-      "tier": "Báo chí Việt Nam Uy tín",
-      "lang": "vi",
-      "title": "Lautaro Martinez: 'Bàn thắng của tôi sẽ được nhớ mãi như Maradona năm 1986'",
-      "summary": "Trả lời báo Italy Corriere della Sera, thủ quân Inter Milan Lautaro Martinez tin rằng bàn thắng ở bán kết World Cup 2026 sẽ sống mãi trong lòng người Argentina, đồng thời trải lòng về trận chung kết phải ngồi dự bị và những buổi trao đổi hàng tuần với chuyên gia tâm lý.",
-      "published": "Thu, 31 Dec 2026 11:54",
-      "url": "https://vnexpress.net/lautaro-martinez-ban-thang-cua-toi-se-duoc-nho-mai-nhu-maradona-nam-1986-5162053.html",
-      "translate_url": "https://vnexpress.net/lautaro-martinez-ban-thang-cua-toi-se-duoc-nho-mai-nhu-maradona-nam-1986-5162053.html",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Inter Milan"
-      ],
-      "title_vi": "Lautaro Martinez: 'Bàn thắng của tôi sẽ được nhớ mãi như Maradona năm 1986'",
-      "summary_vi": "Trả lời báo Italy Corriere della Sera, thủ quân Inter Milan Lautaro Martinez tin rằng bàn thắng ở bán kết World Cup 2026 sẽ sống mãi trong lòng người Argentina, đồng thời trải lòng về trận chung kết phải ngồi dự bị và những buổi trao đổi hàng tuần với chuyên gia tâm lý."
-    },
-    {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Anh Quốc",
       "lang": "en",
       "title": "Benitez appointed as Ipswich boss",
       "summary": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
-      "published": "Sat, 02 Jan 2027 12:17",
+      "published": "Sat, 02 Jan 2027 12:48",
       "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.bbc.co.uk%2Fsport%2Ffootball%2Farticles%2Fc9m22yp3gm28o%3Fat_medium%3DRSS%26at_campaign%3Drss",
       "sentiment": 0.0,
@@ -276,7 +277,7 @@
       "teams": [
         "Arsenal"
       ],
-      "title_vi": "Arteta: Chủ chốt Rice là 'máy điều nhiệt' của Arsenal",
+      "title_vi": "Arteta: Người chủ chốt Rice là 'máy điều nhiệt' của Arsenal",
       "summary_vi": "HLV Mikel Arteta của Arsenal cho rằng tiền vệ Declan Rice là “người điều hòa nhiệt độ” cho đội bóng."
     },
     {
@@ -330,7 +331,7 @@
         "Everton"
       ],
       "title_vi": "Everton mở cuộc đàm phán với tiền đạo Fernandez của Espanyol",
-      "summary_vi": "Espanyol đã cho phép Everton nói chuyện với tiền đạo Roberto Fernandez về vụ chuyển nhượng vào tháng Giêng."
+      "summary_vi": "Espanyol đã cho phép Everton nói chuyện với tiền đạo Roberto Fernandez về một vụ chuyển nhượng vào tháng Giêng."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -616,7 +617,7 @@
         "Fulham"
       ],
       "title_vi": "Arsenal tiếp tục tìm những cách khác nhau để giành chiến thắng",
-      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal liên tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
+      "summary_vi": "Chuyên gia trận đấu trong ngày Stephen Warnock phân tích cách Arsenal tiếp tục tìm ra những cách khác nhau để giành chiến thắng ở Premier League, bao gồm cả chiến thắng 2-1 trước Fulham tại Craven Cottage."
     },
     {
       "outlet": "BBC Sport (Ngoại Hạng Anh)",
@@ -854,6 +855,24 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Brentford vs Crystal Palace LIVE!",
+      "summary": "",
+      "published": "Sat, 02 Jan 2027 13:30",
+      "url": "https://www.skysports.com/football/brentford-vs-crystal-palace/live/559626",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fbrentford-vs-crystal-palace%2Flive%2F559626",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Brentford",
+        "Crystal Palace"
+      ],
+      "title_vi": "TRỰC TIẾP Brentford vs Crystal Palace!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "Ipswich appoint Benitez as manager",
       "summary": "Ipswich have appointed Rafa Benitez as their new manager.",
       "published": "Sat, 02 Jan 2027 11:00",
@@ -960,6 +979,60 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
+      "title": "Liverpool vs Coventry team news LIVE!",
+      "summary": "",
+      "published": "Sat, 02 Jan 2027 10:00",
+      "url": "https://www.skysports.com/football/liverpool-vs-coventry-city/live/559630",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fliverpool-vs-coventry-city%2Flive%2F559630",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Coventry",
+        "Liverpool"
+      ],
+      "title_vi": "Tin tức đội Liverpool vs Coventry TRỰC TIẾP!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Nottingham Forest vs Fulham team news LIVE!",
+      "summary": "",
+      "published": "Sat, 02 Jan 2027 13:30",
+      "url": "https://www.skysports.com/football/nottingham-forest-vs-fulham/live/559632",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnottingham-forest-vs-fulham%2Flive%2F559632",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Fulham",
+        "Nott'm Forest"
+      ],
+      "title_vi": "Tin tức đội Nottingham Forest vs Fulham TRỰC TIẾP!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
+      "title": "Sunderland vs Hull City LIVE!",
+      "summary": "",
+      "published": "Wed, 11 Nov 2026 10:19",
+      "url": "https://www.skysports.com/football/sunderland-vs-hull-city/live/559633",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fsunderland-vs-hull-city%2Flive%2F559633",
+      "sentiment": 0.0,
+      "injury_alert": false,
+      "teams": [
+        "Hull City",
+        "Sunderland"
+      ],
+      "title_vi": "TRỰC TIẾP Sunderland vs Hull City!",
+      "summary_vi": ""
+    },
+    {
+      "outlet": "Sky Sports Football",
+      "tier": "Tier 1 • Chuyên gia Anh",
+      "lang": "en",
       "title": "'Flabbergasted!' - Merse reacts to Ipswich's Benitez appointment",
       "summary": "Paul Merson admits he's 'flabbergasted' by Ipswich's appointment of Rafa Benitez as their new manager.",
       "published": "Sat, 02 Jan 2027 12:11",
@@ -1014,7 +1087,7 @@
       "outlet": "Sky Sports Football",
       "tier": "Tier 1 • Chuyên gia Anh",
       "lang": "en",
-      "title": "Brighton vs Man Utd LIVE!",
+      "title": "Man Utd hit post in search for leveller at Brighton LIVE!",
       "summary": "",
       "published": "Sat, 02 Jan 2027 11:00",
       "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-manchester-united/live/559627",
@@ -1025,62 +1098,8 @@
         "Brighton",
         "Man Utd"
       ],
-      "title_vi": "TRỰC TIẾP Brighton vs Man Utd!",
+      "title_vi": "Man Utd đăng bài tìm kiếm người san bằng tỷ số tại Brighton LIVE!",
       "summary_vi": ""
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Calvert-Lewin: My family received death threats after Everton exit",
-      "summary": "Leeds striker Dominic Calvert-Lewin said his goal against former club Everton was about \"more than football\" after revealing the emotional toll of receiving death threats in the wake of his Toffees' exit.",
-      "published": "Fri, 01 Jan 2027 22:17",
-      "url": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fnews%2F12040%2F13629242%2Fdominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
-      "sentiment": 0.0,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Leeds United"
-      ],
-      "title_vi": "Calvert-Lewin: Gia đình tôi nhận được lời đe dọa giết sau khi rời Everton",
-      "summary_vi": "Tiền đạo của Leeds, Dominic Calvert-Lewin cho biết bàn thắng của anh vào lưới câu lạc bộ cũ Everton \"không chỉ là bóng đá\" sau khi tiết lộ cảm xúc đau đớn khi nhận được những lời đe dọa tử vong sau khi Toffees ra đi."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
-      "summary": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a night when Jordan Pickford showed why he is behind England team-mate James Trafford in the goalkeeper pecking order.",
-      "published": "Fri, 01 Jan 2027 22:00",
-      "url": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Ffootball%2Fleeds-united-vs-everton%2Freport%2F559629",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Leeds United"
-      ],
-      "title_vi": "Calvert-Lewin tỏa sáng khi Leeds đánh bại Everton trong đêm tồi tệ cho Pickford",
-      "summary_vi": "Dominic Calvert-Lewin đã tỏa sáng trước câu lạc bộ cũ của mình khi Leeds thoải mái đánh bại Everton 3-1 vào một đêm khi Jordan Pickford cho thấy lý do tại sao anh lại xếp sau đồng đội người Anh James Trafford ở thứ tự mổ thủ môn."
-    },
-    {
-      "outlet": "Sky Sports Football",
-      "tier": "Tier 1 • Chuyên gia Anh",
-      "lang": "en",
-      "title": "Leeds dominate Everton as Calvert-Lewin haunts former side",
-      "summary": "FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton.",
-      "published": "Fri, 01 Jan 2027 22:04",
-      "url": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.skysports.com%2Fwatch%2Fvideo%2F13629236%2Fleeds-united-3-1-everton-premier-league-highlights",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Leeds United"
-      ],
-      "title_vi": "Leeds thống trị Everton khi Calvert-Lewin ám ảnh đội bóng cũ",
-      "summary_vi": "XEM MIỄN PHÍ: Điểm nổi bật của trận đấu Premier League giữa Leeds và Everton."
     },
     {
       "outlet": "The Guardian Football",
@@ -1088,7 +1107,7 @@
       "lang": "en",
       "title": "Brighton v Manchester United: Premier League – live",
       "summary": "⚽ Premier League updates from the 12.30pm GMT kick-off ⚽ Live scores | Table | Follow us on Instagram | Mail Barry Mauricio Pochettino: As the latest ringmaster of the Premier League’s most dysfunctional circus, Mauricio Pochettino was asked for his thoughts on the comparatively well run football club that is Brighton ",
-      "published": "Sat, 02 Jan 2027 12:14",
+      "published": "Sat, 02 Jan 2027 13:17",
       "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-premier-league-live-score-updates",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2027%2Fjan%2F02%2Fbrighton-v-manchester-united-premier-league-live-score-updates",
       "sentiment": 0.0,
@@ -1105,8 +1124,8 @@
       "tier": "Tier 1 • Phân tích chiến thuật",
       "lang": "en",
       "title": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
-      "summary": "⚽ Seven Premier League games in store, 12.30pm GMT start ⚽ Today’s games | Latest tables | Top scorers | Mail Dominic So if Declan Rice is a thermostat … what other Premier League footballers can we equate to household devices? Is Virgil van Dijk a dishwasher because of his ability to clean everything up and make other",
-      "published": "Sat, 02 Jan 2027 12:14",
+      "summary": "⚽ Seven Premier League games in store, 12.30pm GMT start ⚽ Today’s games | Latest tables | Top scorers | Email Alex So if Declan Rice is a thermostat … what other Premier League footballers can we equate to household devices? Is Virgil van Dijk a dishwasher because of his ability to clean everything up and make others ",
+      "published": "Sat, 02 Jan 2027 13:11",
       "url": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.theguardian.com%2Ffootball%2Flive%2F2027%2Fjan%2F02%2Fbrighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live",
       "sentiment": 0.2,
@@ -1117,7 +1136,7 @@
         "Man Utd"
       ],
       "title_vi": "Rafael Benítez gây sốc khi trở lại làm huấn luyện viên Ipswich; Fleetwood nói Neal bị sa thải vì 'hành vi phân biệt đối xử' – trực tiếp ngày thi đấu",
-      "summary_vi": "⚽ Bảy trận đấu tại Premier League sắp diễn ra, bắt đầu lúc 12:30 trưa theo giờ GMT ⚽ Các trận đấu hôm nay | Bảng mới nhất | Vua phá lưới | Gửi thư cho Dominic Vậy nếu Declan Rice là một máy điều nhiệt… chúng ta có thể đánh đồng những cầu thủ bóng đá Premier League nào khác với các thiết bị gia dụng? Virgil van Dijk có phải là một người rửa bát vì khả năng dọn dẹp mọi thứ và làm những việc khác không?"
+      "summary_vi": "⚽ Bảy trận đấu tại Premier League sắp diễn ra, bắt đầu lúc 12:30 trưa theo giờ GMT ⚽ Các trận đấu hôm nay | Bảng mới nhất | Vua phá lưới | Gửi email cho Alex Vậy nếu Declan Rice là một máy điều nhiệt… chúng ta có thể đánh đồng những cầu thủ bóng đá Premier League nào khác với các thiết bị gia dụng? Virgil van Dijk có phải là kẻ rửa bát vì khả năng dọn dẹp mọi thứ và khiến người khác phải không?"
     },
     {
       "outlet": "The Guardian Football",
@@ -1399,27 +1418,9 @@
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
       "tier": "Tier 1 • Quốc tế",
       "lang": "en",
-      "title": "Premier League live updates: Man United take on Brighton",
-      "summary": "Manchester United look to make it three consecutive league wins under Mauricio Pochettino as the first Premier League weekend of 2027 continues.",
-      "published": "2027-01-02 12:30",
-      "url": "https://www.espn.com/soccer/story/_/id/50931841/premier-league-live-updates-manchester-united-arsenal",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50931841%2Fpremier-league-live-updates-manchester-united-arsenal",
-      "sentiment": 1.0,
-      "injury_alert": false,
-      "teams": [
-        "Brighton",
-        "Man Utd"
-      ],
-      "title_vi": "Cập nhật trực tiếp Ngoại hạng Anh: Man United tiếp Brighton",
-      "summary_vi": "Manchester United mong muốn giành được ba trận thắng liên tiếp dưới thời Mauricio Pochettino khi kỳ nghỉ cuối tuần đầu tiên ở Premier League năm 2027 tiếp tục diễn ra."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
       "title": "Transfer rumors, news: Yildiz ready to snub Arsenal for PSG",
       "summary": "Arsenal's hunt for a left winger has taken a blow as Juventus' Kenan Yildiz prefers to join PSG. Transfer Talk has the latest.",
-      "published": "2027-01-02 11:35",
+      "published": "2027-01-02 13:23",
       "url": "https://www.espn.com/soccer/story/_/id/50943979/transfer-rumors-news-kenan-yildiz-arsenal-psg",
       "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50943979%2Ftransfer-rumors-news-kenan-yildiz-arsenal-psg",
       "sentiment": 0.33,
@@ -1431,6 +1432,24 @@
       ],
       "title_vi": "Tin đồn chuyển nhượng, tin tức: Yildiz sẵn sàng từ chối Arsenal để đến PSG",
       "summary_vi": "Cuộc săn lùng cầu thủ chạy cánh trái của Arsenal đã gặp khó khăn khi Kenan Yildiz của Juventus muốn gia nhập PSG. Transfer Talk có bản mới nhất."
+    },
+    {
+      "outlet": "ESPN FC (Ngoại Hạng Anh)",
+      "tier": "Tier 1 • Quốc tế",
+      "lang": "en",
+      "title": "Premier League live updates: Man United trail at Brighton",
+      "summary": "Manchester United look to make it three consecutive league wins under Mauricio Pochettino as the first Premier League weekend of 2027 continues.",
+      "published": "2027-01-02 12:45",
+      "url": "https://www.espn.com/soccer/story/_/id/50931841/premier-league-live-updates-manchester-united-arsenal",
+      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=https%3A%2F%2Fwww.espn.com%2Fsoccer%2Fstory%2F_%2Fid%2F50931841%2Fpremier-league-live-updates-manchester-united-arsenal",
+      "sentiment": 1.0,
+      "injury_alert": false,
+      "teams": [
+        "Brighton",
+        "Man Utd"
+      ],
+      "title_vi": "Cập nhật trực tiếp Premier League: Man United gặp Brighton",
+      "summary_vi": "Manchester United mong muốn giành được ba trận thắng liên tiếp dưới thời Mauricio Pochettino khi kỳ nghỉ cuối tuần đầu tiên ở Premier League năm 2027 tiếp tục diễn ra."
     },
     {
       "outlet": "ESPN FC (Ngoại Hạng Anh)",
@@ -1502,7 +1521,7 @@
         "Arsenal",
         "Man Utd"
       ],
-      "title_vi": "Tin đồn chuyển nhượng, tin tức: Man United trong số các câu lạc bộ để mắt tới Myles Lewis-Skelly",
+      "title_vi": "Tin đồn chuyển nhượng, tin tức: Man United trong số các câu lạc bộ để mắt đến Myles Lewis-Skelly",
       "summary_vi": "Manchester United được cho là đang theo dõi tình hình của Myles Lewis-Skelly tại Arsenal. Transfer Talk có bản mới nhất."
     },
     {
@@ -1521,24 +1540,6 @@
       ],
       "title_vi": "Man United gọi lại Chido Obi từ Willem II cho mượn sau 7 trận, ông chủ chỉ trích",
       "summary_vi": "Manchester United đã triệu hồi tiền đạo tuổi teen Chido Obi sau thời gian cho mượn ở Willem II."
-    },
-    {
-      "outlet": "ESPN FC (Ngoại Hạng Anh)",
-      "tier": "Tier 1 • Quốc tế",
-      "lang": "en",
-      "title": "Calvert-Lewin scores against former club as Leeds brush past Everton, go 4th",
-      "summary": "Dominic Calvert-Lewin scored against his former club as Leeds comfortably beat Everton 3-1 for their fifth straight Premier League win at Elland Road.",
-      "published": "2027-01-01 22:14",
-      "url": "http://www.espn.com/soccer/report/_/gameId/401879182",
-      "translate_url": "https://translate.google.com/translate?sl=auto&tl=vi&u=http%3A%2F%2Fwww.espn.com%2Fsoccer%2Freport%2F_%2FgameId%2F401879182",
-      "sentiment": 0.5,
-      "injury_alert": false,
-      "teams": [
-        "Everton",
-        "Leeds United"
-      ],
-      "title_vi": "Calvert-Lewin ghi bàn vào lưới câu lạc bộ cũ khi Leeds vượt qua Everton, đứng thứ 4",
-      "summary_vi": "Dominic Calvert-Lewin ghi bàn vào lưới câu lạc bộ cũ của anh khi Leeds thoải mái đánh bại Everton 3-1 để giành chiến thắng thứ năm liên tiếp tại Premier League tại Elland Road."
     }
   ]
 }
